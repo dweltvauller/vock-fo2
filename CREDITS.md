@@ -52,6 +52,7 @@
 | [Orville Wright](https://fallout.fandom.com/wiki/Orville_Wright) | New Reno | AnInsaneProfessional | [Bluesky](https://bsky.app/profile/insanepr0fessional.bsky.social) · [Youtube](https://www.youtube.com/@insaneprofessional2061) |
 | [Frankie](https://fallout.fandom.com/wiki/Frankie_(Fallout_2)) | The Den | Jake 'The Voice' Parr | [Website](https://jakeparrthevoice.co.uk) · [YouTube](https://www.youtube.com/@JakeTheVoice) |
 | [Doc Holliday](https://fallout.fandom.com/wiki/Holliday) | Broken Hills | Michael A. Downey | [Instagram](https://www.instagram.com/m_a_downey) · [TikTok](https://www.tiktok.com/@m_a_downey) |
+| [Aldo](https://fallout.fandom.com/wiki/Aldo) | Klamath | Drew - Guru_VO | [Casting Call Club](https://www.castingcall.club/m/Guru_VO) |
 
 ## Holodisks
 
