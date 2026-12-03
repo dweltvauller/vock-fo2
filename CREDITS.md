@@ -54,6 +54,7 @@
 | [Doc Holliday](https://fallout.fandom.com/wiki/Holliday) | Broken Hills | Michael A. Downey | [Instagram](https://www.instagram.com/m_a_downey) · [TikTok](https://www.tiktok.com/@m_a_downey) |
 | [Aldo](https://fallout.fandom.com/wiki/Aldo) | Klamath | Drew - Guru_VO | [Casting Call Club](https://www.castingcall.club/m/Guru_VO) |
 | [Doc Jones](https://fallout.fandom.com/wiki/Jones_(Fallout_2)) | Vault 15 | Dorothy Fawnwell | [X](https://x.com/doeroethee) |
+| [Zeke](https://fallout.fandom.com/wiki/Zeke_(Fallout_2)) | Vault 15 | rogerblank | [Casting Call Club](https://www.castingcall.club/m/peterballe) |
 
 ## Holodisks
 
