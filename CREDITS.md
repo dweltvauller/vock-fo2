@@ -55,6 +55,7 @@
 | [Aldo](https://fallout.fandom.com/wiki/Aldo) | Klamath | Drew - Guru_VO | [Casting Call Club](https://www.castingcall.club/m/Guru_VO) |
 | [Doc Jones](https://fallout.fandom.com/wiki/Jones_(Fallout_2)) | Vault 15 | Dorothy Fawnwell | [X](https://x.com/doeroethee) |
 | [Zeke](https://fallout.fandom.com/wiki/Zeke_(Fallout_2)) | Vault 15 | rogerblank | [Casting Call Club](https://www.castingcall.club/m/peterballe) |
+| [Vice President Bird](https://fallout.fandom.com/wiki/Daniel_Bird) | Enclave Oil Rig | Lapo Riccardi | [YouTube](https://youtube.com/@f-guy-006) · [Casting Call Club](https://www.castingcall.club/m/f-guy) |
 
 ## Holodisks
 
