@@ -1,7 +1,10 @@
 # Changelog
 
 ## WIP
-- Louise (Redding), Painless Doc Johnson (Redding), Big Jesus Mordino (New Reno), Aldo (Klamath)
+- Louise (Redding), Painless Doc Johnson (Redding), Big Jesus Mordino (New Reno)
+
+## v1.16
+- Added voices: Aldo (Klamath)
 - Aldo (Klamath) has post-endgame easter-egg floats, like Arthur, Skeeter, Vegeir, Happy Harry and Frankie; `PostEndgameFloats` and `PostEndgameSeconds` in `vock-fo2.ini` control them too
 
 ## v1.15
