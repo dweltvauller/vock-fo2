@@ -21,6 +21,18 @@
              pre-written line, so the recorded voice matches the on-screen text.
              Merged lines use a fixed address ("mighty one" / "friend") where the
              player's name used to appear. Affected nodes: Node002, Node003.
+             Added Node850: once the Enclave is destroyed, Aldo throws out an
+             ambient easter-egg float (aldo24-26, msgs 1400-1402: a burp, his
+             psychic-medicine pitch, and a sung line) on a self-rescheduling timer,
+             the same pattern as Frankie, Skeeter, Arthur, Vegeir and Happy Harry.
+             Dialogue is untouched. The float is skipped while Aldo is hostile or
+             the player is his personal enemy. After the 20-second psychic-medicine
+             line the next float waits at least 21 seconds so it is not cut off.
+             The post-endgame float can be switched off with PostEndgameFloats=0 under
+             [Additions] in mods\vock-fo2.ini (VOCK_POST_ENDGAME_FLOATS), and its
+             interval set with PostEndgameSeconds. It plays when the player is within
+             10 hexes on the same elevation, not on line of sight, so facing and
+             sneaking do not block it.
 */
 
 /* Include Files */
@@ -59,11 +71,13 @@ procedure use_skill_on_p_proc;
 procedure damage_p_proc;
 procedure map_enter_p_proc;
 procedure push_p_proc;
+procedure timed_event_p_proc;
 
 /* Script Specific Procedure Calls */
 procedure Node910;
 procedure Node911;
 //procedure Node920;
+procedure Node850;                                      //VOCK: post-endgame bonus float
 procedure Node995;
 procedure Node996;
 procedure Node997;
@@ -120,6 +134,33 @@ procedure Node023;
 /* Local variables which do not need to be saved between map changes. */
 variable Only_Once:=0;
 
+#define TIMER_VOCK_ENDGAME_FLOAT (850)  //VOCK: post-endgame ambient bonus-float timer (Node850)
+#define VOCK_POST_ENDGAME_FLOATS (get_ini_setting("mods\\vock-fo2.ini|Additions|PostEndgameFloats") != 0)  //VOCK: mods\vock-fo2.ini toggle; a missing file or key reads -1, so the floats stay on
+
+//VOCK: post-endgame float range. A fixed distance check instead of self_can_see_dude, which
+// depends on facing, line of sight and sneak, and made the float start and stop at random.
+#define VOCK_ENDGAME_FLOAT_RANGE (10)
+#define VOCK_DUDE_IN_FLOAT_RANGE ((elevation(self_obj) == elevation(dude_obj)) and (tile_distance_objs(self_obj, dude_obj) <= VOCK_ENDGAME_FLOAT_RANGE))
+
+//VOCK: Aldo only floats while he is not hostile and the player is not his personal enemy
+// (talk_p_proc's own check sends a personal enemy straight to combat).
+#define VOCK_ALDO_FRIENDLY ((local_var(LVAR_Hostile) == 0) and (local_var(LVAR_Personal_Enemy) == 0))
+
+//VOCK: aldo25 (msg 1401) runs about 20 seconds, so the next float waits at least this long.
+#define VOCK_ALDO_LONG_FLOAT (1401)
+#define VOCK_ALDO_LONG_FLOAT_SECS (21)
+
+//VOCK: re-arm delay for the post-endgame float timer, in game ticks. Reads PostEndgameSeconds from
+// mods\vock-fo2.ini; a missing or invalid value falls back to 10 seconds, and anything under 5 is
+// raised to 5 so floats do not cut each other off.
+procedure vock_endgame_float_delay begin
+   variable secs;
+   secs := get_ini_setting("mods\\vock-fo2.ini|Additions|PostEndgameSeconds");
+   if (secs < 1) then secs := 10;
+   if (secs < 5) then secs := 5;
+   return game_ticks(secs);
+end
+
 procedure start begin
 end
 
@@ -130,6 +171,29 @@ procedure map_enter_p_proc begin
    Only_Once:=0;
    set_self_team(TEAM_KLAMATH);
    set_self_ai(AI_COWARD);
+
+   //VOCK: arm the post-endgame ambient float timer. Always armed regardless of endgame state --
+   // timed_event_p_proc itself checks Fallout2_enclave_destroyed before doing anything, and just
+   // keeps re-arming either way, same as vanilla's own ambient-float timers (e.g. vcdwnbar.ssl).
+   add_timer_event(self_obj, vock_endgame_float_delay, TIMER_VOCK_ENDGAME_FLOAT);
+end
+
+//VOCK: post-endgame ambient bonus-float timer, same as dcfranki.ssl: a self-rescheduling timer,
+// gated on VOCK_DUDE_IN_FLOAT_RANGE, VOCK_ALDO_FRIENDLY and not being in combat, that calls
+// Node850 once Fallout2_enclave_destroyed is true. The re-arm interval does the pacing; after the
+// long aldo25 it is stretched to VOCK_ALDO_LONG_FLOAT_SECS.
+procedure timed_event_p_proc begin
+   variable delay;
+   variable line;
+   if (fixed_param == TIMER_VOCK_ENDGAME_FLOAT) then begin
+      delay := vock_endgame_float_delay;
+      if ( (not combat_is_initialized) and VOCK_DUDE_IN_FLOAT_RANGE and VOCK_ALDO_FRIENDLY and (Fallout2_enclave_destroyed) and VOCK_POST_ENDGAME_FLOATS ) then begin
+         line := Node850;
+         if ((line == VOCK_ALDO_LONG_FLOAT) and (delay < game_ticks(VOCK_ALDO_LONG_FLOAT_SECS))) then
+            delay := game_ticks(VOCK_ALDO_LONG_FLOAT_SECS);
+      end
+      add_timer_event(self_obj, delay, TIMER_VOCK_ENDGAME_FLOAT);
+   end
 end
 
 
@@ -291,6 +355,16 @@ procedure Node911 begin
    end
 end
 //end added
+
+//VOCK: post-endgame bonus float. aldo24-26 (msg 1400-1402) called from the
+// TIMER_VOCK_ENDGAME_FLOAT loop in timed_event_p_proc (armed from map_enter_p_proc) as ambient
+// ONLY, never from talk_p_proc -- see timed_event_p_proc for the gating. Returns the msg number.
+procedure Node850 begin
+   variable line;
+   line := random(1400,1402);
+   floater(line);
+   return line;
+end
 
 procedure Node995 begin
    if (dude_charisma >= 7) then begin

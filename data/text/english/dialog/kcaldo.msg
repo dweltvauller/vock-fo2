@@ -136,3 +136,7 @@
 {1300}{aldo2}{The Chosen One. Oh mighty one, you must be very important and powerful among your people. Surely one of your great (hic) stature would be happy to follow our custom of tipping the town greeter. (urp)}
 # Node003: replaces 350 + PC + 351.
 {1350}{aldo3}{Well, friend, since you're new to these (hic) parts, and look as though you could use (urp) some pointers, I'll let you know that it's customary to tip the town greeter before asking any questions and such.}
+
+{1400}{aldo24}{(BUUURP)}
+{1401}{aldo25}{My medicine, if I take enough of it, it not only fixes my dry throat, it also lets me have psychic capabilities. It lets me read into your mind. And right now, I'm reading that you want to give me $20.}
+{1402}{aldo26}{Woke up this morning, got some medicine. Got up this morning, got some medicine.}
