@@ -5,7 +5,6 @@
 
 ## v1.16
 - Added voices: Aldo (Klamath)
-- Aldo (Klamath) has post-endgame easter-egg floats, like Arthur, Skeeter, Vegeir, Happy Harry and Frankie; `PostEndgameFloats` and `PostEndgameSeconds` in `vock-fo2.ini` control them too
 
 ## v1.15
 - Added voices: Don (Slaver Camp), Private Dobbs (Sierra Army Depot), Merk (NCR), Sergeant Granite (Enclave Oil Rig), Badger (San Francisco), Marjorie Reed (New Reno), Happy Harry (Vault City), Darion (Vault 15), Doc Holliday (Broken Hills), Frankie (The Den)
