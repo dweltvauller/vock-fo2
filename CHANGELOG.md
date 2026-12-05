@@ -5,6 +5,7 @@
 
 ## v1.16
 - Added voices: Aldo (Klamath)
+- Added holodisk narration: Military Base Level 2 (Military Base)
 
 ## v1.15
 - Added voices: Don (Slaver Camp), Private Dobbs (Sierra Army Depot), Merk (NCR), Sergeant Granite (Enclave Oil Rig), Badger (San Francisco), Marjorie Reed (New Reno), Happy Harry (Vault City), Darion (Vault 15), Doc Holliday (Broken Hills), Frankie (The Den)
