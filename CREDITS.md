@@ -61,7 +61,8 @@
 
 | Holodisk | Location | Voice Actor | Links |
 |----------|----------|-------------|-------|
-| [Westin's holodisk](https://fallout.fandom.com/wiki/Westin_holodisk) | NCR | DarkLoreDash | - |
+| [Westin's holodisk](https://fallout.fandom.com/wiki/Westin_holodisk) | NCR | itsDashStar | - |
+| Military Base Level 2 | Military Base | Enrico Leone | [AllMyLinks](https://allmylinks.com/enrico-leone-va) · [Casting Call Club](https://www.castingcall.club/incinerico) |
 
 ## Quality Assurance
 

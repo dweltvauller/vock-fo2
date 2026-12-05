@@ -28,7 +28,7 @@ Pulled from public Casting Call Club project listings: [Part 1](https://www.cast
 | [Xarn](https://fallout.fandom.com/wiki/Xarn) | Navarro | TonyTwoTap | [CCC Profile](https://www.castingcall.club/m/tonytwotap) |
 | [Doctor Henry](https://fallout.fandom.com/wiki/Henry) | NCR | matthewmeadows4 | [CCC Profile](https://www.castingcall.club/m/deleted457292) *(account appears deleted)* · **[Listen — YouTube](https://www.youtube.com/watch?v=WcNgjDRoGUs&t=39s&ab_channel=Black_Electric)** |
 | [Mira](https://fallout.fandom.com/wiki/Mira) | NCR | | |
-| [Roger Westin](https://fallout.fandom.com/wiki/Roger_Westin) | NCR | Dark Lore Dash | [CCC Profile](https://www.castingcall.club/m/dashington) · [Role page](https://www.castingcall.club/projects/fallout-2-talking-heads-project#jumptorole962489) |
+| [Roger Westin](https://fallout.fandom.com/wiki/Roger_Westin) | NCR | itsDashStar | [CCC Profile](https://www.castingcall.club/m/dashington) · [Role page](https://www.castingcall.club/projects/fallout-2-talking-heads-project#jumptorole962489) |
 | [Angela Bishop](https://fallout.fandom.com/wiki/Angela_Bishop) | New Reno | coolartist1110 | [CCC Profile](https://www.castingcall.club/m/coolartist1110) · [Role page](https://www.castingcall.club/projects/fallout-2-talking-heads-project#jumptorole955628) |
 | [Father Tully](https://fallout.fandom.com/wiki/Tully) | New Reno |  |  |
 | [Miss Kitty](https://fallout.fandom.com/wiki/Miss_Kitty) | New Reno | Katie | [CCC Profile](https://www.castingcall.club/m/kati3_dear) · [Role page](https://www.castingcall.club/projects/fallout-2-talking-heads-project#jumptorole978143) |
