@@ -1,6 +1,8 @@
 # Quartermaster (Power Armor Test) — VA Script
 **Character:** A second Quartermaster (QM2), Navarro military base — runs his own identity check on anyone claiming to be a new recruit
 
+> **⚠ Cut content — not in the game.** This NPC (`ccmaster.int`, listed as "Quarter Master in Colusa/Nevarro" in scripts.lst) is never placed on any map, attached to any critter proto, or spawned by any script. The live Navarro quartermaster is `ccqmstr`; see *Quartermaster (Armory)*. His script and dialog are leftovers of an earlier draft of that role, and parts of them are unfinished and refer to old map variables. Do not cast or record him unless he is restored on purpose.
+
 **Total recordable lines:** 18 (`qm21`–`qm218`)
 
 ---
