@@ -31,7 +31,6 @@ CHARACTERS = [
     ("ccgguard",   "Enclave Gate Guard",         "guard",   ['ccgguard'],              ['power']),
     ("cck9",       "K-9",                        "rdog",    ['cck9', 'ccfak9'],        ['rdog']),
     ("ccmandr",    "Navarro Base Commander",     "cmdr",    ['ccmandr'],               ['cmdr']),
-    ("ccmaster",   "Quartermaster",              "qm2",     ['ccmaster'],              ['qm2']),
     ("ccqmstr",    "Quartermaster",              "qm",      ['ccqmstr'],               ['qm']),
     ("ccquincy",   "Quincy",                     "quin",    ['ccquincy'],              ['quin']),
     ("ccraul",     "Raul",                       "raul",    ['ccraul'],                ['raul']),
