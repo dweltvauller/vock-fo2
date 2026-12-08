@@ -1,14 +1,15 @@
 # Changelog
 
 ## WIP
-- Louise (Redding), Painless Doc Johnson (Redding), Big Jesus Mordino (New Reno), Doc Jones (Vault 15)
+- Louise (Redding), Painless Doc Johnson (Redding), Big Jesus Mordino (New Reno)
 
 ## v1.16
-- Added voices: Aldo (Klamath)
+- Added voices: Aldo (Klamath), Doc Jones (Vault 15)
 - Added holodisk narration: Military Base Level 2 (Military Base)
 
 ## v1.15
 - Added voices: Don (Slaver Camp), Private Dobbs (Sierra Army Depot), Merk (NCR), Sergeant Granite (Enclave Oil Rig), Badger (San Francisco), Marjorie Reed (New Reno), Happy Harry (Vault City), Darion (Vault 15), Doc Holliday (Broken Hills), Frankie (The Den)
+- Added holodisk narration: Westin's holodisk (NCR)
 - Fixed voice audio being slightly out of phase in all voiced lines (re-encoded every ACM)
 - New `vock-fo2.ini` (goes in the `mods` folder): set `PostEndgameFloats=0` under `[Additions]` to turn off the non-vanilla post-endgame easter-egg floats from Arthur, Skeeter, Vegeir, Happy Harry, Sergeant Granite and Frankie, or change how often they play with `PostEndgameSeconds`
 - Post-endgame floats from Arthur, Skeeter and Vegeir now play whenever you are close to them, even while sneaking or standing behind them
