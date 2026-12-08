@@ -1,7 +1,7 @@
 # Changelog
 
 ## WIP
-- Louise (Redding), Painless Doc Johnson (Redding), Big Jesus Mordino (New Reno)
+- Louise (Redding), Painless Doc Johnson (Redding), Big Jesus Mordino (New Reno), Doc Jones (Vault 15)
 
 ## v1.16
 - Added voices: Aldo (Klamath)
