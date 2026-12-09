@@ -4,7 +4,7 @@
 
 **Recordable clip:** 1 (`hubtch`)
 
-**In-universe author:** Dick Hubbell ("the Hub"), the hubologist movement founder. He's dead by the time of the game.
+**In-universe author:** The Hubologist church, as an institution. It speaks as "we" about its founder, Dick Hubbell ("the Hub"), who is dead by the time of the game.
 
 **Wiki:** https://fallout.fandom.com/wiki/Dick_Hubbell
 

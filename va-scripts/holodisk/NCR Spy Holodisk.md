@@ -4,13 +4,13 @@
 
 **Recordable clip:** 1 (`ncrspy`)
 
-**In-universe author:** Feargus (NCR) is the Hall of Congress receptionist and New Khans spy, a real interactive NPC. Whoever voices him should read this too.
+**In-universe author:** None. The text is a narrator's summary of what the disk holds, not the reports themselves. The "F-" signature points to Feargus (NCR), the Hall of Congress receptionist who spies for Darion, but these are not his words, so his voice actor does not need to read this.
 
 **Wiki:** https://fallout.fandom.com/wiki/Feargus_(NCR)
 
 ---
 
-> **Direction:** Terse and matter-of-fact, like a spy's dead-drop note. Flat, professional, almost clinically fast.
+> **Direction:** Neutral narrator describing what's on the disk. Even and matter-of-fact through the list of stolen reports; let a small note of discovery land on the last line, where the reports turn out to be addressed to Darion and signed "F-".
 
 ---
 

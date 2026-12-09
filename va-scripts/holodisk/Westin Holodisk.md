@@ -4,7 +4,7 @@
 
 **Recordable clip:** 1 (`westinhd`)
 
-**In-universe author:** Roger Westin, a real interactive NPC (Vault City Councillor). This is his own signed letter, so whoever voices him in dialogue should read this too.
+**In-universe author:** Roger Westin, a real interactive NPC (NCR Councilor), writing to First Citizen Lynette of Vault City. This is his own signed letter, so whoever voices him in dialogue should read this too.
 
 **Wiki:** https://fallout.fandom.com/wiki/Roger_Westin
 

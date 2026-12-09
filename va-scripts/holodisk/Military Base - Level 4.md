@@ -10,7 +10,7 @@
 
 ---
 
-> **Direction:** Cold, clinical field report throughout, even when ordering miners sealed inside to die. Same flat register the whole way. No malice, no hesitation. Male voice, precise.
+> **Direction:** Cold, clinical field report throughout, even when advising that the miners be sealed inside to die. Same flat register the whole way. No malice, no hesitation. Male voice, precise.
 
 ---
 
