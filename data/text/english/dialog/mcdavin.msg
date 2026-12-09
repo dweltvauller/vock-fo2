@@ -52,7 +52,7 @@
 {412}{}{I sure the hell...}
 {413}{}{Um... I do.}
 
-{450}{davin24}{Uhhh, I'm not the one you should be talking too.}
+{450}{davin24}{Uhhh, I'm not the one you should be talking to.}
 
 {500}{davin25}{Oh boy, I get to be the one that's in charge here.}
 

@@ -51,7 +51,7 @@
 {185}{grish7}{Wait! You look to be a capable traveler. I don't suppose you'd be interested in making some money?}
 {186}{grish8}{Are you sure you're not interested in making some money? I'm quite sure you'd be able to solve my problem quite easily.}
 {187}{}{That depends. How much, what do I have to do, and most importantly, HOW MUCH?}
-{188}{grish9}{Smart as whip! You remind me of myself when I was young. Simple... some wild dogs have been coming down out of the hills lately looking for food. I think they find brahmin easy prey and have been attacking my herds nightly. Wipe out their pack, and I'll give you $1000.}
+{188}{grish9}{Smart as a whip! You remind me of myself when I was young. Simple... some wild dogs have been coming down out of the hills lately looking for food. I think they find brahmin easy prey and have been attacking my herds nightly. Wipe out their pack, and I'll give you $1000.}
 {189}{}{You're holding something back, you old coot. What's the catch?}
 {190}{grish10}{Perceptive as well as smart. I knew I wouldn't be able to pull anything on you. The catch is that for every brahmin you let get killed, I charge you $100. I pay well for success and I also charge for failure. That's the risk you take working for me.}
 {191}{grish11}{Great! Head out to the pastures at night and kill the pack of wild dogs that are attacking my brahmin. Come back here when you finish the job.}
@@ -71,11 +71,11 @@
 {206}{grish18}{FINE! GIVE ME THE MONEY AND GET OUT!}
 {207}{}{[LEAVE WITHOUT PAYING]}
 {208}{grish19}{Mark my words, you'll get yours. If not by me, then by someone else.}
-{209}{grish20}{[Grisham smiles at you in such a way that you involuntarily take a step back.] Why don't you just keep your money? I have feeling you might have need of it later.}
+{209}{grish20}{[Grisham smiles at you in such a way that you involuntarily take a step back.] Why don't you just keep your money? I have a feeling you might have need of it later.}
 {210}{grish21}{Not much to tell. I run the slaughterhouse in Modoc; you want something slaughtered, you bring it to me. I'll kill it for ya and make it into some of the best jerky you've ever tasted.}
 {211}{}{What about the hides and other parts of the animal?}
 {213}{grish22}{Actually, it has kind of helped my business. Nobody has been able to grow sufficient food for their brahmin, so they are severely culling their herds. But that's just a temporary thing; you have to look at the big picture. With the decline in the brahmin population, my business can only suffer.}
-{215}{grish23}{[Grisham walks around you, pokes you a couple of times and then opens you mouth and checks your teeth.] Ah! A fine, healthy specimen. You'll do fine. Ahem... Bad doggies, killing good brahmin. Go kill the bad doggies for your friend Grisham. Grisham will give big reward. OK?}
+{215}{grish23}{[Grisham walks around you, pokes you a couple of times and then opens your mouth and checks your teeth.] Ah! A fine, healthy specimen. You'll do fine. Ahem... Bad doggies, killing good brahmin. Go kill the bad doggies for your friend Grisham. Grisham will give big reward. OK?}
 {216}{}{No, me like doggies. Only bad man no like doggies. Me go away from bad man.}
 {217}{}{I do it. Go there now!}
 {218}{grish24}{Good! Remember, bad things go 'Woof! Woof!' Good things go 'Moo.' Try not to kill the good things.}
@@ -92,7 +92,7 @@
 {233}{}{I'm a doctor, and I was just giving her a complete physical.}
 {234}{}{I'm a doctor, and I was just giving him a complete physical.}
 {235}{}{This isn't what it appears to be.}
-{236}{grish34}{That's just great. I'm going to have a smart-ass as son-in-law. Well, come on... son. Let's get this over with.}
+{236}{grish34}{That's just great. I'm going to have a smart-ass as a son-in-law. Well, come on... son. Let's get this over with.}
 {237}{grish35}{That's just great. I'm going to have a smart-ass as a daughter-in-law. Well come on... daughter. Let's get this over with.}
 {238}{grish36}{Let me see. It looked to me that you and my daughter were imitating the brahmin during mating season.}
 {239}{grish37}{Let me see - it looked to me that you and my son were doing the horizontal tango between the sheets.}
@@ -181,8 +181,8 @@
 {1160}{grish88}{You take good care of my niece.}
 {1161}{grish89}{You take good care of my nephew.}
 
-{1228}{grish49}{Boy, dont even try to explain this. I dont want to hear it. I'm gonna get the preacher, make this all lawful like, and you will leave and take my nephew with you when you go.}
-{1229}{grish50}{I can't say Im not just a little turned on by this, but I've got to do what Grisham would've wanted. You two are going to have to get hitched and leave.}
+{1228}{grish49}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make this all lawful like, and you will leave and take my nephew with you when you go.}
+{1229}{grish50}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've wanted. You two are going to have to get hitched and leave.}
 {1230}{grish51}{You mind explaining what yer doing with my niece?}
 {1231}{grish52}{You mind explaining what yer doing with my nephew?}
 {1232}{}{Let me explain it to you gently, Uncle Biff. There are these birds and bees, you see }
