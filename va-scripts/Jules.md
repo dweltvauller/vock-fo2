@@ -1,7 +1,7 @@
-# Jules -- VA Script
+# Jules — VA Script
 **Character:** Jules, freelance New Reno tour guide, pimp, and Jet dealer working the town's entrance
 
-**Total recordable lines:** 196 (`jules1`-`jules198`; 2 tags share another tag's recording)
+**Total recordable lines:** 196 (`jules1`–`jules198`; 2 tags share another tag's recording)
 
 ---
 

@@ -1,7 +1,7 @@
-# Sulik -- VA Script
+# Sulik — VA Script
 **Character:** Sulik, the tribal warrior from Klamath (recruitable companion)
 
-**Total recordable lines:** 5 (`sulik1`-`sulik5`)
+**Total recordable lines:** 5 (`sulik1`–`sulik5`)
 
 ---
 
@@ -13,17 +13,17 @@
 
 *Comes back from a room at the Cat's Paw, the New Reno brothel, after a session with one of the girls. Floats over his head.*
 
-**sulik1:** Wow.
+`sulik1:` Wow.
 
 *A party member (or the player) comes back from a room at the Cat's Paw. One plays at random, floating over the head.*
 
-**sulik2:** *whistles*
+`sulik2:` *whistles*
 
-**sulik3:** *clap clap clap*
+`sulik3:` *clap clap clap*
 
-**sulik4:** Way to go!
+`sulik4:` Way to go!
 
-**sulik5:** Wahoo.
+`sulik5:` Wahoo.
 
 ---
 

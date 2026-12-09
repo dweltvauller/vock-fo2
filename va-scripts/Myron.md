@@ -1,7 +1,7 @@
-# Myron -- VA Script
+# Myron — VA Script
 **Character:** Myron, the teenage Jet inventor from the Stables, New Reno (recruitable companion)
 
-**Total recordable lines:** 6 (`myron1`-`myron6`)
+**Total recordable lines:** 6 (`myron1`–`myron6`)
 
 > **Casting note:** Myron's dialogue was recorded for the original Fallout 2 (vanilla `MYN*` files). These 6 lines are floats the original game never voiced. Ideally they're recorded by the original actor so Myron has one voice throughout; if that isn't possible, match the original recordings as closely as you can.
 
@@ -15,17 +15,17 @@
 
 *Comes back from a room at the Cat's Paw, the New Reno brothel, after a session with one of the girls. Floats over his head.*
 
-**myron1:** Wow.
+`myron1:` Wow.
 
 *A party member (or the player) comes back from a room at the Cat's Paw. One plays at random, floating over the head.*
 
-**myron2:** *whistles*
+`myron2:` *whistles*
 
-**myron3:** *clap clap clap*
+`myron3:` *clap clap clap*
 
-**myron4:** Way to go!
+`myron4:` Way to go!
 
-**myron5:** Wahoo.
+`myron5:` Wahoo.
 
 ## After Amanda (Vault City)
 

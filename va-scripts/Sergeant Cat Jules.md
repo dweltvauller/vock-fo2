@@ -1,7 +1,7 @@
-# Sergeant Cat Jules -- VA Script
+# Sergeant Cat Jules — VA Script
 **Character:** Sergeant Cat Jules (Christopher Jules), a restoration-content companion (epac11)
 
-**Total recordable lines:** 5 (`cat45`-`cat49`)
+**Total recordable lines:** 5 (`cat45`–`cat49`)
 
 ---
 
@@ -13,17 +13,17 @@
 
 *Comes back from a room at the Cat's Paw, the New Reno brothel, after a session with one of the girls. Floats over his head.*
 
-**cat45:** Wow.
+`cat45:` Wow.
 
 *A party member (or the player) comes back from a room at the Cat's Paw. One plays at random, floating over the head.*
 
-**cat46:** *whistles*
+`cat46:` *whistles*
 
-**cat47:** *clap clap clap*
+`cat47:` *clap clap clap*
 
-**cat48:** Way to go!
+`cat48:` Way to go!
 
-**cat49:** Wahoo.
+`cat49:` Wahoo.
 
 ---
 

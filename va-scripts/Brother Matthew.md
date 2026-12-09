@@ -1,7 +1,7 @@
-# Brother Matthew -- VA Script
+# Brother Matthew — VA Script
 **Character:** Brother Matthew, monk of the Abbey
 
-**Total recordable lines:** 21 (`bmatt1`-`bmatt21`)
+**Total recordable lines:** 21 (`bmatt1`–`bmatt21`)
 
 ---
 

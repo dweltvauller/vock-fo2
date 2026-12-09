@@ -1,7 +1,7 @@
-# Skynet -- VA Script
+# Skynet — VA Script
 **Character:** Skynet, the brain bot from the Sierra Army Depot (recruitable companion)
 
-**Total recordable lines:** 2 (`sky31`-`sky32`)
+**Total recordable lines:** 2 (`sky31`–`sky32`)
 
 ---
 
@@ -13,11 +13,11 @@
 
 *Another party member or the player comes back from a room at the Cat's Paw. Floats over the head.*
 
-**sky31:** *Bzzzt*
+`sky31:` *Bzzzt*
 
 *Comes back from a room at the Cat's Paw, the New Reno brothel, after a session with one of the girls. Floats over its head.*
 
-**sky32:** Wow.
+`sky32:` Wow.
 
 ---
 

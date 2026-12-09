@@ -1,7 +1,7 @@
-# Marcus -- VA Script
+# Marcus — VA Script
 **Character:** Marcus, the super mutant sheriff of Broken Hills (recruitable companion)
 
-**Total recordable lines:** 9 (`mrcus1`-`mrcus9`)
+**Total recordable lines:** 9 (`mrcus1`–`mrcus9`)
 
 > **Casting note:** Marcus's dialogue was recorded for the original Fallout 2 (vanilla `MCS*` files). These 9 lines (8 floats and one dialogue line) were never voiced in the original game. Ideally they're recorded by the original actor so Marcus has one voice throughout; if that isn't possible, match the original recordings as closely as you can.
 
@@ -15,17 +15,17 @@
 
 *Comes back from a room at the Cat's Paw, the New Reno brothel, after a session with one of the girls. Sheepish and amused. Floats over his head.*
 
-**mrcus1:** Heh... I sure hope I didn't get her pregnant.
+`mrcus1:` Heh... I sure hope I didn't get her pregnant.
 
 *A party member (or the player) comes back from a room at the Cat's Paw. One plays at random, floating over the head.*
 
-**mrcus2:** *whistles*
+`mrcus2:` *whistles*
 
-**mrcus3:** *clap clap clap*
+`mrcus3:` *clap clap clap*
 
-**mrcus4:** Way to go!
+`mrcus4:` Way to go!
 
-**mrcus5:** Wahoo.
+`mrcus5:` Wahoo.
 
 ## New Armor (Abbey)
 

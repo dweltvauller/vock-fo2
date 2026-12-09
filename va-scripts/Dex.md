@@ -1,7 +1,7 @@
-# Dex -- VA Script
+# Dex — VA Script
 **Character:** Dex, a restoration-content companion (epac10)
 
-**Total recordable lines:** 8 (`dex156`-`dex163`)
+**Total recordable lines:** 8 (`dex156`–`dex163`)
 
 ---
 
@@ -13,23 +13,23 @@
 
 *Comes back from a room at the Cat's Paw, the New Reno brothel, after a session with one of the girls. Smug and pleased with himself. One plays at random. Floats over his head.*
 
-**dex156:** It just isn't the same when their blood's still warm, ya know?
+`dex156:` It just isn't the same when their blood's still warm, ya know?
 
-**dex157:** I hope you took notes.
+`dex157:` I hope you took notes.
 
-**dex158:** Girls have gotten pretty freaky since the end of the world... I dig that.
+`dex158:` Girls have gotten pretty freaky since the end of the world... I dig that.
 
-**dex159:** ...and thats why the babes used to call me "Dex, the Duke of Sex".
+`dex159:` ...and thats why the babes used to call me "Dex, the Duke of Sex".
 
 *A party member (or the player) comes back from a room at the Cat's Paw. One plays at random, floating over the head.*
 
-**dex160:** *whistles*
+`dex160:` *whistles*
 
-**dex161:** *clap clap clap*
+`dex161:` *clap clap clap*
 
-**dex162:** Way to go!
+`dex162:` Way to go!
 
-**dex163:** Wahoo.
+`dex163:` Wahoo.
 
 ---
 
