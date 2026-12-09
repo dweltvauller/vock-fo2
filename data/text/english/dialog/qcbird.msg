@@ -76,7 +76,7 @@
 {175}{bird29}{I stand by all the misstatements that I've made.}
 {176}{}{Don't you understand, you'll create another holocaust if you continue.}
 {177}{}{You're quite mad. You do realize that don't you?}
-{178}{bird30}{The Holocaust was an obscene period in our nation's history. I mean in this century's history. But we all lived in this century. I didn't live in this century.}
+{178}{bird30}{The Holocaust was an obscene period in our nation's history. I mean this century's history. But we all lived in this century. I didn't live in this century.}
 {179}{}{You're a flipping loony.}
 {180}{}{Someone's got to put you out of my misery. Say your prayers, Bird.}
 {181}{}{I've got to get out of here.}
@@ -87,7 +87,7 @@
 {186}{bird35}{Where did my two gallons of strawberry ice-cream go?}
 {187}{bird36}{The Caine is my ship. Mine, do you hear me?}
 {188}{bird37}{You're all against me, aren't you? Aren't you?}
-{189}{bird38}{Fast as fast can be, they won't catch me.}
+{189}{bird38}{Fast as fast can be, you'll never catch me.}
 {190}{bird39}{Pretty, pretty.}
 {191}{bird40}{Shiny.}
 {192}{bird41}{No, mommy, I didn't do it. Don't hit me again!}
