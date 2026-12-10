@@ -5,7 +5,7 @@
 - Talking-head fixes: Vice President Bird (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
 
 ## v1.16
-- Added voices: Aldo (Klamath), Doc Jones (Vault 15)
+- Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco)
 - Added holodisk narration: Military Base Level 2 (Military Base)
 
 ## v1.15
