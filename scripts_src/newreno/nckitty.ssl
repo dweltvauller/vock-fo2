@@ -27,6 +27,9 @@
              Companion cheers after sex and a companion partner's "Wow." now use
              a separate copy of the line per companion (Miria also gets her own
              copy of Davin's sob lines), so each companion can be voiced.
+             Fixed: a hidden party member cheered after sex. Goris, sent back to
+             Vault 13, stays in the party invisible until you get there, so his
+             "*Grunt*" floated over an empty tile.
 */
 
 /* Include Files */
@@ -170,7 +173,7 @@ procedure Node031;
 
 
 #define check_party_applaude(x)                                                        \
-         if ((x != 0) and (sex_partner_obj != x)) then begin                           \
+         if ((x != 0) and (sex_partner_obj != x) and obj_is_visible_flag(x)) then begin  /* VOCK: skip hidden members */ \
             if (x == Cyberdog_Ptr) then begin                                          \
                float_msg(x, mstr(750), FLOAT_COLOR_NORMAL);                            \
             end else if (x == Robobrain_Ptr) then begin                                \

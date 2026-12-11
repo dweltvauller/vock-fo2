@@ -2,6 +2,12 @@
 
 Talking Heads Actually Talk (THAT) gives about 60 Fallout 2 characters real voices. Play it on top of the Restoration Project and some of those voices go quiet, or say something the subtitle doesn't. vock-fo2 carries THAT's recordings and fixes what we find as we review each character. Versions match [CHANGELOG.md](CHANGELOG.md). For the talking-head art, see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md).
 
+## WIP
+
+### Script bugs
+
+- **Miss Kitty** (New Reno): when you tell Goris to go back to Vault 13, he travels with you unseen until you get there. After sex at the Cat's Paw, he still cheered, and his "*Grunt*" floated over an empty spot. Party members you can't see no longer cheer.
+
 ## v1.15
 
 ### Lines you never got to hear

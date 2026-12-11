@@ -3,6 +3,7 @@
 ## WIP
 - Louise (Redding), Painless Doc Johnson (Redding), Big Jesus Mordino (New Reno), Vice President Bird (Enclave Oil Rig)
 - Talking-head fixes: Vice President Bird (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
+- THAT fixes: Miss Kitty (see [THAT_FIXES.md](THAT_FIXES.md))
 
 ## v1.16
 - Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco)
