@@ -1,0 +1,1980 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 34.690023 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 34.690023 
+        intervals: size = 114 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.19 
+            text = "" 
+        intervals [2]:
+            xmin = 0.19 
+            xmax = 0.33 
+            text = "the" 
+        intervals [3]:
+            xmin = 0.33 
+            xmax = 0.72 
+            text = "assault" 
+        intervals [4]:
+            xmin = 0.72 
+            xmax = 1.34 
+            text = "enhancement" 
+        intervals [5]:
+            xmin = 1.34 
+            xmax = 1.43 
+            text = "of" 
+        intervals [6]:
+            xmin = 1.43 
+            xmax = 1.52 
+            text = "the" 
+        intervals [7]:
+            xmin = 1.52 
+            xmax = 1.94 
+            text = "dermal" 
+        intervals [8]:
+            xmin = 1.94 
+            xmax = 2.47 
+            text = "impact" 
+        intervals [9]:
+            xmin = 2.47 
+            xmax = 2.82 
+            text = "armor" 
+        intervals [10]:
+            xmin = 2.82 
+            xmax = 3.04 
+            text = "" 
+        intervals [11]:
+            xmin = 3.04 
+            xmax = 3.28 
+            text = "should" 
+        intervals [12]:
+            xmin = 3.28 
+            xmax = 3.44 
+            text = "give" 
+        intervals [13]:
+            xmin = 3.44 
+            xmax = 3.55 
+            text = "you" 
+        intervals [14]:
+            xmin = 3.55 
+            xmax = 3.59 
+            text = "a" 
+        intervals [15]:
+            xmin = 3.59 
+            xmax = 3.89 
+            text = "total" 
+        intervals [16]:
+            xmin = 3.89 
+            xmax = 3.99 
+            text = "of" 
+        intervals [17]:
+            xmin = 3.99 
+            xmax = 4.21 
+            text = "ten" 
+        intervals [18]:
+            xmin = 4.21 
+            xmax = 4.61 
+            text = "percent" 
+        intervals [19]:
+            xmin = 4.61 
+            xmax = 5.17 
+            text = "resistance" 
+        intervals [20]:
+            xmin = 5.17 
+            xmax = 5.27 
+            text = "to" 
+        intervals [21]:
+            xmin = 5.27 
+            xmax = 5.72 
+            text = "normal" 
+        intervals [22]:
+            xmin = 5.72 
+            xmax = 5.81 
+            text = "and" 
+        intervals [23]:
+            xmin = 5.81 
+            xmax = 6.35 
+            text = "explosive" 
+        intervals [24]:
+            xmin = 6.35 
+            xmax = 6.85 
+            text = "damage" 
+        intervals [25]:
+            xmin = 6.85 
+            xmax = 7.29 
+            text = "" 
+        intervals [26]:
+            xmin = 7.29 
+            xmax = 7.68 
+            text = "over" 
+        intervals [27]:
+            xmin = 7.68 
+            xmax = 7.8 
+            text = "and" 
+        intervals [28]:
+            xmin = 7.8 
+            xmax = 8.25 
+            text = "above" 
+        intervals [29]:
+            xmin = 8.25 
+            xmax = 8.34 
+            text = "" 
+        intervals [30]:
+            xmin = 8.34 
+            xmax = 8.8 
+            text = "any" 
+        intervals [31]:
+            xmin = 8.8 
+            xmax = 9.16 
+            text = "other" 
+        intervals [32]:
+            xmin = 9.16 
+            xmax = 9.52 
+            text = "armor" 
+        intervals [33]:
+            xmin = 9.52 
+            xmax = 9.75 
+            text = "you're" 
+        intervals [34]:
+            xmin = 9.75 
+            xmax = 10.27 
+            text = "wearing" 
+        intervals [35]:
+            xmin = 10.27 
+            xmax = 10.99 
+            text = "" 
+        intervals [36]:
+            xmin = 10.99 
+            xmax = 11.1 
+            text = "the" 
+        intervals [37]:
+            xmin = 11.1 
+            xmax = 11.64 
+            text = "operation" 
+        intervals [38]:
+            xmin = 11.64 
+            xmax = 11.91 
+            text = "takes" 
+        intervals [39]:
+            xmin = 11.91 
+            xmax = 11.97 
+            text = "a" 
+        intervals [40]:
+            xmin = 11.97 
+            xmax = 12.21 
+            text = "few" 
+        intervals [41]:
+            xmin = 12.21 
+            xmax = 12.62 
+            text = "days" 
+        intervals [42]:
+            xmin = 12.62 
+            xmax = 12.72 
+            text = "and" 
+        intervals [43]:
+            xmin = 12.72 
+            xmax = 12.9 
+            text = "it'll" 
+        intervals [44]:
+            xmin = 12.9 
+            xmax = 13.24 
+            text = "cost" 
+        intervals [45]:
+            xmin = 13.24 
+            xmax = 13.32 
+            text = "you" 
+        intervals [46]:
+            xmin = 13.32 
+            xmax = 13.83 
+            text = "thirty" 
+        intervals [47]:
+            xmin = 13.83 
+            xmax = 13.89 
+            text = "" 
+        intervals [48]:
+            xmin = 13.89 
+            xmax = 14.58 
+            text = "thousand" 
+        intervals [49]:
+            xmin = 14.58 
+            xmax = 15.36 
+            text = "dollars" 
+        intervals [50]:
+            xmin = 15.36 
+            xmax = 15.96 
+            text = "" 
+        intervals [51]:
+            xmin = 15.96 
+            xmax = 16.1 
+            text = "in" 
+        intervals [52]:
+            xmin = 16.1 
+            xmax = 16.540001 
+            text = "addition" 
+        intervals [53]:
+            xmin = 16.540001 
+            xmax = 16.690001 
+            text = "you're" 
+        intervals [54]:
+            xmin = 16.690001 
+            xmax = 16.93 
+            text = "not" 
+        intervals [55]:
+            xmin = 16.93 
+            xmax = 17.07 
+            text = "going" 
+        intervals [56]:
+            xmin = 17.07 
+            xmax = 17.139999 
+            text = "to" 
+        intervals [57]:
+            xmin = 17.139999 
+            xmax = 17.299999 
+            text = "be" 
+        intervals [58]:
+            xmin = 17.299999 
+            xmax = 17.540001 
+            text = "too" 
+        intervals [59]:
+            xmin = 17.540001 
+            xmax = 18.389999 
+            text = "charismatic" 
+        intervals [60]:
+            xmin = 18.389999 
+            xmax = 18.73 
+            text = "after" 
+        intervals [61]:
+            xmin = 18.73 
+            xmax = 18.870001 
+            text = "i" 
+        intervals [62]:
+            xmin = 18.870001 
+            xmax = 19.360001 
+            text = "finish" 
+        intervals [63]:
+            xmin = 19.360001 
+            xmax = 19.719999 
+            text = "" 
+        intervals [64]:
+            xmin = 19.719999 
+            xmax = 20.049999 
+            text = "cramming" 
+        intervals [65]:
+            xmin = 20.049999 
+            xmax = 20.190001 
+            text = "all" 
+        intervals [66]:
+            xmin = 20.190001 
+            xmax = 20.42 
+            text = "those" 
+        intervals [67]:
+            xmin = 20.42 
+            xmax = 20.950001 
+            text = "impact" 
+        intervals [68]:
+            xmin = 20.950001 
+            xmax = 21.280001 
+            text = "plates" 
+        intervals [69]:
+            xmin = 21.280001 
+            xmax = 21.450001 
+            text = "under" 
+        intervals [70]:
+            xmin = 21.450001 
+            xmax = 21.620001 
+            text = "your" 
+        intervals [71]:
+            xmin = 21.620001 
+            xmax = 21.91 
+            text = "skin" 
+        intervals [72]:
+            xmin = 21.91 
+            xmax = 22.040001 
+            text = "is" 
+        intervals [73]:
+            xmin = 22.040001 
+            xmax = 22.200001 
+            text = "going" 
+        intervals [74]:
+            xmin = 22.200001 
+            xmax = 22.27 
+            text = "to" 
+        intervals [75]:
+            xmin = 22.27 
+            xmax = 22.58 
+            text = "make" 
+        intervals [76]:
+            xmin = 22.58 
+            xmax = 22.709999 
+            text = "you" 
+        intervals [77]:
+            xmin = 22.709999 
+            xmax = 22.92 
+            text = "look" 
+        intervals [78]:
+            xmin = 22.92 
+            xmax = 23.280001 
+            text = "pretty" 
+        intervals [79]:
+            xmin = 23.280001 
+            xmax = 23.73 
+            text = "damn" 
+        intervals [80]:
+            xmin = 23.73 
+            xmax = 24.42 
+            text = "angular" 
+        intervals [81]:
+            xmin = 24.42 
+            xmax = 24.82 
+            text = "" 
+        intervals [82]:
+            xmin = 24.82 
+            xmax = 24.93 
+            text = "but" 
+        intervals [83]:
+            xmin = 24.93 
+            xmax = 25.059999 
+            text = "in" 
+        intervals [84]:
+            xmin = 25.059999 
+            xmax = 25.129999 
+            text = "a" 
+        intervals [85]:
+            xmin = 25.129999 
+            xmax = 25.620001 
+            text = "very" 
+        intervals [86]:
+            xmin = 25.620001 
+            xmax = 26.379999 
+            text = "streamlined" 
+        intervals [87]:
+            xmin = 26.379999 
+            xmax = 26.91 
+            text = "way" 
+        intervals [88]:
+            xmin = 26.91 
+            xmax = 27.309999 
+            text = "" 
+        intervals [89]:
+            xmin = 27.309999 
+            xmax = 27.49 
+            text = "but" 
+        intervals [90]:
+            xmin = 27.49 
+            xmax = 27.639999 
+            text = "" 
+        intervals [91]:
+            xmin = 27.639999 
+            xmax = 27.83 
+            text = "who" 
+        intervals [92]:
+            xmin = 27.83 
+            xmax = 28.15 
+            text = "doesn't" 
+        intervals [93]:
+            xmin = 28.15 
+            xmax = 28.58 
+            text = "like" 
+        intervals [94]:
+            xmin = 28.58 
+            xmax = 28.700001 
+            text = "the" 
+        intervals [95]:
+            xmin = 28.700001 
+            xmax = 29.040001 
+            text = "way" 
+        intervals [96]:
+            xmin = 29.040001 
+            xmax = 29.129999 
+            text = "a" 
+        intervals [97]:
+            xmin = 29.129999 
+            xmax = 29.370001 
+            text = "new" 
+        intervals [98]:
+            xmin = 29.370001 
+            xmax = 29.83 
+            text = "car" 
+        intervals [99]:
+            xmin = 29.83 
+            xmax = 30.32 
+            text = "looks" 
+        intervals [100]:
+            xmin = 30.32 
+            xmax = 30.98 
+            text = "" 
+        intervals [101]:
+            xmin = 30.98 
+            xmax = 31.049999 
+            text = "i'll" 
+        intervals [102]:
+            xmin = 31.049999 
+            xmax = 31.290001 
+            text = "try" 
+        intervals [103]:
+            xmin = 31.290001 
+            xmax = 31.459999 
+            text = "not" 
+        intervals [104]:
+            xmin = 31.459999 
+            xmax = 31.549999 
+            text = "to" 
+        intervals [105]:
+            xmin = 31.549999 
+            xmax = 31.799999 
+            text = "give" 
+        intervals [106]:
+            xmin = 31.799999 
+            xmax = 31.950001 
+            text = "you" 
+        intervals [107]:
+            xmin = 31.950001 
+            xmax = 32.060001 
+            text = "" 
+        intervals [108]:
+            xmin = 32.060001 
+            xmax = 32.419998 
+            text = "tail" 
+        intervals [109]:
+            xmin = 32.419998 
+            xmax = 32.970001 
+            text = "fins" 
+        intervals [110]:
+            xmin = 32.970001 
+            xmax = 33.66 
+            text = "" 
+        intervals [111]:
+            xmin = 33.66 
+            xmax = 33.919998 
+            text = "ready" 
+        intervals [112]:
+            xmin = 33.919998 
+            xmax = 34.02 
+            text = "to" 
+        intervals [113]:
+            xmin = 34.02 
+            xmax = 34.509998 
+            text = "begin" 
+        intervals [114]:
+            xmin = 34.509998 
+            xmax = 34.690023 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 34.690023 
+        intervals: size = 376 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.19 
+            text = "" 
+        intervals [2]:
+            xmin = 0.19 
+            xmax = 0.24 
+            text = "DH" 
+        intervals [3]:
+            xmin = 0.24 
+            xmax = 0.33 
+            text = "IY0" 
+        intervals [4]:
+            xmin = 0.33 
+            xmax = 0.38 
+            text = "AH0" 
+        intervals [5]:
+            xmin = 0.38 
+            xmax = 0.51 
+            text = "S" 
+        intervals [6]:
+            xmin = 0.51 
+            xmax = 0.59 
+            text = "AA1" 
+        intervals [7]:
+            xmin = 0.59 
+            xmax = 0.65 
+            text = "L" 
+        intervals [8]:
+            xmin = 0.65 
+            xmax = 0.72 
+            text = "T" 
+        intervals [9]:
+            xmin = 0.72 
+            xmax = 0.76 
+            text = "EH0" 
+        intervals [10]:
+            xmin = 0.76 
+            xmax = 0.81 
+            text = "N" 
+        intervals [11]:
+            xmin = 0.81 
+            xmax = 0.91 
+            text = "HH" 
+        intervals [12]:
+            xmin = 0.91 
+            xmax = 1.02 
+            text = "AE1" 
+        intervals [13]:
+            xmin = 1.02 
+            xmax = 1.08 
+            text = "N" 
+        intervals [14]:
+            xmin = 1.08 
+            xmax = 1.18 
+            text = "S" 
+        intervals [15]:
+            xmin = 1.18 
+            xmax = 1.22 
+            text = "M" 
+        intervals [16]:
+            xmin = 1.22 
+            xmax = 1.26 
+            text = "AH0" 
+        intervals [17]:
+            xmin = 1.26 
+            xmax = 1.3 
+            text = "N" 
+        intervals [18]:
+            xmin = 1.3 
+            xmax = 1.34 
+            text = "T" 
+        intervals [19]:
+            xmin = 1.34 
+            xmax = 1.38 
+            text = "AH0" 
+        intervals [20]:
+            xmin = 1.38 
+            xmax = 1.43 
+            text = "V" 
+        intervals [21]:
+            xmin = 1.43 
+            xmax = 1.48 
+            text = "DH" 
+        intervals [22]:
+            xmin = 1.48 
+            xmax = 1.52 
+            text = "AH0" 
+        intervals [23]:
+            xmin = 1.52 
+            xmax = 1.63 
+            text = "D" 
+        intervals [24]:
+            xmin = 1.63 
+            xmax = 1.77 
+            text = "ER1" 
+        intervals [25]:
+            xmin = 1.77 
+            xmax = 1.81 
+            text = "M" 
+        intervals [26]:
+            xmin = 1.81 
+            xmax = 1.85 
+            text = "AH0" 
+        intervals [27]:
+            xmin = 1.85 
+            xmax = 1.94 
+            text = "L" 
+        intervals [28]:
+            xmin = 1.94 
+            xmax = 2.1 
+            text = "IH0" 
+        intervals [29]:
+            xmin = 2.1 
+            xmax = 2.17 
+            text = "M" 
+        intervals [30]:
+            xmin = 2.17 
+            xmax = 2.24 
+            text = "P" 
+        intervals [31]:
+            xmin = 2.24 
+            xmax = 2.35 
+            text = "AE1" 
+        intervals [32]:
+            xmin = 2.35 
+            xmax = 2.41 
+            text = "K" 
+        intervals [33]:
+            xmin = 2.41 
+            xmax = 2.47 
+            text = "T" 
+        intervals [34]:
+            xmin = 2.47 
+            xmax = 2.59 
+            text = "AA1" 
+        intervals [35]:
+            xmin = 2.59 
+            xmax = 2.64 
+            text = "R" 
+        intervals [36]:
+            xmin = 2.64 
+            xmax = 2.7 
+            text = "M" 
+        intervals [37]:
+            xmin = 2.7 
+            xmax = 2.82 
+            text = "ER0" 
+        intervals [38]:
+            xmin = 2.82 
+            xmax = 3.04 
+            text = "" 
+        intervals [39]:
+            xmin = 3.04 
+            xmax = 3.17 
+            text = "SH" 
+        intervals [40]:
+            xmin = 3.17 
+            xmax = 3.22 
+            text = "UH1" 
+        intervals [41]:
+            xmin = 3.22 
+            xmax = 3.28 
+            text = "D" 
+        intervals [42]:
+            xmin = 3.28 
+            xmax = 3.34 
+            text = "G" 
+        intervals [43]:
+            xmin = 3.34 
+            xmax = 3.4 
+            text = "IH1" 
+        intervals [44]:
+            xmin = 3.4 
+            xmax = 3.44 
+            text = "V" 
+        intervals [45]:
+            xmin = 3.44 
+            xmax = 3.49 
+            text = "Y" 
+        intervals [46]:
+            xmin = 3.49 
+            xmax = 3.55 
+            text = "UW1" 
+        intervals [47]:
+            xmin = 3.55 
+            xmax = 3.59 
+            text = "AH0" 
+        intervals [48]:
+            xmin = 3.59 
+            xmax = 3.67 
+            text = "T" 
+        intervals [49]:
+            xmin = 3.67 
+            xmax = 3.78 
+            text = "OW1" 
+        intervals [50]:
+            xmin = 3.78 
+            xmax = 3.81 
+            text = "T" 
+        intervals [51]:
+            xmin = 3.81 
+            xmax = 3.84 
+            text = "AH0" 
+        intervals [52]:
+            xmin = 3.84 
+            xmax = 3.89 
+            text = "L" 
+        intervals [53]:
+            xmin = 3.89 
+            xmax = 3.94 
+            text = "AH0" 
+        intervals [54]:
+            xmin = 3.94 
+            xmax = 3.99 
+            text = "V" 
+        intervals [55]:
+            xmin = 3.99 
+            xmax = 4.06 
+            text = "T" 
+        intervals [56]:
+            xmin = 4.06 
+            xmax = 4.16 
+            text = "EH1" 
+        intervals [57]:
+            xmin = 4.16 
+            xmax = 4.21 
+            text = "N" 
+        intervals [58]:
+            xmin = 4.21 
+            xmax = 4.27 
+            text = "P" 
+        intervals [59]:
+            xmin = 4.27 
+            xmax = 4.32 
+            text = "ER0" 
+        intervals [60]:
+            xmin = 4.32 
+            xmax = 4.42 
+            text = "S" 
+        intervals [61]:
+            xmin = 4.42 
+            xmax = 4.51 
+            text = "EH1" 
+        intervals [62]:
+            xmin = 4.51 
+            xmax = 4.55 
+            text = "N" 
+        intervals [63]:
+            xmin = 4.55 
+            xmax = 4.61 
+            text = "T" 
+        intervals [64]:
+            xmin = 4.61 
+            xmax = 4.65 
+            text = "R" 
+        intervals [65]:
+            xmin = 4.65 
+            xmax = 4.7 
+            text = "IH0" 
+        intervals [66]:
+            xmin = 4.7 
+            xmax = 4.77 
+            text = "Z" 
+        intervals [67]:
+            xmin = 4.77 
+            xmax = 4.86 
+            text = "IH1" 
+        intervals [68]:
+            xmin = 4.86 
+            xmax = 4.92 
+            text = "S" 
+        intervals [69]:
+            xmin = 4.92 
+            xmax = 4.98 
+            text = "T" 
+        intervals [70]:
+            xmin = 4.98 
+            xmax = 5.03 
+            text = "AH0" 
+        intervals [71]:
+            xmin = 5.03 
+            xmax = 5.1 
+            text = "N" 
+        intervals [72]:
+            xmin = 5.1 
+            xmax = 5.17 
+            text = "S" 
+        intervals [73]:
+            xmin = 5.17 
+            xmax = 5.23 
+            text = "T" 
+        intervals [74]:
+            xmin = 5.23 
+            xmax = 5.27 
+            text = "AH0" 
+        intervals [75]:
+            xmin = 5.27 
+            xmax = 5.35 
+            text = "N" 
+        intervals [76]:
+            xmin = 5.35 
+            xmax = 5.46 
+            text = "AO1" 
+        intervals [77]:
+            xmin = 5.46 
+            xmax = 5.51 
+            text = "R" 
+        intervals [78]:
+            xmin = 5.51 
+            xmax = 5.56 
+            text = "M" 
+        intervals [79]:
+            xmin = 5.56 
+            xmax = 5.59 
+            text = "AH0" 
+        intervals [80]:
+            xmin = 5.59 
+            xmax = 5.72 
+            text = "L" 
+        intervals [81]:
+            xmin = 5.72 
+            xmax = 5.75 
+            text = "AH0" 
+        intervals [82]:
+            xmin = 5.75 
+            xmax = 5.78 
+            text = "N" 
+        intervals [83]:
+            xmin = 5.78 
+            xmax = 5.81 
+            text = "D" 
+        intervals [84]:
+            xmin = 5.81 
+            xmax = 5.84 
+            text = "IH0" 
+        intervals [85]:
+            xmin = 5.84 
+            xmax = 5.9 
+            text = "K" 
+        intervals [86]:
+            xmin = 5.9 
+            xmax = 5.97 
+            text = "S" 
+        intervals [87]:
+            xmin = 5.97 
+            xmax = 6.04 
+            text = "P" 
+        intervals [88]:
+            xmin = 6.04 
+            xmax = 6.08 
+            text = "L" 
+        intervals [89]:
+            xmin = 6.08 
+            xmax = 6.18 
+            text = "OW1" 
+        intervals [90]:
+            xmin = 6.18 
+            xmax = 6.28 
+            text = "S" 
+        intervals [91]:
+            xmin = 6.28 
+            xmax = 6.32 
+            text = "IH0" 
+        intervals [92]:
+            xmin = 6.32 
+            xmax = 6.35 
+            text = "V" 
+        intervals [93]:
+            xmin = 6.35 
+            xmax = 6.41 
+            text = "D" 
+        intervals [94]:
+            xmin = 6.41 
+            xmax = 6.56 
+            text = "AE1" 
+        intervals [95]:
+            xmin = 6.56 
+            xmax = 6.61 
+            text = "M" 
+        intervals [96]:
+            xmin = 6.61 
+            xmax = 6.7 
+            text = "IH0" 
+        intervals [97]:
+            xmin = 6.7 
+            xmax = 6.85 
+            text = "JH" 
+        intervals [98]:
+            xmin = 6.85 
+            xmax = 7.29 
+            text = "" 
+        intervals [99]:
+            xmin = 7.29 
+            xmax = 7.48 
+            text = "OW1" 
+        intervals [100]:
+            xmin = 7.48 
+            xmax = 7.58 
+            text = "V" 
+        intervals [101]:
+            xmin = 7.58 
+            xmax = 7.68 
+            text = "ER0" 
+        intervals [102]:
+            xmin = 7.68 
+            xmax = 7.74 
+            text = "AH0" 
+        intervals [103]:
+            xmin = 7.74 
+            xmax = 7.77 
+            text = "N" 
+        intervals [104]:
+            xmin = 7.77 
+            xmax = 7.8 
+            text = "D" 
+        intervals [105]:
+            xmin = 7.8 
+            xmax = 7.86 
+            text = "AH0" 
+        intervals [106]:
+            xmin = 7.86 
+            xmax = 7.97 
+            text = "B" 
+        intervals [107]:
+            xmin = 7.97 
+            xmax = 8.15 
+            text = "AH1" 
+        intervals [108]:
+            xmin = 8.15 
+            xmax = 8.25 
+            text = "V" 
+        intervals [109]:
+            xmin = 8.25 
+            xmax = 8.34 
+            text = "" 
+        intervals [110]:
+            xmin = 8.34 
+            xmax = 8.55 
+            text = "EH1" 
+        intervals [111]:
+            xmin = 8.55 
+            xmax = 8.6 
+            text = "N" 
+        intervals [112]:
+            xmin = 8.6 
+            xmax = 8.8 
+            text = "IY0" 
+        intervals [113]:
+            xmin = 8.8 
+            xmax = 8.96 
+            text = "AH1" 
+        intervals [114]:
+            xmin = 8.96 
+            xmax = 9.02 
+            text = "DH" 
+        intervals [115]:
+            xmin = 9.02 
+            xmax = 9.16 
+            text = "ER0" 
+        intervals [116]:
+            xmin = 9.16 
+            xmax = 9.32 
+            text = "AA1" 
+        intervals [117]:
+            xmin = 9.32 
+            xmax = 9.38 
+            text = "R" 
+        intervals [118]:
+            xmin = 9.38 
+            xmax = 9.42 
+            text = "M" 
+        intervals [119]:
+            xmin = 9.42 
+            xmax = 9.52 
+            text = "ER0" 
+        intervals [120]:
+            xmin = 9.52 
+            xmax = 9.65 
+            text = "Y" 
+        intervals [121]:
+            xmin = 9.65 
+            xmax = 9.7 
+            text = "UH1" 
+        intervals [122]:
+            xmin = 9.7 
+            xmax = 9.75 
+            text = "R" 
+        intervals [123]:
+            xmin = 9.75 
+            xmax = 9.84 
+            text = "W" 
+        intervals [124]:
+            xmin = 9.84 
+            xmax = 9.97 
+            text = "EH1" 
+        intervals [125]:
+            xmin = 9.97 
+            xmax = 10.06 
+            text = "R" 
+        intervals [126]:
+            xmin = 10.06 
+            xmax = 10.15 
+            text = "IH0" 
+        intervals [127]:
+            xmin = 10.15 
+            xmax = 10.27 
+            text = "NG" 
+        intervals [128]:
+            xmin = 10.27 
+            xmax = 10.99 
+            text = "" 
+        intervals [129]:
+            xmin = 10.99 
+            xmax = 11.04 
+            text = "DH" 
+        intervals [130]:
+            xmin = 11.04 
+            xmax = 11.1 
+            text = "IY0" 
+        intervals [131]:
+            xmin = 11.1 
+            xmax = 11.2 
+            text = "AA2" 
+        intervals [132]:
+            xmin = 11.2 
+            xmax = 11.26 
+            text = "P" 
+        intervals [133]:
+            xmin = 11.26 
+            xmax = 11.36 
+            text = "ER0" 
+        intervals [134]:
+            xmin = 11.36 
+            xmax = 11.45 
+            text = "EY1" 
+        intervals [135]:
+            xmin = 11.45 
+            xmax = 11.55 
+            text = "SH" 
+        intervals [136]:
+            xmin = 11.55 
+            xmax = 11.59 
+            text = "AH0" 
+        intervals [137]:
+            xmin = 11.59 
+            xmax = 11.64 
+            text = "N" 
+        intervals [138]:
+            xmin = 11.64 
+            xmax = 11.7 
+            text = "T" 
+        intervals [139]:
+            xmin = 11.7 
+            xmax = 11.8 
+            text = "EY1" 
+        intervals [140]:
+            xmin = 11.8 
+            xmax = 11.85 
+            text = "K" 
+        intervals [141]:
+            xmin = 11.85 
+            xmax = 11.91 
+            text = "S" 
+        intervals [142]:
+            xmin = 11.91 
+            xmax = 11.97 
+            text = "AH0" 
+        intervals [143]:
+            xmin = 11.97 
+            xmax = 12.05 
+            text = "F" 
+        intervals [144]:
+            xmin = 12.05 
+            xmax = 12.11 
+            text = "Y" 
+        intervals [145]:
+            xmin = 12.11 
+            xmax = 12.21 
+            text = "UW1" 
+        intervals [146]:
+            xmin = 12.21 
+            xmax = 12.26 
+            text = "D" 
+        intervals [147]:
+            xmin = 12.26 
+            xmax = 12.54 
+            text = "EY1" 
+        intervals [148]:
+            xmin = 12.54 
+            xmax = 12.62 
+            text = "Z" 
+        intervals [149]:
+            xmin = 12.62 
+            xmax = 12.66 
+            text = "AH0" 
+        intervals [150]:
+            xmin = 12.66 
+            xmax = 12.69 
+            text = "N" 
+        intervals [151]:
+            xmin = 12.69 
+            xmax = 12.72 
+            text = "D" 
+        intervals [152]:
+            xmin = 12.72 
+            xmax = 12.76 
+            text = "IH1" 
+        intervals [153]:
+            xmin = 12.76 
+            xmax = 12.79 
+            text = "T" 
+        intervals [154]:
+            xmin = 12.79 
+            xmax = 12.84 
+            text = "AH0" 
+        intervals [155]:
+            xmin = 12.84 
+            xmax = 12.9 
+            text = "L" 
+        intervals [156]:
+            xmin = 12.9 
+            xmax = 12.99 
+            text = "K" 
+        intervals [157]:
+            xmin = 12.99 
+            xmax = 13.11 
+            text = "AA1" 
+        intervals [158]:
+            xmin = 13.11 
+            xmax = 13.17 
+            text = "S" 
+        intervals [159]:
+            xmin = 13.17 
+            xmax = 13.24 
+            text = "T" 
+        intervals [160]:
+            xmin = 13.24 
+            xmax = 13.27 
+            text = "Y" 
+        intervals [161]:
+            xmin = 13.27 
+            xmax = 13.32 
+            text = "UW1" 
+        intervals [162]:
+            xmin = 13.32 
+            xmax = 13.45 
+            text = "TH" 
+        intervals [163]:
+            xmin = 13.45 
+            xmax = 13.63 
+            text = "ER1" 
+        intervals [164]:
+            xmin = 13.63 
+            xmax = 13.68 
+            text = "D" 
+        intervals [165]:
+            xmin = 13.68 
+            xmax = 13.83 
+            text = "IY0" 
+        intervals [166]:
+            xmin = 13.83 
+            xmax = 13.89 
+            text = "" 
+        intervals [167]:
+            xmin = 13.89 
+            xmax = 13.93 
+            text = "TH" 
+        intervals [168]:
+            xmin = 13.93 
+            xmax = 14.27 
+            text = "AW1" 
+        intervals [169]:
+            xmin = 14.27 
+            xmax = 14.36 
+            text = "Z" 
+        intervals [170]:
+            xmin = 14.36 
+            xmax = 14.42 
+            text = "AH0" 
+        intervals [171]:
+            xmin = 14.42 
+            xmax = 14.55 
+            text = "N" 
+        intervals [172]:
+            xmin = 14.55 
+            xmax = 14.58 
+            text = "D" 
+        intervals [173]:
+            xmin = 14.58 
+            xmax = 14.61 
+            text = "D" 
+        intervals [174]:
+            xmin = 14.61 
+            xmax = 14.83 
+            text = "AA1" 
+        intervals [175]:
+            xmin = 14.83 
+            xmax = 14.93 
+            text = "L" 
+        intervals [176]:
+            xmin = 14.93 
+            xmax = 15.12 
+            text = "ER0" 
+        intervals [177]:
+            xmin = 15.12 
+            xmax = 15.36 
+            text = "Z" 
+        intervals [178]:
+            xmin = 15.36 
+            xmax = 15.96 
+            text = "" 
+        intervals [179]:
+            xmin = 15.96 
+            xmax = 16.049999 
+            text = "IH0" 
+        intervals [180]:
+            xmin = 16.049999 
+            xmax = 16.1 
+            text = "N" 
+        intervals [181]:
+            xmin = 16.1 
+            xmax = 16.17 
+            text = "AH0" 
+        intervals [182]:
+            xmin = 16.17 
+            xmax = 16.26 
+            text = "D" 
+        intervals [183]:
+            xmin = 16.26 
+            xmax = 16.33 
+            text = "IH1" 
+        intervals [184]:
+            xmin = 16.33 
+            xmax = 16.469999 
+            text = "SH" 
+        intervals [185]:
+            xmin = 16.469999 
+            xmax = 16.5 
+            text = "AH0" 
+        intervals [186]:
+            xmin = 16.5 
+            xmax = 16.540001 
+            text = "N" 
+        intervals [187]:
+            xmin = 16.540001 
+            xmax = 16.629999 
+            text = "Y" 
+        intervals [188]:
+            xmin = 16.629999 
+            xmax = 16.66 
+            text = "UH1" 
+        intervals [189]:
+            xmin = 16.66 
+            xmax = 16.690001 
+            text = "R" 
+        intervals [190]:
+            xmin = 16.690001 
+            xmax = 16.77 
+            text = "N" 
+        intervals [191]:
+            xmin = 16.77 
+            xmax = 16.879999 
+            text = "AA1" 
+        intervals [192]:
+            xmin = 16.879999 
+            xmax = 16.93 
+            text = "T" 
+        intervals [193]:
+            xmin = 16.93 
+            xmax = 17.0 
+            text = "G" 
+        intervals [194]:
+            xmin = 17.0 
+            xmax = 17.01 
+            text = "OW1" 
+        intervals [195]:
+            xmin = 17.01 
+            xmax = 17.040001 
+            text = "IH0" 
+        intervals [196]:
+            xmin = 17.040001 
+            xmax = 17.07 
+            text = "N" 
+        intervals [197]:
+            xmin = 17.07 
+            xmax = 17.1 
+            text = "T" 
+        intervals [198]:
+            xmin = 17.1 
+            xmax = 17.139999 
+            text = "AH0" 
+        intervals [199]:
+            xmin = 17.139999 
+            xmax = 17.200001 
+            text = "B" 
+        intervals [200]:
+            xmin = 17.200001 
+            xmax = 17.299999 
+            text = "IY0" 
+        intervals [201]:
+            xmin = 17.299999 
+            xmax = 17.42 
+            text = "T" 
+        intervals [202]:
+            xmin = 17.42 
+            xmax = 17.540001 
+            text = "UW1" 
+        intervals [203]:
+            xmin = 17.540001 
+            xmax = 17.66 
+            text = "K" 
+        intervals [204]:
+            xmin = 17.66 
+            xmax = 17.76 
+            text = "EH2" 
+        intervals [205]:
+            xmin = 17.76 
+            xmax = 17.84 
+            text = "R" 
+        intervals [206]:
+            xmin = 17.84 
+            xmax = 17.889999 
+            text = "IH0" 
+        intervals [207]:
+            xmin = 17.889999 
+            xmax = 17.969999 
+            text = "Z" 
+        intervals [208]:
+            xmin = 17.969999 
+            xmax = 18.049999 
+            text = "M" 
+        intervals [209]:
+            xmin = 18.049999 
+            xmax = 18.209999 
+            text = "AE1" 
+        intervals [210]:
+            xmin = 18.209999 
+            xmax = 18.24 
+            text = "T" 
+        intervals [211]:
+            xmin = 18.24 
+            xmax = 18.33 
+            text = "IH0" 
+        intervals [212]:
+            xmin = 18.33 
+            xmax = 18.389999 
+            text = "K" 
+        intervals [213]:
+            xmin = 18.389999 
+            xmax = 18.530001 
+            text = "AE1" 
+        intervals [214]:
+            xmin = 18.530001 
+            xmax = 18.59 
+            text = "F" 
+        intervals [215]:
+            xmin = 18.59 
+            xmax = 18.66 
+            text = "T" 
+        intervals [216]:
+            xmin = 18.66 
+            xmax = 18.73 
+            text = "ER0" 
+        intervals [217]:
+            xmin = 18.73 
+            xmax = 18.870001 
+            text = "AY1" 
+        intervals [218]:
+            xmin = 18.870001 
+            xmax = 18.959999 
+            text = "F" 
+        intervals [219]:
+            xmin = 18.959999 
+            xmax = 19.08 
+            text = "IH1" 
+        intervals [220]:
+            xmin = 19.08 
+            xmax = 19.120001 
+            text = "N" 
+        intervals [221]:
+            xmin = 19.120001 
+            xmax = 19.24 
+            text = "IH0" 
+        intervals [222]:
+            xmin = 19.24 
+            xmax = 19.360001 
+            text = "SH" 
+        intervals [223]:
+            xmin = 19.360001 
+            xmax = 19.719999 
+            text = "" 
+        intervals [224]:
+            xmin = 19.719999 
+            xmax = 19.790001 
+            text = "K" 
+        intervals [225]:
+            xmin = 19.790001 
+            xmax = 19.83 
+            text = "R" 
+        intervals [226]:
+            xmin = 19.83 
+            xmax = 19.889999 
+            text = "AE1" 
+        intervals [227]:
+            xmin = 19.889999 
+            xmax = 19.950001 
+            text = "M" 
+        intervals [228]:
+            xmin = 19.950001 
+            xmax = 19.99 
+            text = "IH0" 
+        intervals [229]:
+            xmin = 19.99 
+            xmax = 20.049999 
+            text = "NG" 
+        intervals [230]:
+            xmin = 20.049999 
+            xmax = 20.15 
+            text = "AA1" 
+        intervals [231]:
+            xmin = 20.15 
+            xmax = 20.190001 
+            text = "L" 
+        intervals [232]:
+            xmin = 20.190001 
+            xmax = 20.24 
+            text = "DH" 
+        intervals [233]:
+            xmin = 20.24 
+            xmax = 20.33 
+            text = "OW1" 
+        intervals [234]:
+            xmin = 20.33 
+            xmax = 20.42 
+            text = "Z" 
+        intervals [235]:
+            xmin = 20.42 
+            xmax = 20.540001 
+            text = "IH0" 
+        intervals [236]:
+            xmin = 20.540001 
+            xmax = 20.610001 
+            text = "M" 
+        intervals [237]:
+            xmin = 20.610001 
+            xmax = 20.75 
+            text = "P" 
+        intervals [238]:
+            xmin = 20.75 
+            xmax = 20.84 
+            text = "AE1" 
+        intervals [239]:
+            xmin = 20.84 
+            xmax = 20.9 
+            text = "K" 
+        intervals [240]:
+            xmin = 20.9 
+            xmax = 20.950001 
+            text = "T" 
+        intervals [241]:
+            xmin = 20.950001 
+            xmax = 21.030001 
+            text = "P" 
+        intervals [242]:
+            xmin = 21.030001 
+            xmax = 21.07 
+            text = "L" 
+        intervals [243]:
+            xmin = 21.07 
+            xmax = 21.16 
+            text = "EY1" 
+        intervals [244]:
+            xmin = 21.16 
+            xmax = 21.24 
+            text = "T" 
+        intervals [245]:
+            xmin = 21.24 
+            xmax = 21.280001 
+            text = "S" 
+        intervals [246]:
+            xmin = 21.280001 
+            xmax = 21.33 
+            text = "AH1" 
+        intervals [247]:
+            xmin = 21.33 
+            xmax = 21.370001 
+            text = "N" 
+        intervals [248]:
+            xmin = 21.370001 
+            xmax = 21.42 
+            text = "D" 
+        intervals [249]:
+            xmin = 21.42 
+            xmax = 21.450001 
+            text = "ER0" 
+        intervals [250]:
+            xmin = 21.450001 
+            xmax = 21.559999 
+            text = "Y" 
+        intervals [251]:
+            xmin = 21.559999 
+            xmax = 21.59 
+            text = "UH1" 
+        intervals [252]:
+            xmin = 21.59 
+            xmax = 21.620001 
+            text = "R" 
+        intervals [253]:
+            xmin = 21.620001 
+            xmax = 21.709999 
+            text = "S" 
+        intervals [254]:
+            xmin = 21.709999 
+            xmax = 21.780001 
+            text = "K" 
+        intervals [255]:
+            xmin = 21.780001 
+            xmax = 21.879999 
+            text = "IH1" 
+        intervals [256]:
+            xmin = 21.879999 
+            xmax = 21.91 
+            text = "N" 
+        intervals [257]:
+            xmin = 21.91 
+            xmax = 21.98 
+            text = "IH1" 
+        intervals [258]:
+            xmin = 21.98 
+            xmax = 22.040001 
+            text = "Z" 
+        intervals [259]:
+            xmin = 22.040001 
+            xmax = 22.110001 
+            text = "G" 
+        intervals [260]:
+            xmin = 22.110001 
+            xmax = 22.139999 
+            text = "OW1" 
+        intervals [261]:
+            xmin = 22.139999 
+            xmax = 22.17 
+            text = "IH0" 
+        intervals [262]:
+            xmin = 22.17 
+            xmax = 22.200001 
+            text = "N" 
+        intervals [263]:
+            xmin = 22.200001 
+            xmax = 22.23 
+            text = "T" 
+        intervals [264]:
+            xmin = 22.23 
+            xmax = 22.27 
+            text = "AH0" 
+        intervals [265]:
+            xmin = 22.27 
+            xmax = 22.379999 
+            text = "M" 
+        intervals [266]:
+            xmin = 22.379999 
+            xmax = 22.5 
+            text = "EY1" 
+        intervals [267]:
+            xmin = 22.5 
+            xmax = 22.58 
+            text = "K" 
+        intervals [268]:
+            xmin = 22.58 
+            xmax = 22.629999 
+            text = "Y" 
+        intervals [269]:
+            xmin = 22.629999 
+            xmax = 22.709999 
+            text = "UW1" 
+        intervals [270]:
+            xmin = 22.709999 
+            xmax = 22.74 
+            text = "L" 
+        intervals [271]:
+            xmin = 22.74 
+            xmax = 22.82 
+            text = "UH1" 
+        intervals [272]:
+            xmin = 22.82 
+            xmax = 22.92 
+            text = "K" 
+        intervals [273]:
+            xmin = 22.92 
+            xmax = 22.969999 
+            text = "P" 
+        intervals [274]:
+            xmin = 22.969999 
+            xmax = 23.049999 
+            text = "R" 
+        intervals [275]:
+            xmin = 23.049999 
+            xmax = 23.110001 
+            text = "IH1" 
+        intervals [276]:
+            xmin = 23.110001 
+            xmax = 23.139999 
+            text = "T" 
+        intervals [277]:
+            xmin = 23.139999 
+            xmax = 23.280001 
+            text = "IY0" 
+        intervals [278]:
+            xmin = 23.280001 
+            xmax = 23.379999 
+            text = "D" 
+        intervals [279]:
+            xmin = 23.379999 
+            xmax = 23.68 
+            text = "AE1" 
+        intervals [280]:
+            xmin = 23.68 
+            xmax = 23.73 
+            text = "M" 
+        intervals [281]:
+            xmin = 23.73 
+            xmax = 23.91 
+            text = "AE1" 
+        intervals [282]:
+            xmin = 23.91 
+            xmax = 23.969999 
+            text = "NG" 
+        intervals [283]:
+            xmin = 23.969999 
+            xmax = 24.0 
+            text = "G" 
+        intervals [284]:
+            xmin = 24.0 
+            xmax = 24.07 
+            text = "Y" 
+        intervals [285]:
+            xmin = 24.07 
+            xmax = 24.129999 
+            text = "AH0" 
+        intervals [286]:
+            xmin = 24.129999 
+            xmax = 24.200001 
+            text = "L" 
+        intervals [287]:
+            xmin = 24.200001 
+            xmax = 24.42 
+            text = "ER0" 
+        intervals [288]:
+            xmin = 24.42 
+            xmax = 24.82 
+            text = "" 
+        intervals [289]:
+            xmin = 24.82 
+            xmax = 24.860001 
+            text = "B" 
+        intervals [290]:
+            xmin = 24.860001 
+            xmax = 24.9 
+            text = "AH1" 
+        intervals [291]:
+            xmin = 24.9 
+            xmax = 24.93 
+            text = "T" 
+        intervals [292]:
+            xmin = 24.93 
+            xmax = 25.01 
+            text = "IH0" 
+        intervals [293]:
+            xmin = 25.01 
+            xmax = 25.059999 
+            text = "N" 
+        intervals [294]:
+            xmin = 25.059999 
+            xmax = 25.129999 
+            text = "AH0" 
+        intervals [295]:
+            xmin = 25.129999 
+            xmax = 25.26 
+            text = "V" 
+        intervals [296]:
+            xmin = 25.26 
+            xmax = 25.42 
+            text = "EH1" 
+        intervals [297]:
+            xmin = 25.42 
+            xmax = 25.51 
+            text = "R" 
+        intervals [298]:
+            xmin = 25.51 
+            xmax = 25.620001 
+            text = "IY0" 
+        intervals [299]:
+            xmin = 25.620001 
+            xmax = 25.74 
+            text = "S" 
+        intervals [300]:
+            xmin = 25.74 
+            xmax = 25.82 
+            text = "T" 
+        intervals [301]:
+            xmin = 25.82 
+            xmax = 25.870001 
+            text = "R" 
+        intervals [302]:
+            xmin = 25.870001 
+            xmax = 25.969999 
+            text = "IY1" 
+        intervals [303]:
+            xmin = 25.969999 
+            xmax = 26.07 
+            text = "M" 
+        intervals [304]:
+            xmin = 26.07 
+            xmax = 26.120001 
+            text = "L" 
+        intervals [305]:
+            xmin = 26.120001 
+            xmax = 26.280001 
+            text = "AY2" 
+        intervals [306]:
+            xmin = 26.280001 
+            xmax = 26.33 
+            text = "N" 
+        intervals [307]:
+            xmin = 26.33 
+            xmax = 26.379999 
+            text = "D" 
+        intervals [308]:
+            xmin = 26.379999 
+            xmax = 26.5 
+            text = "W" 
+        intervals [309]:
+            xmin = 26.5 
+            xmax = 26.91 
+            text = "EY1" 
+        intervals [310]:
+            xmin = 26.91 
+            xmax = 27.309999 
+            text = "" 
+        intervals [311]:
+            xmin = 27.309999 
+            xmax = 27.360001 
+            text = "B" 
+        intervals [312]:
+            xmin = 27.360001 
+            xmax = 27.42 
+            text = "AH1" 
+        intervals [313]:
+            xmin = 27.42 
+            xmax = 27.49 
+            text = "T" 
+        intervals [314]:
+            xmin = 27.49 
+            xmax = 27.639999 
+            text = "" 
+        intervals [315]:
+            xmin = 27.639999 
+            xmax = 27.700001 
+            text = "HH" 
+        intervals [316]:
+            xmin = 27.700001 
+            xmax = 27.83 
+            text = "UW1" 
+        intervals [317]:
+            xmin = 27.83 
+            xmax = 27.879999 
+            text = "D" 
+        intervals [318]:
+            xmin = 27.879999 
+            xmax = 28.0 
+            text = "AH1" 
+        intervals [319]:
+            xmin = 28.0 
+            xmax = 28.07 
+            text = "Z" 
+        intervals [320]:
+            xmin = 28.07 
+            xmax = 28.120001 
+            text = "AH0" 
+        intervals [321]:
+            xmin = 28.120001 
+            xmax = 28.15 
+            text = "N" 
+        intervals [322]:
+            xmin = 28.15 
+            xmax = 28.290001 
+            text = "L" 
+        intervals [323]:
+            xmin = 28.290001 
+            xmax = 28.48 
+            text = "AY1" 
+        intervals [324]:
+            xmin = 28.48 
+            xmax = 28.58 
+            text = "K" 
+        intervals [325]:
+            xmin = 28.58 
+            xmax = 28.629999 
+            text = "DH" 
+        intervals [326]:
+            xmin = 28.629999 
+            xmax = 28.700001 
+            text = "AH0" 
+        intervals [327]:
+            xmin = 28.700001 
+            xmax = 28.82 
+            text = "W" 
+        intervals [328]:
+            xmin = 28.82 
+            xmax = 29.040001 
+            text = "EY1" 
+        intervals [329]:
+            xmin = 29.040001 
+            xmax = 29.129999 
+            text = "AH0" 
+        intervals [330]:
+            xmin = 29.129999 
+            xmax = 29.200001 
+            text = "N" 
+        intervals [331]:
+            xmin = 29.200001 
+            xmax = 29.299999 
+            text = "Y" 
+        intervals [332]:
+            xmin = 29.299999 
+            xmax = 29.370001 
+            text = "UW1" 
+        intervals [333]:
+            xmin = 29.370001 
+            xmax = 29.530001 
+            text = "K" 
+        intervals [334]:
+            xmin = 29.530001 
+            xmax = 29.719999 
+            text = "AA1" 
+        intervals [335]:
+            xmin = 29.719999 
+            xmax = 29.83 
+            text = "R" 
+        intervals [336]:
+            xmin = 29.83 
+            xmax = 29.940001 
+            text = "L" 
+        intervals [337]:
+            xmin = 29.940001 
+            xmax = 30.09 
+            text = "UH1" 
+        intervals [338]:
+            xmin = 30.09 
+            xmax = 30.18 
+            text = "K" 
+        intervals [339]:
+            xmin = 30.18 
+            xmax = 30.32 
+            text = "S" 
+        intervals [340]:
+            xmin = 30.32 
+            xmax = 30.98 
+            text = "" 
+        intervals [341]:
+            xmin = 30.98 
+            xmax = 31.02 
+            text = "AY1" 
+        intervals [342]:
+            xmin = 31.02 
+            xmax = 31.049999 
+            text = "L" 
+        intervals [343]:
+            xmin = 31.049999 
+            xmax = 31.17 
+            text = "T" 
+        intervals [344]:
+            xmin = 31.17 
+            xmax = 31.209999 
+            text = "R" 
+        intervals [345]:
+            xmin = 31.209999 
+            xmax = 31.290001 
+            text = "AY1" 
+        intervals [346]:
+            xmin = 31.290001 
+            xmax = 31.34 
+            text = "N" 
+        intervals [347]:
+            xmin = 31.34 
+            xmax = 31.4 
+            text = "AA1" 
+        intervals [348]:
+            xmin = 31.4 
+            xmax = 31.459999 
+            text = "T" 
+        intervals [349]:
+            xmin = 31.459999 
+            xmax = 31.51 
+            text = "T" 
+        intervals [350]:
+            xmin = 31.51 
+            xmax = 31.549999 
+            text = "AH0" 
+        intervals [351]:
+            xmin = 31.549999 
+            xmax = 31.629999 
+            text = "G" 
+        intervals [352]:
+            xmin = 31.629999 
+            xmax = 31.719999 
+            text = "IH1" 
+        intervals [353]:
+            xmin = 31.719999 
+            xmax = 31.799999 
+            text = "V" 
+        intervals [354]:
+            xmin = 31.799999 
+            xmax = 31.9 
+            text = "Y" 
+        intervals [355]:
+            xmin = 31.9 
+            xmax = 31.950001 
+            text = "UW1" 
+        intervals [356]:
+            xmin = 31.950001 
+            xmax = 32.060001 
+            text = "" 
+        intervals [357]:
+            xmin = 32.060001 
+            xmax = 32.150002 
+            text = "T" 
+        intervals [358]:
+            xmin = 32.150002 
+            xmax = 32.32 
+            text = "EY1" 
+        intervals [359]:
+            xmin = 32.32 
+            xmax = 32.419998 
+            text = "L" 
+        intervals [360]:
+            xmin = 32.419998 
+            xmax = 32.560001 
+            text = "F" 
+        intervals [361]:
+            xmin = 32.560001 
+            xmax = 32.59 
+            text = "IH1" 
+        intervals [362]:
+            xmin = 32.59 
+            xmax = 32.799999 
+            text = "N" 
+        intervals [363]:
+            xmin = 32.799999 
+            xmax = 32.970001 
+            text = "Z" 
+        intervals [364]:
+            xmin = 32.970001 
+            xmax = 33.66 
+            text = "" 
+        intervals [365]:
+            xmin = 33.66 
+            xmax = 33.709999 
+            text = "R" 
+        intervals [366]:
+            xmin = 33.709999 
+            xmax = 33.810001 
+            text = "EH1" 
+        intervals [367]:
+            xmin = 33.810001 
+            xmax = 33.84 
+            text = "D" 
+        intervals [368]:
+            xmin = 33.84 
+            xmax = 33.919998 
+            text = "IY0" 
+        intervals [369]:
+            xmin = 33.919998 
+            xmax = 33.959999 
+            text = "T" 
+        intervals [370]:
+            xmin = 33.959999 
+            xmax = 34.02 
+            text = "AH0" 
+        intervals [371]:
+            xmin = 34.02 
+            xmax = 34.09 
+            text = "B" 
+        intervals [372]:
+            xmin = 34.09 
+            xmax = 34.130001 
+            text = "IH0" 
+        intervals [373]:
+            xmin = 34.130001 
+            xmax = 34.189999 
+            text = "G" 
+        intervals [374]:
+            xmin = 34.189999 
+            xmax = 34.380001 
+            text = "IH1" 
+        intervals [375]:
+            xmin = 34.380001 
+            xmax = 34.509998 
+            text = "N" 
+        intervals [376]:
+            xmin = 34.509998 
+            xmax = 34.690023 
+            text = "" 

@@ -78,10 +78,10 @@ item []:
             text = "" 
         intervals [17]:
             xmin = 4.24 
-            xmax = 5.33 
+            xmax = 5.31 
             text = "new" 
         intervals [18]:
-            xmin = 5.33 
+            xmin = 5.31 
             xmax = 5.5 
             text = "" 
     item [2]:
@@ -244,10 +244,10 @@ item []:
             text = "" 
         intervals [39]:
             xmin = 3.57 
-            xmax = 3.92 
-            text = "EH1" 
+            xmax = 3.91 
+            text = "AE1" 
         intervals [40]:
-            xmin = 3.92 
+            xmin = 3.91 
             xmax = 4.18 
             text = "Z" 
         intervals [41]:
@@ -264,9 +264,9 @@ item []:
             text = "Y" 
         intervals [44]:
             xmin = 4.74 
-            xmax = 5.33 
+            xmax = 5.31 
             text = "UW1" 
         intervals [45]:
-            xmin = 5.33 
+            xmin = 5.31 
             xmax = 5.5 
             text = "" 

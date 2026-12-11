@@ -90,10 +90,10 @@ item []:
             text = "in" 
         intervals [20]:
             xmin = 5.31 
-            xmax = 6.16 
+            xmax = 6.15 
             text = "trade" 
         intervals [21]:
-            xmin = 6.16 
+            xmin = 6.15 
             xmax = 6.3 
             text = "" 
     item [2]:
@@ -224,10 +224,10 @@ item []:
             text = "P" 
         intervals [31]:
             xmin = 3.07 
-            xmax = 3.14 
+            xmax = 3.11 
             text = "L" 
         intervals [32]:
-            xmin = 3.14 
+            xmin = 3.11 
             xmax = 3.47 
             text = "AY1" 
         intervals [33]:
@@ -320,9 +320,9 @@ item []:
             text = "EY1" 
         intervals [55]:
             xmin = 5.85 
-            xmax = 6.16 
+            xmax = 6.15 
             text = "D" 
         intervals [56]:
-            xmin = 6.16 
+            xmin = 6.15 
             xmax = 6.3 
             text = "" 

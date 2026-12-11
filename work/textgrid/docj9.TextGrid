@@ -66,10 +66,10 @@ item []:
             text = "" 
         intervals [14]:
             xmin = 4.03 
-            xmax = 4.86 
+            xmax = 4.85 
             text = "johnson" 
         intervals [15]:
-            xmin = 4.86 
+            xmin = 4.85 
             xmax = 5.37 
             text = "" 
         intervals [16]:
@@ -140,10 +140,10 @@ item []:
             text = "L" 
         intervals [7]:
             xmin = 0.55 
-            xmax = 0.67 
+            xmax = 0.66 
             text = "AY1" 
         intervals [8]:
-            xmin = 0.67 
+            xmin = 0.66 
             xmax = 0.74 
             text = "K" 
         intervals [9]:
@@ -264,10 +264,10 @@ item []:
             text = "AH0" 
         intervals [38]:
             xmin = 4.65 
-            xmax = 4.86 
+            xmax = 4.85 
             text = "N" 
         intervals [39]:
-            xmin = 4.86 
+            xmin = 4.85 
             xmax = 5.37 
             text = "" 
         intervals [40]:

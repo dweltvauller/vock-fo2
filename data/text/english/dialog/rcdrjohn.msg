@@ -75,7 +75,7 @@
 {174}{docj33}{There you go. All better. That do it for you?}
 {175}{}{Actually, I had some questions I wanted to ask you.}
 {176}{}{That'll do it. Thanks, Doc.}
-{177}{docj34}{Wouldn't let that go too long. Some wounds fester and start oozing puss. Then there's always gangrene. Course, lately, I haven't used my knives as much as I'd like. Getting a bit rusty. Tell you what: Go ahead and let it go as long as you want. Maybe I can get some practice later on.}
+{177}{docj34}{Wouldn't let that go on too long. Some wounds fester and start oozing puss. Then there's always gangrene. Course, lately, I haven't used my knives as much as I'd like. Getting a bit rusty. Tell you what: Go ahead and let it go as long as you want. Maybe I can get some practice later on.}
 {178}{}{I see. While I'm festering, let me ask you about something.}
 {179}{}{Uh, yeah, well I'll think about that. Goodbye, Doc.}
 {180}{docj35}{Lately, it seems as though more miners are spending their time flying on Jet than mining. If this keeps up, Redding's gold production will come to a halt. New Reno doesn't seem to mind, though.}
@@ -179,7 +179,7 @@
 {278}{}{Do you have what you need to perform the operations?}
 {279}{docj67}{Mostly. I have the skill and the training, but I don't have the implant material.}
 {280}{}{So, what does that mean?}
-{281}{docj68}{That means that we'll just have to improvise. I think I can get what I need from a set of standard combat armor. I can take the concussive protection plates and also the thermal cells from the armor.}
+{281}{docj68}{That means we'll just have to improvise. I think I can get what I need from a set of standard combat armor. I can take the concussive protection plates and also the thermal cells from the armor.}
 {282}{}{That's great. So you can do it?}
 {283}{docj69}{Well, yes - but if I pack too much armor in, the patient sure isn't going to win any beauty prizes.}
 {284}{}{I don't care about that; I just want the protection. What can you do, exactly?}

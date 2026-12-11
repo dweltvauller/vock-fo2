@@ -64,10 +64,10 @@ item []:
             text = "" 
         intervals [2]:
             xmin = 0.18 
-            xmax = 0.48 
+            xmax = 0.44 
             text = "W" 
         intervals [3]:
-            xmin = 0.48 
+            xmin = 0.44 
             xmax = 1.03 
             text = "EH1" 
         intervals [4]:

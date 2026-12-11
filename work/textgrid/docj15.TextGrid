@@ -54,10 +54,10 @@ item []:
             text = "" 
         intervals [11]:
             xmin = 3.13 
-            xmax = 3.45 
+            xmax = 3.47 
             text = "let" 
         intervals [12]:
-            xmin = 3.45 
+            xmin = 3.47 
             xmax = 3.62 
             text = "" 
         intervals [13]:
@@ -70,10 +70,10 @@ item []:
             text = "" 
         intervals [15]:
             xmin = 3.97 
-            xmax = 4.58 
+            xmax = 4.57 
             text = "johnson" 
         intervals [16]:
-            xmin = 4.58 
+            xmin = 4.57 
             xmax = 4.8 
             text = "take" 
         intervals [17]:
@@ -240,18 +240,18 @@ item []:
             text = "" 
         intervals [28]:
             xmin = 3.13 
-            xmax = 3.31 
+            xmax = 3.32 
             text = "L" 
         intervals [29]:
-            xmin = 3.31 
+            xmin = 3.32 
             xmax = 3.4 
             text = "EH1" 
         intervals [30]:
             xmin = 3.4 
-            xmax = 3.45 
+            xmax = 3.47 
             text = "T" 
         intervals [31]:
-            xmin = 3.45 
+            xmin = 3.47 
             xmax = 3.62 
             text = "" 
         intervals [32]:
@@ -292,10 +292,10 @@ item []:
             text = "AH0" 
         intervals [41]:
             xmin = 4.5 
-            xmax = 4.58 
+            xmax = 4.57 
             text = "N" 
         intervals [42]:
-            xmin = 4.58 
+            xmin = 4.57 
             xmax = 4.63 
             text = "T" 
         intervals [43]:

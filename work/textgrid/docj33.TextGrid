@@ -58,10 +58,10 @@ item []:
             text = "it" 
         intervals [12]:
             xmin = 3.57 
-            xmax = 3.85 
+            xmax = 3.86 
             text = "for" 
         intervals [13]:
-            xmin = 3.85 
+            xmin = 3.86 
             xmax = 4.06 
             text = "you" 
         intervals [14]:
@@ -80,10 +80,10 @@ item []:
             text = "" 
         intervals [2]:
             xmin = 0.19 
-            xmax = 0.33 
+            xmax = 0.32 
             text = "DH" 
         intervals [3]:
-            xmin = 0.33 
+            xmin = 0.32 
             xmax = 0.53 
             text = "EH1" 
         intervals [4]:
@@ -112,10 +112,10 @@ item []:
             text = "" 
         intervals [10]:
             xmin = 1.53 
-            xmax = 1.78 
+            xmax = 1.79 
             text = "AA1" 
         intervals [11]:
-            xmin = 1.78 
+            xmin = 1.79 
             xmax = 1.83 
             text = "L" 
         intervals [12]:
@@ -176,10 +176,10 @@ item []:
             text = "AO1" 
         intervals [26]:
             xmin = 3.78 
-            xmax = 3.85 
+            xmax = 3.86 
             text = "R" 
         intervals [27]:
-            xmin = 3.85 
+            xmin = 3.86 
             xmax = 3.95 
             text = "Y" 
         intervals [28]:

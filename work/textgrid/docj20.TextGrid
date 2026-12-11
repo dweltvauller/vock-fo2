@@ -38,10 +38,10 @@ item []:
             text = "doing" 
         intervals [7]:
             xmin = 2.15 
-            xmax = 2.52 
+            xmax = 2.51 
             text = "too" 
         intervals [8]:
-            xmin = 2.52 
+            xmin = 2.51 
             xmax = 2.97 
             text = "well" 
         intervals [9]:
@@ -164,10 +164,10 @@ item []:
             text = "Y" 
         intervals [10]:
             xmin = 1.13 
-            xmax = 1.21 
+            xmax = 1.19 
             text = "UH1" 
         intervals [11]:
-            xmin = 1.21 
+            xmin = 1.19 
             xmax = 1.28 
             text = "R" 
         intervals [12]:
@@ -204,26 +204,26 @@ item []:
             text = "T" 
         intervals [20]:
             xmin = 2.24 
-            xmax = 2.52 
+            xmax = 2.51 
             text = "UW1" 
         intervals [21]:
-            xmin = 2.52 
+            xmin = 2.51 
             xmax = 2.59 
             text = "W" 
         intervals [22]:
             xmin = 2.59 
-            xmax = 2.76 
+            xmax = 2.77 
             text = "EH1" 
         intervals [23]:
-            xmin = 2.76 
+            xmin = 2.77 
             xmax = 2.97 
             text = "L" 
         intervals [24]:
             xmin = 2.97 
-            xmax = 3.05 
+            xmax = 3.06 
             text = "DH" 
         intervals [25]:
-            xmin = 3.05 
+            xmin = 3.06 
             xmax = 3.22 
             text = "EH1" 
         intervals [26]:
@@ -340,10 +340,10 @@ item []:
             text = "D" 
         intervals [54]:
             xmin = 7.2 
-            xmax = 7.25 
+            xmax = 7.24 
             text = "R" 
         intervals [55]:
-            xmin = 7.25 
+            xmin = 7.24 
             xmax = 7.31 
             text = "AH0" 
         intervals [56]:

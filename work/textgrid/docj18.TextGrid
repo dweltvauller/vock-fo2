@@ -14,10 +14,10 @@ item []:
         intervals: size = 27 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.19 
+            xmax = 0.2 
             text = "" 
         intervals [2]:
-            xmin = 0.19 
+            xmin = 0.2 
             xmax = 0.46 
             text = "it'll" 
         intervals [3]:
@@ -38,10 +38,10 @@ item []:
             text = "fifty" 
         intervals [7]:
             xmin = 1.75 
-            xmax = 1.87 
+            xmax = 1.88 
             text = "" 
         intervals [8]:
-            xmin = 1.87 
+            xmin = 1.88 
             xmax = 2.49 
             text = "dollars" 
         intervals [9]:
@@ -82,10 +82,10 @@ item []:
             text = "good" 
         intervals [18]:
             xmin = 5.43 
-            xmax = 5.72 
+            xmax = 5.73 
             text = "" 
         intervals [19]:
-            xmin = 5.72 
+            xmin = 5.73 
             xmax = 6.31 
             text = "as" 
         intervals [20]:
@@ -128,10 +128,10 @@ item []:
         intervals: size = 68 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.19 
+            xmax = 0.2 
             text = "" 
         intervals [2]:
-            xmin = 0.19 
+            xmin = 0.2 
             xmax = 0.31 
             text = "IH1" 
         intervals [3]:
@@ -184,10 +184,10 @@ item []:
             text = "IH1" 
         intervals [15]:
             xmin = 1.43 
-            xmax = 1.54 
+            xmax = 1.53 
             text = "F" 
         intervals [16]:
-            xmin = 1.54 
+            xmin = 1.53 
             xmax = 1.59 
             text = "T" 
         intervals [17]:
@@ -196,10 +196,10 @@ item []:
             text = "IY0" 
         intervals [18]:
             xmin = 1.75 
-            xmax = 1.87 
+            xmax = 1.88 
             text = "" 
         intervals [19]:
-            xmin = 1.87 
+            xmin = 1.88 
             xmax = 1.92 
             text = "D" 
         intervals [20]:
@@ -208,10 +208,10 @@ item []:
             text = "AA1" 
         intervals [21]:
             xmin = 2.22 
-            xmax = 2.29 
+            xmax = 2.3 
             text = "L" 
         intervals [22]:
-            xmin = 2.29 
+            xmin = 2.3 
             xmax = 2.41 
             text = "ER0" 
         intervals [23]:
@@ -320,12 +320,12 @@ item []:
             text = "D" 
         intervals [49]:
             xmin = 5.43 
-            xmax = 5.72 
+            xmax = 5.73 
             text = "" 
         intervals [50]:
-            xmin = 5.72 
+            xmin = 5.73 
             xmax = 6.08 
-            text = "EH1" 
+            text = "AE1" 
         intervals [51]:
             xmin = 6.08 
             xmax = 6.31 
