@@ -7,6 +7,7 @@ The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portrai
 ### Heads that jumped or shook
 
 - **Vice President Bird** (Enclave Oil Rig) no longer shakes sideways while he talks, or twitches when he fidgets.
+- **Sheila** (The Den) no longer shakes sideways while she talks or fidgets.
 
 ## v1.15
 

@@ -12,7 +12,7 @@
 {159}{}{I want them with me.}
 {160}{}{I'll be back.}
 {161}{}{Mom?}
-{162}{shela3}{Oh, baby. Where you been all my life?}
+{162}{shela3}{Oh, baby. Where have you been all my life?}
 {163}{}{Right here, baby.}
 {164}{}{How much, sister?}
 {165}{}{Um, I need to go. Bye.}
@@ -75,7 +75,7 @@
 {222}{shela16}{Getting excited or something?}
 # VOCK Note: shela24 = shela17 - same words and delivery, shares its recording
 {223}{shela17}{Follow me.}
-{224}{shela25}{Hey, pal, keep your hands off of the merchandise.}
+{224}{shela25}{Hey, pal, keep your hands off the merchandise.}
 {225}{shela26}{Knock it off! I'm not just some toy to use.}
 
 {230}{shela15}{Uhhh...? Was this your first time?}

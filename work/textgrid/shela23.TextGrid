@@ -1,0 +1,92 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1.74 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 1.74 
+        intervals: size = 6 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.19 
+            text = "" 
+        intervals [2]:
+            xmin = 0.19 
+            xmax = 0.41 
+            text = "come" 
+        intervals [3]:
+            xmin = 0.41 
+            xmax = 0.66 
+            text = "on" 
+        intervals [4]:
+            xmin = 0.66 
+            xmax = 0.88 
+            text = "come" 
+        intervals [5]:
+            xmin = 0.88 
+            xmax = 1.56 
+            text = "on" 
+        intervals [6]:
+            xmin = 1.56 
+            xmax = 1.74 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 1.74 
+        intervals: size = 12 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.19 
+            text = "" 
+        intervals [2]:
+            xmin = 0.19 
+            xmax = 0.27 
+            text = "K" 
+        intervals [3]:
+            xmin = 0.27 
+            xmax = 0.33 
+            text = "AH1" 
+        intervals [4]:
+            xmin = 0.33 
+            xmax = 0.41 
+            text = "M" 
+        intervals [5]:
+            xmin = 0.41 
+            xmax = 0.54 
+            text = "AA1" 
+        intervals [6]:
+            xmin = 0.54 
+            xmax = 0.66 
+            text = "N" 
+        intervals [7]:
+            xmin = 0.66 
+            xmax = 0.75 
+            text = "K" 
+        intervals [8]:
+            xmin = 0.75 
+            xmax = 0.79 
+            text = "AH1" 
+        intervals [9]:
+            xmin = 0.79 
+            xmax = 0.88 
+            text = "M" 
+        intervals [10]:
+            xmin = 0.88 
+            xmax = 1.17 
+            text = "AA1" 
+        intervals [11]:
+            xmin = 1.17 
+            xmax = 1.56 
+            text = "N" 
+        intervals [12]:
+            xmin = 1.56 
+            xmax = 1.74 
+            text = "" 

@@ -1,0 +1,92 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 1.38 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 1.38 
+        intervals: size = 6 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.18 
+            text = "" 
+        intervals [2]:
+            xmin = 0.18 
+            xmax = 0.34 
+            text = "would" 
+        intervals [3]:
+            xmin = 0.34 
+            xmax = 0.44 
+            text = "you" 
+        intervals [4]:
+            xmin = 0.44 
+            xmax = 0.78 
+            text = "hurry" 
+        intervals [5]:
+            xmin = 0.78 
+            xmax = 1.13 
+            text = "up" 
+        intervals [6]:
+            xmin = 1.13 
+            xmax = 1.38 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 1.38 
+        intervals: size = 12 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.18 
+            text = "" 
+        intervals [2]:
+            xmin = 0.18 
+            xmax = 0.23 
+            text = "W" 
+        intervals [3]:
+            xmin = 0.23 
+            xmax = 0.27 
+            text = "UH1" 
+        intervals [4]:
+            xmin = 0.27 
+            xmax = 0.34 
+            text = "D" 
+        intervals [5]:
+            xmin = 0.34 
+            xmax = 0.38 
+            text = "Y" 
+        intervals [6]:
+            xmin = 0.38 
+            xmax = 0.44 
+            text = "UW1" 
+        intervals [7]:
+            xmin = 0.44 
+            xmax = 0.54 
+            text = "HH" 
+        intervals [8]:
+            xmin = 0.54 
+            xmax = 0.65 
+            text = "ER1" 
+        intervals [9]:
+            xmin = 0.65 
+            xmax = 0.78 
+            text = "IY0" 
+        intervals [10]:
+            xmin = 0.78 
+            xmax = 0.95 
+            text = "AH1" 
+        intervals [11]:
+            xmin = 0.95 
+            xmax = 1.13 
+            text = "P" 
+        intervals [12]:
+            xmin = 1.13 
+            xmax = 1.38 
+            text = "" 

@@ -1,0 +1,172 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 3.22 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 3.22 
+        intervals: size = 10 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.15 
+            text = "" 
+        intervals [2]:
+            xmin = 0.15 
+            xmax = 0.84 
+            text = "fine" 
+        intervals [3]:
+            xmin = 0.84 
+            xmax = 1.16 
+            text = "" 
+        intervals [4]:
+            xmin = 1.16 
+            xmax = 1.42 
+            text = "i'm" 
+        intervals [5]:
+            xmin = 1.42 
+            xmax = 1.55 
+            text = "not" 
+        intervals [6]:
+            xmin = 1.55 
+            xmax = 1.83 
+            text = "waiting" 
+        intervals [7]:
+            xmin = 1.83 
+            xmax = 2.3 
+            text = "around" 
+        intervals [8]:
+            xmin = 2.3 
+            xmax = 2.49 
+            text = "any" 
+        intervals [9]:
+            xmin = 2.49 
+            xmax = 3.08 
+            text = "longer" 
+        intervals [10]:
+            xmin = 3.08 
+            xmax = 3.22 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 3.22 
+        intervals: size = 28 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.15 
+            text = "" 
+        intervals [2]:
+            xmin = 0.15 
+            xmax = 0.36 
+            text = "F" 
+        intervals [3]:
+            xmin = 0.36 
+            xmax = 0.52 
+            text = "AY1" 
+        intervals [4]:
+            xmin = 0.52 
+            xmax = 0.84 
+            text = "N" 
+        intervals [5]:
+            xmin = 0.84 
+            xmax = 1.16 
+            text = "" 
+        intervals [6]:
+            xmin = 1.16 
+            xmax = 1.34 
+            text = "AY1" 
+        intervals [7]:
+            xmin = 1.34 
+            xmax = 1.42 
+            text = "M" 
+        intervals [8]:
+            xmin = 1.42 
+            xmax = 1.46 
+            text = "N" 
+        intervals [9]:
+            xmin = 1.46 
+            xmax = 1.5 
+            text = "AA1" 
+        intervals [10]:
+            xmin = 1.5 
+            xmax = 1.55 
+            text = "T" 
+        intervals [11]:
+            xmin = 1.55 
+            xmax = 1.64 
+            text = "W" 
+        intervals [12]:
+            xmin = 1.64 
+            xmax = 1.7 
+            text = "EY1" 
+        intervals [13]:
+            xmin = 1.7 
+            xmax = 1.73 
+            text = "T" 
+        intervals [14]:
+            xmin = 1.73 
+            xmax = 1.76 
+            text = "IH0" 
+        intervals [15]:
+            xmin = 1.76 
+            xmax = 1.83 
+            text = "NG" 
+        intervals [16]:
+            xmin = 1.83 
+            xmax = 2.01 
+            text = "ER0" 
+        intervals [17]:
+            xmin = 2.01 
+            xmax = 2.18 
+            text = "AW1" 
+        intervals [18]:
+            xmin = 2.18 
+            xmax = 2.26 
+            text = "N" 
+        intervals [19]:
+            xmin = 2.26 
+            xmax = 2.3 
+            text = "D" 
+        intervals [20]:
+            xmin = 2.3 
+            xmax = 2.34 
+            text = "EH1" 
+        intervals [21]:
+            xmin = 2.34 
+            xmax = 2.43 
+            text = "N" 
+        intervals [22]:
+            xmin = 2.43 
+            xmax = 2.49 
+            text = "IY0" 
+        intervals [23]:
+            xmin = 2.49 
+            xmax = 2.58 
+            text = "L" 
+        intervals [24]:
+            xmin = 2.58 
+            xmax = 2.71 
+            text = "AO1" 
+        intervals [25]:
+            xmin = 2.71 
+            xmax = 2.76 
+            text = "NG" 
+        intervals [26]:
+            xmin = 2.76 
+            xmax = 2.82 
+            text = "G" 
+        intervals [27]:
+            xmin = 2.82 
+            xmax = 3.08 
+            text = "ER0" 
+        intervals [28]:
+            xmin = 3.08 
+            xmax = 3.22 
+            text = "" 

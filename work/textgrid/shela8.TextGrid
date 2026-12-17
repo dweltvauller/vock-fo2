@@ -1,0 +1,104 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 2.410023 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 2.410023 
+        intervals: size = 5 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.17 
+            text = "" 
+        intervals [2]:
+            xmin = 0.17 
+            xmax = 0.64 
+            text = "you" 
+        intervals [3]:
+            xmin = 0.64 
+            xmax = 0.93 
+            text = "were" 
+        intervals [4]:
+            xmin = 0.93 
+            xmax = 2.26 
+            text = "incredible" 
+        intervals [5]:
+            xmin = 2.26 
+            xmax = 2.410023 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 2.410023 
+        intervals: size = 16 
+        intervals [1]:
+            xmin = 0.0 
+            xmax = 0.17 
+            text = "" 
+        intervals [2]:
+            xmin = 0.17 
+            xmax = 0.5 
+            text = "Y" 
+        intervals [3]:
+            xmin = 0.5 
+            xmax = 0.64 
+            text = "UW1" 
+        intervals [4]:
+            xmin = 0.64 
+            xmax = 0.7 
+            text = "W" 
+        intervals [5]:
+            xmin = 0.7 
+            xmax = 0.93 
+            text = "ER0" 
+        intervals [6]:
+            xmin = 0.93 
+            xmax = 1.05 
+            text = "IH0" 
+        intervals [7]:
+            xmin = 1.05 
+            xmax = 1.15 
+            text = "N" 
+        intervals [8]:
+            xmin = 1.15 
+            xmax = 1.22 
+            text = "K" 
+        intervals [9]:
+            xmin = 1.22 
+            xmax = 1.26 
+            text = "R" 
+        intervals [10]:
+            xmin = 1.26 
+            xmax = 1.52 
+            text = "EH1" 
+        intervals [11]:
+            xmin = 1.52 
+            xmax = 1.56 
+            text = "D" 
+        intervals [12]:
+            xmin = 1.56 
+            xmax = 1.66 
+            text = "AH0" 
+        intervals [13]:
+            xmin = 1.66 
+            xmax = 1.76 
+            text = "B" 
+        intervals [14]:
+            xmin = 1.76 
+            xmax = 1.77 
+            text = "AH0" 
+        intervals [15]:
+            xmin = 1.77 
+            xmax = 2.26 
+            text = "L" 
+        intervals [16]:
+            xmin = 2.26 
+            xmax = 2.410023 
+            text = "" 

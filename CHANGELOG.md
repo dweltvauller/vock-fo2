@@ -1,8 +1,8 @@
 # Changelog
 
 ## WIP
-- Louise (Redding), Big Jesus Mordino (New Reno), Vice President Bird (Enclave Oil Rig)
-- Talking-head fixes: Vice President Bird (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
+- Louise (Redding), Big Jesus Mordino (New Reno), Vice President Bird (Enclave Oil Rig), Sheila (The Den)
+- Talking-head fixes: Vice President Bird, Sheila (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
 - THAT fixes: Miss Kitty (see [THAT_FIXES.md](THAT_FIXES.md))
 - The Sacred Head's talking head is now seen from below, looking up at it (new camera, picked on Discord)
 
