@@ -1,14 +1,15 @@
 # Changelog
 
 ## WIP
-- Louise (Redding), Big Jesus Mordino (New Reno), Vice President Bird (Enclave Oil Rig), Sheila (The Den), Quartermaster (Navarro)
-- Talking-head fixes: Vice President Bird, Sheila (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
-- THAT fixes: Miss Kitty (see [THAT_FIXES.md](THAT_FIXES.md))
+- Louise (Redding), Big Jesus Mordino (New Reno), Vice President Bird (Enclave Oil Rig)
+- Talking-head fixes: Vice President Bird (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
+- Party members you can't see no longer cheer at the Cat's Paw (Goris on his way back to Vault 13 used to float a "*Grunt*" over an empty spot)
 - The Sacred Head's talking head is now seen from below, looking up at it (new camera, picked on Discord)
 
 ## v1.16
-- Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco), Painless Doc Johnson (Redding)
+- Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco), Painless Doc Johnson (Redding), Sheila (The Den), Quartermaster (Navarro)
 - Added holodisk narration: Military Base Level 2 (Military Base)
+- Talking-head fixes: Sheila (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
 
 ## v1.15
 - Added voices: Don (Slaver Camp), Private Dobbs (Sierra Army Depot), Merk (NCR), Sergeant Granite (Enclave Oil Rig), Badger (San Francisco), Marjorie Reed (New Reno), Happy Harry (Vault City), Darion (Vault 15), Doc Holliday (Broken Hills), Frankie (The Den)
