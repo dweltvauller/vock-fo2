@@ -2,6 +2,16 @@
 
 Talking Heads Actually Talk (THAT) gives about 60 Fallout 2 characters real voices. Play it on top of the Restoration Project and some of those voices go quiet, or say something the subtitle doesn't. vock-fo2 carries THAT's recordings and fixes what we find as we review each character. Versions match [CHANGELOG.md](CHANGELOG.md). For the talking-head art, see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md).
 
+## WIP
+
+### Recordings we fixed
+
+- **Sergeant Cat Jules** (EPA): when he's in your party, "Need something?" used to play his whole wake-up line from the cryo chamber ("Who am *I*? Who are *you*? ..."). It now plays his "Need something?" take.
+
+### Broken text
+
+- **Sergeant Cat Jules** (EPA): when a woman wakes him from the cryo chamber, his reply was missing the description of him getting up and grinning. It's back, as it is for a man.
+
 ## v1.15
 
 ### Lines you never got to hear
@@ -46,5 +56,7 @@ The actors recorded these, but the THAT-RPU scripts played an older, unvoiced ve
 - **Roger Westin** (NCR): "Well then, that's all." plays half speed in a deep "monster" voice. It's a copy of the end of another Westin line, and THAT never shipped a real take of this one. It needs a new recording.
 - **Typhon** (Broken Hills): three of his recordings stop before the actor finishes. "Find me one" ends at "Find m...", "made it a little easier on me" loses "on me", and "If I'd'a known..." loses its last sound. THAT shipped them cut, so these need new takes too.
 - **Steve** (Broken Hills): THAT gave Marcus's reply "Ain't no future in it..." to Steve's actor, who never recorded it. We moved the line to Marcus, and it stays silent until his actor records it.
+
+- **Sergeant Cat Jules** (EPA): if you're a man with very low Charisma, he should say "Jesus, you're ugly...". THAT shipped his line for a woman ("Baby, you got real ugly") in its place, so men hear that instead. It needs a new recording.
 
 Next up: the THAT characters we haven't reviewed yet.
