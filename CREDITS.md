@@ -59,6 +59,7 @@
 | [Jagged Jimmy J](https://fallout.fandom.com/wiki/Jagged_Jimmy_J) | New Reno | Eric Vaughn | [TikTok](https://www.tiktok.com/@ev_the_va) |
 | [Sheila](https://fallout.fandom.com/wiki/Sheila_(Fallout_2)) | The Den | Crystal Hotchkiss | [Instagram](https://www.instagram.com/crystal_hotchkiss_acting) |
 | [Quartermaster](https://fallout.fandom.com/wiki/Quartermaster_(Fallout_2)) | Navarro | Cobraxys | [Casting Call Club](https://www.castingcall.club/m/cobraxys) |
+| [Woody](https://fallout.fandom.com/wiki/Woody) | The Den | Rat Sandwich | [Casting Call Club](https://www.castingcall.club/m/ratsandwich) |
 
 ## Holodisks
 
