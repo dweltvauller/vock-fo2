@@ -60,6 +60,7 @@
 | [Sheila](https://fallout.fandom.com/wiki/Sheila_(Fallout_2)) | The Den | Crystal Hotchkiss | [Instagram](https://www.instagram.com/crystal_hotchkiss_acting) |
 | [Quartermaster](https://fallout.fandom.com/wiki/Quartermaster_(Fallout_2)) | Navarro | Cobraxys | [Casting Call Club](https://www.castingcall.club/m/cobraxys) |
 | [Woody](https://fallout.fandom.com/wiki/Woody) | The Den | Rat Sandwich | [Casting Call Club](https://www.castingcall.club/m/ratsandwich) |
+| [Great Ananias](https://fallout.fandom.com/wiki/Great_Ananias) | The Den | S. Clark | [DeviantArt](https://www.deviantart.com/t3htwinky) |
 
 ## Holodisks
 
