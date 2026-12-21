@@ -74,10 +74,10 @@ item []:
             text = "an" 
         intervals [16]:
             xmin = 5.96 
-            xmax = 6.3 
+            xmax = 6.31 
             text = "e" 
         intervals [17]:
-            xmin = 6.3 
+            xmin = 6.31 
             xmax = 6.93 
             text = "" 
         intervals [18]:
@@ -232,10 +232,10 @@ item []:
             text = "N" 
         intervals [34]:
             xmin = 5.96 
-            xmax = 6.3 
+            xmax = 6.31 
             text = "IY1" 
         intervals [35]:
-            xmin = 6.3 
+            xmin = 6.31 
             xmax = 6.93 
             text = "" 
         intervals [36]:

@@ -122,10 +122,10 @@ item []:
             text = "va" 
         intervals [28]:
             xmin = 8.76 
-            xmax = 8.81 
+            xmax = 8.82 
             text = "" 
         intervals [29]:
-            xmin = 8.81 
+            xmin = 8.82 
             xmax = 9.15 
             text = "vice" 
         intervals [30]:
@@ -428,10 +428,10 @@ item []:
             text = "AH0" 
         intervals [70]:
             xmin = 8.76 
-            xmax = 8.81 
+            xmax = 8.82 
             text = "" 
         intervals [71]:
-            xmin = 8.81 
+            xmin = 8.82 
             xmax = 8.93 
             text = "V" 
         intervals [72]:

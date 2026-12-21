@@ -200,14 +200,14 @@ item []:
             text = "L" 
         intervals [23]:
             xmin = 2.71 
-            xmax = 2.94 
+            xmax = 2.93 
             text = "OY1" 
         intervals [24]:
-            xmin = 2.94 
-            xmax = 2.95 
+            xmin = 2.93 
+            xmax = 2.94 
             text = "AH0" 
         intervals [25]:
-            xmin = 2.95 
+            xmin = 2.94 
             xmax = 3.01 
             text = "L" 
         intervals [26]:

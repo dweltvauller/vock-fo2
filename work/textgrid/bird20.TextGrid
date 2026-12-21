@@ -14,10 +14,10 @@ item []:
         intervals: size = 26 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.18 
+            xmax = 0.19 
             text = "" 
         intervals [2]:
-            xmin = 0.18 
+            xmin = 0.19 
             xmax = 0.4 
             text = "don't" 
         intervals [3]:
@@ -124,10 +124,10 @@ item []:
         intervals: size = 90 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.18 
+            xmax = 0.19 
             text = "" 
         intervals [2]:
-            xmin = 0.18 
+            xmin = 0.19 
             xmax = 0.22 
             text = "D" 
         intervals [3]:
@@ -292,18 +292,18 @@ item []:
             text = "AY1" 
         intervals [43]:
             xmin = 2.91 
-            xmax = 2.97 
+            xmax = 2.96 
             text = "R" 
         intervals [44]:
-            xmin = 2.97 
-            xmax = 3.0 
+            xmin = 2.96 
+            xmax = 2.99 
             text = "AH0" 
         intervals [45]:
-            xmin = 3.0 
-            xmax = 3.03 
+            xmin = 2.99 
+            xmax = 3.02 
             text = "N" 
         intervals [46]:
-            xmin = 3.03 
+            xmin = 3.02 
             xmax = 3.06 
             text = "M" 
         intervals [47]:
@@ -348,10 +348,10 @@ item []:
             text = "IH0" 
         intervals [57]:
             xmin = 3.73 
-            xmax = 3.81 
+            xmax = 3.79 
             text = "M" 
         intervals [58]:
-            xmin = 3.81 
+            xmin = 3.79 
             xmax = 3.88 
             text = "P" 
         intervals [59]:

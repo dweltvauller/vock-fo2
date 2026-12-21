@@ -140,22 +140,22 @@ item []:
             text = "UW1" 
         intervals [19]:
             xmin = 1.84 
-            xmax = 1.95 
+            xmax = 1.96 
             text = "CH" 
         intervals [20]:
-            xmin = 1.95 
+            xmin = 1.96 
             xmax = 2.13 
             text = "ER0" 
         intervals [21]:
             xmin = 2.13 
-            xmax = 2.21 
+            xmax = 2.2 
             text = "W" 
         intervals [22]:
-            xmin = 2.21 
-            xmax = 2.22 
+            xmin = 2.2 
+            xmax = 2.21 
             text = "AH0" 
         intervals [23]:
-            xmin = 2.22 
+            xmin = 2.21 
             xmax = 2.3 
             text = "L" 
         intervals [24]:

@@ -82,10 +82,10 @@ item []:
             text = "the" 
         intervals [18]:
             xmin = 5.24 
-            xmax = 5.85 
+            xmax = 5.84 
             text = "risk" 
         intervals [19]:
-            xmin = 5.85 
+            xmin = 5.84 
             xmax = 6.04 
             text = "" 
         intervals [20]:
@@ -224,10 +224,10 @@ item []:
             text = "D" 
         intervals [30]:
             xmin = 3.22 
-            xmax = 3.33 
+            xmax = 3.32 
             text = "OW1" 
         intervals [31]:
-            xmin = 3.33 
+            xmin = 3.32 
             xmax = 3.36 
             text = "N" 
         intervals [32]:
@@ -304,10 +304,10 @@ item []:
             text = "S" 
         intervals [50]:
             xmin = 5.66 
-            xmax = 5.85 
+            xmax = 5.84 
             text = "K" 
         intervals [51]:
-            xmin = 5.85 
+            xmin = 5.84 
             xmax = 6.04 
             text = "" 
         intervals [52]:

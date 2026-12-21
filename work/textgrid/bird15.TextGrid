@@ -46,10 +46,10 @@ item []:
             text = "brief" 
         intervals [9]:
             xmin = 2.3 
-            xmax = 2.78 
+            xmax = 2.77 
             text = "" 
         intervals [10]:
-            xmin = 2.78 
+            xmin = 2.77 
             xmax = 3.1 
             text = "after" 
         intervals [11]:
@@ -86,10 +86,10 @@ item []:
             text = "inarticulate" 
         intervals [19]:
             xmin = 6.59 
-            xmax = 6.76 
+            xmax = 6.77 
             text = "" 
         intervals [20]:
-            xmin = 6.76 
+            xmin = 6.77 
             xmax = 7.3 
             text = "things" 
         intervals [21]:
@@ -204,10 +204,10 @@ item []:
             text = "F" 
         intervals [26]:
             xmin = 2.3 
-            xmax = 2.78 
+            xmax = 2.77 
             text = "" 
         intervals [27]:
-            xmin = 2.78 
+            xmin = 2.77 
             xmax = 2.87 
             text = "AE1" 
         intervals [28]:
@@ -236,10 +236,10 @@ item []:
             text = "V" 
         intervals [34]:
             xmin = 3.46 
-            xmax = 3.53 
+            xmax = 3.52 
             text = "ER0" 
         intervals [35]:
-            xmin = 3.53 
+            xmin = 3.52 
             xmax = 3.61 
             text = "B" 
         intervals [36]:
@@ -368,10 +368,10 @@ item []:
             text = "T" 
         intervals [67]:
             xmin = 6.59 
-            xmax = 6.76 
+            xmax = 6.77 
             text = "" 
         intervals [68]:
-            xmin = 6.76 
+            xmin = 6.77 
             xmax = 6.88 
             text = "TH" 
         intervals [69]:

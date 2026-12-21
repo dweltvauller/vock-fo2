@@ -38,10 +38,10 @@ item []:
             text = "too" 
         intervals [7]:
             xmin = 1.52 
-            xmax = 2.13 
+            xmax = 2.14 
             text = "careful" 
         intervals [8]:
-            xmin = 2.13 
+            xmin = 2.14 
             xmax = 2.75 
             text = "after" 
         intervals [9]:
@@ -74,10 +74,10 @@ item []:
             text = "very" 
         intervals [16]:
             xmin = 4.98 
-            xmax = 5.37 
+            xmax = 5.36 
             text = "weird" 
         intervals [17]:
-            xmin = 5.37 
+            xmin = 5.36 
             xmax = 5.52 
             text = "can" 
         intervals [18]:
@@ -122,10 +122,10 @@ item []:
             text = "on" 
         intervals [28]:
             xmin = 9.25 
-            xmax = 10.0 
+            xmax = 9.98 
             text = "history" 
         intervals [29]:
-            xmin = 10.0 
+            xmin = 9.98 
             xmax = 10.110023 
             text = "" 
     item [2]:
@@ -212,10 +212,10 @@ item []:
             text = "AH0" 
         intervals [20]:
             xmin = 1.98 
-            xmax = 2.13 
+            xmax = 2.14 
             text = "L" 
         intervals [21]:
-            xmin = 2.13 
+            xmin = 2.14 
             xmax = 2.42 
             text = "AE1" 
         intervals [22]:
@@ -328,10 +328,10 @@ item []:
             text = "R" 
         intervals [49]:
             xmin = 5.28 
-            xmax = 5.37 
+            xmax = 5.36 
             text = "D" 
         intervals [50]:
-            xmin = 5.37 
+            xmin = 5.36 
             xmax = 5.41 
             text = "K" 
         intervals [51]:
@@ -552,9 +552,9 @@ item []:
             text = "ER0" 
         intervals [105]:
             xmin = 9.74 
-            xmax = 10.0 
+            xmax = 9.98 
             text = "IY0" 
         intervals [106]:
-            xmin = 10.0 
+            xmin = 9.98 
             xmax = 10.110023 
             text = "" 

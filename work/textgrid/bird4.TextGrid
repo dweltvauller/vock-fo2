@@ -86,14 +86,14 @@ item []:
             text = "we" 
         intervals [19]:
             xmin = 5.6 
-            xmax = 5.85 
+            xmax = 5.84 
             text = "are" 
         intervals [20]:
-            xmin = 5.85 
-            xmax = 6.35 
+            xmin = 5.84 
+            xmax = 6.32 
             text = "ready" 
         intervals [21]:
-            xmin = 6.35 
+            xmin = 6.32 
             xmax = 7.32 
             text = "" 
         intervals [22]:
@@ -110,10 +110,10 @@ item []:
             text = "" 
         intervals [25]:
             xmin = 8.12 
-            xmax = 9.08 
+            xmax = 9.07 
             text = "unforeseen" 
         intervals [26]:
-            xmin = 9.08 
+            xmin = 9.07 
             xmax = 9.34 
             text = "" 
         intervals [27]:
@@ -122,10 +122,10 @@ item []:
             text = "event" 
         intervals [28]:
             xmin = 9.92 
-            xmax = 10.97 
+            xmax = 10.96 
             text = "" 
         intervals [29]:
-            xmin = 10.97 
+            xmin = 10.96 
             xmax = 11.15 
             text = "that" 
         intervals [30]:
@@ -356,10 +356,10 @@ item []:
             text = "AA1" 
         intervals [49]:
             xmin = 5.75 
-            xmax = 5.85 
+            xmax = 5.84 
             text = "R" 
         intervals [50]:
-            xmin = 5.85 
+            xmin = 5.84 
             xmax = 5.95 
             text = "R" 
         intervals [51]:
@@ -372,10 +372,10 @@ item []:
             text = "D" 
         intervals [53]:
             xmin = 6.1 
-            xmax = 6.35 
+            xmax = 6.32 
             text = "IY0" 
         intervals [54]:
-            xmin = 6.35 
+            xmin = 6.32 
             xmax = 7.32 
             text = "" 
         intervals [55]:
@@ -436,10 +436,10 @@ item []:
             text = "IY1" 
         intervals [69]:
             xmin = 8.9 
-            xmax = 9.08 
+            xmax = 9.07 
             text = "N" 
         intervals [70]:
-            xmin = 9.08 
+            xmin = 9.07 
             xmax = 9.34 
             text = "" 
         intervals [71]:
@@ -464,10 +464,10 @@ item []:
             text = "T" 
         intervals [76]:
             xmin = 9.92 
-            xmax = 10.97 
+            xmax = 10.96 
             text = "" 
         intervals [77]:
-            xmin = 10.97 
+            xmin = 10.96 
             xmax = 11.01 
             text = "DH" 
         intervals [78]:

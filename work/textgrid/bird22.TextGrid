@@ -58,10 +58,10 @@ item []:
             text = "meet" 
         intervals [12]:
             xmin = 3.53 
-            xmax = 3.83 
+            xmax = 3.81 
             text = "you" 
         intervals [13]:
-            xmin = 3.83 
+            xmin = 3.81 
             xmax = 3.96 
             text = "" 
     item [2]:
@@ -224,9 +224,9 @@ item []:
             text = "Y" 
         intervals [39]:
             xmin = 3.6 
-            xmax = 3.83 
+            xmax = 3.81 
             text = "UW1" 
         intervals [40]:
-            xmin = 3.83 
+            xmin = 3.81 
             xmax = 3.96 
             text = "" 

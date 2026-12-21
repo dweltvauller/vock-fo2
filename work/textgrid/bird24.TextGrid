@@ -368,10 +368,10 @@ item []:
             text = "S" 
         intervals [60]:
             xmin = 6.42 
-            xmax = 6.52 
+            xmax = 6.51 
             text = "OW1" 
         intervals [61]:
-            xmin = 6.52 
+            xmin = 6.51 
             xmax = 6.58 
             text = "L" 
         intervals [62]:

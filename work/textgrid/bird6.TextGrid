@@ -14,10 +14,10 @@ item []:
         intervals: size = 20 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.17 
+            xmax = 0.18 
             text = "" 
         intervals [2]:
-            xmin = 0.17 
+            xmin = 0.18 
             xmax = 0.61 
             text = "hmm" 
         intervals [3]:
@@ -42,10 +42,10 @@ item []:
             text = "how" 
         intervals [8]:
             xmin = 2.69 
-            xmax = 2.79 
+            xmax = 2.78 
             text = "do" 
         intervals [9]:
-            xmin = 2.79 
+            xmin = 2.78 
             xmax = 2.87 
             text = "you" 
         intervals [10]:
@@ -100,14 +100,14 @@ item []:
         intervals: size = 42 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.17 
+            xmax = 0.18 
             text = "" 
         intervals [2]:
-            xmin = 0.17 
-            xmax = 0.2 
+            xmin = 0.18 
+            xmax = 0.21 
             text = "HH" 
         intervals [3]:
-            xmin = 0.2 
+            xmin = 0.21 
             xmax = 0.61 
             text = "M" 
         intervals [4]:
@@ -152,10 +152,10 @@ item []:
             text = "D" 
         intervals [14]:
             xmin = 2.73 
-            xmax = 2.79 
+            xmax = 2.78 
             text = "UW1" 
         intervals [15]:
-            xmin = 2.79 
+            xmin = 2.78 
             xmax = 2.83 
             text = "Y" 
         intervals [16]:
@@ -172,10 +172,10 @@ item []:
             text = "P" 
         intervals [19]:
             xmin = 3.08 
-            xmax = 3.18 
+            xmax = 3.17 
             text = "EH1" 
         intervals [20]:
-            xmin = 3.18 
+            xmin = 3.17 
             xmax = 3.45 
             text = "L" 
         intervals [21]:
@@ -248,10 +248,10 @@ item []:
             text = "W" 
         intervals [38]:
             xmin = 6.12 
-            xmax = 6.18 
+            xmax = 6.19 
             text = "IH0" 
         intervals [39]:
-            xmin = 6.18 
+            xmin = 6.19 
             xmax = 6.25 
             text = "DH" 
         intervals [40]:

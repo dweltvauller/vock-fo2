@@ -90,14 +90,14 @@ item []:
             text = "very" 
         intervals [20]:
             xmin = 5.97 
-            xmax = 6.8 
+            xmax = 6.79 
             text = "wasteful" 
         intervals [21]:
-            xmin = 6.8 
-            xmax = 7.44 
+            xmin = 6.79 
+            xmax = 7.42 
             text = "" 
         intervals [22]:
-            xmin = 7.44 
+            xmin = 7.42 
             xmax = 7.81 
             text = "how" 
         intervals [23]:
@@ -352,14 +352,14 @@ item []:
             text = "AH0" 
         intervals [58]:
             xmin = 6.49 
-            xmax = 6.8 
+            xmax = 6.79 
             text = "L" 
         intervals [59]:
-            xmin = 6.8 
-            xmax = 7.44 
+            xmin = 6.79 
+            xmax = 7.42 
             text = "" 
         intervals [60]:
-            xmin = 7.44 
+            xmin = 7.42 
             xmax = 7.51 
             text = "HH" 
         intervals [61]:

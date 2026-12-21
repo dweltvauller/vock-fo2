@@ -14,10 +14,10 @@ item []:
         intervals: size = 23 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.2 
+            xmax = 0.19 
             text = "" 
         intervals [2]:
-            xmin = 0.2 
+            xmin = 0.19 
             xmax = 0.28 
             text = "va" 
         intervals [3]:
@@ -30,10 +30,10 @@ item []:
             text = "i" 
         intervals [5]:
             xmin = 0.67 
-            xmax = 1.07 
+            xmax = 1.12 
             text = "mean" 
         intervals [6]:
-            xmin = 1.07 
+            xmin = 1.12 
             xmax = 1.15 
             text = "" 
         intervals [7]:
@@ -54,10 +54,10 @@ item []:
             text = "want" 
         intervals [11]:
             xmin = 1.87 
-            xmax = 1.94 
+            xmax = 1.95 
             text = "to" 
         intervals [12]:
-            xmin = 1.94 
+            xmin = 1.95 
             xmax = 2.26 
             text = "go" 
         intervals [13]:
@@ -112,10 +112,10 @@ item []:
         intervals: size = 56 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.2 
+            xmax = 0.19 
             text = "" 
         intervals [2]:
-            xmin = 0.2 
+            xmin = 0.19 
             xmax = 0.25 
             text = "V" 
         intervals [3]:
@@ -140,10 +140,10 @@ item []:
             text = "IY1" 
         intervals [8]:
             xmin = 0.87 
-            xmax = 1.07 
+            xmax = 1.12 
             text = "N" 
         intervals [9]:
-            xmin = 1.07 
+            xmin = 1.12 
             xmax = 1.15 
             text = "" 
         intervals [10]:
@@ -200,10 +200,10 @@ item []:
             text = "T" 
         intervals [23]:
             xmin = 1.9 
-            xmax = 1.94 
+            xmax = 1.95 
             text = "AH0" 
         intervals [24]:
-            xmin = 1.94 
+            xmin = 1.95 
             xmax = 2.01 
             text = "G" 
         intervals [25]:

@@ -98,10 +98,10 @@ item []:
             text = "" 
         intervals [22]:
             xmin = 6.73 
-            xmax = 6.89 
+            xmax = 6.9 
             text = "but" 
         intervals [23]:
-            xmin = 6.89 
+            xmin = 6.9 
             xmax = 6.93 
             text = "" 
         intervals [24]:
@@ -110,10 +110,10 @@ item []:
             text = "we" 
         intervals [25]:
             xmin = 7.08 
-            xmax = 7.41 
+            xmax = 7.42 
             text = "all" 
         intervals [26]:
-            xmin = 7.41 
+            xmin = 7.42 
             xmax = 7.78 
             text = "lived" 
         intervals [27]:
@@ -424,10 +424,10 @@ item []:
             text = "T" 
         intervals [66]:
             xmin = 6.51 
-            xmax = 6.56 
+            xmax = 6.55 
             text = "R" 
         intervals [67]:
-            xmin = 6.56 
+            xmin = 6.55 
             xmax = 6.7 
             text = "IY0" 
         intervals [68]:
@@ -444,10 +444,10 @@ item []:
             text = "AH1" 
         intervals [71]:
             xmin = 6.8 
-            xmax = 6.89 
+            xmax = 6.9 
             text = "T" 
         intervals [72]:
-            xmin = 6.89 
+            xmin = 6.9 
             xmax = 6.93 
             text = "" 
         intervals [73]:
@@ -464,10 +464,10 @@ item []:
             text = "AA1" 
         intervals [76]:
             xmin = 7.26 
-            xmax = 7.41 
+            xmax = 7.42 
             text = "L" 
         intervals [77]:
-            xmin = 7.41 
+            xmin = 7.42 
             xmax = 7.54 
             text = "L" 
         intervals [78]:

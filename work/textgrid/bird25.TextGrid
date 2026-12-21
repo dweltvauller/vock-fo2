@@ -70,10 +70,10 @@ item []:
             text = "is" 
         intervals [15]:
             xmin = 3.54 
-            xmax = 4.35 
+            xmax = 4.34 
             text = "essentially" 
         intervals [16]:
-            xmin = 4.35 
+            xmin = 4.34 
             xmax = 4.54 
             text = "" 
         intervals [17]:
@@ -182,18 +182,18 @@ item []:
             text = "pictures" 
         intervals [43]:
             xmin = 12.7 
-            xmax = 13.01 
+            xmax = 13.02 
             text = "where" 
         intervals [44]:
-            xmin = 13.01 
+            xmin = 13.02 
             xmax = 13.38 
             text = "" 
         intervals [45]:
             xmin = 13.38 
-            xmax = 13.51 
+            xmax = 13.5 
             text = "there" 
         intervals [46]:
-            xmin = 13.51 
+            xmin = 13.5 
             xmax = 13.74 
             text = "are" 
         intervals [47]:
@@ -210,10 +210,10 @@ item []:
             text = "we" 
         intervals [50]:
             xmin = 14.53 
-            xmax = 14.97 
+            xmax = 14.98 
             text = "believe" 
         intervals [51]:
-            xmin = 14.97 
+            xmin = 14.98 
             xmax = 15.02 
             text = "" 
         intervals [52]:
@@ -222,10 +222,10 @@ item []:
             text = "and" 
         intervals [53]:
             xmin = 15.29 
-            xmax = 15.8 
+            xmax = 15.79 
             text = "water" 
         intervals [54]:
-            xmin = 15.8 
+            xmin = 15.79 
             xmax = 16.450001 
             text = "" 
         intervals [55]:
@@ -266,10 +266,10 @@ item []:
             text = "" 
         intervals [64]:
             xmin = 18.209999 
-            xmax = 18.790001 
+            xmax = 18.799999 
             text = "oxygen" 
         intervals [65]:
-            xmin = 18.790001 
+            xmin = 18.799999 
             xmax = 19.41 
             text = "" 
         intervals [66]:
@@ -298,10 +298,10 @@ item []:
             text = "we" 
         intervals [72]:
             xmin = 21.540001 
-            xmax = 21.719999 
+            xmax = 21.709999 
             text = "can" 
         intervals [73]:
-            xmin = 21.719999 
+            xmin = 21.709999 
             xmax = 22.01 
             text = "breathe" 
         intervals [74]:
@@ -408,10 +408,10 @@ item []:
             text = "IY0" 
         intervals [24]:
             xmin = 2.11 
-            xmax = 2.23 
+            xmax = 2.24 
             text = "N" 
         intervals [25]:
-            xmin = 2.23 
+            xmin = 2.24 
             xmax = 2.37 
             text = "AY1" 
         intervals [26]:
@@ -496,10 +496,10 @@ item []:
             text = "L" 
         intervals [46]:
             xmin = 4.05 
-            xmax = 4.35 
+            xmax = 4.34 
             text = "IY0" 
         intervals [47]:
-            xmin = 4.35 
+            xmin = 4.34 
             xmax = 4.54 
             text = "" 
         intervals [48]:
@@ -848,10 +848,10 @@ item []:
             text = "EH1" 
         intervals [134]:
             xmin = 12.85 
-            xmax = 13.01 
+            xmax = 13.02 
             text = "R" 
         intervals [135]:
-            xmin = 13.01 
+            xmin = 13.02 
             xmax = 13.38 
             text = "" 
         intervals [136]:
@@ -864,10 +864,10 @@ item []:
             text = "EH1" 
         intervals [138]:
             xmin = 13.45 
-            xmax = 13.51 
+            xmax = 13.5 
             text = "R" 
         intervals [139]:
-            xmin = 13.51 
+            xmin = 13.5 
             xmax = 13.64 
             text = "AA1" 
         intervals [140]:
@@ -888,10 +888,10 @@ item []:
             text = "N" 
         intervals [144]:
             xmin = 13.95 
-            xmax = 14.08 
+            xmax = 14.07 
             text = "AE1" 
         intervals [145]:
-            xmin = 14.08 
+            xmin = 14.07 
             xmax = 14.18 
             text = "L" 
         intervals [146]:
@@ -928,10 +928,10 @@ item []:
             text = "IY1" 
         intervals [154]:
             xmin = 14.84 
-            xmax = 14.97 
+            xmax = 14.98 
             text = "V" 
         intervals [155]:
-            xmin = 14.97 
+            xmin = 14.98 
             xmax = 15.02 
             text = "" 
         intervals [156]:
@@ -960,10 +960,10 @@ item []:
             text = "T" 
         intervals [162]:
             xmin = 15.53 
-            xmax = 15.8 
+            xmax = 15.79 
             text = "ER0" 
         intervals [163]:
-            xmin = 15.8 
+            xmin = 15.79 
             xmax = 16.450001 
             text = "" 
         intervals [164]:
@@ -1088,10 +1088,10 @@ item []:
             text = "AH0" 
         intervals [194]:
             xmin = 18.690001 
-            xmax = 18.790001 
+            xmax = 18.799999 
             text = "N" 
         intervals [195]:
-            xmin = 18.790001 
+            xmin = 18.799999 
             xmax = 19.41 
             text = "" 
         intervals [196]:
@@ -1176,10 +1176,10 @@ item []:
             text = "AH0" 
         intervals [216]:
             xmin = 21.65 
-            xmax = 21.719999 
+            xmax = 21.709999 
             text = "N" 
         intervals [217]:
-            xmin = 21.719999 
+            xmin = 21.709999 
             xmax = 21.76 
             text = "B" 
         intervals [218]:

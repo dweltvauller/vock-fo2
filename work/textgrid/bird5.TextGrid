@@ -82,10 +82,10 @@ item []:
             text = "or" 
         intervals [18]:
             xmin = 5.87 
-            xmax = 6.39 
+            xmax = 6.38 
             text = "without" 
         intervals [19]:
-            xmin = 6.39 
+            xmin = 6.38 
             xmax = 6.570023 
             text = "" 
     item [2]:
@@ -116,10 +116,10 @@ item []:
             text = "T" 
         intervals [6]:
             xmin = 1.15 
-            xmax = 1.19 
+            xmax = 1.2 
             text = "EH1" 
         intervals [7]:
-            xmin = 1.19 
+            xmin = 1.2 
             xmax = 1.26 
             text = "L" 
         intervals [8]:
@@ -256,9 +256,9 @@ item []:
             text = "AW1" 
         intervals [41]:
             xmin = 6.26 
-            xmax = 6.39 
+            xmax = 6.38 
             text = "T" 
         intervals [42]:
-            xmin = 6.39 
+            xmin = 6.38 
             xmax = 6.570023 
             text = "" 

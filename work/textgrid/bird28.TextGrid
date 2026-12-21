@@ -452,10 +452,10 @@ item []:
             text = "" 
         intervals [71]:
             xmin = 5.84 
-            xmax = 5.89 
+            xmax = 5.88 
             text = "DH" 
         intervals [72]:
-            xmin = 5.89 
+            xmin = 5.88 
             xmax = 6.0 
             text = "AE1" 
         intervals [73]:
@@ -500,10 +500,10 @@ item []:
             text = "AH0" 
         intervals [83]:
             xmin = 6.79 
-            xmax = 6.9 
+            xmax = 6.91 
             text = "S" 
         intervals [84]:
-            xmin = 6.9 
+            xmin = 6.91 
             xmax = 6.95 
             text = "AH0" 
         intervals [85]:
@@ -588,10 +588,10 @@ item []:
             text = "" 
         intervals [105]:
             xmin = 9.0 
-            xmax = 9.06 
+            xmax = 9.07 
             text = "W" 
         intervals [106]:
-            xmin = 9.06 
+            xmin = 9.07 
             xmax = 9.14 
             text = "IY1" 
         intervals [107]:
