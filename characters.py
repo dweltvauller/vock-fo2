@@ -197,7 +197,7 @@ CHARACTERS = [
     ("vcgreg",     "Gregory",                    "greg",    ['vcgreg'],                ['greg']),
     ("vcharry",    "Happy Harry",                "hhary",   ['vcharry'],               ['hhary']),
     ("vclynett",   "Joanne Lynette",             "lynet",   ['vclynett'],              ['lynet']),
-    ("vcmainwk",   "Valerie",                    "vcval",   ['vcmainwk'],              ['vcval']),
+    ("vcmainwk",   "Valerie",                    "vcval",   ['vcmainwk'],              ['vcval', 'vcvnw']),
     ("vcmclure",   "McClure",                    "mcclr",   ['vcmclure'],              ['mcclr']),
     ("vcmoore",    "Thomas Moore",               "moore",   ['vcmoore'],               ['moore']),
     ("vcnancy",    "Phyllis",                    "phl",     ['vcnancy'],               ['phl']),

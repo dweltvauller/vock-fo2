@@ -43,6 +43,7 @@ procedure start;
 procedure critter_p_proc;
 procedure pickup_p_proc;
 procedure talk_p_proc;
+procedure valerie_head;                                 //VOCK
 procedure destroy_p_proc;
 procedure look_at_p_proc;
 procedure description_p_proc;
@@ -311,6 +312,13 @@ end
 /* The dialog system is setup and prepares the player to talk to this NPC. Where To Go
    written by designers are placed in here. Additionally, Reactions are generated and
    stored which affects player interactions. */
+//VOCK: no wrench in her talking head until the player brings her the wrench and multi-tool (Node023)
+procedure valerie_head begin
+   if( global_var( GVAR_VAULT_VAL_TOOLS ) == VAL_TOOLS_DONE ) then
+      return HEAD_VCVAL;
+   return HEAD_VCVNW;
+end
+
 procedure talk_p_proc begin
    Evil_Critter:=0;
    Slavery_Tolerant:=SLAVE_TOLERANT;
@@ -325,7 +333,7 @@ procedure talk_p_proc begin
    From_41 := 0;
 
    if( (Vic_Ptr != 0) and (local_var(LVAR_Vic_Relationship) == RELATION_UNKNOWN) ) then begin
-       start_gdialog(NAME,self_obj,4,HEAD_VCVAL,BACKGROUND_ADOBE);
+       start_gdialog(NAME,self_obj,4,valerie_head,BACKGROUND_ADOBE);   //VOCK: was HEAD_VCVAL
        gSay_Start;
          call Node039;
        gSay_End;
@@ -339,28 +347,28 @@ procedure talk_p_proc begin
       call Node008;
    else if( ( local_var(LVAR_Time_Given_Tools) != 0 ) and ( ( game_time - local_var(LVAR_Time_Given_Tools) ) >= ONE_GAME_DAY ) and
             ( local_var(LVAR_Super_Tool_Kit) == TOOLKIT_NOTGIVEN ) ) then begin
-       start_gdialog(NAME,self_obj,4,HEAD_VCVAL,BACKGROUND_ADOBE);
+       start_gdialog(NAME,self_obj,4,valerie_head,BACKGROUND_ADOBE);   //VOCK: was HEAD_VCVAL
        gSay_Start;
            call Node025;
        gSay_End;
        end_dialogue;
    end
    else if( (local_var(LVAR_Super_Tool_Kit) == TOOLKIT_GIVEN) and (Fallout2_enclave_destroyed) ) then begin
-       start_gdialog(NAME,self_obj,4,HEAD_VCVAL,BACKGROUND_ADOBE);
+       start_gdialog(NAME,self_obj,4,valerie_head,BACKGROUND_ADOBE);   //VOCK: was HEAD_VCVAL
        gSay_Start;
            call Node041;
        gSay_End;
        end_dialogue;
    end
    else if( local_var(LVAR_Super_Tool_Kit) == TOOLKIT_GIVEN ) then begin
-       start_gdialog(NAME,self_obj,4,HEAD_VCVAL,BACKGROUND_ADOBE);
+       start_gdialog(NAME,self_obj,4,valerie_head,BACKGROUND_ADOBE);   //VOCK: was HEAD_VCVAL
        gSay_Start;
            call Node027;
        gSay_End;
        end_dialogue;
    end
    else begin
-       start_gdialog(NAME,self_obj,4,HEAD_VCVAL,BACKGROUND_ADOBE);
+       start_gdialog(NAME,self_obj,4,valerie_head,BACKGROUND_ADOBE);   //VOCK: was HEAD_VCVAL
        gSay_Start;
            call Node009;
        gSay_End;

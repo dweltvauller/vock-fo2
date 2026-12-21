@@ -199,6 +199,7 @@
 #define HEAD_DANBH          (245)
 #define HEAD_ERIC           (246)
 #define HEAD_BHEAD          (247)   //VOCK: Sacred Head (ecbhead.ssl)
+#define HEAD_VCVNW          (248)   //VOCK: Valerie without her wrench, before you bring her the tools (vcmainwk.ssl)
 
 //GoatboyAddendum
 #define th_start_dialog_at_node(x,HEAD,BACKGROUND)    if (in_dialog == false) then begin                     \
