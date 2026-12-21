@@ -7,12 +7,12 @@
 - THAT fixes: Sergeant Cat Jules (see [THAT_FIXES.md](THAT_FIXES.md))
 - Fixed Sergeant Cat Jules floating "Error" when he has a broken limb (RPU script bug)
 - Fixed Merk offering the Dr. Henry papers job again on the NCR Council map, moving you outside and reopening the finished quest (RPU script bug)
-- Valerie (Vault City) no longer holds a wrench in her talking head before you bring her the wrench and multi-tool; she has it from the next talk on
 
 ## v1.16
 - Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco), Painless Doc Johnson (Redding), Sheila (The Den), Quartermaster (Navarro), Vice President Bird (Enclave Oil Rig)
 - Added holodisk narration: Military Base Level 2 (Military Base), Word List (Enclave Oil Rig)
 - Talking-head fixes: Sheila, Vice President Bird (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
+- Valerie (Vault City) no longer holds a wrench in her talking head before you bring her the wrench and multi-tool; she has it from the next talk on
 
 ## v1.15
 - Added voices: Don (Slaver Camp), Private Dobbs (Sierra Army Depot), Merk (NCR), Sergeant Granite (Enclave Oil Rig), Badger (San Francisco), Marjorie Reed (New Reno), Happy Harry (Vault City), Darion (Vault 15), Doc Holliday (Broken Hills), Frankie (The Den)

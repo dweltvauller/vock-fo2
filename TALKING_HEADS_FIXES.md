@@ -9,6 +9,10 @@ The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portrai
 - **Sheila** (The Den) no longer shakes sideways while she talks or fidgets.
 - **Vice President Bird** (Enclave Oil Rig) no longer shakes sideways while he talks, or twitches when he fidgets.
 
+### New art
+
+- **Valerie** (Vault City) has no wrench in her talking head until you bring her the wrench and multi-tool; she holds it from the next talk on.
+
 ## v1.15
 
 ### Lighting
