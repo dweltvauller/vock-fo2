@@ -61,6 +61,7 @@
 | [Quartermaster](https://fallout.fandom.com/wiki/Quartermaster_(Fallout_2)) | Navarro | Cobraxys | [Casting Call Club](https://www.castingcall.club/m/cobraxys) |
 | [Woody](https://fallout.fandom.com/wiki/Woody) | The Den | Rat Sandwich | [Casting Call Club](https://www.castingcall.club/m/ratsandwich) |
 | [Great Ananias](https://fallout.fandom.com/wiki/Great_Ananias) | The Den | S. Clark | [DeviantArt](https://www.deviantart.com/t3htwinky) |
+| [Thomas Moore](https://fallout.fandom.com/wiki/Thomas_Moore) | Vault City | Dmitry Medvedenko | [SoundCloud](https://m.soundcloud.com/dmitry-medvedenko) · [Instagram](https://www.instagram.com/dmitryvoiceover) |
 
 ## Holodisks
 
