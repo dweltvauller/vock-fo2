@@ -70,6 +70,7 @@
 | [Westin's holodisk](https://fallout.fandom.com/wiki/Westin_holodisk) | NCR | itsDashStar | [YouTube](https://www.youtube.com/@itsDashStar) · [Casting Call Club](https://www.castingcall.club/m/dashington) |
 | [Military Base Level 2](https://fallout.fandom.com/wiki/Military_base_level_2) | Military Base | Enrico Leone | [AllMyLinks](https://allmylinks.com/enrico-leone-va) · [Casting Call Club](https://www.castingcall.club/incinerico) |
 | [Word List](https://fallout.fandom.com/wiki/Word_list) | Enclave Oil Rig | Lapo Riccardi | [YouTube](https://youtube.com/@f-guy-006) · [Casting Call Club](https://www.castingcall.club/m/f-guy) |
+| [Sierra Depot Experimental Log](https://fallout.fandom.com/wiki/Sierra_Depot_experiment_log) | Sierra Army Depot | Clankwork | - |
 
 ## Quality Assurance
 
