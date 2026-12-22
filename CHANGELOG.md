@@ -4,7 +4,7 @@
 - Louise (Redding), Big Jesus Mordino (New Reno)
 - Party members you can't see no longer cheer at the Cat's Paw (Goris on his way back to Vault 13 used to float a "*Grunt*" over an empty spot)
 - The Sacred Head's talking head is now seen from below, looking up at it (new camera, picked on Discord)
-- THAT fixes: Sergeant Cat Jules (see [THAT_FIXES.md](THAT_FIXES.md))
+- THAT fixes: Sergeant Cat Jules, Abbey Merchant (see [THAT_FIXES.md](THAT_FIXES.md))
 - Fixed Sergeant Cat Jules floating "Error" when he has a broken limb (RPU script bug)
 - Fixed Merk offering the Dr. Henry papers job again on the NCR Council map, moving you outside and reopening the finished quest (RPU script bug)
 

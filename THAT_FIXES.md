@@ -4,9 +4,23 @@ Talking Heads Actually Talk (THAT) gives about 60 Fallout 2 characters real voic
 
 ## WIP
 
+### Lines you never got to hear
+
+- **Abbey Merchant** (Abbey): once you've told the Abbot the water pump is fixed, talking to him did nothing. THAT-RPU tried to open a reply with no dialogue window. He now says "Thanks for helping with this thing." over his head, in his THAT voice.
+
 ### Recordings we fixed
 
 - **Sergeant Cat Jules** (EPA): when he's in your party, "Need something?" used to play his whole wake-up line from the cryo chamber ("Who am *I*? Who are *you*? ..."). It now plays his "Need something?" take.
+
+### Subtitles that didn't match the voice
+
+You'll hear the same takes as before. The subtitles now follow what the actor said.
+
+- **Abbey Merchant** (Abbey), four small word changes:
+  - "Thanks for helping us with this thing" drops the "us" he doesn't say.
+  - "breathing its last the past few days" now reads "breathing its last in the past few days".
+  - "the connectors are shot on the main motor, eh? Well, I got some wires here with me" now reads "connectors are shot on the main motor, huh? Well, I got some wires here".
+  - "Want me to install the damn thing" now reads "You want me to install the damn thing".
 
 ### Broken text
 
