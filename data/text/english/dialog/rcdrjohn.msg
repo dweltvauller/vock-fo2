@@ -75,7 +75,7 @@
 {174}{docj33}{There you go. All better. That do it for you?}
 {175}{}{Actually, I had some questions I wanted to ask you.}
 {176}{}{That'll do it. Thanks, Doc.}
-{177}{docj34}{Wouldn't let that go on too long. Some wounds fester and start oozing puss. Then there's always gangrene. Course, lately, I haven't used my knives as much as I'd like. Getting a bit rusty. Tell you what: Go ahead and let it go as long as you want. Maybe I can get some practice later on.}
+{177}{docj34}{Wouldn't let that go on too long. Some wounds fester and start oozing pus. Then there's always gangrene. Course, lately, I haven't used my knives as much as I'd like. Getting a bit rusty. Tell you what: Go ahead and let it go on as long as you want. Maybe I can get some practice later on.}
 {178}{}{I see. While I'm festering, let me ask you about something.}
 {179}{}{Uh, yeah, well I'll think about that. Goodbye, Doc.}
 {180}{docj35}{Lately, it seems as though more miners are spending their time flying on Jet than mining. If this keeps up, Redding's gold production will come to a halt. New Reno doesn't seem to mind, though.}
