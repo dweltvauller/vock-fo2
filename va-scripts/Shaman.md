@@ -1,9 +1,9 @@
 # Shaman — VA Script
 **Character:** the Primitive Tribe's young shaman (Umbra Tribe)
 
-**Total recordable lines:** 4 (`sham21`–`sham24`)
+**Total recordable lines:** 8 (`sham21`–`sham28`)
 
-> **Casting note:** The Shaman's dialogue (`SHAM1`–`SHAM20`) was recorded for the Talking Heads (THAT) mod. These 4 lines are a cutscene THAT never voiced. Ideally they're recorded by the same actor so the Shaman has one voice throughout; if that isn't possible, match the existing THAT recordings as closely as you can.
+> **Casting note:** The Shaman's dialogue (`SHAM1`–`SHAM20`) was recorded for the Talking Heads (THAT) mod. These 8 lines are ones THAT never voiced. Ideally they're recorded by the same actor so the Shaman has one voice throughout; if that isn't possible, match the existing THAT recordings as closely as you can.
 
 ---
 
@@ -33,6 +33,22 @@
 
 *Nessa: "I'm not alone anymore."*
 
+## After the Ghost Is Gone
+
+*The player has helped him lay Nessa to rest and talks to him again. One plays at random. Grateful, with new confidence.*
+
+`sham25:` You've given me the courage I need to serve this village. I can't thank you enough.
+
+`sham26:` I will forever be in your debt.
+
+## Hero of the Wasteland
+
+*The player has destroyed the Enclave. One plays at random. Proud; a little boastful.*
+
+`sham27:` I knew you were a great hero all along... The spirits told me so.
+
+`sham28:` I'm glad my healing powders protected you from the Enclave.
+
 ---
 
-*End of script — 4 lines. Tag numbers continue after THAT's `SHAM20`.*
+*End of script — 8 lines. Tag numbers continue after THAT's `SHAM20`.*

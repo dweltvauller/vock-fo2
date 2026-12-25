@@ -71,8 +71,8 @@
 
 {420}{}{I told you before, Simple One, go on and leave me be.}
 
-{500}{}{You've given me the courage I need to serve this village. I can't thank you enough.}
-{501}{}{I will forever be in your debt.}
+{500}{sham25}{You've given me the courage I need to serve this village. I can't thank you enough.}
+{501}{sham26}{I will forever be in your debt.}
 
 {600}{SHAM16}{Thank you for helping us rescue Serin. I gave him some herbs to help him rest and ease his pain. He should be back up and about after a couple days.}
 {601}{}{That's good to hear. Anything else I can do?}
@@ -99,8 +99,8 @@
 {2000}{}{You deliver the herbs to the Shaman.}
 
 # PC has beaten the Enclave
-{3000}{}{I knew you were a great hero all along... The spirits told me so.}
-{3001}{}{I'm glad my healing powders protected you from the Enclave.}
+{3000}{sham27}{I knew you were a great hero all along... The spirits told me so.}
+{3001}{sham28}{I'm glad my healing powders protected you from the Enclave.}
 
 ##############################################
 #BONUS LINES NEEDED FOR THE TALKING HEADS MOD#
