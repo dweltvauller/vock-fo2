@@ -2,7 +2,7 @@ File type = "ooTextFile"
 Object class = "TextGrid"
 
 xmin = 0 
-xmax = 10.228345 
+xmax = 10.398367 
 tiers? <exists> 
 size = 2 
 item []: 
@@ -10,635 +10,635 @@ item []:
         class = "IntervalTier" 
         name = "words" 
         xmin = 0 
-        xmax = 10.228345 
+        xmax = 10.398367 
         intervals: size = 42 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.03 
+            xmax = 0.2 
             text = "" 
         intervals [2]:
-            xmin = 0.03 
-            xmax = 0.13 
+            xmin = 0.2 
+            xmax = 0.3 
             text = "you're" 
         intervals [3]:
-            xmin = 0.13 
-            xmax = 0.55 
+            xmin = 0.3 
+            xmax = 0.72 
             text = "still" 
         intervals [4]:
-            xmin = 0.55 
-            xmax = 0.63 
+            xmin = 0.72 
+            xmax = 0.8 
             text = "a" 
         intervals [5]:
-            xmin = 0.63 
-            xmax = 1.0 
+            xmin = 0.8 
+            xmax = 1.17 
             text = "damn" 
         intervals [6]:
-            xmin = 1.0 
-            xmax = 1.37 
+            xmin = 1.17 
+            xmax = 1.54 
             text = "idiot" 
         intervals [7]:
-            xmin = 1.37 
-            xmax = 1.79 
+            xmin = 1.54 
+            xmax = 1.96 
             text = "" 
         intervals [8]:
-            xmin = 1.79 
-            xmax = 1.88 
+            xmin = 1.96 
+            xmax = 2.05 
             text = "but" 
         intervals [9]:
-            xmin = 1.88 
-            xmax = 2.13 
+            xmin = 2.05 
+            xmax = 2.3 
             text = "life" 
         intervals [10]:
-            xmin = 2.13 
-            xmax = 2.38 
+            xmin = 2.3 
+            xmax = 2.55 
             text = "goes" 
         intervals [11]:
-            xmin = 2.38 
-            xmax = 2.62 
+            xmin = 2.55 
+            xmax = 2.79 
             text = "on" 
         intervals [12]:
-            xmin = 2.62 
-            xmax = 2.76 
+            xmin = 2.79 
+            xmax = 2.93 
             text = "for" 
         intervals [13]:
-            xmin = 2.76 
-            xmax = 2.87 
+            xmin = 2.93 
+            xmax = 3.04 
             text = "the" 
         intervals [14]:
-            xmin = 2.87 
-            xmax = 3.17 
+            xmin = 3.04 
+            xmax = 3.34 
             text = "rest" 
         intervals [15]:
-            xmin = 3.17 
-            xmax = 3.25 
+            xmin = 3.34 
+            xmax = 3.42 
             text = "of" 
         intervals [16]:
-            xmin = 3.25 
-            xmax = 3.56 
+            xmin = 3.42 
+            xmax = 3.73 
             text = "us" 
         intervals [17]:
-            xmin = 3.56 
-            xmax = 4.07 
+            xmin = 3.73 
+            xmax = 4.24 
             text = "" 
         intervals [18]:
-            xmin = 4.07 
-            xmax = 4.31 
+            xmin = 4.24 
+            xmax = 4.48 
             text = "i'm" 
         intervals [19]:
-            xmin = 4.31 
-            xmax = 4.56 
+            xmin = 4.48 
+            xmax = 4.73 
             text = "lou" 
         intervals [20]:
-            xmin = 4.56 
-            xmax = 5.02 
+            xmin = 4.73 
+            xmax = 5.19 
             text = "" 
         intervals [21]:
-            xmin = 5.02 
-            xmax = 5.27 
+            xmin = 5.19 
+            xmax = 5.44 
             text = "owner" 
         intervals [22]:
-            xmin = 5.27 
-            xmax = 5.34 
+            xmin = 5.44 
+            xmax = 5.51 
             text = "of" 
         intervals [23]:
-            xmin = 5.34 
-            xmax = 5.42 
+            xmin = 5.51 
+            xmax = 5.59 
             text = "the" 
         intervals [24]:
-            xmin = 5.42 
-            xmax = 5.92 
+            xmin = 5.59 
+            xmax = 6.09 
             text = "malamute" 
         intervals [25]:
-            xmin = 5.92 
-            xmax = 6.38 
+            xmin = 6.09 
+            xmax = 6.55 
             text = "saloon" 
         intervals [26]:
-            xmin = 6.38 
-            xmax = 6.74 
+            xmin = 6.55 
+            xmax = 6.91 
             text = "" 
         intervals [27]:
-            xmin = 6.74 
-            xmax = 7.13 
+            xmin = 6.91 
+            xmax = 7.3 
             text = "finest" 
         intervals [28]:
-            xmin = 7.13 
-            xmax = 7.42 
+            xmin = 7.3 
+            xmax = 7.59 
             text = "house" 
         intervals [29]:
-            xmin = 7.42 
-            xmax = 7.63 
+            xmin = 7.59 
+            xmax = 7.8 
             text = "north" 
         intervals [30]:
-            xmin = 7.63 
-            xmax = 7.69 
+            xmin = 7.8 
+            xmax = 7.86 
             text = "of" 
         intervals [31]:
-            xmin = 7.69 
-            xmax = 7.96 
+            xmin = 7.86 
+            xmax = 8.13 
             text = "san" 
         intervals [32]:
-            xmin = 7.96 
-            xmax = 8.28 
+            xmin = 8.13 
+            xmax = 8.45 
             text = "fran" 
         intervals [33]:
-            xmin = 8.28 
-            xmax = 8.7 
+            xmin = 8.45 
+            xmax = 8.87 
             text = "" 
         intervals [34]:
-            xmin = 8.7 
-            xmax = 8.8 
+            xmin = 8.87 
+            xmax = 8.97 
             text = "now" 
         intervals [35]:
-            xmin = 8.8 
-            xmax = 9.05 
+            xmin = 8.97 
+            xmax = 9.22 
             text = "just" 
         intervals [36]:
-            xmin = 9.05 
-            xmax = 9.21 
+            xmin = 9.22 
+            xmax = 9.38 
             text = "what" 
         intervals [37]:
-            xmin = 9.21 
-            xmax = 9.3 
+            xmin = 9.38 
+            xmax = 9.47 
             text = "the" 
         intervals [38]:
-            xmin = 9.3 
-            xmax = 9.59 
+            xmin = 9.47 
+            xmax = 9.76 
             text = "hell" 
         intervals [39]:
-            xmin = 9.59 
-            xmax = 9.68 
+            xmin = 9.76 
+            xmax = 9.85 
             text = "do" 
         intervals [40]:
-            xmin = 9.68 
-            xmax = 9.84 
+            xmin = 9.85 
+            xmax = 10.01 
             text = "you" 
         intervals [41]:
-            xmin = 9.84 
-            xmax = 10.12 
+            xmin = 10.01 
+            xmax = 10.29 
             text = "want" 
         intervals [42]:
-            xmin = 10.12 
-            xmax = 10.228345 
+            xmin = 10.29 
+            xmax = 10.398367 
             text = "" 
     item [2]:
         class = "IntervalTier" 
         name = "phones" 
         xmin = 0 
-        xmax = 10.228345 
+        xmax = 10.398367 
         intervals: size = 114 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.03 
+            xmax = 0.2 
             text = "" 
         intervals [2]:
-            xmin = 0.03 
-            xmax = 0.06 
+            xmin = 0.2 
+            xmax = 0.23 
             text = "Y" 
         intervals [3]:
-            xmin = 0.06 
-            xmax = 0.1 
+            xmin = 0.23 
+            xmax = 0.27 
             text = "UH1" 
         intervals [4]:
-            xmin = 0.1 
-            xmax = 0.13 
+            xmin = 0.27 
+            xmax = 0.3 
             text = "R" 
         intervals [5]:
-            xmin = 0.13 
-            xmax = 0.3 
+            xmin = 0.3 
+            xmax = 0.47 
             text = "S" 
         intervals [6]:
-            xmin = 0.3 
-            xmax = 0.37 
+            xmin = 0.47 
+            xmax = 0.54 
             text = "T" 
         intervals [7]:
-            xmin = 0.37 
-            xmax = 0.47 
+            xmin = 0.54 
+            xmax = 0.64 
             text = "IH1" 
         intervals [8]:
-            xmin = 0.47 
-            xmax = 0.55 
+            xmin = 0.64 
+            xmax = 0.72 
             text = "L" 
         intervals [9]:
-            xmin = 0.55 
-            xmax = 0.63 
+            xmin = 0.72 
+            xmax = 0.8 
             text = "AH0" 
         intervals [10]:
-            xmin = 0.63 
-            xmax = 0.71 
+            xmin = 0.8 
+            xmax = 0.88 
             text = "D" 
         intervals [11]:
-            xmin = 0.71 
-            xmax = 0.92 
+            xmin = 0.88 
+            xmax = 1.09 
             text = "AE1" 
         intervals [12]:
-            xmin = 0.92 
-            xmax = 1.0 
+            xmin = 1.09 
+            xmax = 1.17 
             text = "M" 
         intervals [13]:
-            xmin = 1.0 
-            xmax = 1.11 
+            xmin = 1.17 
+            xmax = 1.28 
             text = "IH1" 
         intervals [14]:
-            xmin = 1.11 
-            xmax = 1.21 
+            xmin = 1.28 
+            xmax = 1.38 
             text = "D" 
         intervals [15]:
-            xmin = 1.21 
-            xmax = 1.26 
+            xmin = 1.38 
+            xmax = 1.43 
             text = "IY0" 
         intervals [16]:
-            xmin = 1.26 
-            xmax = 1.31 
+            xmin = 1.43 
+            xmax = 1.48 
             text = "AH0" 
         intervals [17]:
-            xmin = 1.31 
-            xmax = 1.37 
+            xmin = 1.48 
+            xmax = 1.54 
             text = "T" 
         intervals [18]:
-            xmin = 1.37 
-            xmax = 1.79 
+            xmin = 1.54 
+            xmax = 1.96 
             text = "" 
         intervals [19]:
-            xmin = 1.79 
-            xmax = 1.82 
+            xmin = 1.96 
+            xmax = 1.99 
             text = "B" 
         intervals [20]:
-            xmin = 1.82 
-            xmax = 1.85 
+            xmin = 1.99 
+            xmax = 2.02 
             text = "AH1" 
         intervals [21]:
-            xmin = 1.85 
-            xmax = 1.88 
+            xmin = 2.02 
+            xmax = 2.05 
             text = "T" 
         intervals [22]:
-            xmin = 1.88 
-            xmax = 1.93 
+            xmin = 2.05 
+            xmax = 2.1 
             text = "L" 
         intervals [23]:
-            xmin = 1.93 
-            xmax = 2.04 
+            xmin = 2.1 
+            xmax = 2.21 
             text = "AY1" 
         intervals [24]:
-            xmin = 2.04 
-            xmax = 2.13 
+            xmin = 2.21 
+            xmax = 2.3 
             text = "F" 
         intervals [25]:
-            xmin = 2.13 
-            xmax = 2.19 
+            xmin = 2.3 
+            xmax = 2.36 
             text = "G" 
         intervals [26]:
-            xmin = 2.19 
-            xmax = 2.31 
+            xmin = 2.36 
+            xmax = 2.48 
             text = "OW1" 
         intervals [27]:
-            xmin = 2.31 
-            xmax = 2.38 
+            xmin = 2.48 
+            xmax = 2.55 
             text = "Z" 
         intervals [28]:
-            xmin = 2.38 
-            xmax = 2.54 
+            xmin = 2.55 
+            xmax = 2.71 
             text = "AA1" 
         intervals [29]:
-            xmin = 2.54 
-            xmax = 2.62 
+            xmin = 2.71 
+            xmax = 2.79 
             text = "N" 
         intervals [30]:
-            xmin = 2.62 
-            xmax = 2.7 
+            xmin = 2.79 
+            xmax = 2.87 
             text = "F" 
         intervals [31]:
-            xmin = 2.7 
-            xmax = 2.76 
-            text = "ER0" 
-        intervals [32]:
-            xmin = 2.76 
-            xmax = 2.8 
-            text = "DH" 
-        intervals [33]:
-            xmin = 2.8 
-            xmax = 2.87 
-            text = "AH0" 
-        intervals [34]:
             xmin = 2.87 
             xmax = 2.93 
+            text = "ER0" 
+        intervals [32]:
+            xmin = 2.93 
+            xmax = 2.97 
+            text = "DH" 
+        intervals [33]:
+            xmin = 2.97 
+            xmax = 3.04 
+            text = "AH0" 
+        intervals [34]:
+            xmin = 3.04 
+            xmax = 3.1 
             text = "R" 
         intervals [35]:
-            xmin = 2.93 
-            xmax = 3.01 
+            xmin = 3.1 
+            xmax = 3.18 
             text = "EH1" 
         intervals [36]:
-            xmin = 3.01 
-            xmax = 3.11 
+            xmin = 3.18 
+            xmax = 3.28 
             text = "S" 
         intervals [37]:
-            xmin = 3.11 
-            xmax = 3.17 
+            xmin = 3.28 
+            xmax = 3.34 
             text = "T" 
         intervals [38]:
-            xmin = 3.17 
-            xmax = 3.21 
+            xmin = 3.34 
+            xmax = 3.38 
             text = "AH0" 
         intervals [39]:
-            xmin = 3.21 
-            xmax = 3.25 
+            xmin = 3.38 
+            xmax = 3.42 
             text = "V" 
         intervals [40]:
-            xmin = 3.25 
-            xmax = 3.36 
+            xmin = 3.42 
+            xmax = 3.53 
             text = "AH1" 
         intervals [41]:
-            xmin = 3.36 
-            xmax = 3.56 
+            xmin = 3.53 
+            xmax = 3.73 
             text = "S" 
         intervals [42]:
-            xmin = 3.56 
-            xmax = 4.07 
+            xmin = 3.73 
+            xmax = 4.24 
             text = "" 
         intervals [43]:
-            xmin = 4.07 
-            xmax = 4.18 
+            xmin = 4.24 
+            xmax = 4.35 
             text = "AY1" 
         intervals [44]:
-            xmin = 4.18 
-            xmax = 4.31 
+            xmin = 4.35 
+            xmax = 4.48 
             text = "M" 
         intervals [45]:
-            xmin = 4.31 
-            xmax = 4.38 
+            xmin = 4.48 
+            xmax = 4.55 
             text = "L" 
         intervals [46]:
-            xmin = 4.38 
-            xmax = 4.56 
+            xmin = 4.55 
+            xmax = 4.73 
             text = "UW1" 
         intervals [47]:
-            xmin = 4.56 
-            xmax = 5.02 
+            xmin = 4.73 
+            xmax = 5.19 
             text = "" 
         intervals [48]:
-            xmin = 5.02 
-            xmax = 5.15 
+            xmin = 5.19 
+            xmax = 5.32 
             text = "OW1" 
         intervals [49]:
-            xmin = 5.15 
-            xmax = 5.2 
+            xmin = 5.32 
+            xmax = 5.37 
             text = "N" 
         intervals [50]:
-            xmin = 5.2 
-            xmax = 5.27 
+            xmin = 5.37 
+            xmax = 5.44 
             text = "ER0" 
         intervals [51]:
-            xmin = 5.27 
-            xmax = 5.31 
+            xmin = 5.44 
+            xmax = 5.48 
             text = "AH0" 
         intervals [52]:
-            xmin = 5.31 
-            xmax = 5.34 
+            xmin = 5.48 
+            xmax = 5.51 
             text = "V" 
         intervals [53]:
-            xmin = 5.34 
-            xmax = 5.37 
+            xmin = 5.51 
+            xmax = 5.54 
             text = "DH" 
         intervals [54]:
-            xmin = 5.37 
-            xmax = 5.42 
+            xmin = 5.54 
+            xmax = 5.59 
             text = "AH0" 
         intervals [55]:
-            xmin = 5.42 
-            xmax = 5.5 
+            xmin = 5.59 
+            xmax = 5.67 
             text = "M" 
         intervals [56]:
-            xmin = 5.5 
-            xmax = 5.57 
+            xmin = 5.67 
+            xmax = 5.74 
             text = "AE1" 
         intervals [57]:
-            xmin = 5.57 
-            xmax = 5.66 
+            xmin = 5.74 
+            xmax = 5.83 
             text = "L" 
         intervals [58]:
-            xmin = 5.66 
-            xmax = 5.69 
+            xmin = 5.83 
+            xmax = 5.86 
             text = "AH0" 
         intervals [59]:
-            xmin = 5.69 
-            xmax = 5.76 
+            xmin = 5.86 
+            xmax = 5.93 
             text = "M" 
         intervals [60]:
-            xmin = 5.76 
-            xmax = 5.81 
+            xmin = 5.93 
+            xmax = 5.98 
             text = "Y" 
         intervals [61]:
-            xmin = 5.81 
-            xmax = 5.86 
+            xmin = 5.98 
+            xmax = 6.03 
             text = "UW2" 
         intervals [62]:
-            xmin = 5.86 
-            xmax = 5.92 
+            xmin = 6.03 
+            xmax = 6.09 
             text = "T" 
         intervals [63]:
-            xmin = 5.92 
-            xmax = 6.0 
+            xmin = 6.09 
+            xmax = 6.17 
             text = "S" 
         intervals [64]:
-            xmin = 6.0 
-            xmax = 6.04 
+            xmin = 6.17 
+            xmax = 6.21 
             text = "AH0" 
         intervals [65]:
-            xmin = 6.04 
-            xmax = 6.13 
+            xmin = 6.21 
+            xmax = 6.3 
             text = "L" 
         intervals [66]:
-            xmin = 6.13 
-            xmax = 6.28 
+            xmin = 6.3 
+            xmax = 6.45 
             text = "UW1" 
         intervals [67]:
-            xmin = 6.28 
-            xmax = 6.38 
+            xmin = 6.45 
+            xmax = 6.55 
             text = "N" 
         intervals [68]:
-            xmin = 6.38 
-            xmax = 6.74 
+            xmin = 6.55 
+            xmax = 6.91 
             text = "" 
         intervals [69]:
-            xmin = 6.74 
-            xmax = 6.84 
+            xmin = 6.91 
+            xmax = 7.01 
             text = "F" 
         intervals [70]:
-            xmin = 6.84 
-            xmax = 6.93 
+            xmin = 7.01 
+            xmax = 7.1 
             text = "AY1" 
         intervals [71]:
-            xmin = 6.93 
-            xmax = 6.99 
+            xmin = 7.1 
+            xmax = 7.16 
             text = "N" 
         intervals [72]:
-            xmin = 6.99 
-            xmax = 7.04 
+            xmin = 7.16 
+            xmax = 7.21 
             text = "AH0" 
         intervals [73]:
-            xmin = 7.04 
-            xmax = 7.09 
+            xmin = 7.21 
+            xmax = 7.26 
             text = "S" 
         intervals [74]:
-            xmin = 7.09 
-            xmax = 7.13 
+            xmin = 7.26 
+            xmax = 7.3 
             text = "T" 
         intervals [75]:
-            xmin = 7.13 
-            xmax = 7.17 
+            xmin = 7.3 
+            xmax = 7.34 
             text = "HH" 
         intervals [76]:
-            xmin = 7.17 
-            xmax = 7.3 
+            xmin = 7.34 
+            xmax = 7.47 
             text = "AW1" 
         intervals [77]:
-            xmin = 7.3 
-            xmax = 7.42 
+            xmin = 7.47 
+            xmax = 7.59 
             text = "S" 
         intervals [78]:
-            xmin = 7.42 
-            xmax = 7.45 
+            xmin = 7.59 
+            xmax = 7.62 
             text = "N" 
         intervals [79]:
-            xmin = 7.45 
-            xmax = 7.5 
+            xmin = 7.62 
+            xmax = 7.67 
             text = "AO1" 
         intervals [80]:
-            xmin = 7.5 
-            xmax = 7.54 
+            xmin = 7.67 
+            xmax = 7.71 
             text = "R" 
         intervals [81]:
-            xmin = 7.54 
-            xmax = 7.63 
+            xmin = 7.71 
+            xmax = 7.8 
             text = "TH" 
         intervals [82]:
-            xmin = 7.63 
-            xmax = 7.66 
+            xmin = 7.8 
+            xmax = 7.83 
             text = "AH0" 
         intervals [83]:
-            xmin = 7.66 
-            xmax = 7.69 
+            xmin = 7.83 
+            xmax = 7.86 
             text = "V" 
         intervals [84]:
-            xmin = 7.69 
-            xmax = 7.77 
+            xmin = 7.86 
+            xmax = 7.94 
             text = "S" 
         intervals [85]:
-            xmin = 7.77 
-            xmax = 7.92 
+            xmin = 7.94 
+            xmax = 8.09 
             text = "AE1" 
         intervals [86]:
-            xmin = 7.92 
-            xmax = 7.96 
+            xmin = 8.09 
+            xmax = 8.13 
             text = "N" 
         intervals [87]:
-            xmin = 7.96 
-            xmax = 8.04 
+            xmin = 8.13 
+            xmax = 8.21 
             text = "F" 
         intervals [88]:
-            xmin = 8.04 
-            xmax = 8.08 
+            xmin = 8.21 
+            xmax = 8.25 
             text = "R" 
         intervals [89]:
-            xmin = 8.08 
-            xmax = 8.2 
+            xmin = 8.25 
+            xmax = 8.37 
             text = "AE1" 
         intervals [90]:
-            xmin = 8.2 
-            xmax = 8.28 
+            xmin = 8.37 
+            xmax = 8.45 
             text = "N" 
         intervals [91]:
-            xmin = 8.28 
-            xmax = 8.7 
+            xmin = 8.45 
+            xmax = 8.87 
             text = "" 
         intervals [92]:
-            xmin = 8.7 
-            xmax = 8.74 
+            xmin = 8.87 
+            xmax = 8.91 
             text = "N" 
         intervals [93]:
-            xmin = 8.74 
-            xmax = 8.8 
+            xmin = 8.91 
+            xmax = 8.97 
             text = "AW1" 
         intervals [94]:
-            xmin = 8.8 
-            xmax = 8.89 
+            xmin = 8.97 
+            xmax = 9.06 
             text = "JH" 
         intervals [95]:
-            xmin = 8.89 
-            xmax = 8.93 
+            xmin = 9.06 
+            xmax = 9.1 
             text = "AH1" 
         intervals [96]:
-            xmin = 8.93 
-            xmax = 8.97 
+            xmin = 9.1 
+            xmax = 9.14 
             text = "S" 
         intervals [97]:
-            xmin = 8.97 
-            xmax = 9.05 
+            xmin = 9.14 
+            xmax = 9.22 
             text = "T" 
         intervals [98]:
-            xmin = 9.05 
-            xmax = 9.09 
+            xmin = 9.22 
+            xmax = 9.26 
             text = "W" 
         intervals [99]:
-            xmin = 9.09 
-            xmax = 9.14 
+            xmin = 9.26 
+            xmax = 9.31 
             text = "AH1" 
         intervals [100]:
-            xmin = 9.14 
-            xmax = 9.21 
+            xmin = 9.31 
+            xmax = 9.38 
             text = "T" 
         intervals [101]:
-            xmin = 9.21 
-            xmax = 9.24 
+            xmin = 9.38 
+            xmax = 9.41 
             text = "DH" 
         intervals [102]:
-            xmin = 9.24 
-            xmax = 9.3 
+            xmin = 9.41 
+            xmax = 9.47 
             text = "AH0" 
         intervals [103]:
-            xmin = 9.3 
-            xmax = 9.43 
+            xmin = 9.47 
+            xmax = 9.6 
             text = "HH" 
         intervals [104]:
-            xmin = 9.43 
-            xmax = 9.54 
+            xmin = 9.6 
+            xmax = 9.71 
             text = "EH1" 
         intervals [105]:
-            xmin = 9.54 
-            xmax = 9.59 
+            xmin = 9.71 
+            xmax = 9.76 
             text = "L" 
         intervals [106]:
-            xmin = 9.59 
-            xmax = 9.65 
+            xmin = 9.76 
+            xmax = 9.82 
             text = "D" 
         intervals [107]:
-            xmin = 9.65 
-            xmax = 9.68 
+            xmin = 9.82 
+            xmax = 9.85 
             text = "UW1" 
         intervals [108]:
-            xmin = 9.68 
-            xmax = 9.78 
+            xmin = 9.85 
+            xmax = 9.95 
             text = "Y" 
         intervals [109]:
-            xmin = 9.78 
-            xmax = 9.84 
+            xmin = 9.95 
+            xmax = 10.01 
             text = "UW1" 
         intervals [110]:
-            xmin = 9.84 
-            xmax = 9.92 
+            xmin = 10.01 
+            xmax = 10.09 
             text = "W" 
         intervals [111]:
-            xmin = 9.92 
-            xmax = 10.06 
+            xmin = 10.09 
+            xmax = 10.23 
             text = "AA1" 
         intervals [112]:
-            xmin = 10.06 
-            xmax = 10.09 
+            xmin = 10.23 
+            xmax = 10.26 
             text = "N" 
         intervals [113]:
-            xmin = 10.09 
-            xmax = 10.12 
+            xmin = 10.26 
+            xmax = 10.29 
             text = "T" 
         intervals [114]:
-            xmin = 10.12 
-            xmax = 10.228345 
+            xmin = 10.29 
+            xmax = 10.398367 
             text = "" 

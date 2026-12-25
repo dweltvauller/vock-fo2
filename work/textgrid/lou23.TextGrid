@@ -2,7 +2,7 @@ File type = "ooTextFile"
 Object class = "TextGrid"
 
 xmin = 0 
-xmax = 1.452472 
+xmax = 1.652472 
 tiers? <exists> 
 size = 2 
 item []: 
@@ -10,79 +10,87 @@ item []:
         class = "IntervalTier" 
         name = "words" 
         xmin = 0 
-        xmax = 1.452472 
-        intervals: size = 5 
+        xmax = 1.652472 
+        intervals: size = 6 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.24 
-            text = "jist" 
+            xmax = 0.2 
+            text = "" 
         intervals [2]:
-            xmin = 0.24 
-            xmax = 0.3 
-            text = "a" 
+            xmin = 0.2 
+            xmax = 0.44 
+            text = "jist" 
         intervals [3]:
-            xmin = 0.3 
-            xmax = 0.59 
-            text = "big" 
+            xmin = 0.44 
+            xmax = 0.5 
+            text = "a" 
         intervals [4]:
-            xmin = 0.59 
-            xmax = 1.02 
-            text = "dog" 
+            xmin = 0.5 
+            xmax = 0.79 
+            text = "big" 
         intervals [5]:
-            xmin = 1.02 
-            xmax = 1.452472 
+            xmin = 0.79 
+            xmax = 1.22 
+            text = "dog" 
+        intervals [6]:
+            xmin = 1.22 
+            xmax = 1.652472 
             text = "" 
     item [2]:
         class = "IntervalTier" 
         name = "phones" 
         xmin = 0 
-        xmax = 1.452472 
-        intervals: size = 12 
+        xmax = 1.652472 
+        intervals: size = 13 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.03 
-            text = "JH" 
+            xmax = 0.2 
+            text = "" 
         intervals [2]:
-            xmin = 0.03 
-            xmax = 0.11 
-            text = "IH0" 
+            xmin = 0.2 
+            xmax = 0.23 
+            text = "JH" 
         intervals [3]:
-            xmin = 0.11 
-            xmax = 0.17 
-            text = "S" 
+            xmin = 0.23 
+            xmax = 0.31 
+            text = "IH0" 
         intervals [4]:
-            xmin = 0.17 
-            xmax = 0.24 
-            text = "T" 
+            xmin = 0.31 
+            xmax = 0.37 
+            text = "S" 
         intervals [5]:
-            xmin = 0.24 
-            xmax = 0.3 
-            text = "AH0" 
+            xmin = 0.37 
+            xmax = 0.44 
+            text = "T" 
         intervals [6]:
-            xmin = 0.3 
-            xmax = 0.4 
-            text = "B" 
+            xmin = 0.44 
+            xmax = 0.5 
+            text = "AH0" 
         intervals [7]:
-            xmin = 0.4 
-            xmax = 0.52 
-            text = "IH1" 
+            xmin = 0.5 
+            xmax = 0.6 
+            text = "B" 
         intervals [8]:
-            xmin = 0.52 
-            xmax = 0.59 
-            text = "G" 
+            xmin = 0.6 
+            xmax = 0.72 
+            text = "IH1" 
         intervals [9]:
-            xmin = 0.59 
-            xmax = 0.64 
-            text = "D" 
-        intervals [10]:
-            xmin = 0.64 
-            xmax = 0.9 
-            text = "AA1" 
-        intervals [11]:
-            xmin = 0.9 
-            xmax = 1.02 
+            xmin = 0.72 
+            xmax = 0.79 
             text = "G" 
+        intervals [10]:
+            xmin = 0.79 
+            xmax = 0.84 
+            text = "D" 
+        intervals [11]:
+            xmin = 0.84 
+            xmax = 1.1 
+            text = "AA1" 
         intervals [12]:
-            xmin = 1.02 
-            xmax = 1.452472 
+            xmin = 1.1 
+            xmax = 1.22 
+            text = "G" 
+        intervals [13]:
+            xmin = 1.22 
+            xmax = 1.652472 
             text = "" 

@@ -2,7 +2,7 @@ File type = "ooTextFile"
 Object class = "TextGrid"
 
 xmin = 0 
-xmax = 3.277007 
+xmax = 3.418005 
 tiers? <exists> 
 size = 2 
 item []: 
@@ -10,7 +10,7 @@ item []:
         class = "IntervalTier" 
         name = "words" 
         xmin = 0 
-        xmax = 3.277007 
+        xmax = 3.418005 
         intervals: size = 16 
         intervals [1]:
             xmin = 0.0 
@@ -74,13 +74,13 @@ item []:
             text = "up" 
         intervals [16]:
             xmin = 3.21 
-            xmax = 3.277007 
+            xmax = 3.418005 
             text = "" 
     item [2]:
         class = "IntervalTier" 
         name = "phones" 
         xmin = 0 
-        xmax = 3.277007 
+        xmax = 3.418005 
         intervals: size = 41 
         intervals [1]:
             xmin = 0.0 
@@ -244,5 +244,5 @@ item []:
             text = "P" 
         intervals [41]:
             xmin = 3.21 
-            xmax = 3.277007 
+            xmax = 3.418005 
             text = "" 

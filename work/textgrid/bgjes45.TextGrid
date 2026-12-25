@@ -2,7 +2,7 @@ File type = "ooTextFile"
 Object class = "TextGrid"
 
 xmin = 0 
-xmax = 26.66 
+xmax = 26.82 
 tiers? <exists> 
 size = 2 
 item []: 
@@ -10,10 +10,10 @@ item []:
         class = "IntervalTier" 
         name = "words" 
         xmin = 0 
-        xmax = 26.66 
+        xmax = 26.82 
         intervals: size = 60 
         intervals [1]:
-            xmin = 0 
+            xmin = 0.0 
             xmax = 0.189235 
             text = "" 
         intervals [2]:
@@ -138,10 +138,10 @@ item []:
             text = "" 
         intervals [32]:
             xmin = 13.15 
-            xmax = 14 
+            xmax = 14.0 
             text = "outside" 
         intervals [33]:
-            xmin = 14 
+            xmin = 14.0 
             xmax = 14.2 
             text = "of" 
         intervals [34]:
@@ -250,16 +250,16 @@ item []:
             text = "(wheeze)" 
         intervals [60]:
             xmin = 26.426292 
-            xmax = 26.66 
+            xmax = 26.82 
             text = "" 
     item [2]:
         class = "IntervalTier" 
         name = "phones" 
         xmin = 0 
-        xmax = 26.66 
+        xmax = 26.82 
         intervals: size = 130 
         intervals [1]:
-            xmin = 0 
+            xmin = 0.0 
             xmax = 0.189235 
             text = "" 
         intervals [2]:
@@ -412,10 +412,10 @@ item []:
             text = "T" 
         intervals [39]:
             xmin = 7.95 
-            xmax = 8 
+            xmax = 8.0 
             text = "DH" 
         intervals [40]:
-            xmin = 8 
+            xmin = 8.0 
             xmax = 8.09 
             text = "IY0" 
         intervals [41]:
@@ -560,10 +560,10 @@ item []:
             text = "AY1" 
         intervals [76]:
             xmin = 13.9 
-            xmax = 14 
+            xmax = 14.0 
             text = "D" 
         intervals [77]:
-            xmin = 14 
+            xmin = 14.0 
             xmax = 14.1 
             text = "AH1" 
         intervals [78]:
@@ -776,5 +776,5 @@ item []:
             text = "Z" 
         intervals [130]:
             xmin = 26.426292 
-            xmax = 26.66 
+            xmax = 26.82 
             text = "" 

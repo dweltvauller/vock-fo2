@@ -13,6 +13,8 @@
 - Added holodisk narration: Military Base Level 2 (Military Base), Word List (Enclave Oil Rig), Sierra Depot Experimental Log (Sierra Army Depot)
 - Talking-head fixes: Sheila, Vice President Bird (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
 - Valerie (Vault City) no longer holds a wrench in her talking head before you bring her the wrench and multi-tool; she has it from the next talk on
+- Fixed clicks, bumps and robotic-sounding moments in over 200 voiced lines. The ACM encoder overloaded on loud peaks and added short clicks that were not in the recordings; those lines are re-encoded without them
+- Added short silence and fades to over 150 lines that started or stopped too abruptly (mostly Skeeter, Keith, Jenny and Paul), which also removes a small tick at the start of some of them; lip-sync is shifted to match
 
 ## v1.15
 - Added voices: Don (Slaver Camp), Private Dobbs (Sierra Army Depot), Merk (NCR), Sergeant Granite (Enclave Oil Rig), Badger (San Francisco), Marjorie Reed (New Reno), Happy Harry (Vault City), Darion (Vault 15), Doc Holliday (Broken Hills), Frankie (The Den)

@@ -2,7 +2,7 @@ File type = "ooTextFile"
 Object class = "TextGrid"
 
 xmin = 0 
-xmax = 0.735147 
+xmax = 1.078141 
 tiers? <exists> 
 size = 2 
 item []: 
@@ -10,51 +10,59 @@ item []:
         class = "IntervalTier" 
         name = "words" 
         xmin = 0 
-        xmax = 0.735147 
-        intervals: size = 3 
+        xmax = 1.078141 
+        intervals: size = 4 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.31 
-            text = "what" 
+            xmax = 0.155 
+            text = "" 
         intervals [2]:
-            xmin = 0.31 
-            xmax = 0.71 
-            text = "now" 
+            xmin = 0.155 
+            xmax = 0.465 
+            text = "what" 
         intervals [3]:
-            xmin = 0.71 
-            xmax = 0.735147 
+            xmin = 0.465 
+            xmax = 0.865 
+            text = "now" 
+        intervals [4]:
+            xmin = 0.865 
+            xmax = 1.078141 
             text = "" 
     item [2]:
         class = "IntervalTier" 
         name = "phones" 
         xmin = 0 
-        xmax = 0.735147 
-        intervals: size = 7 
+        xmax = 1.078141 
+        intervals: size = 8 
         intervals [1]:
             xmin = 0.0 
-            xmax = 0.05 
-            text = "HH" 
+            xmax = 0.155 
+            text = "" 
         intervals [2]:
-            xmin = 0.05 
-            xmax = 0.1 
-            text = "W" 
+            xmin = 0.155 
+            xmax = 0.205 
+            text = "HH" 
         intervals [3]:
-            xmin = 0.1 
-            xmax = 0.26 
-            text = "AH1" 
+            xmin = 0.205 
+            xmax = 0.255 
+            text = "W" 
         intervals [4]:
-            xmin = 0.26 
-            xmax = 0.31 
-            text = "T" 
+            xmin = 0.255 
+            xmax = 0.415 
+            text = "AH1" 
         intervals [5]:
-            xmin = 0.31 
-            xmax = 0.39 
-            text = "N" 
+            xmin = 0.415 
+            xmax = 0.465 
+            text = "T" 
         intervals [6]:
-            xmin = 0.39 
-            xmax = 0.71 
-            text = "AW1" 
+            xmin = 0.465 
+            xmax = 0.545 
+            text = "N" 
         intervals [7]:
-            xmin = 0.71 
-            xmax = 0.735147 
+            xmin = 0.545 
+            xmax = 0.865 
+            text = "AW1" 
+        intervals [8]:
+            xmin = 0.865 
+            xmax = 1.078141 
             text = "" 
