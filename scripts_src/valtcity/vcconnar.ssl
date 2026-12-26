@@ -25,8 +25,6 @@
              middle of the sentence (Node028's money-question line, Node028d's closing
              thanks) -- merged each into one pre-written line using Connar's own "wanderer"
              address term so it can be voiced as a single take.
-             Corrected the normal (invisible) map-entry placement hex to match the current
-             mole-rat-guard baseline; the old value was stale.
              map_enter_p_proc now returns early when a save is being loaded, so the
              placement/visibility/raid block only runs on a real map entry.
              Removed the unused Only_Once variable and the commented-out older
@@ -186,7 +184,7 @@ begin
       if (cur_map_index == MAP_VAULTCITY_DOWNTOWN) then begin
          set_self_invisible; // go invis
       end
-      critter_attempt_placement(self_obj, 23707, dude_elevation);   //VOCK: was 24911
+      critter_attempt_placement(self_obj, 24911, dude_elevation);
    end
 
 end
