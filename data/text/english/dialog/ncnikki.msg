@@ -93,13 +93,13 @@
 {253}{}{If you're looking to win some chips }
 {1253}{}{, you came to the right place.}
 {254}{nikki67}{Best casino in New Reno. In the WORLD, even.}
-{265}{nikki68}{Lady Luck's in the house tonight... nothing but winners!}
-{266}{}{Step right up, }
-{1266}{}{, win some chips.}
-{267}{nikki69}{Need another drink?}
-{268}{}{Welcome to the casino, }
-{1268}{}{.}
-{269}{nikki71}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
+{255}{nikki68}{Lady Luck's in the house tonight... nothing but winners!}
+{256}{}{Step right up, }
+{1256}{}{, win some chips.}
+{257}{nikki69}{Need another drink?}
+{258}{}{Welcome to the casino, }
+{1258}{}{.}
+{259}{nikki71}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
 {2699}{}{You dancing tonight?}
 
 # 13. FLOAT [NO REP] (WTG)
@@ -312,5 +312,5 @@
 {2251}{nikki88}{Hey...(winks)...you looking to gamble?}
 {2252}{nikki89}{Hey...(smiles)...wanna take a chance?}
 {2253}{nikki66}{If you're looking to win some chips, you came to the right place.}
-{2266}{nikki75}{Step right up, win some chips.}
-{2268}{nikki84}{Welcome to the casino.}
+{2256}{nikki75}{Step right up, win some chips.}
+{2258}{nikki84}{Welcome to the casino.}
