@@ -127,11 +127,11 @@
 ##############################################
 #BONUS LINES NEEDED FOR THE TALKING HEADS MOD#
 ##############################################
-{7700}{MAT1}{Hello, Wanderer. What can I do for you?}
-{7701}{MAT11}{Let me be frank with you, Wanderer. The Brotherhood of Steel is not the power that we once were. We believed ourselves to be the sole source of technology left to mankind. Secure in this belief we have let our order decline over the years. Now we don't have the resources at our disposal to deal with the Enclave. We need your help.}
-{7702}{MAT16}{Upon successful completion of your mission I will grant you access to our facility here. In the meantime it would be best if you got started immediately. Thank you, Wanderer.}
-{7703}{MAT27}{I had an operative go and scout the base. Her reports recently stopped; I can only assume the worst. Please be careful Wanderer. I don't enjoy sending people to their deaths.}
-{7704}{MAT29}{Upon successful completion of your mission I'll get the tanker ready for you, and grant you access to our facility here. In the meantime it would be best if you got started immediately. Thank you, Wanderer.}
+{7700}{MAT1}{Hello, wanderer. What can I do for you?}
+{7701}{MAT11}{Let me be frank with you, wanderer. The Brotherhood of Steel is not the power that we once were. We believed ourselves to be the sole source of technology left to mankind. Secure in this belief we have let our order decline over the years. Now we don't have the resources at our disposal to deal with the Enclave. We need your help.}
+{7702}{MAT16}{Upon successful completion of your mission I will grant you access to our facility here. In the meantime it would be best if you got started immediately. Thank you, wanderer.}
+{7703}{MAT27}{I had an operative go and scout the base. Her reports recently stopped; I can only assume the worst. Please be careful wanderer. I don't enjoy sending people to their deaths.}
+{7704}{MAT29}{Upon successful completion of your mission I'll get the tanker ready for you, and grant you access to our facility here. In the meantime it would be best if you got started immediately. Thank you, wanderer.}
 
 # VOCK Add Ons -- VA-match fix: THAT's MAT3 take says "What can I do for you?", not "What can I help you with?". 110 keeps the original text, untagged.
 # Node002: replaces 110.

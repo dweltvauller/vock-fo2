@@ -37,13 +37,13 @@
 
 *Floated to the player once they're a made man of the family. Formal, almost warm, by his standards.*
 
-`salva52:` Greetings, Traveller.
+`salva52:` Greetings, traveller.
 
 ## Dismissing You
 
 *Floated when he's done with the player. Cold.*
 
-`salva53:` I have no further need of your services, Traveller.
+`salva53:` I have no further need of your services, traveller.
 
 ## Dying
 

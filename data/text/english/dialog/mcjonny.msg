@@ -66,4 +66,4 @@
 ##############################################
 #BONUS LINES NEEDED FOR THE TALKING HEADS MOD#
 ##############################################
-{7700}{JONNY9}{Very nice to meet you Stranger.}
+{7700}{JONNY9}{Very nice to meet you stranger.}

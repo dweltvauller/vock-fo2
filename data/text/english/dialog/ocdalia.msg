@@ -73,5 +73,5 @@
 ##############################################
 #BONUS LINES NEEDED FOR THE TALKING HEADS MOD#
 ##############################################
-{7700}{DAL131}{Well, I'll be. How are you doing, Wanderer. I hope everything worked out for you at the Squat.}
-{7701}{DAL1310}{Thanks, Wanderer. That takes a load off my mind.}
+{7700}{DAL131}{Well, I'll be. How are you doing, stranger. I hope everything worked out for you at the Squat.}
+{7701}{DAL1310}{Thanks, stranger. That takes a load off my mind.}

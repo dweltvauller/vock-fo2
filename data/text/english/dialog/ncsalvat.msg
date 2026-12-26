@@ -300,13 +300,13 @@ something for you.}
 ##############################################
 #BONUS LINES NEEDED FOR THE TALKING HEADS MOD#
 ##############################################
-{7700}{SALVA6}{(Takes a deep breath from his mask, then shakes his head.) You have nothing... that I need to know, Traveller. Now... what do you WANT of me?}
-{7701}{SALVA7}{(Looks at you silently for a minute. He might be either amused at your question or irritated... it's hard to tell.) Again, Traveller: What... do you WANT of me?}
-{7702}{SALVA36}{Sit, Traveller. You have done... all I have asked. I would like you to join the Salvatore Family and become... one of my made men.}
-{7703}{SALVA37}{That is... unfortunate. I cannot take the risk that you will remain... silent about what you have seen in the desert. Goodbye, Traveller.}
+{7700}{SALVA6}{(Takes a deep breath from his mask, then shakes his head.) You have nothing... that I need to know, traveller. Now... what do you WANT of me?}
+{7701}{SALVA7}{(Looks at you silently for a minute. He might be either amused at your question or irritated... it's hard to tell.) Again, traveller: What... do you WANT of me?}
+{7702}{SALVA36}{Sit, traveller. You have done... all I have asked. I would like you to join the Salvatore Family and become... one of my made men.}
+{7703}{SALVA37}{That is... unfortunate. I cannot take the risk that you will remain... silent about what you have seen in the desert. Goodbye, traveller.}
 
-# VOCK Add Ons -- name-splice floats merged so one take covers the line (player named "Traveller", as in THAT's 7702).
+# VOCK Add Ons -- name-splice floats merged so one take covers the line (player named "traveller", as in THAT's 7702).
 # Node040: replaces 640 + made_man_name + 5640.
-{2640}{salva52}{Greetings, Traveller.}
+{2640}{salva52}{Greetings, traveller.}
 # Node041: replaces 645 + dude_name + 5645.
-{2645}{salva53}{I have no further need of your services, Traveller.}
+{2645}{salva53}{I have no further need of your services, traveller.}

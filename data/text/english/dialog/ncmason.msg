@@ -384,4 +384,4 @@
 {7711}{MASON35}{(Stares at you in disbelief.) You screwed it up. We give you a simple job, and you screw. It. Up. You must be the STUPIDEST bitch alive. (Sneers, reaches for weapons.) Time to die, tribal.}
 {7712}{MASON48}{(As soon as he sees you, Mason sneers.) Just the dumb mother fucker I was looking for. You can't collect tribute from dead people. (Reaches for his weapons.) You done screwed up but GOOD.}
 {7713}{MASON59}{(Grunts.) Hey, there.... Mr. Salvatore sent word of yer promotion. Congrats. I got some stuff for you... lessee...(He hands you an armload of items.) Careful with that stuff...}
-{7714}{MASON61}{(Mason pauses, listening to something you can't hear. After a moment, his teeth clench.) Mr. Salvatore says you may come in, Wanderer.}
+{7714}{MASON61}{(Mason pauses, listening to something you can't hear. After a moment, his teeth clench.) Mr. Salvatore says you may come in, wanderer.}
