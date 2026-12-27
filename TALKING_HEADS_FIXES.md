@@ -2,6 +2,16 @@
 
 The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portraits. Some of them flicker, jump, freeze, show see-through spots, or carry a blue edge from the blue background they were cut out of. vock-fo2 fixes the heads it finds. Versions match [CHANGELOG.md](CHANGELOG.md). For the voices, see [THAT_FIXES.md](THAT_FIXES.md).
 
+## WIP
+
+### Heads that jumped or shook
+
+- **Louise** (Redding) no longer shakes sideways while she talks or blinks.
+
+### Lighting
+
+- **Louise** (Redding) no longer flickers darker while she talks or blinks, or turns dark and grainy when her mood changes. Her longer fidgets still flicker.
+
 ## v1.16
 
 ### Heads that jumped or shook
