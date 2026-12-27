@@ -756,7 +756,7 @@ procedure Node105 begin
 end
 procedure Node106 begin
    set_angela_rape
-   Reply(830);
+   Reply(1830);   //VOCK: was Reply(830)
    BOption(831, Node998, -003);
    BOption(832, Node998, -003);
    BOption(833, Node998, 004); //edit by killap - was NOption

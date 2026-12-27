@@ -16,7 +16,7 @@
 {115}{}{What is this place?}
 {116}{}{I believe your assistant, Skeev, is involved in illegal practices.}
 {117}{}{Nothing today, thanks.}
-{118}{WALL4}{Well, I see I'll have to have to have a talk with the guards in the Courtyard. They seem to be letting just about ANY Outsider into Vault City nowadays. }
+{118}{WALL4}{Well, I see I'll have to have a talk with the guards in the Courtyard. They seem to be letting just about ANY Outsider into Vault City nowadays. }
 {119}{}{Dayz. Daze? Daiseeee.}
 {120}{}{Shamble off}
 {121}{wall79}{Idiot.}

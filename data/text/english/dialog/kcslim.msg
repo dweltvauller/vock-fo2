@@ -32,8 +32,8 @@
 {160}{SLIM9}{Say, your antenna don't pick up all the channels do it? Well, I tell you what. Here's
  a key to that door behind me. There's all kinds of rats back there - even one big
  one s'posedly. You go through there and kill all the dang rats you can eat. How's that?}
-{161}{SLIM8}{That big ol' rat that was bothering everyone hereabouts seems to have disappeared. But
- I don't reckon that an idjit like you had anything to do with it.}
+# VOCK Note: THAT's SLIM8 says the last sentence twice. slim45 is the same take with the first copy cut out.
+{161}{slim45}{That big ol' rat that was bothering everyone hereabouts seems to have disappeared. But I don't reckon that an idjit like you had anything to do with it.}
 {162}{}{OK. Heh, heh, rat kill. Heh, heh, heh.}
 {163}{}{No! Rats scaaarrrry! No. Me go now.}
 

@@ -331,7 +331,8 @@
 {924}{}{You spit on my shoe? You fuck! I'm gonna teach you a lesson about respect, mother fucker.}
 
 # 54. I WANNA DEAL WITH SLAVES (34)
-{930}{LJMRD43}{No, not me... head on upstairs and see my Pa. He's the one you want to talk to.}
+# VOCK Note: THAT's LJMRD43 says the last sentence twice. ljmrd155 is the same take with the first copy cut out and the rumble below 60 Hz removed.
+{930}{ljmrd155}{No, not me... head on upstairs and see my Pa. He's the one you want to talk to.}
 {931}{}{And you are...?}
 {932}{}{All right then. Before I go, I had some questions...}
 {933}{}{Thanks.}

@@ -317,7 +317,7 @@
 {822}{}{No thanks. I might throw up if I inhale any of that shit... or if I stay here any longer.}
 
 # 106. RAPE! (104, 105)
-{830}{ABSHP51}{(Angela's eyes blaze with rage. She jumps up from the bed and starts screaming her head off!)
+{830}{}{(Angela's eyes blaze with rage. She jumps up from the bed and starts screaming her head off!)
  Rape! Help! Rape!}
 {831}{}{Shhhh! If you dont be quiet, George won't let me play with th'rabbitz! Shhhh!}
 {832}{}{No scream! No scream!}
@@ -337,3 +337,6 @@
 # VOCK Add Ons -- name splice fix: her sleep talk joined two fragments around the player's name. Merged lines drop it (700 + 1700, 701 + 1701).
 {2700}{abshp70}{Zzxxssnnn... oh, oooooh... zzxnhzzz}
 {2701}{abshp71}{Zzzzz... again? Ooooh...}
+
+# VOCK Add Ons -- VA-match fix: THAT's ABSHP51 take is a different line. 830 keeps the original text, untagged.
+{1830}{ABSHP51}{(Angela's eyes blaze with rage. She jumps up from the bed and starts screaming her head off!) Gaaawd, you're so lame! Help! They're attacking me!}
