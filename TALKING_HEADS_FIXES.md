@@ -10,7 +10,7 @@ The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portrai
 
 ### Lighting
 
-- **Louise** (Redding) no longer flickers darker while she talks or blinks, or turns dark and grainy when her mood changes. Her longer fidgets still flicker.
+- **Louise** (Redding) no longer flickers darker while she talks or blinks, or turns dark and grainy when her mood changes. Her longer fidgets (smile, head down, hand to chin) are cleaned up the same way, and black specks on her fingertip are filled.
 
 ## v1.16
 
