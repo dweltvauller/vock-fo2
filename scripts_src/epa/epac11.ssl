@@ -111,7 +111,7 @@ variable Delete_Self := 0;
 variable chamber := 0;
 
 #define CATJULES_HIB_HEX         (17096)
-#define CATJULES_LOCKER_HEX      (15700)
+#define CATJULES_LOCKER_HEX      (15696)
 
 procedure timed_event_p_proc;
 
@@ -366,9 +366,9 @@ end
 
 procedure Node018 begin
    set_local_var(LVAR_Teach,1);
-   critter_mod_skill(dude_obj, SKILL_SMALL_GUNS, 10);
-   critter_mod_skill(dude_obj, SKILL_ENERGY_WEAPONS, 10);
-   critter_mod_skill(dude_obj, SKILL_BIG_GUNS, 10);
+   call dude_mod_skill(SKILL_SMALL_GUNS, 10);
+   call dude_mod_skill(SKILL_ENERGY_WEAPONS, 10);
+   call dude_mod_skill(SKILL_BIG_GUNS, 10);
    game_time_advance(2*ONE_GAME_HOUR);
 
    Reply(313);

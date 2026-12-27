@@ -146,7 +146,7 @@
 
 # 22. DO YOU MIND IF I PICKED YOU UP AFTER WORK . . .? (21)
 {445}{marj21}{Oh, not THAT busy... heh... well, no, pretty busy. I mean, mostly it's routine drug testing, and occasionally we have a slave go over the edge...}
-{446}{}{Doesn't purposely injecting experimental metamphetamines into enslaved humans make you question your basic humanity?}
+{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
 {447}{}{Wow. That sounds dangerous. You ever get hurt? Do you have many patient fatalities?}
 {448}{}{Drug testing? Really? How are things going?}
 {449}{}{Sounds interesting, but I have to go... uh, I'll be back, though.}

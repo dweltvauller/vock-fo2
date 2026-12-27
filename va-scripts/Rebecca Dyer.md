@@ -1,7 +1,7 @@
 # Rebecca Dyer — VA Script
 **Character:** Rebecca Dyer, owner of Becky's Casino Bar, The Den
 
-**Total recordable lines:** 91 (`rbcca1`–`rbcca91`)
+**Total recordable lines:** 96 (`rbcca1`–`rbcca96`)
 
 ---
 
@@ -265,6 +265,20 @@ talk, only react.*
 
 `rbcca91:` Please leave.
 
+## Someone tampers with her back room door (floats)
+
+*She catches the PC trying to open or pick the lock on the door to her private back room. Sharp warnings, called across the bar.*
+
+`rbcca92:` Get away from that right now.
+
+`rbcca93:` Don't touch that again.
+
+`rbcca94:` Back off!
+
+`rbcca95:` Leave that alone.
+
+`rbcca96:` What do you think you're doing?
+
 ---
 
-*End of script — 91 lines total. Tag numbers follow ascending message-ID order, not this document's topical grouping.*
+*End of script — 96 lines total. Tag numbers follow ascending message-ID order, not this document's topical grouping.*

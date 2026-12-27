@@ -230,3 +230,11 @@
 # 29. Still 3(From 28)
 {580}{rbcca84}{So, you're a coward too? Figures.}
 {581}{}{...}
+
+# 30. Self Initiated: Door tampered with
+# Same as dcrebdor: 230-234
+{1230}{rbcca92}{Get away from that right now.}
+{1231}{rbcca93}{Don't touch that again.}
+{1232}{rbcca94}{Back off!}
+{1233}{rbcca95}{Leave that alone.}
+{1234}{rbcca96}{What do you think you're doing?}

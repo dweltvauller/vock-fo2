@@ -184,7 +184,7 @@ begin
       if (cur_map_index == MAP_VAULTCITY_DOWNTOWN) then begin
          set_self_invisible; // go invis
       end
-      critter_attempt_placement(self_obj, 24911, dude_elevation);
+      critter_attempt_placement(self_obj, 23707, dude_elevation);
    end
 
 end

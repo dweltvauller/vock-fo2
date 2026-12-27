@@ -118,7 +118,7 @@ procedure Node051;
 
 /* Local Variables which are saved. All Local Variables need to be
    prepended by LVAR_ */
-#define LVAR_HereBefore                 (4)
+#define LVAR_Herebefore                 (4)
 #define LVAR_Hostile                    (5)
 #define LVAR_Personal_Enemy             (6)
 
@@ -193,7 +193,7 @@ procedure talk_p_proc begin
          call Node000;
       gSay_End;
       end_dialogue;
-      inc_local_var(LVAR_HereBefore);
+      set_local_var(LVAR_Herebefore, 1);
 //   end
 end
 
@@ -210,7 +210,7 @@ end
 procedure look_at_p_proc begin
    script_overrides;
    // if the player has spoken to Mynoc, it will add his name to his description
-   if (local_var(LVAR_HereBefore) >= 1) then begin   //VOCK: was == 1 (RPU bug: his name was gone again after the second talk)
+   if (local_var(LVAR_Herebefore) >= 1) then begin   //VOCK: was == 1 (RPU bug: his name was gone again after the second talk)
        display_msg(mstr(101));
    end else begin
        display_msg(mstr(100));
@@ -680,7 +680,7 @@ procedure Node997 begin
    else if (VISITED_OTHER_TOWN) then begin
       call Node011;
    end
-   else if (local_var(LVAR_HereBefore) == 0) then begin
+   else if (local_var(LVAR_Herebefore) == 0) then begin
       call Node001;
    end
    else if ((global_var(GVAR_ARROYO_SPEAR) == SPEAR_GET_POWDER) or

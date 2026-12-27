@@ -58,7 +58,7 @@
 
 `bmatt19:` So go now my friends, and let your spirits be lifted;
 
-`bmatt20:` For the guardians of knowledge, we have each, been gifted.
+`bmatt20:` For the guardians of knowledge, we have each been gifted.
 
 `bmatt21:` Now, please take a moment and reflect on what I have said.
 

@@ -240,7 +240,7 @@ procedure Node315;
 procedure Node316;
 
 #define DEX_HIB_HEX           (17090)
-#define DEX_LOCKER_HEX        (15694)
+#define DEX_LOCKER_HEX        (15690)
 
 procedure start begin
    //critter_add_trait(self_obj, TRAIT_OBJECT, OBJECT_AI_PACKET, AI_TOUGH_GUARD);
@@ -1344,8 +1344,8 @@ end
 
 procedure Node202 begin
    set_local_var(LVAR_Gave_Bonus,1);
-   critter_mod_skill(dude_obj, SKILL_SPEECH, 15);
-   critter_mod_skill(dude_obj, SKILL_BARTER, 15);
+   call dude_mod_skill(SKILL_SPEECH, 15);
+   call dude_mod_skill(SKILL_BARTER, 15);
    game_time_advance(2*ONE_GAME_HOUR);
 
    Reply(3105);

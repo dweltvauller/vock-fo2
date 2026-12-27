@@ -16,7 +16,7 @@
 {209}{bmatt17}{So we tend to our holy task, lest all that wisdom, we lose.}
 {210}{bmatt18}{We must preserve and protect it, but never shall we use.}
 {211}{bmatt19}{So go now my friends, and let your spirits be lifted;}
-{212}{bmatt20}{For the guardians of knowledge, we have each, been gifted.}
+{212}{bmatt20}{For the guardians of knowledge, we have each been gifted.}
 {213}{bmatt21}{Now, please take a moment and reflect on what I have said.}
 
 # orphaned duplicate of 213, unreferenced by any layer's script -- pre-existing cut content, left untagged
