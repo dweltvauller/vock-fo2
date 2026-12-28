@@ -20,6 +20,7 @@
 - Updated all scripts and dialogue to RPU 2.4.35, including its fixes. Chad (Broken Hills) can now surrender and confess after the fight at the caravan center, with his voice
 - Fixed Chad standing still instead of attacking after you accuse him (RPU script bug, [#425](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/425)); his shout for help is now voiced
 - Fixed a crash in RPU 2.4.35 when asking Happy Harry (Vault City) for the village guns (RPU script bug, [#424](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/424))
+- Fixed the Brain (Gecko) repeating another character's last line if you took his talisman before he told you about the reactor part (RPU script bug, [#427](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/427))
 - Fixed Darlin' Nikki (New Reno) treating players with no family as rivals, so her porn star, prizefighter and generic greetings never played, and floating "Error" at female porn stars (RPU script bugs, [#418](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/418), [#422](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/422))
 - Fixed Lil' Jesus Mordino (New Reno) saying only the first half of eight floats, and saying nothing when a male porn star sneaks past him (RPU script bugs, [#419](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/419))
 - Fixed Mynoc (Arroyo) going back to "the bridge guard" after your second talk instead of keeping his name (RPU script bug, [#421](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/421))

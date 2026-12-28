@@ -520,7 +520,7 @@ procedure Node003 begin
          Reply(600);
       //NOption(607,Node041,004);
    end
-   else if (global_var(GVAR_VAULT_GECKO_PLANT) == 0) then begin
+   else if (global_var(GVAR_VAULT_GECKO_PLANT) < PLANT_NEED_PART) then begin //VOCK: was == 0, which left no reply once Lynette had given the quest
       Reply(600);
       NOption(604,Node030,004);
    end
