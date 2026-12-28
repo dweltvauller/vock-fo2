@@ -154,6 +154,7 @@ variable k;
 variable from4:=0;
 variable fromWTG;
 variable doTalk :=0; //added by killap - expansion pack
+variable accused_shout := 0; //VOCK: Chad was just accused and shouts before attacking
 
 import variable Chad_Ptr;
 
@@ -298,6 +299,11 @@ procedure critter_p_proc begin
    this as well. */
 
    if ( ( ( global_var( GVAR_ENEMY_BROKEN_HILLS ) == 1 ) or (local_var(LVAR_Hostile) == 2) ) and (self_can_see_dude)) then begin
+       //VOCK: Chad's shout from Node021. Said here because its audio does not play while his dialog is open.
+       if (accused_shout) then begin
+          accused_shout := 0;
+          floater(206);
+       end
        set_local_var(LVAR_Hostile,1);
        attack(dude_obj);
    end
@@ -654,11 +660,10 @@ procedure Node020 begin
 end
 
 procedure Node021 begin
-   floater(206);
+   accused_shout := 1; //VOCK: was floater(206), see critter_p_proc
    call Node992; //change AI and make it so hurting him is not bad.
-   set_local_var(LVAR_Hostile,1);
+   set_local_var(LVAR_Hostile,2); //VOCK: was 1 and attack(dude_obj), which the engine ignores during dialog; critter_p_proc attacks
    set_local_var(LVAR_Personal_Enemy,1);
-   attack(dude_obj);
    //chadd calls for help and accuses player of being a thief
 end
 
