@@ -1,27 +1,67 @@
 # Talking Heads fixes
 
-The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portraits. Some of them flicker, jump, freeze, show see-through spots, or carry a blue edge from the blue background they were cut out of. vock-fo2 fixes the heads it finds. Versions match [CHANGELOG.md](CHANGELOG.md). For the voices, see [THAT_FIXES.md](THAT_FIXES.md).
-
-## WIP
-
-### Heads that jumped or shook
-
-- **Louise** (Redding) no longer shakes sideways while she talks or blinks.
-
-### Lighting
-
-- **Louise** (Redding) no longer flickers darker while she talks or blinks, or turns dark and grainy when her mood changes. Her longer fidgets (smile, head down, hand to chin) are cleaned up the same way, and black specks on her fingertip are filled.
+The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portraits. Some of them flicker, jump, freeze, show see-through spots, or carry a blue edge from the blue background they were cut out of. vock-fo2 fixes the heads it finds. Versions match [CHANGELOG.md](CHANGELOG.md). For the voices, see [THAT_FIXES.md](THAT_FIXES.md). Each version ends with GIFs: the original Talking Heads mod on the left, vock-fo2 on the right, at game speed unless marked slow motion.
 
 ## v1.16
 
 ### Heads that jumped or shook
 
+- **Louise** (Redding) no longer shakes sideways while she talks or blinks.
 - **Sheila** (The Den) no longer shakes sideways while she talks or fidgets.
-- **Vice President Bird** (Enclave Oil Rig) no longer shakes sideways while he talks, or twitches when he fidgets.
+- **Vice President Bird** (Enclave Oil Rig) no longer shakes while he talks or blinks, in any mood, or twitches when he fidgets.
+- **Rebecca Dyer** (The Den) no longer shakes sideways while she talks, and her hair no longer flickers.
+- **Painless Doc Johnson** (Redding) no longer shakes up and down while he talks, and the edge of his coat no longer flickers.
+- **Badger** (San Francisco) no longer shakes slightly while he talks or blinks.
+- **Merk** (NCR) no longer jumps sideways when he blinks in a good mood, or during his longer bad-mood fidget.
+
+### Lighting
+
+- **Louise** (Redding) no longer flickers darker while she talks or blinks, or turns dark and grainy when her mood changes. Her longer fidgets (smile, head down, hand to chin) are cleaned up the same way, and black specks on her fingertip are filled.
+
+### See-through spots
+
+- **Zeke** (Vault 15): spots on his forehead and in his beard are filled.
 
 ### New art
 
 - **Valerie** (Vault City) has no wrench in her talking head until you bring her the wrench and multi-tool; she holds it from the next talk on.
+
+<details>
+<summary>Before and after GIFs</summary>
+
+**Rebecca Dyer**
+
+![Rebecca Dyer](docs/talking-heads/rbcca.gif)
+
+**Painless Doc Johnson**
+
+![Painless Doc Johnson](docs/talking-heads/docj.gif)
+
+**Vice President Bird**
+
+![Vice President Bird](docs/talking-heads/bird.gif)
+
+**Badger**
+
+![Badger](docs/talking-heads/badge.gif)
+
+**Sheila**
+
+![Sheila](docs/talking-heads/shela.gif)
+
+**Valerie, no wrench**
+
+![Valerie, no wrench](docs/talking-heads/vcval_wrench.gif)
+
+**Louise**
+
+![Louise](docs/talking-heads/lou.gif)
+
+**Zeke**
+
+![Zeke](docs/talking-heads/zeke.gif)
+
+</details>
 
 ## v1.15
 
@@ -57,6 +97,47 @@ The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portrai
 
 - **Frankie** (The Den): the black edge on his left shoulder and the white dots at his temple are gone.
 
+<details>
+<summary>Before and after GIFs</summary>
+
+**Francis**
+
+![Francis](docs/talking-heads/franc.gif)
+
+**Jenny**
+
+![Jenny](docs/talking-heads/jenny.gif)
+
+**Big Jesus Mordino, lighting**
+
+![Big Jesus Mordino, lighting](docs/talking-heads/bgjes.gif)
+
+**Valerie**
+
+![Valerie](docs/talking-heads/vcval.gif)
+
+**Merk**
+
+![Merk](docs/talking-heads/merk.gif)
+
+**Lao Chou**
+
+![Lao Chou](docs/talking-heads/lao.gif)
+
+**Tyler**
+
+![Tyler](docs/talking-heads/tyler.gif)
+
+**AHS-9**
+
+![AHS-9](docs/talking-heads/ahs9h.gif)
+
+**Frankie**
+
+![Frankie](docs/talking-heads/frank.gif)
+
+</details>
+
 ## v1.14
 
 ### Frozen lip-sync
@@ -69,3 +150,20 @@ The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portrai
 
 - **Sajag** (Klamath): spots on his head are filled.
 - **Big Jesus Mordino** (New Reno): spots on his fingers, hand and shirt in his neutral fidget are filled.
+
+<details>
+<summary>Before and after GIFs</summary>
+
+**Sajag**
+
+![Sajag](docs/talking-heads/sajag.gif)
+
+**Big Jesus Mordino, see-through spots**
+
+![Big Jesus Mordino, see-through spots](docs/talking-heads/bgjes_hand.gif)
+
+**Gruthar, new blink**
+
+![Gruthar, new blink](docs/talking-heads/gruth.gif)
+
+</details>
