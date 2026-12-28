@@ -66,4 +66,4 @@
 {302}{}{Èau.}
 {303}{}{Duchové?}
 {400}{}{Zpráva byla pøijata kladnì. Obyvatelé Modocu chtìjí obchodovat s tvımi lidmi.}
-{401}{}{Modoc happy. Trade good!}
+{401}{}{Modoc šastnı. Obchod dobrı!}

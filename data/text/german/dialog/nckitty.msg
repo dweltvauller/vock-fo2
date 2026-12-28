@@ -24,9 +24,9 @@
 {229}{}{Also, ich hab überall in der Wüste Zeitschriften mit dem Titel "Cat's Paw" gefunden und ich hab keine Ahnung, was das für Zeitschriften sind. Hier habe ich eine davon.}
 {230}{}{Hier sind die Cat's Paw-Hefte, die du wolltest.}
 {231}{}{Heute nichts, danke.}
-{240}{}{(Die schöne Frau legt ihre Handfläche auf deine Stirn.) Oh je, du armes Ding... du kannst ein wenig hierbleiben und dich von der Hitze ausruhen, aber du kannst nicht ewig bleiben, OK? Versprich mir das.}
+{240}{KITTY17}{(Die schöne Frau legt ihre Handfläche auf deine Stirn.) Oh je, du armes Ding... du kannst ein wenig hierbleiben und dich von der Hitze ausruhen, aber du kannst nicht ewig bleiben, OK? Versprich mir das.}
 {241}{}{Okeeh, fanke schön Frau}
-{245}{}{(Lächelt und zwinkert) Tatsächlich? Na, dann bist du hier richtig. Was immer deine Träume oder Wünsche sein mögen, wir erfüllen sie... und nur keine Hemmungen, wir wissen Bescheid. Also, was hättest du denn gern?}
+{245}{KITTY18}{(Lächelt und zwinkert) Tatsächlich? Na, dann bist du hier richtig. Was immer deine Träume oder Wünsche sein mögen, wir erfüllen sie... und nur keine Hemmungen, wir wissen Bescheid. Also, was hättest du denn gern?}
 {246}{}{Nimm es mir nicht übel, wenn ich dir zu nahe trete, aber ich würde DICH gern näher kennenlernen. Wann bist du hier fertig? Äh, mit der Arbeit, meine ich.}
 {247}{}{Kommt drauf an... was steht auf dem Programm?}
 {248}{}{Ich würde meinem Freund hier gern mit was Besonderem aufwarten.}
@@ -39,10 +39,10 @@
 {258}{}{He, reg dich nicht auf... ich werde nicht die Powerrüstung anziehen, OK?}
 {259}{}{Also gut. Ich würde dich gern ein paar Dinge fragen...}
 {260}{}{Tut mir leid, ich wollte dich nicht bedrängen. Wiedersehn.}
-{265}{}{(Schaut sich um, lehnt sich dann vor und flüstert) Pass auf... erzähl es bloß nicht dem Texter oder dem Designer... aber komm zurück, wenn du getan hast, was du tun musst, um deine Leute zu retten, dann reden wir weiter, OK?}
+{265}{KITTY20}{(Schaut sich um, lehnt sich dann vor und flüstert) Pass auf... erzähl es bloß nicht dem Texter oder dem Designer... aber komm zurück, wenn du getan hast, was du tun musst, um deine Leute zu retten, dann reden wir weiter, OK?}
 {266}{}{Na dann. Ich hätte da noch ein paar Fragen...}
 {267}{}{Die Verabredung gilt. Bis die Tage.}
-{275}{}{Also... (Sie zählt die Punkte an ihren Fingern ab.) ...wir haben die Honignacht, den Zauberstab, das Ringelreihen und noch verschiedene andere Exotika. (Lächelt.) Die Frage ist, worauf hast DU Lust?}
+{275}{KITTY21}{Also... (Sie zählt die Punkte an ihren Fingern ab.) ...wir haben die Honignacht, den Zauberstab, das Ringelreihen und noch verschiedene andere Exotika. (Lächelt.) Die Frage ist, worauf hast DU Lust?}
 {276}{}{Ich hätte gern deine... ganz besondere Aufmerksamkeit.}
 {277}{}{Einfach eine ganz normales, gutes, schnelles und rassiges Liebesspiel wäre jetzt genau das Richtige für mich.}
 {278}{}{Etwas Körperertüchtigung wäre nicht schlecht.}
@@ -106,13 +106,13 @@
 {426}{}{Vielleicht später... hör mal, ich hätte noch ein paar andere Fragen.}
 {427}{}{Hmmm. Vielleicht ein andermal, wenn ich genug Kleingeld habe.}
 {428}{}{Ich hab's mir anders überlegt. Wiedersehn.}
-{440}{}{(Sieht überrascht aus) Lass mal sehen. (Betrachtet die Zeitschrift) So, so... ich hatte so ein Gerücht gehört, dass Cat's Paw - in den Jahren vor dem Krieg - ein Verlag war... sowas wie der Blähboy.}
+{440}{KITTY37}{(Sieht überrascht aus) Lass mal sehen. (Betrachtet die Zeitschrift) So, so... ich hatte so ein Gerücht gehört, dass Cat's Paw - in den Jahren vor dem Krieg - ein Verlag war... sowas wie der Blähboy.}
 {441}{}{Wie der Blä - Bläh - Plä - äh, ein Verlag, meinst du?}
 {442}{}{Das hier war ein Verlag?}
-{450}{}{Ja... die Räume wurden für Dreharbeiten mit Models aus der ganzen Welt verwendet. (Scheint wie verzückt durch die Zeitschrift.) Das hier ist ein nettes Stück Geschichte.}
+{450}{KITTY38}{Ja... die Räume wurden für Dreharbeiten mit Models aus der ganzen Welt verwendet. (Scheint wie verzückt durch die Zeitschrift.) Das hier ist ein nettes Stück Geschichte.}
 {451}{}{Also, ich hab das nur wegen der Artikel gelesen.}
 {452}{}{Ich bin einfach nur froh, dass ich weiß, was das verdammte Ding ist. Es ist ganz schön nervig, es immer wieder zu untersuchen und immer wieder zum gleichen Ergebnis zu kommen. Das wird mir vermutlich auch in Zukunft so gehen, obwohl jetzt alles klar ist.}
-{460}{}{Also... wenn du mir einen vollständigen Satz bringen kannst... sagen wir mal, zehn Ausgaben, dann kaufe ich sie dir ab. Sie würden sich gut als Auslage machen und könnten vielleicht Kunden anlocken. Hast du Interesse?}
+{460}{KITTY39}{Also... wenn du mir einen vollständigen Satz bringen kannst... sagen wir mal, zehn Ausgaben, dann kaufe ich sie dir ab. Sie würden sich gut als Auslage machen und könnten vielleicht Kunden anlocken. Hast du Interesse?}
 {461}{}{Wenn ich so viele AUFTREIBEN kann... hör mal, ich hätte da noch ein paar andere Fragen...}
 {462}{}{Zufällig hab ich gerade zehn hier.}
 {463}{}{Klar. Wenn ich so viele auftreiben kann, schau ich auf jeden Fall vorbei.}
@@ -128,14 +128,14 @@
 {490}{KITTY42}{Hier hast du das Geld. (Zählt das Geld ab, gibt es dir) Vielen Dank noch mal.}
 {491}{}{Sag mal, ich hätte da noch ein paar andere Fragen...}
 {492}{}{Kein Problem. Wiedersehn.}
-{500}{}{Echt? (Untersucht Nr. 5, dann den Rest des Stapels.) Hmmmm. Tja, sieht so aus, als hättest du zwei davon, also kannst du das hier zurückhaben... aber lass mich erst mal den Fleck wegmachen.}
+{500}{KITTY43}{Echt? (Untersucht Nr. 5, dann den Rest des Stapels.) Hmmmm. Tja, sieht so aus, als hättest du zwei davon, also kannst du das hier zurückhaben... aber lass mich erst mal den Fleck wegmachen.}
 {501}{}{OK. Äh... übrigens, der Fleck stammt nicht von mir. Keine Ahnung, wie der da hinkommt.}
 {502}{}{OK. Bist du sicher, dass du den Fleck rauskriegen kannst? Sieht so aus, als wäre der ziemlich hartnäckig.}
-{510}{}{Das passiert hier ständig... (Miss Kitty fängt an, die Zeitschrift zu säubern.) ...meistens kriegen die Laken was ab. Das sollte reichen... (hält sie hoch) ...gute Ausgabe - sieht so aus, als wäre ein Artikel über Energiewaffen drin. Das wär's dann.}
+{510}{KITTY44}{Das passiert hier ständig... (Miss Kitty fängt an, die Zeitschrift zu säubern.) ...meistens kriegen die Laken was ab. Das sollte reichen... (hält sie hoch) ...gute Ausgabe - sieht so aus, als wäre ein Artikel über Energiewaffen drin. Das wär's dann.}
 {511}{}{Ich hab da noch ein paar Fragen...}
 {512}{}{Ein Artikel über Energiewaffen? Danke. Den lese ich vielleicht später.}
-{520}{}{(Während du sprichst, sieht sie verdutzt auf.) Du! Du bist zurückgekommen! Ich... ich dachte, du wärst vielleicht tot. (Sie sieht erleichtert aus.) Ich hab mir solche *Sorgen* gemacht. Setzt dein Leben aufs Spiel, eroberst die Enklave... das ist das Mutigste, was ich je gehört habe.}
-{521}{}{(Während du sprichst, sieht sie verdutzt auf.) Du! Von dir habe ich schon gehört. (Ihr Gesicht strahlt vor Bewunderung.) Setzt dein Leben aufs Spiel, eroberst die Enklave... das ist das Mutigste, was ich je gehört habe.}
+{520}{KITTY46}{(Während du sprichst, sieht sie verdutzt auf.) Du! Du bist zurückgekommen! Ich... ich dachte, du wärst vielleicht tot. (Sie sieht erleichtert aus.) Ich hab mir solche *Sorgen* gemacht. Setzt dein Leben aufs Spiel, eroberst die Enklave... das ist das Mutigste, was ich je gehört habe.}
+{521}{KITTY47}{(Während du sprichst, sieht sie verdutzt auf.) Du! Von dir habe ich schon gehört. (Ihr Gesicht strahlt vor Bewunderung.) Setzt dein Leben aufs Spiel, eroberst die Enklave... das ist das Mutigste, was ich je gehört habe.}
 {522}{}{! Ich bin froh, dass du wieder hier bist. Einen Helden wie dich hier zu haben, ist einfach ideal fürs Geschäft: setzt dein Leben aufs Spiel, eroberst die Enklave... das ist das Mutigste, was ich je gehört habe.}
 {523}{}{Och, Miss Kitty. Das hätt' doch jeda andre an meina Stelle auch getan.}
 {524}{}{Goldrichtig, Baby. Und das ist das Mutigste, was du je hören wirst, denn ich bin der SCHLECHTESTE der Schlechten.}
@@ -162,7 +162,7 @@
 {575}{}{Oh, }
 {576}{}{, du Enklaven-zerschmetterndes Tier...}
 {577}{}{::Bwanbwan-bwan-ba-bwan oookwaka oookwaka::}
-{585}{}{(Nickt) Ja, das stimmt. Normalerweise dauert es eine Weile, bis wir ihnen beigebracht haben, ihren natürlichen Ekel zu unterdrücken. Das ist so eine Art Übergangsphase. Trotzdem, wenn ein Mädchen Myron aushalten kann, ist sie hart in Nehmen...}
+{585}{KITTY52}{(Nickt) Ja, das stimmt. Normalerweise dauert es eine Weile, bis wir ihnen beigebracht haben, ihren natürlichen Ekel zu unterdrücken. Das ist so eine Art Übergangsphase. Trotzdem, wenn ein Mädchen Myron aushalten kann, ist sie hart in Nehmen...}
 {586}{}{Ich würd ihn gern kennenlernen. Meinst du, ich könnte mich freiwillig für seine nächste "Wahl" melden.}
 {587}{}{Ach so. Ich hab da noch ein paar andere Fragen...}
 {588}{}{Hmmmm. Vielen Dank für die Informationen.}
@@ -172,7 +172,7 @@
 {598}{}{Sicher.}
 {599}{}{Hmmmph. Ich hatte noch ein paar andere Fragen...}
 {600}{}{Nein, aber vielleicht frage ich später noch mal. Ich hätte da noch ein paar andere Fragen...}
-{610}{}{(Nickt) Ausgezeichnet. Einer der Mordino-Leutnants sollte demnächst hier aufkreuzen. Wenn du Platz nimmst, stelle ich dich als eine der... Bewerberinnen vor.}
+{610}{KITTY55}{(Nickt) Ausgezeichnet. Einer der Mordino-Leutnants sollte demnächst hier aufkreuzen. Wenn du Platz nimmst, stelle ich dich als eine der... Bewerberinnen vor.}
 {611}{}{Gut... ich warte auf ihn.}
 {612}{}{Nein, vergiss es doch lieber. Ich hätte da noch ein paar andere Fragen...}
 {613}{}{Ach weißt du was... ich hab's mir anders überlegt. Vielleicht ein andermal.}
@@ -205,3 +205,80 @@
 {900}{}{Du fühlst dich jetzt besser koordiniert und im Einklang mit deinem Körper.}
 {1218}{}{ dich vorbeischicken würde...(zwinkert)}
 {1336}{}{ Kröten pro Woche.}
+
+{3000}{myron1}{Wow.}
+{3001}{myron2}{*pfeift*}
+{3002}{myron3}{*klatsch klatsch klatsch*}
+{3003}{myron4}{Jetzt geht's erst los!}
+{3004}{myron5}{Juhuu.}
+{3011}{mrcus2}{*pfeift*}
+{3012}{mrcus3}{*klatsch klatsch klatsch*}
+{3013}{mrcus4}{Jetzt geht's erst los!}
+{3014}{mrcus5}{Juhuu.}
+{3020}{casdy1}{Wow.}
+{3021}{casdy2}{*pfeift*}
+{3022}{casdy3}{*klatsch klatsch klatsch*}
+{3023}{casdy4}{Jetzt geht's erst los!}
+{3024}{casdy5}{Juhuu.}
+{3030}{vic206}{Wow.}
+{3031}{vic207}{*pfeift*}
+{3032}{vic208}{*klatsch klatsch klatsch*}
+{3033}{vic209}{Jetzt geht's erst los!}
+{3034}{vic210}{Juhuu.}
+{3040}{sulik1}{Wow.}
+{3041}{sulik2}{*pfeift*}
+{3042}{sulik3}{*klatsch klatsch klatsch*}
+{3043}{sulik4}{Jetzt geht's erst los!}
+{3044}{sulik5}{Juhuu.}
+{3050}{lenny79}{Wow.}
+{3051}{lenny80}{*pfeift*}
+{3052}{lenny81}{*klatsch klatsch klatsch*}
+{3053}{lenny82}{Jetzt geht's erst los!}
+{3054}{lenny83}{Juhuu.}
+{3060}{jones22}{Wow.}
+{3061}{jones23}{*pfeift*}
+{3062}{jones24}{*klatsch klatsch klatsch*}
+{3063}{jones25}{Jetzt geht's erst los!}
+{3064}{jones26}{Juhuu.}
+{3070}{davin45}{Wow.}
+{3080}{miria40}{Wow.}
+{3085}{miria41}{*schluchz schluchz schluchz*}
+{3086}{miria42}{Ich fühle mich so... so betrogen...}
+{3090}{sky32}{Wow.}
+{3091}{}{*pfeift*}
+{3092}{}{*klatsch klatsch klatsch*}
+{3093}{}{Jetzt geht's erst los!}
+{3094}{}{Juhuu.}
+{3101}{dex160}{*pfeift*}
+{3102}{dex161}{*klatsch klatsch klatsch*}
+{3103}{dex162}{Jetzt geht's erst los!}
+{3104}{dex163}{Juhuu.}
+{3110}{cat45}{Wow.}
+{3111}{cat46}{*pfeift*}
+{3112}{cat47}{*klatsch klatsch klatsch*}
+{3113}{cat48}{Jetzt geht's erst los!}
+{3114}{cat49}{Juhuu.}
+{3120}{kit203}{Wow.}
+{3121}{kit204}{*pfeift*}
+{3122}{kit205}{*klatsch klatsch klatsch*}
+{3123}{kit206}{Jetzt geht's erst los!}
+{3124}{kit207}{Juhuu.}
+{7700}{KITTY1}{(Vor dir steht eine atemberaubend schöne Frau. Als du sie ansprichst, schaut sie von ihrer Arbeit auf und lächelt.) Ah, ein neues Gesicht! Ich bin Miss Kitty... willkommen bei Cat's Paw. Womit kann ich heute dienen, mein Herr?}
+{7701}{KITTY2}{Hallo! Womit kann ich heute dienen, mein Herr?}
+{7702}{KITTY3}{Sag bloß, wenn das mal nicht Renos berühmtester Preißboxer ist! Womit kann ich heute dienen, mein Herr?}
+{7707}{KITTY8}{Sieh an, sieh an, wenn das mal nicht unser Leinwandstar ist. Womit kann ich heute dienen, mein Herr?}
+{7708}{KITTY9}{(Vor dir steht eine atemberaubend schöne Frau. Als du sie ansprichst, schaut sie von ihrer Arbeit auf und lächelt.) Ah, ein neues Gesicht! Ich bin Miss Kitty... willkommen bei Cat's Paw. Womit kann ich heute dienen, meine Dame?}
+{7709}{KITTY10}{Hallo! Womit kann ich heute dienen, meine Dame?}
+{7710}{KITTY11}{Sag bloß, wenn das mal nicht Renos berühmtester Preißboxer ist! Womit kann ich heute dienen, meine Dame?}
+{7715}{KITTY16}{Sieh an, sieh an, wenn das mal nicht unser Leinwandstar ist. Womit kann ich heute dienen, meine Dame?}
+{7717}{KITTY23}{Naja, dann ist's ja gut. (Zwinkert) Das geht dann aufs Haus.}
+{7719}{KITTY25}{Klar kannst du. Das läuft bei uns unter "Kesting Spezial". (Zwinkert) Das geht dann aufs Haus.}
+{7720}{KITTY26}{Hm... es wird gemunkelt, dass es mal einen Angestellten einer bekannten Computerfirma gab, der am liebsten mit anderen redete. (Zuckt die Schultern) Wie es der Zufall so will, verdiente er außerdem so gut wie nichts, deshalb konnte er sich nicht mehr leisten.}
+{7723}{KITTY35}{Ist das dein Freund? (Mustert deinen Begleiter von oben bis unten, nickt.) Ich glaube, wir haben da was für dich... Mach dir mal keine Gedanken über das Geld. Das kostet nichts.}
+{7724}{KITTY36}{(Mustert deinen Begleiter von oben bis unten, nickt.) Ich glaube, wir haben da was für dich... Mach dir mal keine Gedanken über das Geld. Das kostet nichts.}
+{7726}{KITTY48}{Du bist so bescheiden. Das LIEBE ich an dir. (Macht eine einladende Handbewegung.) Du bist hier immer willkommen, völlig gratis.}
+{7727}{KITTY49}{Du bist so stark. So... selbstsicher. Das LIEBE ich an dir. (Macht eine einladende Handbewegung.) Du bist hier immer willkommen, völlig gratis.}
+{7730}{KITTY53}{(Mustert dich, macht dann eine kreisende Bewegung mit dem Finger.) Dreh dich mal um. Hmmmm... ja... ja, ich glaube, du wärst genau richtig. Bist du an dem Job interessiert? Alle meine anderen Mädchen haben... die Nase voll davon.}
+{7731}{KITTY54}{(Mustert dich, macht dann eine kreisende Bewegung mit dem Finger.) Dreh dich mal um. Hmmmm... nein, ich glaube nicht, dass du in Frage kommst. Vielleicht, wenn du dich noch mehr herausputzen würdest, dich... vorzeigbar machst. Tut mir leid.}
+{7734}{KITTY58}{(Mustert dich von oben bis unten, nickt dann.) Ich glaube, wir haben da was für dich... (Zwinkert) Das geht aufs Haus, lass das Geld also stecken.}
+{7735}{KITTY59}{(Mustert deinen Begleiter von oben bis unten, nickt dann.) Ich glaube, wir haben da was für deinen Freund... (Zwinkert) Das geht aufs Haus, lass das Geld also stecken.}

@@ -4,11 +4,11 @@
 {103}{}{Vidíš štíhlou enu s tmavì hnìdımi vlasy. Vypadá nepøedvídatelnì.}
 {104}{}{Má jemnou tváø a okouzlující oèi.}
 {150}{}{Není slušné na mì takhle zírat.}
-{200}{}{Pøed tebou leí otevøená nádr s ledovou vodou, která je odvádìna dlouhım spirálovitım potrubím pryè. Uvnitø leí ena, nahá, tak jak ji Bùh stvoøil. Rychle oddychuje a celá se chvìje. Bleskovì se rozhlédneš kolem, sáhneš po hromádce obleèení ze skøíòky, která je poblí, a zahalíš jím enu, aby se trochu zahøála.}
+{200}{kit1}{Pøed tebou leí otevøená nádr s ledovou vodou, která je odvádìna dlouhım spirálovitım potrubím pryè. Uvnitø leí ena, nahá, tak jak ji Bùh stvoøil. Rychle oddychuje a celá se chvìje. Bleskovì se rozhlédneš kolem, sáhneš po hromádce obleèení ze skøíòky, která je poblí, a zahalíš jím enu, aby se trochu zahøála.}
 {201}{}{No teda, to musel bıt ale záitek. Jsi v poøádku?}
 {202}{kit2}{A-ano, s-s-stabili-z-z-zátor o-obnovil moji t-tìlesnou t-t-teplotu.}
 {203}{}{Zdá se, e ne na všech místech. }
-{204}{}{(Chvíli poèkáš, ne jí pøestanou drkotat zuby zimou. Zotavila se rychleji, ne jsi oèekával. Vzhlédne k tobì naléhavım pohledem.) U... u to skonèilo?}
+{204}{kit3}{(Chvíli poèkáš, ne jí pøestanou drkotat zuby zimou. Zotavila se rychleji, ne jsi oèekával. Vzhlédne k tobì naléhavım pohledem.) U... u to skonèilo?}
 {205}{}{Co mìlo skonèit? }
 {206}{}{Myslíš válku?}
 {207}{kit4}{Válka. Všechny ty atomové bomby.}
@@ -31,7 +31,7 @@
 {224}{}{Bohuel trpím hroznım zlozvykem, e musím sahat na všechno, na co narazím. No a pak u to šlo samo.}
 {225}{kit13}{Chceš mi øíct, e tady ani nepracuješ?}
 {226}{}{Pøesnì tak.}
-{227}{}{Take kdybys nešel kolem, tak bych zùstala uvìznìná v té vìci ještì déle. Moná navdy. (Oblékne si na sebe jedno z trièek, do kterıch jsi ji zabalil.) Jak teï vypadá svìt venku? Øíkal jsi, e bylo 90% povrchu znièeno?}
+{227}{kit14}{Take kdybys nešel kolem, tak bych zùstala uvìznìná v té vìci ještì déle. Moná navdy. (Oblékne si na sebe jedno z trièek, do kterıch jsi ji zabalil.) Jak teï vypadá svìt venku? Øíkal jsi, e bylo 90% povrchu znièeno?}
 {228}{}{Mùj svìt je pustina, kde musí èlovìk bojovat o svoje pøeití kadı den. Vìtšina lidí našla úkryt v znièenıch mìstech nebo v troskách budov. Jiní, jako napøíklad mùj kmen, se pokusili vytvoøit fungující, jednoduchou spoleènost v drsné divoèinì. Pravdou je, e to mùe trvat i nìkolik staletí, ne se jen pøiblííme ke stavu, kterı byl pøed válkou.}
 {229}{kit15}{Urèitì to nemùe bıt tak špatné, jak to zní. (Vùbec nezní tak, e by byla pøesvìdèena o tom, co právì øekla.)}
 {230}{}{Neexistuje nic jako Amerika v roce 2077. Na to mùeš vzít jed.}
@@ -42,7 +42,7 @@
 {235}{}{Take, Kitsune, jak ses dostala do toho kryo-mrazáku?}
 {236}{kit18}{Nejsem si jistá. Vìdìli, e vypukne válka, tak mì umístili do stabilizátoru, tak jako všechny ostatní.}
 {237}{}{Máš nìjaké ponìtí, co je tohle za místo?}
-{238}{}{Co vím, tak tohle je jedna z poboèek Agentury na ochranu ivotního prostøedí Spojenıch státù americkıch. Byla jsem v Arizonì, kdy zaèala válka. Pak mì sem okamitì pøemístili.}
+{238}{kit19}{Co vím, tak tohle je jedna z poboèek Agentury na ochranu ivotního prostøedí Spojenıch státù americkıch. Byla jsem v Arizonì, kdy zaèala válka. Pak mì sem okamitì pøemístili.}
 {239}{}{Musela jsi pro nì bıt velmi dùleitá, kdy tì chtìli takhle uchránit. Byla jsi Vyvolená jako já?}
 {240}{kit20}{Eh, ne tak docela. Byla jsem ena v domácnosti, vdaná za radního. Pøedtím jsem psala pro nìkolik novin. Nebyl to ádnı vzrušující ivot.}
 {241}{}{Co se stalo s tvım manelem?}
@@ -51,10 +51,10 @@
 {246}{kit22}{(Rozzlobenì se na tebe podívá.)}
 {247}{}{Eh, no, ovšem, e ti pomùu. [Pomoct jí na nohy]}
 {250}{}{Co teï budeš dìlat?}
-{251}{}{Nevím. Co bys udìlal ty, kdybys byl víc jak sto let v hibernaci? Ani medvìdi nespí tak dlouho. Svìt se zmìnil a já nevím, jestli dokáu ustát to, co se s ním stalo.}
+{251}{kit23}{Nevím. Co bys udìlal ty, kdybys byl víc jak sto let v hibernaci? Ani medvìdi nespí tak dlouho. Svìt se zmìnil a já nevím, jestli dokáu ustát to, co se s ním stalo.}
 {252}{}{Já vím, e tam venku je jen pustina, ale ty máš pøed sebou celı ivot. Chceš ho promarnit tady? Pojï se mnou a tøeba nìco zmìníme.}
 {253}{}{Nevypadá to, e bys mìla moc na vıbìr. Mùeš zùstat tady a shnít, nebo mùeš jít se mnou. Je to jen na tobì.}
-{260}{}{Víš, asi máš pravdu. Mohla bych se nechat znovu zmrazit a odespat si v klidu dalších nìkolik století, ne se z toho lidstvo dostane, ale to by bylo moc jednoduché. Chci vidìt, co se se svìtem stalo, v co se za tu dobu zmìnil a podílet se svou špetkou na jeho obnovì.}
+{260}{kit24}{Víš, asi máš pravdu. Mohla bych se nechat znovu zmrazit a odespat si v klidu dalších nìkolik století, ne se z toho lidstvo dostane, ale to by bylo moc jednoduché. Chci vidìt, co se se svìtem stalo, v co se za tu dobu zmìnil a podílet se svou špetkou na jeho obnovì.}
 {261}{}{Tak pojï. Dáme si dobrı brahmíní steak.}
 {262}{kit97}{Doufám, e toho nebudu litovat.}
 {270}{kit25}{Zapomeò na to. Víc jak sto let se nic nezmìnilo. Proè si myslíš, e zrovna my teï nìco zmìníme?}
@@ -87,7 +87,7 @@
 {319}{}{To nemohlo dopadnout dobøe...}
 {320}{kit42}{Vlastnì to nedopadlo zase a tak špatnì. Víš, mìla s mım otcem podobné názory a bìhem nìkolika mìsícù se vzali.}
 {321}{}{To má ale nìkdo štìstí, e?}
-{322}{}{Narodila jsem se jim o rok pozdìji. Vyrùstala jsem v Èínì pod rouškou pravého vlastenectví. Ve škole jsem psala o tom, jak byla Èína nejsilnìjší, kdy byla sjednocená, a jak musíme i nadále pokraèovat v úsilí smìrovat spoleènost k sociální rovnosti. Kdy jsem pak byla starší, psala jsem pro nacionalistické noviny a úèastnila se diskuzí podporující vládnoucí stranu.}
+{322}{kit43}{Narodila jsem se jim o rok pozdìji. Vyrùstala jsem v Èínì pod rouškou pravého vlastenectví. Ve škole jsem psala o tom, jak byla Èína nejsilnìjší, kdy byla sjednocená, a jak musíme i nadále pokraèovat v úsilí smìrovat spoleènost k sociální rovnosti. Kdy jsem pak byla starší, psala jsem pro nacionalistické noviny a úèastnila se diskuzí podporující vládnoucí stranu.}
 {323}{}{Páni, vìtšinu z toho, co jsi øíkala, jsem vùbec nezachytil. Ale jestli tomu rozumím dobøe, tak jsi ty a tvoji rodièe lstí pøimìli Èíòany myslet si, e jste naprosto oddaní.}
 {324}{}{Tvoji rodièe museli snášet velkou bolest, aby se ujistili, e skuteèná loajalita rodiny zùstane tajemstvím.}
 {325}{kit44}{Všechny války jsou zaloeny na klamu. Mí rodièe milovali svou zemi. Nenávidìli jen lidi, kteøí ji øídili a kteøí si mysleli, e je jejich vedení lepší ne otevøená demokracie. Tak, jak to vidìli moji rodièe... oni nezrazovali Èínu, jen bojovali proti vládì, o které si mysleli, e zemi neprospívá.}
@@ -117,20 +117,20 @@
 {352}{}{Nemohla jsi to vìdìt. Krom toho, "mocnosti" mìly mezi sebou i jiné konflikty. Døív nebo pozdìji by se stejnì zasypali bombami. Byla to jen otázka èasu.}
 {353}{kit57}{Lidé jsou ta nejhorší stvoøení na svìtì.}
 {354}{}{Osobnì se nepovauju za tak hrozného.}
-{355}{}{Pøíroda se nás snaí vymazat po tisíciletí všemi tìmi novımi nemocemi a pøírodními katastrofami. Jsme nìjakı evoluèní omyl. Moná jsme pøišli pøíliš brzy a moná jsme nemìli pøijít vùbec. Této planetì jsme zpùsobili víc škod ne kterékoliv jiné stvoøení, a u ijící nebo dávno vyhynulé.}
+{355}{kit58}{Pøíroda se nás snaí vymazat po tisíciletí všemi tìmi novımi nemocemi a pøírodními katastrofami. Jsme nìjakı evoluèní omyl. Moná jsme pøišli pøíliš brzy a moná jsme nemìli pøijít vùbec. Této planetì jsme zpùsobili víc škod ne kterékoliv jiné stvoøení, a u ijící nebo dávno vyhynulé.}
 {356}{}{Mùeme to ale všechno odèinit. To je na nás to zvláštní, speciální.}
 {357}{kit59}{Máš zatracenì dobrı zpùsob, jak všechno vyvrátit. Dìkuju ti za vyslyšení. Skoro cítím, e bych to mohla celé hodit za hlavu a ít spokojenì dál.}
 {360}{}{Poslyš, kdy jsi byla ten špión, tak jsi urèitì hodnì dobrá v plíení a tak. Mohla bys mì nìco z toho nauèit?}
-{361}{}{Ano, mám docela dost zkušeností s plíením, páèením zámkù a kradením. Teï ti ukáu pár fint, které v ádnıch knihách nenajdeš.}
+{361}{kit60}{Ano, mám docela dost zkušeností s plíením, páèením zámkù a kradením. Teï ti ukáu pár fint, které v ádnıch knihách nenajdeš.}
 {362}{kit61}{To je všechno. Pamatuj si, dùleitı je trénink.}
 {363}{}{Paráda, díky. Myslím, e je nejvyšší èas, abychom vyrazili.}
 {370}{}{Ty tvoje oèi...}
 {371}{kit62}{Co je s nimi?}
 {372}{}{Kadé má jinou barvu.}
 {373}{}{Jak se tomu správnì øíká... heterochromie? Je to ono?}
-{374}{}{Tohle není mùj pøirozenı stav. Levé oko není moje. O to své jsem pøišla pøi nehodì. Nikdy pøedtím jsem to nedokázala ocenit, a teï.}
+{374}{kit63}{Tohle není mùj pøirozenı stav. Levé oko není moje. O to své jsem pøišla pøi nehodì. Nikdy pøedtím jsem to nedokázala ocenit, a teï.}
 {375}{}{Co tím myslíš?}
-{376}{}{Od té transplantace jsem se vdy cítila, jako bych jedním okem vidìla minulost a druhım pøítomnost. Teï ještì víc ne pøedtím. A to mi pomáhá ít dál.}
+{376}{kit64}{Od té transplantace jsem se vdy cítila, jako bych jedním okem vidìla minulost a druhım pøítomnost. Teï ještì víc ne pøedtím. A to mi pomáhá ít dál.}
 {377}{}{Kadı máme svùj vlastní zpùsob, jak se vypoøádat se ivotem.}
 {410}{kit65}{Co potøebuješ vìdìt?}
 {411}{kit66}{Mám èernı pásek v sanshou. Ubodám èlovìka k smrti, pokud to situace vyaduje. Pistole, pušky a podobné zbranì zvládám taky docela dobøe.}

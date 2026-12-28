@@ -55,3 +55,5 @@
 {310}{cmdr23}{Jesteœmy w Navarro, naszej tajnej bazie wojskowej. A dok³adnie, na kalifornijskim wybrze¿u Pacyfiku. Nastêpne pytanie.}
 {320}{cmdr24}{Zdzieraj¹c z mojego martwego cia³a. Powodzenia z tym, mutku. Jeszcze jakieœ pytania?}
 {330}{cmdr25}{Dobrze, bo zmêczy³o mnie ju¿ marnowanie oddechu na mutanta. W³aœciwie, to wszystko by³o strat¹ mojego czasu, bo gówno mnie obchodzi co masz do powiedzenia. Stra¿! Zabiæ tego mutka!}
+
+{2100}{cmdr11}{Czas na œmieræ.}

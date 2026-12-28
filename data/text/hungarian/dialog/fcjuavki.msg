@@ -130,3 +130,5 @@
 {229}{vaj49}{Elsõ lecke: Ugyebár itt van az örökkévalóság. Az egyik oldalon ott van Quetzel. [ujjával mutat valahova] Itt pedig mi vagyunk. [megintcsak mutat valahova] Nem kell mást csinálnunk, hogy eljussunk oda, csak egyszerûen jó sokat járni.}
 {230}{}{Ember, temérdek cipõre lesz szükségünk!}
 {231}{vaj29}{A férfi: Most menjen, beszéljen BHK-7-el, és hamarosan Hubológia-elvtársak lehetünk! A nõ: Úgy izgulok! A férfi: Az újoncok felvételétõl mindig kanos leszek. A nõ: Ó, édesem... A férfi: Ó, bébi...}
+
+{1121}{vaj7}{A nõ: A New Reno-i moziüzletbõl élünk. Százával készítettük a filmeket, nagyon sok közülük máris klasszikusnak számít, úgymint "A nyesõember", a "Tágra zárt keblek", vagy az "XXX banditák". Ezek tettek bennünket híressé. A férfi: De hát ugyebár maga is az iparban dolgozik, nem hinném, hogy ez újdonságszámba menne.}

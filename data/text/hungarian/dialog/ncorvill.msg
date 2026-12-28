@@ -52,8 +52,8 @@
 {292}{}{Inkább megyek.}
 {293}{}{Mit akar m...?}
 {294}{}{Ugyanez jutott az eszembe. Itt az idõ, hogy meghaljon!}
-{300}{}{Hogy oda ne rohanjak... (Fitymálló arcot vág.) Örülök, hogy benéztél hozzánk, te "hétköznapi utazó". Fenemód oda vagyok a találkozástól. (A fitymálló tekintet homlokráncolásba vált.) Szóval munkát akarsz a Wright családtól, mi?}
-{301}{}{Hogy oda ne rohanjak... (Fitymálló arcot vág.) Örülök, hogy benéztél hozzánk, HAJCSÁR. Fenemód oda vagyok a találkozástól. (A fitymálló tekintet homlokráncolásba vált.) Mi nem közösködünk a te fajtáddal, érted?! Most pedig kifelé!}
+{300}{write7}{Hogy oda ne rohanjak... (Fitymálló arcot vág.) Örülök, hogy benéztél hozzánk, te "hétköznapi utazó". Fenemód oda vagyok a találkozástól. (A fitymálló tekintet homlokráncolásba vált.) Szóval munkát akarsz a Wright családtól, mi?}
+{301}{write8}{Hogy oda ne rohanjak... (Fitymálló arcot vág.) Örülök, hogy benéztél hozzánk, HAJCSÁR. Fenemód oda vagyok a találkozástól. (A fitymálló tekintet homlokráncolásba vált.) Mi nem közösködünk a te fajtáddal, érted?! Most pedig kifelé!}
 {302}{}{Igen, én...}
 {303}{}{Nagyon úgy fest, hogy rossz helyre jöttem. Elnézést.}
 {304}{}{Egy pillanat, még nem fejeztem be a mondókámat! Én...}
@@ -71,20 +71,20 @@
 {340}{write13}{Az egyik fiam... Richard, nemrég elhunyt. Drog túladagolás. Jet...}
 {341}{}{Miben segíthetek?}
 {342}{}{Ööö... Nem igazán látom, miben se...}
-{350}{}{Meg akarom tudni, melyik díler nyomta bele Richard-ba azt a SZART. Akármikor kiküldöm a srácaimat, hogy nézzenek utána, semmit nem tudnak felmutatni. Lehet, hogy egy nem Wright vérbõl való ember képes lenne valamit találni.}
+{350}{write14}{Meg akarom tudni, melyik díler nyomta bele Richard-ba azt a SZART. Akármikor kiküldöm a srácaimat, hogy nézzenek utána, semmit nem tudnak felmutatni. Lehet, hogy egy nem Wright vérbõl való ember képes lenne valamit találni.}
 {351}{}{Ööö, "Belenyomta valaki?"}
 {352}{}{Elvállalom a munkát.}
 {353}{}{Nem, ez a munka nem fekszik nekem. Inkább megyek.}
-{360}{}{(Elvörösödik.) Az én fiaim tiszták, és tudják hogy távol kell tartaniuk maguktól azt a szart, különben megölném õket. Erre mi történik? Richie meghal túladagolásban... Valaki egy tonna Jetet tömött bele, olyan sokat, hogy Jet-gõz jött ki az orrán.}
+{360}{write15}{(Elvörösödik.) Az én fiaim tiszták, és tudják hogy távol kell tartaniuk maguktól azt a szart, különben megölném õket. Erre mi történik? Richie meghal túladagolásban... Valaki egy tonna Jetet tömött bele, olyan sokat, hogy Jet-gõz jött ki az orrán.}
 {361}{}{Hát... ez nem feltétlenül jelenti azt, hogy valaki más felelõs érte. A fia is túladagolhatta magát. A Jet nagyon addiktív.}
 {362}{}{Hmmm. Elvállalom a munkát.}
-{370}{}{(Rábólint.) Rendben van. Hallgass ide: Meg kell találnod a fiam gyilkosát! Ne essen bántódása... csak gyere vissza és MONDD el a hullajelölt nevét. (Ádázul néz rád.) Onnantól majd mi intézzük a dolgokat.}
+{370}{write16}{(Rábólint.) Rendben van. Hallgass ide: Meg kell találnod a fiam gyilkosát! Ne essen bántódása... csak gyere vissza és MONDD el a hullajelölt nevét. (Ádázul néz rád.) Onnantól majd mi intézzük a dolgokat.}
 {371}{}{Még nem beszéltünk az árról.}
 {372}{}{Van valami elképzelése, ki tehette?}
 {373}{}{Találjam meg azt az embert, akitõl Richard a Jetet kapta, ne bántsam, csak jöjjek vissza és közöljem a nevét. Megértettem.}
-{380}{}{Igazad van... mivel NAGY SZAVAKON kívül még semmit nem mutattál fel, nincs ideje az árról beszélnünk. Ellenben lehetõvé teszem számodra, hogy bebizonyítsd a rátermettségedet. Végezd el a munkát, a pénz pedig ne aggasszon! Wrightként a szavamat adom.}
+{380}{write17}{Igazad van... mivel NAGY SZAVAKON kívül még semmit nem mutattál fel, nincs ideje az árról beszélnünk. Ellenben lehetõvé teszem számodra, hogy bebizonyítsd a rátermettségedet. Végezd el a munkát, a pénz pedig ne aggasszon! Wrightként a szavamat adom.}
 {383}{}{Akkor felejtse el. Csak a bolondok dolgoznak semmiért. Le is léptem...}
-{390}{}{(A szeme villámokat szór.) Nincs... mindenki be van tojva, hogy egy... Wrighttal szóba álljon. A helyedben kikérdeznék néhány renói drogdílert, hátha tudnak valamit. Az a Jet nem a SEMMIBÕL jött.}
+{390}{write18}{(A szeme villámokat szór.) Nincs... mindenki be van tojva, hogy egy... Wrighttal szóba álljon. A helyedben kikérdeznék néhány renói drogdílert, hátha tudnak valamit. Az a Jet nem a SEMMIBÕL jött.}
 {391}{}{Gyanakszik valamelyik dílerre?}
 {393}{}{Nézze, ez a munka nagyon nem fekszik nekem. Inkább lelépek...}
 {400}{write19}{Már megint te vagy? Rájöttél, ki ölte meg a fiamat?}
@@ -94,7 +94,7 @@
 {404}{}{Rakétás Renesco, a vén fószer tette.}
 {405}{}{Kis Jesus Mordino a ludas.}
 {406}{}{A fia nem túladagolástól halt meg, hanem megmérgezték.}
-{415}{}{Valóban? Azt rebesgetik, az a gazfickó már meghalt, de azt hiszem, ez nem újdonság számodra. MONDTAM, hogy a haja szála se görbüljön, erre elcseszed! Most MEGHALSZ!}
+{415}{write20}{Valóban? Azt rebesgetik, az a gazfickó már meghalt, de azt hiszem, ez nem újdonság számodra. MONDTAM, hogy a haja szála se görbüljön, erre elcseszed! Most MEGHALSZ!}
 {416}{}{Várjon...}
 {417}{}{Ó, hát igen...}
 {425}{write21}{Annak a gazembernek ez volt az utolsó napja. Reggelre meghal. Persze sokat fog szenvedni...}
@@ -106,8 +106,8 @@
 {437}{}{Itt van számodra némi zsebpénz, lõszer meg egy kis pia a magánraktáramból... és ha érdekel, egy újabb munka.}
 {438}{}{Érdekel a dolog.}
 {439}{}{Nem, köszönöm. Szép napot magának.}
-{445}{}{Ha még egyszer úgy idejössz, vadember, hogy nem csináltad meg a feladatot, fellógatunk a Golgotán! SENKI nem fogja az én idõmet pazarolni. Megértetted?}
-{446}{}{Ha azt hiszed, vadember, hogy úgy táncolok, ahogy fütyülsz, nagyon tévedsz. Elég volt a baromságaidból! (Kiabálni kezd.) Fiúk! Ide mindenki!}
+{445}{write24}{Ha még egyszer úgy idejössz, vadember, hogy nem csináltad meg a feladatot, fellógatunk a Golgotán! SENKI nem fogja az én idõmet pazarolni. Megértetted?}
+{446}{write25}{Ha azt hiszed, vadember, hogy úgy táncolok, ahogy fütyülsz, nagyon tévedsz. Elég volt a baromságaidból! (Kiabálni kezd.) Fiúk! Ide mindenki!}
 {447}{}{Megértettem.}
 {448}{}{Mr. Wright, nem én vagyok az, aki megfelel erre a feladatra. Találjon valaki mást helyettem!}
 {449}{}{Bassza meg a munkát, bassza meg a halott, drogos fiát, és egyáltalán... baszódjon meg ott ahol van! Megyek a büdös francba innen!}
@@ -121,13 +121,13 @@
 {470}{}{Köszönöm, de ez engem nem érdekel. Viszlát!}
 {471}{}{Már sikerült bejutnom a bázisra. Egy csomó fegyver és katonai felszerelés van odabenn, mind csak arra vár, hogy elvigye valaki.}
 {472}{}{Már sikerült bejutnom a bázisba. A probléma az, hogy történet egy kis... baleset... az egész bázis szennyezetté vált.}
-{480}{}{(Mr. Wright arca megfeszül egy pillanatra, aztán horkant egyet.) Heh. Nem igazán. A fickók, akiktõl szereztem a térképet, halottak. Elég tökös gyerekek voltak, de amikor be akartak jutni a bázisba, kinyiffantak.}
+{480}{write27}{(Mr. Wright arca megfeszül egy pillanatra, aztán horkant egyet.) Heh. Nem igazán. A fickók, akiktõl szereztem a térképet, halottak. Elég tökös gyerekek voltak, de amikor be akartak jutni a bázisba, kinyiffantak.}
 {481}{}{EGYÁLTALÁN be sem jutottak?}
-{485}{}{Mielõtt végleg kilehellte volna a lelkét... az egyetlen túlélõ azt mondta... hogy valami szuper lövegtornyok védik a bejáratot. A legtöbb emberét megölték.}
+{485}{write28}{Mielõtt végleg kilehellte volna a lelkét... az egyetlen túlélõ azt mondta... hogy valami szuper lövegtornyok védik a bejáratot. A legtöbb emberét megölték.}
 {486}{}{Mi történt a túlélõvel?}
 {487}{}{Hmmmm. Akkor jó lesz vigyáznom. Mellesleg elfogadom a megbízatást.}
 {488}{}{Felejtse el! Arról nem volt szó, hogy ez ennyire veszélyes.}
-{495}{}{Ó, a vén Sam Pritchard? Szomorú történet az övé. Egyik éjszaka leitta magát, és megemlítette Keith fiamnak, hogy megtalálták azt a bázist. Miután lerajzolta a térképet egész véletlenül MEGHALT. Most a Golgotán nyugszik.}
+{495}{write29}{Ó, a vén Sam Pritchard? Szomorú történet az övé. Egyik éjszaka leitta magát, és megemlítette Keith fiamnak, hogy megtalálták azt a bázist. Miután lerajzolta a térképet egész véletlenül MEGHALT. Most a Golgotán nyugszik.}
 {496}{}{Úgy látszik, Reno hemzseg a szomorú történetektõl. Elfogadom a megbízatást.}
 {497}{}{Tudja, éppen az ilyen sztorik szoktak kijózanítani, hogy még véletlenül se fogadjam el az ehhez hasonló munkákat. Na, legyen jó, Wright.}
 {505}{write30}{(A fejét ingatja...) Nem örülök. Ha meggondolnád magad, látogass meg újra!}
@@ -135,7 +135,7 @@
 {515}{write31}{(Wright, amikor meglát, elmosolyodik.) Meggondoltad magad az ajánlatomat illetõen?}
 {516}{}{Mi is volt az az ajánlat?}
 {517}{}{Nem, csak beugrottam. Már megyek is.}
-{525}{}{(Mosolyogva bólogat.) Rendben van. Ha sikerült bejutnod, látogass meg újra és megjutalmazlak. Ami pedig a bázis pontos helyét illeti... indulj észak felé, aztán... (Megadja a katonai bázis kordinátáit.)}
+{525}{write32}{(Mosolyogva bólogat.) Rendben van. Ha sikerült bejutnod, látogass meg újra és megjutalmazlak. Ami pedig a bázis pontos helyét illeti... indulj észak felé, aztán... (Megadja a katonai bázis kordinátáit.)}
 {526}{}{Rendben. Megyek felderíteni a terepet. Ha bejutottam, újra felkeresem magát.}
 {535}{write33}{Ah, te vagy az? Hoztál valami jó hírt? Sikerült bejutnod abba a katonai bázisba?}
 {536}{write34}{Ha újra idejössz és még mindig nem jutottál be, nagyon megjárod.}
@@ -144,10 +144,10 @@
 {539}{}{Bejutottam a bázisra, de történt egy kis... baleset... a bázist súlyos szennyezés érte.}
 {540}{}{Sajnálom. Ha majd bejutok a katonai bázisba, újra visszajövök.}
 {541}{}{Csessze meg a megbízatását, meg magát is. Lépek ezerrel!}
-{550}{}{Ha még nem végeztél a rád bízott munkával, akkor mi a fészkes fenét keresel itt?! Az a dolgod, hogy betörj abba a bázisba! Amíg ez nem történt meg, ne gyere folyton-folyvást vissza!}
+{550}{write35}{Ha még nem végeztél a rád bízott munkával, akkor mi a fészkes fenét keresel itt?! Az a dolgod, hogy betörj abba a bázisba! Amíg ez nem történt meg, ne gyere folyton-folyvást vissza!}
 {551}{}{Rendben, amint bejutottam a katonai bázisba, visszajövök.}
-{560}{}{Ha még egyszer visszajössz anélkül, hogy a rádbízott feladatot megcsináltad volna, a Golgotán fogod végezni. SENKI nem fecsérelheti a drága idõmet! Megértetted?}
-{561}{}{Sajnálod? SAJNÁLOD? Ezúttal ez nem fog kirángatni a bajból, te elõember! Ha azt hiszed, hogy büntetlenül fecsérelheted az idõmet, nagyon tévedsz! Szerzek szépen valakit, aki mostantól betölti a helyedet! (Az ajtó felé kiált.) Fiúk! Gyertek ide gyorsan!}
+{560}{write36}{Ha még egyszer visszajössz anélkül, hogy a rádbízott feladatot megcsináltad volna, a Golgotán fogod végezni. SENKI nem fecsérelheti a drága idõmet! Megértetted?}
+{561}{write37}{Sajnálod? SAJNÁLOD? Ezúttal ez nem fog kirángatni a bajból, te elõember! Ha azt hiszed, hogy büntetlenül fecsérelheted az idõmet, nagyon tévedsz! Szerzek szépen valakit, aki mostantól betölti a helyedet! (Az ajtó felé kiált.) Fiúk! Gyertek ide gyorsan!}
 {562}{}{Megértettem. Ha kész vagyok, visszajövök.}
 {575}{}{. Tetszik, tetszik. Van stílusa. Mostantól, ha beugrasz a Cat's Paw-ba vagy a New Reno-i fegyerboltba, jó elbánásban lesz részed. Ha ingyen itóka kell, látogasd meg a vasútállomást is. Mindenben ellátlak.}
 {576}{}{Köszönöm. Így lesz.}
@@ -163,15 +163,15 @@
 {601}{}{Értem. Hát csak úgy beugrottam, Mr. Wright. Vigyázzon magára, uram!}
 {610}{write44}{Hogy mérges vagyok-e? Hogy a francba ne lennék! A feleségem berontott az egyik szeszfõzdémbe. Nem tudom, hogy a jó életbe talált rá, de...}
 {611}{write45}{Hogy mérges vagyok-e? Hogy a francba ne lennék! Valami istenverte barom berontott az egyik szeszfõzdémbe. Nem tudom, hogy a jó életbe rombolta szét, de...}
-{612}{}{Hogy mérges vagyok-e? Hogy a francba ne lennék! A kuncsaftjaim folyamatosan kihalnak... szó szerint. Valami nem stimmel az alkohollal, szerintem az öli a népet. Lehet, hogy az érlelési folyamat mérget termel...}
+{612}{write46}{Hogy mérges vagyok-e? Hogy a francba ne lennék! A kuncsaftjaim folyamatosan kihalnak... szó szerint. Valami nem stimmel az alkohollal, szerintem az öli a népet. Lehet, hogy az érlelési folyamat mérget termel...}
 {613}{}{Valószínûleg véletlenül bukkant rá. Kétségtelenül a vakszerencse vezette oda! Nem hiszem, hogy bárki is elmondta volna neki. Nagyon valószínûtlen.}
 {614}{}{Hát azok a régi gépek folyton lerobbannak! Nem hiszem, hogy valaki készakarva csinálta. Nagyon valószínûtlen.}
 {615}{}{Hát nem hiszem, hogy bármi köze lenne a tartályokban talált levágott radskorpió farokhoz. Erõsen kétlem.}
-{620}{}{Fura, hogy kérded. A fiam szerzett egy fegyvert valahonnan... szerintem valamelyik család mûve ez, hogy esetleg véletlenül lelõje magát vagy engem. Ha elkapom azt a disznót, aki csinálta...}
+{620}{write47}{Fura, hogy kérded. A fiam szerzett egy fegyvert valahonnan... szerintem valamelyik család mûve ez, hogy esetleg véletlenül lelõje magát vagy engem. Ha elkapom azt a disznót, aki csinálta...}
 {621}{}{Öö, egy fegyvert? Tényleg? Igaza lehet, uram, valószínûleg a másik családból adhatta valaki a srácnak. Nehéz lesz amúgy kinyomozni. Én nem vacakolnék ezzel.}
 {625}{write48}{(Bólogat.) Valószínûleg nem ügy. Nos, hát...}
 {626}{}{Hogyne. Hát én csak úgy benéztem, Mr. Wright. Vigyázzon magára, uram!}
-{630}{}{(A homlokát ráncolja.) Amennyire én látom, valószínûleg egy Mordino díler volt... az az átkozott család bitorolja majdnem az egész renói Jet-piacot. Én benéznék a Desperadóba, és utánanéznék, miféle dílerek szoktak ott henyélni.}
+{630}{write49}{(A homlokát ráncolja.) Amennyire én látom, valószínûleg egy Mordino díler volt... az az átkozott család bitorolja majdnem az egész renói Jet-piacot. Én benéznék a Desperadóba, és utánanéznék, miféle dílerek szoktak ott henyélni.}
 {640}{write50}{Mi...? "Megmérgezték?" Mi a fészkes nyavalyáról beszélsz te itten?}
 {641}{}{Megvizsgáltam a fia holttestét. Nem Jet ölte meg... a testén még mindig radskorpió-méreg nyomai voltak felfedezhetõk.}
 {642}{}{Megtaláltam azt a Jet-ampullát, amit Richard használt... ööö, amit Richard-on használtak. Radskorpió-méreg nyomait lehet rajta felfedezni.}
@@ -187,20 +187,20 @@
 {663}{}{Egy pillanat! Nem tudnánk ezt emberi módon megbeszélni?}
 {664}{}{Késsekkel nemigen fognak engem bántalmazni...}
 {665}{}{Elnézést kérek. Találkám van a kijárattal.}
-{670}{}{Tegyük fel, hogy elhiszem ezt... nem mintha úgy lenne... de akkor mégis ki MÉRGEZTE MEG a fiamat? És miért fárasztották magukat, hogy Jetet adjanak neki?}
+{670}{write54}{Tegyük fel, hogy elhiszem ezt... nem mintha úgy lenne... de akkor mégis ki MÉRGEZTE MEG a fiamat? És miért fárasztották magukat, hogy Jetet adjanak neki?}
 {671}{}{Azt mondják, hogy a Salvatorék voltak. Radskorpió méreggel dúsított Jetet adtak be neki, aztán otthagyták, hogy maga találjon rá.}
 {672}{}{Nem tudom, melyik Salvatore tette. Renesco összetákolt nekik egy kis Jetet, de nem tudta, hogy az ön fia megmérgezésére fogják használni.}
 {673}{}{Nem tudom.}
 {680}{write55}{De mégis mi a francért csinálnának ilyet?}
 {681}{}{Amennyire én látom, a renói Jet-forgalmat a Mordino család tartja kézben. Természetes, hogy õket vádolná a túladagolással... utána szépen kitör a háború. Ha nem is irtják ki egymást, mindenképpen meggyengülnek a harcban. Ez megkönnyíti a Salvatorék életét... ezután már csak a Bishop családdal kell elbánniuk.}
 {682}{}{Hát nem tudom. Talán meg kéne õket kérdezni.}
-{690}{}{(Hosszú ideig bámul rád, aztán száraz nevetés hagyja el a száját.) Megadod a választ, és semmit sem tehetek a megoldás érdekében. A Salvatorék... hogy a franc esne beléjük! (Mély lélegzetet vesz.)}
+{690}{write56}{(Hosszú ideig bámul rád, aztán száraz nevetés hagyja el a száját.) Megadod a választ, és semmit sem tehetek a megoldás érdekében. A Salvatorék... hogy a franc esne beléjük! (Mély lélegzetet vesz.)}
 {691}{}{Mi a gond?}
 {692}{}{Mi az hogy "semmit sem tehetek a megoldásért"? Mit ért ezalatt?}
-{700}{}{Tudod, hogy azok a Salvatore kutyák milyen fegyvereket hordanak, barátom? Azokat az istenverte fényhozókat. Egyetlenegy Salvatore, akinek a kezében egy olyan vacak van, szempillantás alatt ki tudja irtani az egész családomat. Ezt ellensúlyozandó, szükségem lenne egy...}
+{700}{write57}{Tudod, hogy azok a Salvatore kutyák milyen fegyvereket hordanak, barátom? Azokat az istenverte fényhozókat. Egyetlenegy Salvatore, akinek a kezében egy olyan vacak van, szempillantás alatt ki tudja irtani az egész családomat. Ezt ellensúlyozandó, szükségem lenne egy...}
 {701}{}{Hogy mondod?}
 {702}{}{Ne aggódjon emiatt, már rég lenyomtam az egész Salvatore klánt.}
-{710}{}{Hah! A Renóiakat talán, de sokat kell tanulnod még a családokról... Reno határain túl még számos Salvatore vegetál, és ha csak egy is életben marad, már bajt jelent. Ahhoz, hogy legyõzzük õket, szükségem van egy...}
+{710}{write58}{Hah! A Renóiakat talán, de sokat kell tanulnod még a családokról... Reno határain túl még számos Salvatore vegetál, és ha csak egy is életben marad, már bajt jelent. Ahhoz, hogy legyõzzük õket, szükségem van egy...}
 {720}{write59}{(A szemöldökét még jobban összehúzza.) Ennek nagyon olyan szaga van, mint egy nagy rakás brahminszarnak...}
 {721}{}{Nem hisz nekem? Nézze, én megvizsgáltam a fia holttestét és bûzlött a radskorpió méregtõl.}
 {722}{}{Bízzon bennem... a fiát MEGMÉRGEZTÉK. Nem tudom, kicsoda, de valaki nagy energiákat ölt abba, hogy Jet túladagolásnak látszódjon.}
@@ -216,3 +216,14 @@
 {5580}{}{. Menj el a Cat's Paw-ba és a New Reno-i fegyverboltba... mondd meg nekik, hogy én küldtelek, és majd ellátnak. Most már családtag vagy... a mi családunk tagja, és egész Reno tudni fogja ezt!}
 {5590}{}{...mindenki jól bánik veled? Nincs semmi probléma?}
 {6467}{}{ zúz!}
+
+{1241}{write1}{(Az idõs ember arcát ráncok borítják... úgy tûnik, a zord arckifejezésen kívül minden egyéb érzelmet számûzött az arcáról. Tömött õsz hajában már csak néhány barna csík látszik.) Beszélj, vadember! Ki vagy és mit akarsz?}
+{1242}{write2}{(Az idõs ember arcát ráncok borítják... úgy tûnik, a zord arckifejezésen kívül minden egyéb érzelmet számûzött az arcáról. Tömött õsz hajában már csak néhány barna csík látszik.) Beszélj, hajcsár! Ki vagy és mit akarsz?}
+{1275}{write4}{(Amint Mr. Wright észrevesz, eltorzul az arca és üvöltözni kezd.) Fiúk! Itt egy látogató, aki helyet szeretne bérelni a Golgotán! Ide mindenki!}
+{1276}{write4}{(Mr. Wright eltorzult arccal üvöltözni kezd.) Fiúk! Itt egy látogató, aki helyet szeretne bérelni a Golgotán! Ide mindenki!}
+{1321}{write10}{A Wright család az Wright család! Nem víz folyik az ereinkben. (Fitymálló arccal néz rád.) Szerinted mire fel akarnék egy pusztai hulladékot a családomba fogadni? Már tele vagyok bérencekkel!}
+{1322}{write11}{A Wright család az Wright család! Nem víz folyik az ereinkben. (Fitymálló arccal néz rád.) Szerinted mire fel akarnék egy pusztából szalajtott picsát a családomba fogadni? Éppen elég kurvám van már, akik egész Észak Kaliforniát végigszopják, ha kell.}
+{1435}{write22}{Leköteleztél... Leköteleztél! Itt van számodra némi zsebpénz, lõszer meg egy kis pia a magánraktáramból... és ha érdekel, egy újabb munka.}
+{1436}{write23}{Mielõtt belemennénk a részletekbe, intézzük el a mocskos anyagiakat... Itt van számodra némi zsebpénz, lõszer meg egy kis pia a magánraktáramból... és ha érdekel, egy újabb munka.}
+{1660}{write52}{Te hullarabló féreg... kiérdemeltél magadnak egy szép kis helyet a Golgotán. Mármint ha az összes darabkádat megtalálják. (Kiabálni kezd.) Fiúk! Gyorsan ide! Hozzátok a késeket!}
+{1661}{write53}{Te hullarabló ringyó... kiérdemeltél magadnak egy szép kis helyet a Golgotán. Mármint ha az összes darabkádat megtalálják. (Kiabálni kezd.) Fiúk! Gyorsan ide! Hozzátok a késeket!}

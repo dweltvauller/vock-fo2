@@ -31,11 +31,11 @@
 {130}{plant9}{Naaagyszerû! Nagyon, nagyon hálás vagyok! Szerezz egy ásót, és gyere vissza! Ha megvagyunk, talán elmondok neked egy titkot. Barátom, remélem, tovább virágzol!}
 {131}{}{Ööö, persze. Viszlát!}
 {132}{}{Meggondoltam magam.}
-{133}{}{Óh, igen, a professzor. Õ nevelt fel kicsi spórából... hamar felfogtam, ha rájön az értelmi képességeimre, felszabdal, hogy megvizsgáljon. Ezért inkább tettetem a hülyét, hogy kiültessen ide. Jó itt... de szeretnék egy kicsit kinyújtózni. Átültetve lenni valahova máshova...}
+{133}{plant10}{Óh, igen, a professzor. Õ nevelt fel kicsi spórából... hamar felfogtam, ha rájön az értelmi képességeimre, felszabdal, hogy megvizsgáljon. Ezért inkább tettetem a hülyét, hogy kiültessen ide. Jó itt... de szeretnék egy kicsit kinyújtózni. Átültetve lenni valahova máshova...}
 {134}{}{"Kinyújtózni." Hát persze.}
 {135}{}{Értem. Mit akarsz?}
 {136}{}{Öö... izé. Mennem kell. Viszlát!}
-{137}{}{Szóval még megvan a skorpiója? Az egy aljas kis sakkjátékos... ugat is, harap is, ha érted, mire gondolok... de én tudom, hogyan lehet legyõzni. Ha megteszel nekem egy szívességet, elmondom.}
+{137}{plant11}{Szóval még megvan a skorpiója? Az egy aljas kis sakkjátékos... ugat is, harap is, ha érted, mire gondolok... de én tudom, hogyan lehet legyõzni. Ha megteszel nekem egy szívességet, elmondom.}
 {138}{}{Tényleg? Hogyan?}
 {139}{}{Ez érdekes. Egy sakkjátékos növény. Milyen prózai. Na, viszlát!}
 {140}{plant12}{Kedves barátom, ha átültetsz az öreg ghoulok kertjébe, olyan boldog leszek, hogy megosztom veled mélyen gyökerezõ sakktudásomat.}
@@ -45,7 +45,7 @@
 {144}{}{Sakk?}
 {145}{}{Mi volt az, amit a sakkról említettél?}
 {146}{}{Viszlát!}
-{147}{}{Nos, arról van szó, hogyan lehet legyõzni a professzor skorpióját sakkban. Nincs ennél egyszerûbb dolog, barátom. A Repülõ Máj Támadás olyan annak a rovarnak, mint egy légypapír - belekerül és nem tud szabadulni belõle. A gyõzelem garantált.}
+{147}{plant14}{Nos, arról van szó, hogyan lehet legyõzni a professzor skorpióját sakkban. Nincs ennél egyszerûbb dolog, barátom. A Repülõ Máj Támadás olyan annak a rovarnak, mint egy légypapír - belekerül és nem tud szabadulni belõle. A gyõzelem garantált.}
 {148}{}{Köszi! Pá!}
 {149}{}{Kösz az infót. Viszlát!}
 {150}{plant15}{Barátom! Eleget süt-e rád a nap? Remélem, szépen virágzik az életed? Készen állsz a költöztetésre? Biztosíthatlak, én igen!}
@@ -55,13 +55,13 @@
 {154}{}{Meggondoltam magam. Nem segítek neked.}
 {155}{plant16}{Olyan izgatott vagyok, hogy mindjárt összespórázom magam! Menjünk!}
 {156}{}{-kész-}
-{157}{}{Kár, nagy-nagy kár. Remélem, meggondolod magad. Remélem, határozatlanságod pollenjét messze viszi a szél. Szép napot!}
+{157}{plant17}{Kár, nagy-nagy kár. Remélem, meggondolod magad. Remélem, határozatlanságod pollenjét messze viszi a szél. Szép napot!}
 {158}{}{Ööö.}
 {159}{}{Szép napot!}
-{160}{}{Óóó... a talaj itt annyira... más. Tisztább valahogy. Talán azért, mert nem kell megosztanom másokkal. Ahhh. Ó, igen! Ha valaha találkozol a professzorral és a skorpiójával, emlékezz erre a sakklépésre: Repülõ Máj Támadás a neve, és a skorpió nem tud ellene mit lépni.}
+{160}{plant18}{Óóó... a talaj itt annyira... más. Tisztább valahogy. Talán azért, mert nem kell megosztanom másokkal. Ahhh. Ó, igen! Ha valaha találkozol a professzorral és a skorpiójával, emlékezz erre a sakklépésre: Repülõ Máj Támadás a neve, és a skorpió nem tud ellene mit lépni.}
 {161}{}{Köszi!}
 {162}{}{Kösz. Kipróbálom. Viszlát!}
-{163}{}{Megsúgok még valamit: véletlenül tudom, hogy a Typhon nevû ghoul, itt a házban, ismeri valamilyen kincsnek a rejtekhelyét. Talán jól jöhet még valamikor.}
+{163}{plant19}{Megsúgok még valamit: véletlenül tudom, hogy a Typhon nevû ghoul, itt a házban, ismeri valamilyen kincsnek a rejtekhelyét. Talán jól jöhet még valamikor.}
 {164}{}{Köszi! Páá!}
 {165}{plant20}{Csak nem meggondoltad magad? Segítesz?}
 {166}{}{Ige'!}

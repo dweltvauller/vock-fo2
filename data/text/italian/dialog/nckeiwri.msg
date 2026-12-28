@@ -39,7 +39,7 @@
 {355}{}{Nah... noi non assumiamo degli sgherri come fanno le altre famiglie. Non adesso, almeno. }
 {356}{}{Nah... noi non trattiamo con la feccia schiavista come fanno le altre famiglie. }
 {357}{}{Faresti meglio ad andartene.}
-{358}{}{Non me ne andro' finche' non avro' visto il sig. Wright.}
+{358}{}{Non me ne andro' finche' non avro' visto il signor Wright.}
 {359}{}{D'accordo.}
 {365}{keith20}{Nah, io credo proprio che tu te ne ANDRAI subito, perche' hai proprio la faccia di uno cui piace vivere. Adesso smamma.}
 {366}{}{NON me ne vado.}
@@ -48,7 +48,7 @@
 {376}{}{Vuoi la RISSA, RAGAZZO?! Vuoi la RISSA?! Allora fatti SOT --}
 {380}{keith22}{Uh... cos'e' successo? Si e' cacciata di nuovo in qualche guaio?}
 {381}{}{No. Le succede spesso?}
-{383}{}{No, non preoccuparti. A dopo, Keith.}
+{383}{}{No, era solo curiosita'. A dopo, Keith.}
 {390}{keith23}{A volte. E' sempre li' che urla e predica contro i demoni dell'alcol, del gioco e di un sacco di altre cose. A volte fa proprio un bel casino e papa' si arrabbia molto.}
 {391}{}{Tua madre sa di cosa si occupa la vostra famiglia?}
 {392}{}{Lo credo. Beh, grazie per aver parlato con me, Keith.}
@@ -61,11 +61,11 @@
 {430}{keith27}{Quasi tutte le altre famiglie vendono Jet; potrebbe essere stato uno dei loro uomini. La maggior parte degli spacciatori sono dei Mordino, pero', dal momento che sono loro i maggiori produttori di Jet. Scommetto che e' stato uno di loro.}
 {431}{}{Sospetti di qualche spacciatore in particolare?}
 {432}{}{Potresti parlarmi un po' di Richard?}
-{440}{keith28}{Penso che sia stato uno di questi: Jimmy J lo Sfregiato sulla seconda strada, quel vecchio figlio di puttana di Renesco nella Zona Ovest... e anche Jules spaccia vicino all'entrata della citta', ma di solito vende la roba soltanto ai turisti idioti. Poi c'e' Little Jesus Mordino.}
+{440}{keith28}{Parecchi: Jimmy J lo Sfregiato sulla Seconda Strada, quel vecchio figlio di puttana di Renesco nel West End... e anche Jules spaccia vicino all'entrata della citta', ma di solito vende la roba soltanto ai turisti idioti. Poi c'e' Little Jesus Mordino.}
 {441}{}{Little Jesus Mordino?}
 {442}{}{Puoi dirmi qualcos'altro a proposito di Richard?}
 {443}{}{Grazie delle informazioni, Keith.}
-{450}{keith29}{Un ragazzo tranquillo e pulito. Si teneva lontano dai guai, e, per essere un Wright, e' una cosa non da poco. L'abbiamo sepolto nella piana del Golgotha qualche tempo fa, ma nonostante cio' la mamma non vuole che la sua camera venga toccata. Non riesce a farsene una ragione...}
+{450}{keith29}{Un ragazzo tranquillo, un ragazzo pulito. Stava lontano dai guai, e per un Wright e' gia' qualcosa. L'abbiamo seppellito nelle pianure di Golgotha un po' di tempo fa, ma nonostante tutto, mamma non vuole ancora che la sua stanza venga toccata. Le costa lasciarlo andare, capisci?}
 {451}{}{Qual era la sua camera? Pensi che a tua madre darebbe fastidio se ci dessi un'occhiata?}
 {452}{}{Sospetti di qualche spacciatore in particolare?}
 {454}{}{Sepolto nel Golgotha, eh? Hmmm. Grazie delle informazioni, Keith.}
@@ -77,3 +77,8 @@
 {1220}{}{. Come va?}
 {1252}{}{. Sei trattato col dovuto rispetto? C'e' qualcosa che posso fare per te?}
 {1253}{}{. Ti dobbiamo un grosso favore, e gli Wright onorano sempre i loro debiti. Cosa posso fare per te?}
+
+{1350}{keith3}{Ehi. Come va?}
+{1352}{keith9}{Grazie per aver scoperto chi ha ucciso Richard. Ti dobbiamo un grosso favore, e gli Wright onorano sempre i loro debiti. Cosa posso fare per te?}
+{1355}{keith18}{Nah... noi non assumiamo degli sgherri come fanno le altre famiglie. Non adesso, almeno. Faresti meglio ad andartene.}
+{1356}{keith19}{Nah... noi non trattiamo con la feccia schiavista come fanno le altre famiglie. Faresti meglio ad andartene.}

@@ -232,7 +232,7 @@
 {331}{}{W porz¹dku... masz dla mnie jeszcze jak¹œ pracê?}
 {332}{}{Œwietnie. Mam kilka pytañ...}
 {333}{}{Dziêki. Interesy z tob¹ to czysta przyjemnoœæ.}
-{334}{}{Tak, w³aœciwie... potrzebujê kogoœ, kto wybra³by siê do RNK. Ostatnio dotar³y do nas wieœci, ¿e RNK roœnie w si³ê wojskow¹. Bez wzglêdu na prawdziwoœæ tych pog³osek, potrzebujê kogoœ, kto odby³by podró¿ do RNK i wróci³ ze swie¿ym raportem.}
+{334}{STARK81}{Tak, w³aœciwie... potrzebujê kogoœ, kto wybra³by siê do RNK. Ostatnio dotar³y do nas wieœci, ¿e RNK roœnie w si³ê wojskow¹. Bez wzglêdu na prawdziwoœæ tych pog³osek, potrzebujê kogoœ, kto odby³by podró¿ do RNK i wróci³ ze swie¿ym raportem.}
 {335}{}{¯aden problem. Ju¿ zrobione.}
 {336}{}{Po prostu wybraæ siê do RNK i wróciæ?}
 {337}{}{Niewa¿ne. Mam kilka innych pytañ...}
@@ -332,3 +332,9 @@
 {1224}{STARK50}{Naprawdê? Wiêc, nie bêd¹ nam ju¿ zagra¿aæ?}
 {1251}{}{W³aœciwie, to ju¿ mi siê uda³o powstrzymaæ NajeŸdŸców. Ich przewodnik nie bêdzie im wiêcej przewodzi³ przez góry. Bez niego nigdy nie znajd¹ drogi.}
 {1422}{}{Có¿, zgadzam siê. Tak bêdzie dla nich lepiej. Do widzenia.}
+
+{7700}{STARK75}{Jeœli wci¹¿ bêd¹ truæ wody podskórne, bêdziemy zmuszeni do przeprowadzenia akcji militarnej. No to chcesz tê robotê, czy nie?}
+{7701}{STARK76}{Chcê wiedzieæ, jak du¿e s¹ szkody, które w okolicy wyrz¹dzi³o stopienie rdzenia w elektrowni. No to chcesz tê robotê, czy nie?}
+{7702}{STARK77}{Mo¿emy byæ w przysz³oœci zmuszeni do przedsiêwziêcia przeciwko nim akcji militarnej, szczególnie jeœli znów zaczn¹ zatruwaæ wody podskórne. No to chcesz tê robotê, czy nie?}
+{7703}{STARK78}{Ach tak? Ha. Có¿... no dobrze. Dobra robota. Skopiuj wszystkie informacje do mojego Pip-Boya, a ja wprowadzê je do komputerów patrolowych.}
+{7704}{STARK83}{Ach tak? Ha. Dobrze. Skopiuj wszystkie informacje do mojego Pip-Boya, a ja wprowadzê je do komputerów patrolowych.}

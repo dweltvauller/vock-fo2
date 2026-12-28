@@ -251,3 +251,18 @@
 {350}{}{Ztrácíš -4 max bodù zdraví.}
 {351}{}{Cooo? Já poøád necítit dobrá. Já teï jít spát.}
 {352}{}{Ehhhh... dobøe. Pá pá.}
+
+{1103}{andr1}{Vypadá to, že jste se do nìèeho pøipletl, pøíteli. Chcete, abych vás obvázal?}
+{1104}{andr2}{Páni... vypadá to, že jste se pøimotal do nìèeho ostøejšího, pøíteli. Chcete, abych vás obvázal?}
+{1105}{andr3}{Páni... vypadá to, že jste se pøimotal do poøádné bitky, pøíteli. Chcete, abych vás obvázal?}
+{1106}{andr4}{Bože...! Z vás ta krev pøímo støíká! Chcete, abych vás obvázal?}
+{1135}{andr56}{No... tak dobøe. To zní fér. Tak se do toho dáme. Jenom vás pøipojím k tomuhle starýmu Doktorovi... strète ruce do tìhlech úchytù, já vás pøikurtuju a zajistím svorky...}
+{1180}{andr57}{No... tak dobøe. To zní fér. Tak se do toho dáme. Jenom vás pøipojím k tomuhle starýmu Doktorovi... strète ruce do tìhlech úchytù, já vás pøikurtuju a zajistím svorky...}
+{1190}{andr19}{Jo, ten Auto-Dok vzadu v místnosti. Je to zápùjèka z mìsta. Obèas trochu neposlouchá, ale vìtšinou svou práci odvede. Vìtšinou.}
+{1191}{andr20}{Jo, ten Auto-Dok vzadu v místnosti. Je to zápùjèka z mìsta. V poslední dobì šlape jako hodinky, což je fajn. Pøi opakovaném použití ale trochu zlobí.}
+{1241}{andr32}{No, technicky vzato je "zesílený impantát" standardní podkožní implantát s voperovanými pláty pod kùži. Takže nejdøív budete potøebovat standardní podkožní implantát.}
+{1256}{andr35}{Všechny vaše køivky se zmìní na hrany, aspoò co já vím. Nacpání všech tìhlech plátù do vašeho tìla poznamená vaši charismu. Poøád máte zájem?}
+{1257}{andr36}{Až s vámi skonèím, budete mít všude hrany. Nacpání všech tìhlech plátù do vašeho tìla poznamená vaši charismu. Poøád máte zájem?}
+{1275}{andr39}{No, technicky vzato je "zesílený ohnivzdorný" standardní Phoenix implantát s termálními rozptylovaèi pøipevnìnými k membránách. Takže nejdøív budete potøebovat základní Phoenix implantát.}
+{1294}{andr59}{No... to zní fér. Tak dobøe, teï vás pøikurtuju ke starýmu Auto-Doku... snad není ten zásobník anestetik zase ucpanej... a pro jistotu se zakousnìte do tohohle kusu brahmíní kùže.}
+{1316}{andr58}{No... tak dobøe. To zní fér. Tak se do toho dáme. Jenom nastartuju starýho Doka... tady je položíme, pøikurtuju je a zajistím svorky...}

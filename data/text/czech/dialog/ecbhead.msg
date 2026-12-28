@@ -17,7 +17,7 @@
 {114}{bhead11}{Ti kamenožraví mravenci tady jistì každou chvíli budou a sežerou mì.}
 {115}{bhead12}{"Staò se velikou kamennou hlavou! Uvidíš svìt!" Takové kecy.}
 {116}{bhead13}{Nemám nejmenší tušení, jak jsem se ocitl uprostøed téhle pouštì.}
-{117}{}{Poøád nechápu, proè musím být tady uprostøed pouštì, zatímco ta druhá hlava
+{117}{bhead14}{Poøád nechápu, proè musím být tady uprostøed pouštì, zatímco ta druhá hlava
  si spokojenì hoví ve vesnici.}
 {118}{bhead15}{Tím chci øíct, že ji uctívají, èistí, lidé se k ní modlí... a já se mùžu akorát tak celý den dívat na písek.}
 {119}{bhead16}{Slyšel jsem, že se ti kluci na Velikonoèních ostrovech nemají špatnì.}

@@ -7,7 +7,7 @@
 {106}{bhead3}{Se fossi in te, "Prescelto", me ne andrei da qui.}
 {107}{bhead4}{Zzzzzz Snzzzzz Zzzzzzzzzz}
 {108}{bhead5}{ZZZZZZZzzzzzzzz}
-{109}{bhead6}{Zsnzzz...*snort*...zzzzsZZZZZ}
+{109}{bhead6}{Zsnzzz...*sbuffa*...zzzzsZZZZZ}
 {110}{bhead7}{Zzssnnnnnzzzzz}
 {111}{bhead8}{ZZZZzzzzzZZZZZ}
 {112}{bhead9}{Vorrei tanto poter vedere quello che c'e' alle mie spalle.}
@@ -15,7 +15,7 @@
 {114}{bhead11}{Sono sicuro che da un momento all'altro quelle formiche mangia-pietra arriveranno per divorarmi.}
 {115}{bhead12}{"Diventa una grande testa di pietra! Visita il mondo!" Che cavolate.}
 {116}{bhead13}{E' un mistero come io sia finito qui, in mezzo al deserto.}
-{117}{}{Continuo a non capire il motivo per il quale io debba rimanere qui in mezzo al deserto, mentre quell'altra testa se ne sta tranquilla e beata al villaggio.}
+{117}{bhead14}{Continuo a non capire il motivo per il quale io debba rimanere qui in mezzo al deserto, mentre quell'altra testa se ne sta tranquilla e beata al villaggio.}
 {118}{bhead15}{Cioe': viene venerata e pulita... rivolgono a lei le preghiere... tutto quello che faccio io e' guardare la sabbia per tutto il giorno.}
 {119}{bhead16}{Mi hanno detto che i tizi giu' all'Isola di Pasqua non se la passano tanto male.}
 {120}{bhead17}{Scommetto che Stonehenge ha piu' visitatori di me.}
@@ -52,7 +52,7 @@
 {151}{bhead40}{TI HO GIA' DATO UN REGALO.}
 {152}{bhead41}{SPARISCI!}
 {153}{bhead42}{Idiota.}
-{154}{bhead43}{COSA?! OSI RUBARE DA ME?!}
+{154}{bhead43}{COSA?! OSI DERUBARMI?!}
 {155}{bhead44}{MUORI!}
 {156}{}{Disintegra il giocatore con un'animazione di morte causata dal plasma.}
 {200}{}{(12 ore piu' tardi...)}

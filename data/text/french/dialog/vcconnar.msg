@@ -24,9 +24,9 @@
 {123}{}{Tu dois faire ce que t'as à faire.}
 {124}{cnr8}{Tu les as crus simplement sur parole ? Tu as beaucoup à apprendre de ce monde, mon ami.}
 {125}{}{Y a-t-il quelque chose que je puisse faire pour aider ?}
-{126}{}{Les gars de la Cité de l'Abri ne sont pas les plus valeureux. Tu leur montres le début d'une résistance et ils détalent comme des lapins. Si nous avions quelques armes, je pense qu'on pourrait les repousser.}
+{126}{cnr9}{Les gars de la Cité de l'Abri ne sont pas les plus valeureux. Tu leur montres le début d'une résistance et ils détalent comme des lapins. Si nous avions quelques armes, je pense qu'on pourrait les repousser.}
 {127}{}{Quelles sortes d'armes ?}
-{128}{}{Eh bien, je me débrouille bien avec un fusil de chasse, il m'en faudrait un, et nous avons ici quelques gars qui savent manier une arme automatique. Je pense que quatre armes de ce type feraient l'affaire.}
+{128}{cnr10}{Eh bien, je me débrouille bien avec un fusil de chasse, il m'en faudrait un, et nous avons ici quelques gars qui savent manier une arme automatique. Je pense que quatre armes de ce type feraient l'affaire.}
 {129}{}{Je vais voir ce que je peux faire.}
 {130}{cnr11}{On ne veut pas de toi ici. Pars maintenant.}
 {131}{}{J'ai changé d'avis. Que puis-je faire pour vous aider ?}
@@ -37,7 +37,7 @@
 {136}{}{Ouais, les voilà.}
 {137}{cnr13}{On a besoin de quatre fusils d'assaut et d'un fusil de chasse. Le plus vite tu nous les amèneras, le mieux ce sera.}
 {138}{}{Ok.}
-{139}{}{Avec ça, on sera capable de tenir cet endroit durant les prochains mois. Si jamais tu cherches à faire une escale dans ton voyage, tu seras toujours bienvenu ici.}
+{139}{cnr14}{Avec ça, on sera capable de tenir cet endroit durant les prochains mois. Si jamais tu cherches à faire une escale dans ton voyage, tu seras toujours bienvenu ici.}
 {140}{}{Pas d'quoi.}
 {141}{cnr43}{Bonjour ! Les choses vont bien. Nous allons nous mettre à travailler sur l'expansion de notre village durant les mois à venir.}
 {142}{}{Rebonjour ! Les choses se sont bien passées, comme tu vois. Regarde donc autour de toi si tu as le temps.}
@@ -50,13 +50,13 @@
 {149}{cnr46}{Dégage !!!}
 {150}{cnr47}{Que t'ai-je fait ?}
 {151}{cnr48}{Aide-moi !}
-{152}{}{S'il te plaît, fais ce que j'ai dit. Tiens, c'est tout l'argent qu'il nous reste. [Il te tend les $10 000.] Si tu ne nous aides pas, ils feront de nous des esclaves. Parle à Joe dans la Cité de l'Abri. Tu peux en général le trouver à l'intérieur du bar ou traînant dans les environs. Il saura quoi faire.}
+{152}{cnr17}{S'il te plaît, fais ce que j'ai dit. Tiens, c'est tout l'argent qu'il nous reste. [Il te tend les $10 000.] Si tu ne nous aides pas, ils feront de nous des esclaves. Parle à Joe dans la Cité de l'Abri. Tu peux en général le trouver à l'intérieur du bar ou traînant dans les environs. Il saura quoi faire.}
 {153}{}{Je m'en vais.}
 {154}{}{Puis-je te poser quelques questions ?}
 {155}{cnr18}{Certainement, que veux-tu savoir ?}
 {156}{}{D'où viennent ces monstres ?}
 {157}{}{Rien, salut.}
-{158}{}{Eh bien, une bande de Goules est arrivée dans notre village un jour. Elles marmonnaient au sujet d'un renouveau... en portant ces amulettes. [Il te montre une amulette de Ankh.] Les monstres nous protégeront désormais, disaient-elles. C'est depuis ce temps que les monstres sont là.}
+{158}{cnr19}{Eh bien, une bande de Goules est arrivée dans notre village un jour. Elles marmonnaient au sujet d'un renouveau... en portant ces amulettes. [Il te montre une amulette de Ankh.] Les monstres nous protégeront désormais, disaient-elles. C'est depuis ce temps que les monstres sont là.}
 {159}{}{Très intéressant, puis-je avoir une de ces amulettes ?}
 {160}{cnr20}{Bien sûr, elles nous en ont donné tellement ! Nous ne savons pas vraiment quoi en faire. Tiens, prends-en une.}
 {161}{}{Merci ! Salut.}

@@ -1,6 +1,6 @@
 {100}{}{Widzisz Larê.}
 {150}{}{Przewodzi temu gangowi.}
-{200}{}{Jestem Lara. Dowodzê t¹ band¹. Mam nadziejê, ¿e nie szukasz k³opotów, bo mo¿e ciê to drogo kosztowaæ.}
+{200}{larad1}{Jestem Lara. Dowodzê t¹ band¹. Mam nadziejê, ¿e nie szukasz k³opotów, bo mo¿e ciê to drogo kosztowaæ.}
 {201}{larad2}{Znowu ty? Czego potrzebujesz?}
 {202}{}{Szukam pracy.}
 {203}{}{Tak siê tylko rozgl¹dam.}
@@ -28,7 +28,7 @@
 {263}{}{Mo¿e póŸniej.}
 {270}{larad12}{Wróæ, jak zmienisz zdanie.}
 {271}{}{Dobrze.}
-{280}{}{Na wschód st¹d jest taki koœció³. Metzger kaza³ pewnym ludziom pilnowaæ czegoœ, co znajduje siê w œrodku. Dowiedz siê co to jest, a zarobisz $200.}
+{280}{larad13}{Na wschód st¹d jest taki koœció³. Metzger kaza³ pewnym ludziom pilnowaæ czegoœ, co znajduje siê w œrodku. Dowiedz siê co to jest, a zarobisz $200.}
 {281}{}{To ³atwizna. Ja ju¿ wiem.}
 {282}{}{Jasne.}
 {283}{}{Zobaczê, co da siê zrobiæ.}
@@ -76,7 +76,7 @@
 {422}{}{Co to jest?}
 {430}{larad28}{Na pewno jakoœ sobie poradzisz.}
 {431}{}{Dobra, o co chodzi?}
-{440}{}{Oko w oko nie mamy z nimi szans. S¹ lepiej wyposa¿eni i przewa¿aj¹ nas liczebnie. Mo¿e uda ci siê znaleŸæ jakiœ s³aby punkt albo coœ, co moglibyœmy wykorzystaæ w walce...}
+{440}{larad29}{Oko w oko nie mamy z nimi szans. S¹ lepiej wyposa¿eni i przewa¿aj¹ nas liczebnie. Mo¿e uda ci siê znaleŸæ jakiœ s³aby punkt albo coœ, co moglibyœmy wykorzystaæ w walce...}
 {441}{}{Co? ZnaleŸæ s³aby punkt? Niby jak mam to zrobiæ?}
 {442}{}{Ile?}
 {443}{}{Nie ma sprawy.}
@@ -91,9 +91,9 @@
 {472}{}{Jeszcze nie. Odezwê siê.}
 {473}{}{Gra.}
 {474}{}{Na.}
-{480}{}{Œwietnie! Zostawi¹ tylko nieliczn¹ stra¿. To powinno wyrównaæ szanse. Tymi na imprezie zajmiemy siê po zdobyciu koœcio³a.}
+{480}{larad33}{Œwietnie! Zostawi¹ tylko nieliczn¹ stra¿. To powinno wyrównaæ szanse. Tymi na imprezie zajmiemy siê po zdobyciu koœcio³a.}
 {481}{}{A moje pieni¹dze?}
-{490}{}{Jeszcze nie teraz. Musisz pójœæ z nami, inaczej nie dostaniesz pieniêdzy. Nie musisz braæ udzia³u w walce, chcê mieæ tylko pewnoœæ, ¿e nie prowadzisz nas w pu³apkê. W sumie dostaniesz od nas $300.}
+{490}{larad34}{Jeszcze nie teraz. Musisz pójœæ z nami, inaczej nie dostaniesz pieniêdzy. Nie musisz braæ udzia³u w walce, chcê mieæ tylko pewnoœæ, ¿e nie prowadzisz nas w pu³apkê. W sumie dostaniesz od nas $300.}
 {491}{larad35}{Zaczynamy?}
 {492}{}{Bierzmy siê do roboty.}
 {493}{}{Daj mi trochê czasu na przygotowanie.}
@@ -153,7 +153,7 @@
 {618}{larad76}{Lepiej siê st¹d wynoœmy. Metzger mo¿e pomyœleæ, ¿e to my wykoñczyliœmy jego stra¿ników.}
 {619}{larad77}{Wiesz gdzie jest Nowe Reno? Mo¿e uciekniemy tam - albo na pó³noc.}
 {650}{larad78}{Dobra! Do roboty! Wszyscy za mn¹!}
-{700}{}{Dobra, zajêliœmy siê szcz¹tkowa ekip¹ tutaj w koœciele, ale ci¹gle Tyler i jego kolesie s¹ w dzielnicy Mieszkalnej.
+{700}{larad46}{Dobra, zajêliœmy siê szcz¹tkowa ekip¹ tutaj w koœciele, ale ci¹gle Tyler i jego kolesie s¹ w dzielnicy Mieszkalnej.
  Do tej pory pewnie s¹ ju¿ pijani, mo¿emy ich ³atwo zaskoczyæ. Czas to skoñczyæ, idziesz?}
 {701}{}{Pozwól mi siê najpierw podleczyæ. Powiem ci jak skoñczê siê przygotowywaæ.}
 {702}{}{Ruszajmy.}

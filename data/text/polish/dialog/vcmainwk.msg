@@ -40,7 +40,7 @@
 {139}{VCVAL5}{Spadaj st¹d. Chyba, ¿e chcesz, abym zawo³a³a stra¿ników, którzy ciê do tego ZMUSZ¥.}
 {140}{}{No, spróbuj.}
 {141}{}{W porz¹dku, wychodzê.}
-{142}{}{To zak³ad naprawczy Kryptopolis. Chyba, ¿e NIECHC¥CY przegapi³eœ wielki napis na œcianie budynku?}
+{142}{VCVAL6}{To zak³ad naprawczy Kryptopolis. Chyba, ¿e NIECHC¥CY przegapi³eœ wielki napis na œcianie budynku?}
 {143}{}{Przepraszam. Zdawa³o mi siê, ¿e to jakiœ rodzaj sklepu.}
 {144}{}{W porz¹dku, przepraszam, ¿e przeszkadzam.}
 {145}{VCVAL7}{Masz racjê, jeœli chodzi o "jakiœ rodzaj"... S³uchaj, chcesz, ¿ebym ci coœ naprawi³a, czy zamierzasz mi zadaæ jakieœ g³upie pytania?}
@@ -78,7 +78,7 @@
 {177}{}{Dziêki. Mam parê pytañ...}
 {178}{}{Mo¿e u¿yjesz tych narzêdzi, by naprawiæ swój charakter.}
 {179}{}{¯aden problem. Mi³o by³o pomóc.}
-{180}{}{Dobra, dobra... s³uchaj, mam tu robotê. Wróæ tu za dzieñ lub dwa, dobra? Wtedy bêdê mia³a czas na pogawêdki.}
+{180}{VCVAL17}{Dobra, dobra... s³uchaj, mam tu robotê. Wróæ tu za dzieñ lub dwa, dobra? Wtedy bêdê mia³a czas na pogawêdki.}
 {181}{}{W takim razie do jutra.}
 {182}{}{Uch, dobra. Wrócê za dzieñ lub dwa. Do widzenia.}
 {183}{VCVAL18}{Nie do wiary. DZIEÑ po tym, jak za³atwiasz mi te narzêdzia, przybywa Super Zestaw Narzêdziowy, który zamówi³am. Ale nie jeden. Przysy³aj¹ mi PIÊÆ. Co do diab³a jest z tym biurem zamówieñ?!}
@@ -259,3 +259,11 @@
 {358}{}{}
 {359}{}{Hej, mam te narzêdzia, które chcia³aœ.}
 {360}{VCVAL31}{Nie widzê u ciebie nic, przy czym mog³abym pogrzebaæ. Zwykle naprawiam pistolety, karabiny i inne takie.}
+
+{7700}{VCVAL1}{Czy to nie "szef" mojego taty? CHCESZ czegoœ czy zamierzasz staæ tu i gapiæ siê jak palant?}
+{7701}{VCVAL2}{Tak?! CHCESZ czegoœ czy zamierzasz staæ tu i gapiæ siê jak palant?}
+{7702}{VCVAL26}{Heh-heh. Znasz siê na sarkazmie. To lubiê. A jeœli chodzi o "Tatê"... có¿... hmmm. Trochê mu odpuszczê. Przynajmniej na razie. Um... dopilnuj, ¿eby nie pakowa³ siê w k³opoty, dobra?}
+{7703}{VCVAL32}{Mog³abym dorobiæ szybkie ³adowanie do twojego magnum za 800$. Hmmmm. Ten twój Desert Eagle... mog³abym powiêkszyæ mu magazynek, jeœli chcesz. To bêdzie kosztowaæ 1000$.}
+{7704}{VCVAL35}{Ten twój karabin szturmowy... mogê powiêkszyæ mu magazynek za 1500$. Hmmmm. Mog³abym do³¹czyæ noktowizor do twojego FN FAL za 3500$.}
+{7705}{VCVAL44}{Hej! Widzê, ¿e uda³o ci siê wróciæ. Ostatnio s³ysza³am, ¿e podró¿ujesz na po³udnie, rozwalaj¹c stare platformy wiertnicze. Wróci³eœ tu dla ciszy i spokoju, Wielki Bohaterze?}
+{7706}{VCVAL45}{Hej! Widzê, ¿e uda³o ci siê wróciæ. Ostatnio s³ysza³am, ¿e podró¿ujesz na po³udnie, rozwalaj¹c stare platformy wiertnicze. Wróci³aœ tu dla ciszy i spokoju, Wielka Bohaterko?}

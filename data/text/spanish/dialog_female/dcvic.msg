@@ -3,7 +3,7 @@
 {150}{}{Este esclavo parece estar bajo estricta vigilancia.}
 {151}{}{Este es Vic.}
 {152}{}{[HABLAR]}
-{153}{}{¿Le vas a decir que no puedo... espera. ¿Quién eres tú? No eres un esclavista. ¿Qué estás haciendo aquí?}
+{153}{vic1}{¿Le vas a decir que no puedo... espera. ¿Quién eres tú? No eres un esclavista. ¿Qué estás haciendo aquí?}
 {154}{}{Me llamo }
 {155}{}{. He venido para sacarte de aquí.}
 {156}{}{Soy }
@@ -13,17 +13,17 @@
 {160}{}{. Volveré.}
 {161}{}{Dubba iba }
 {162}{}{.}
-{163}{}{Metzger sigue estando bastante enfadado conmigo, incluso aunque hayamos arreglado su maldita radio. ¡Está amenazándome con venderme! Haré lo que quieras si eres capaz de sacarme de este lío.}
+{163}{vic2}{Metzger sigue estando bastante enfadado conmigo, incluso aunque hayamos arreglado su maldita radio. ¡Está amenazándome con venderme! Haré lo que quieras si eres capaz de sacarme de este lío.}
 {164}{}{Vale, lo haré.}
 {165}{}{Lo siento, no puedo. Adiós.}
 {166}{}{Whoo.}
-{167}{}{Oh, hola otra vez. Está maldita radio no va a repararse sola. ¿Cómo espera que la arregle?}
+{167}{vic3}{Oh, hola otra vez. Está maldita radio no va a repararse sola. ¿Cómo espera que la arregle?}
 {168}{}{¿Cómo puedo ayudarte?}
 {169}{}{Quizás yo pueda repararla.}
 {170}{}{¿Puedes usar esta radio que encontré?}
 {171}{}{Sé lo que podemos hacer.}
 {172}{}{¿Spa pa?}
-{173}{}{Sé que puedo hacerlo. Tan sólo necesito algunas piezas sueltas. Hay una vieja radio en mi choza de Klamath que es exactamente lo que necesito. ¿Has estado donde los Dunton? Mi choza... bueno, estaba justo al este de su local.}
+{173}{vic4}{Sé que puedo hacerlo. Tan sólo necesito algunas piezas sueltas. Hay una vieja radio en mi choza de Klamath que es exactamente lo que necesito. ¿Has estado donde los Dunton? Mi choza... bueno, estaba justo al este de su local.}
 {174}{}{¿Quieres decir esta radio?}
 {175}{}{Iré a buscarla.}
 {176}{}{Hmmm... Volveré.}
@@ -38,10 +38,10 @@
 {186}{}{Ven conmigo, me vendría bien algo de ayuda.}
 {187}{}{No fue nada. Adiós.}
 {188}{}{¿Carameeelo?}
-{189}{}{¿Refugio 13? Ciudad Refugio está al este de aquí. A veces voy a allí a comerciar.}
+{189}{vic9}{¿Refugio 13? Ciudad Refugio está al este de aquí. A veces voy a allí a comerciar.}
 {190}{}{¿Quieres ir allí conmigo?}
 {191}{}{Gracias. Adiós.}
-{192}{}{Claro, ¡iré contigo! A este viejo aún le quedan ganas de una última aventura. ¡Estoy seguro! Soy bastante bueno arreglando cosas, a pesar de lo que Metzger diga.}
+{192}{vic10}{Claro, ¡iré contigo! A este viejo aún le quedan ganas de una última aventura. ¡Estoy seguro! Soy bastante bueno arreglando cosas, a pesar de lo que Metzger diga.}
 {193}{}{Genial, vamos.}
 {194}{}{Bienvenido a bordo.}
 {195}{}{Lo que sea.}
@@ -62,11 +62,11 @@
 {352}{vic119}{No podré aguantar esto mucho más tiempo.}
 {353}{vic120}{Haré cualquier cosa por ti si me ayudas.}
 {354}{vic121}{¡Te devolveré todos los gastos que tengas que hacer!}
-{400}{}{¿Aún no has ido a mi casa, verdad? Necesito esa radio de verdad, Metzger está cada día más furioso conmigo.}
+{400}{vic16}{¿Aún no has ido a mi casa, verdad? Necesito esa radio de verdad, Metzger está cada día más furioso conmigo.}
 {450}{}{¿De dónde has sacado esta cantimplora de agua?}
 {451}{}{Tenía una cantimplora de agua que tenía grabado un gran número 13 amarillo. ¿Recuerdas dónde la conseguiste?}
 {500}{vic17}{Oh, sí. Lo recuerdo. Se la compré a Ed. Es un tratante de ganado de Ciudad Refugio.}
-{501}{}{¿Cantimplora de agua? Oh, espera. Sí, tenía una docena de ellas. Se vendieron bastante bien. Se las compre a Ed, un tratante de brahmines de Ciudad Refugio.}
+{501}{vic18}{¿Cantimplora de agua? Oh, espera. Sí, tenía una docena de ellas. Se vendieron bastante bien. Se las compre a Ed, un tratante de brahmines de Ciudad Refugio.}
 {502}{}{¿Ciudad Refugio?}
 {550}{}{¿Podrías dejar de llamarme Jefa?}
 {600}{vic19}{¡Claro, Jefa!}
@@ -75,11 +75,11 @@
 {650}{vic20}{¡Lo has pillado!}
 {651}{}{¡Uggg!}
 {700}{}{Ser mi amigo.}
-{710}{}{Podrías decirles que no puedo arreglar esto sin las piezas necesarias. No sé... espera. ¿Quién eres tú? ¿Algún recluta nuevo? Te ha enviado aquí para presionarme otra vez, ¿no? No va serviros de nada. Aquí no puedo arreglarla.}
-{750}{}{¡Caray! ¿Harías eso por mí? Haré lo que sea si puedes sacarme de este lío. El único problema es que Metzger me ha encerrado aquí hasta que arregle esta radio y no tengo las piezas que necesito.}
+{710}{vic21}{Podrías decirles que no puedo arreglar esto sin las piezas necesarias. No sé... espera. ¿Quién eres tú? ¿Algún recluta nuevo? Te ha enviado aquí para presionarme otra vez, ¿no? No va serviros de nada. Aquí no puedo arreglarla.}
+{750}{vic22}{¡Caray! ¿Harías eso por mí? Haré lo que sea si puedes sacarme de este lío. El único problema es que Metzger me ha encerrado aquí hasta que arregle esta radio y no tengo las piezas que necesito.}
 {753}{}{¿Dónde puedo encontrar las piezas que necesitas?}
 {754}{}{Sé lo que podemos hacer.}
-{760}{}{Es una larga historia. Se podría decir que Metzger me ha metido aquí hasta que arregle esta maldita radio. El cristal está roto y no tengo piezas de recambio. ¿Cómo espera que la arregle?}
+{760}{vic23}{Es una larga historia. Se podría decir que Metzger me ha metido aquí hasta que arregle esta maldita radio. El cristal está roto y no tengo piezas de recambio. ¿Cómo espera que la arregle?}
 {761}{}{Bien, he venido para sacarte de aquí.}
 {764}{}{No lo sé. Nos vemos.}
 {800}{vic24}{Tengo que conseguir arreglar esta radio. Si puedes ayudarme a hacerlo, quizás podamos razonar con él.}
@@ -136,7 +136,7 @@
 {1905}{vic67}{Distanciándonos, Jefa.}
 {1906}{vic68}{Vale, Jefa.}
 {2000}{vic69}{¿Eh, Jefa? Pareces que llevas a mucha gente. Me quedaré aquí esperándote.}
-{2100}{}{Me estás asustando, Jefe. ¿Qué te ha pasado? Das... bueno, miedo. Creo que me quedaré aquí un rato...}
+{2100}{vic198}{Me estás asustando, Jefe. ¿Qué te ha pasado? Das... bueno, miedo. Creo que me quedaré aquí un rato...}
 {2200}{vic70}{¡Apuesta a que sí, Jefa!}
 {2201}{vic71}{Claro que sí, Jefa.}
 {2202}{vic72}{Claro que sí, Jefa.}
@@ -150,7 +150,7 @@
 {2210}{vic80}{¡No te decepcionaré, Jefa!}
 {2211}{vic81}{¡Eres súper, Jefa!}
 {2212}{vic82}{Sabía que no era demasiado viejo para esto. ¡Sólo fue algo de mala suerte! ¿Verdad, Jefa?}
-{2300}{}{De Ed. Es un tratante de brahmines de Ciudad Refugio. ¿Has estado allí? Déjame señalártela en ese mapa tuyo.}
+{2300}{vic83}{De Ed. Es un tratante de brahmines de Ciudad Refugio. ¿Has estado allí? Déjame señalártela en ese mapa tuyo.}
 {2305}{vic199}{En Ciudad Refugio. Aquí. Déjame señalártela en ese mapa chulo que tienes.}
 {2310}{vic84}{Debería estar por aquí, en alguna parte.}
 {2311}{vic85}{Ciudad Refugio. Mira ese mapa chulo que tienes.}
@@ -168,8 +168,8 @@
 {2603}{vic95}{¿Qué puedo hacer por ti, Jefa?}
 {2604}{vic96}{¿Cambio de planes, Jefa?}
 {2605}{vic97}{¿Otra estrategia, Jefa?}
-{2700}{}{Jefe, me han dado bien. Tienes que llevarme a un doctor. No sé si podré volver a seguirte.}
-{2701}{}{Necesito un médico, Jefe. Estoy realmente jodido. No sé si podré volver a luchar contigo.}
+{2700}{vic98}{Jefe, me han dado bien. Tienes que llevarme a un doctor. No sé si podré volver a seguirte.}
+{2701}{vic99}{Necesito un médico, Jefe. Estoy realmente jodido. No sé si podré volver a luchar contigo.}
 {2702}{vic100}{Jefa, estoy realmente jodido. Tienes que hacer que Lenny me eche un vistazo.}
 {2800}{vic101}{Eh, Jefe. ¿Quieres que me una a ti?}
 {2801}{vic102}{Eh, Jefa. No me importa esperarte. Soy un hombre muy paciente.}

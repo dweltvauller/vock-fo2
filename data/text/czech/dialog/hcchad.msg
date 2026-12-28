@@ -76,3 +76,5 @@
 {300}{}{Dovolil jsi Chadovi opustit mìsto.}
 {400}{chad34}{Nech mì být.}
 {2040}{chad23}{Krucinál, vìdìl jsem, že to nebude trvat vìènì. (Rozhlédne se kolem a ztiší hlas.) Dobøe, poslouchej. Drž o téhle malé záležitosti hubu. Tady máš za to $1000. (Pøedá ti peníze a ty mu pøedáš jeho kuføík.) A teï když mì omluvíš, musím už jít.}
+
+{2200}{chad21}{Fakt jo?... já vìdìl, že jsem tì už nìkde vidìl. Fakt jo? Tak já ti pomùžu. Ty dokumenty, které hledáš, jsou v kuføíku, který je zamèený ve spodním šuplíku támhletoho prádelníku. Ale ty se ho nikdy ani nedotkneš, páè tì teï zabiju, ty jeden zkurvenej naivko. Nebýt tebe, mohl jsem odírat karavany ještì nìkolik dalších mìsícù. Ale ne, ty jsi sem musel pøijít a míchat se do vìcí, do kterých ti kurva nic není. Tak a teï musím zmizet z mìsta, ale bude mi potìšením nechat po sobì tvoji mrtvolu.}

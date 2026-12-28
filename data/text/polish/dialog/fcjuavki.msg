@@ -130,3 +130,5 @@
 {229}{vaj49}{Lekcja 1: Tutaj jest wiecznoœæ, Wielkie Ko³o. [wskazuje na coœ] A tutaj jesteœmy my. [wskazuje na coœ innego] Teraz wszystko co musimy zrobiæ, to przejœæ naprawdê daleko i spotkaæ tam naszych gwiezdnych braci.}
 {230}{}{O rany, bêdziemy potrzebowali du¿o butów.}
 {231}{vaj29}{On: Teraz po prostu idŸ porozmawiaæ z UKC-7, a staniemy siê towarzyszami w Centrologii! Ona: Jestem taka podniecona! On: Zawsze ciê po¿¹dam po wci¹gniêciu nowych cz³onków. Ona: Och, kochanie... On: Och, z³otko...}
+
+{1121}{vaj7}{Ona: Ale¿ dzia³amy w biznesie filmowym w Nowym Reno. Nakrêciliœmy setki filmów, wiele z nich jest ju¿ klasykami, jak "Top gan", "Ryœka biznes", czy "Mission possible 2". Oto, co czyni z nas gwiazdy. On: Ale, jako osoba zwi¹zana z tym Przemys³em, ju¿ o tym dawno wiesz.}

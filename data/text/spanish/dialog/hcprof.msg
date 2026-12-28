@@ -78,3 +78,5 @@
 {405}{}{¡Jaque maaate!}
 {406}{scorp2}{::chirrido:: ¡Matar planta! ::click-clack-click::}
 {407}{}{Has demostrado que puedes subvertir a un escorpión rad que es más inteligente que tú.}
+
+{1103}{prof12}{¿Otra vez tú? ¿Qué quieres? ¡Suéltalo! ¡Soy un hombre ocupado!}

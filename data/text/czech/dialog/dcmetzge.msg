@@ -233,7 +233,7 @@
 {914}{metzg105}{Nìco navíc, jo? Ta slova se mi líbí. Obvykle tu dìláme obchody zde, ale snad by se dala udìlat výjimka, pokud to myslíš vážnì. Øeknu ti, jak se tam dostaneš, ale radši si to nech pro sebe. Pøísahám, že jestli se z tebe vyklube špión tìch zasraných Rangerù, tak pøísahám, že si tì najdu a stáhnu tì zaživa z kùže. (Posloucháš jeho pokyny a zaznamenáváš si polohu Tábora Otrokáøù do svého Pip-Boye).}
 {915}{}{Mám to. Chci se ještì na nìco zeptat.}
 {916}{}{Díky. Musím odejít. Nashle.}
-{1360}{}{. Co ty na to?}
+{1360}{}{ Co ty na to?}
 {1361}{}{?}
 {1363}{}{.}
 {1364}{}{.}

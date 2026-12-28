@@ -71,3 +71,6 @@
 {335}{}{Jseš kámoš, Flicku.}
 {340}{tubby21}{Tady. A teï zmiz, feáku.}
 {341}{tubby22}{Vem si to a jdi k èertu.}
+
+{2340}{flick30}{Tady. A teï zmiz, feáku.}
+{2341}{flick31}{Vem si to a jdi k èertu.}

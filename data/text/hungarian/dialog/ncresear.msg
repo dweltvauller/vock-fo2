@@ -95,7 +95,7 @@
 {435}{marj20}{Hát... hmmm... nagyon hízelgõ, de momentán én is nagyon elfoglalt vagyok... szóval... ööö...}
 {436}{}{Nem bánná, ha munka után magáért jönnék? Semmi nem kötelezõ... csak egy kis vacsora, kellemes beszélgetés. Ahogy így elnézem magát, jót tenne egy kis lazítás. Az itteni munka nagyon megviselheti.}
 {437}{}{Hát csak úgy megkérdeztem. Mindenesetre köszönöm.}
-{445}{}{Oh, not THAT busy... heh... well, no, pretty busy. I mean, mostly it's routine drug testing, and occasionally we have
+{445}{marj21}{Oh, not THAT busy... heh... well, no, pretty busy. I mean, mostly it's routine drug testing, and occasionally we have
  a slave go over the edge...}
 {446}{}{A kísérleti metamfetamin rabszolgasorba hajtott emberi lényekbe való szándékos injektálása nem kérdõjelezi meg az alapvetõ emberiességét?}
 {447}{}{Úh. Ez aztán veszélyesnek hangzik! Nem szokott megsérülni? Sok halálos mûhiba szokott történni?}

@@ -85,12 +85,12 @@
 {201}{}{Before I go, I have some information that may interest you.}
 {202}{elise33}{Alright, let's hear it.}
 {203}{}{I happen to have the coordinates for one of Metzger's largest slaver camps. It's way northwest of here, a couple days journey from the Den.}
-{204}{}{Are you serious? Our northern Rangers have been trying to track down Metzger's slaver camps forever. This is excellent news, now we just need
+{204}{elise34}{Are you serious? Our northern Rangers have been trying to track down Metzger's slaver camps forever. This is excellent news, now we just need
  to destroy that horrible place. Do you know how well guarded it is?}
 {205}{}{The only things guarding that place now are corpses. I already wiped out the whole camp.}
 {206}{}{It looked like it had about a dozen guards.}
 {207}{}{I couldn't tell you--I haven't been there yet.}
-{208}{}{You have? That's amazing! I'll have to spread the word out to the other Rangers. Now's the time for us to rise up and strike while they're
+{208}{elise35}{You have? That's amazing! I'll have to spread the word out to the other Rangers. Now's the time for us to rise up and strike while they're
  busy licking their wounds. I can't thank you enough. We are truly in your debt.}
 {209}{}{Your thanks is all I need. Take care.}
 {210}{}{If you're so pleased with my handiwork, how 'bout a little cash reward?}

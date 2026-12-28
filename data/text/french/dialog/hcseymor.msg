@@ -31,11 +31,11 @@
 {130}{plant9}{Forrrr-midable ! Je suis très, très heureuse. Trouve-toi juste une pelle et reviens. Quand ce sera fait, peut-être que je te dirai un secret. Mon ange, j'espère que tu continueras à fleurir.}
 {131}{}{Hum, Ok. A plus.}
 {132}{}{J'ai changé d'avis.}
-{133}{}{Oh, oui, le Professeur. Il m'a fait croître à partir d'une plante minuscule et m'a nourrie... mais j'ai assez vite réalisé que si j'agissais aussi intelligemment que je le suis, il me disséquerait pour m'examiner. Donc, j'ai fait l'imbécile, et j'ai été plantée ici. C'est sympa... mais je voudrais changer d'air et... pourquoi pas, être plantée ailleurs...}
+{133}{plant10}{Oh, oui, le Professeur. Il m'a fait croître à partir d'une plante minuscule et m'a nourrie... mais j'ai assez vite réalisé que si j'agissais aussi intelligemment que je le suis, il me disséquerait pour m'examiner. Donc, j'ai fait l'imbécile, et j'ai été plantée ici. C'est sympa... mais je voudrais changer d'air et... pourquoi pas, être plantée ailleurs...}
 {134}{}{*Changer d'air.* En effet.}
 {135}{}{Ok. Que veux-tu ?}
 {136}{}{Euh... Je dois partir. Au revoir.}
-{137}{}{Bon, est-ce qu'il a encore le radscorpion ? Cette chose est un méchant joueur d'échecs... Il a beaucoup d'écailles et en plus il mord... Mais je sais comment le battre. Si tu me rends un service, je te dirai comment.}
+{137}{plant11}{Bon, est-ce qu'il a encore le radscorpion ? Cette chose est un méchant joueur d'échecs... Il a beaucoup d'écailles et en plus il mord... Mais je sais comment le battre. Si tu me rends un service, je te dirai comment.}
 {138}{}{Vraiment ? Comment ?}
 {139}{}{C'est fascinant. Une plante joueuse d'échec. Comme c'est banal. Au revoir.}
 {140}{plant12}{Si tu me replantes près de la maison des Goules là-bas, je serai ravie de te faire part de mes solides connaissances aux échecs.}
@@ -45,7 +45,7 @@
 {144}{}{Echecs ?}
 {145}{}{Tu ne m'avais pas parlé d'échecs ?}
 {146}{}{Au revoir.}
-{147}{}{Si, c'était au sujet de la manière de battre le radscorpion du professeur aux échecs. C'est d'une simplicité enfantine. La Flying Liver Attack est comme un piège pour cet insecte : il fonce directement dedans et ensuite, il ne peut pas s'en sortir. Je garantis ton succès.}
+{147}{plant14}{Si, c'était au sujet de la manière de battre le radscorpion du professeur aux échecs. C'est d'une simplicité enfantine. La Flying Liver Attack est comme un piège pour cet insecte : il fonce directement dedans et ensuite, il ne peut pas s'en sortir. Je garantis ton succès.}
 {148}{}{Merci ! Au revoir !}
 {149}{}{Merci pour le tuyau ! Au revoir !}
 {150}{plant15}{Mon ange ! Le soleil a-t-il brillé pour toi aujourd'hui ? Comment fleuris-tu ? Je suis prête à bouger ! Et toi ?!}
@@ -55,13 +55,13 @@
 {154}{}{J'ai changé d'avis. Je ne veux pas t'aider.}
 {155}{plant16}{Je suis si excitée que je pourrais libérer un nuage de spores tout autour de moi ! Allons-y !}
 {156}{}{[Terminé]}
-{157}{}{Quel dommage... J'espère que tu changeras d'avis. Peut-être que le pollen de ton indécision dissipera mon chemin à nouveau. Bonne journée.}
+{157}{plant17}{Quel dommage... J'espère que tu changeras d'avis. Peut-être que le pollen de ton indécision dissipera mon chemin à nouveau. Bonne journée.}
 {158}{}{Heu.}
 {159}{}{Allez, bonne journée.}
-{160}{}{Oooh... la terre ici semble si... différente. Plus propre, en quelque sorte. Probablement parce que je n'ai pas à la partager avec ces autres plantes. Ahhh. Oh ! Oui ! Si jamais tu croises le professeur et son radscorpion, rappelle-toi cette manoeuvre aux échecs, ça s'appelle la Flying Liver Attack, et le radscorpion ne peut rien contre ça.}
+{160}{plant18}{Oooh... la terre ici semble si... différente. Plus propre, en quelque sorte. Probablement parce que je n'ai pas à la partager avec ces autres plantes. Ahhh. Oh ! Oui ! Si jamais tu croises le professeur et son radscorpion, rappelle-toi cette manoeuvre aux échecs, ça s'appelle la Flying Liver Attack, et le radscorpion ne peut rien contre ça.}
 {161}{}{Merci !}
 {162}{}{Merci. J'essaierai ça. Au revoir !}
-{163}{}{Je voudrais aussi te dire que je sais que la Goule Typhon, dans ce bâtiment, sait quelque chose à propos d'un trésor. Ca te sera peut-être utile un jour.}
+{163}{plant19}{Je voudrais aussi te dire que je sais que la Goule Typhon, dans ce bâtiment, sait quelque chose à propos d'un trésor. Ca te sera peut-être utile un jour.}
 {164}{}{Merci ! Au revoir !}
 {165}{plant20}{As-tu eu du temps pour reconsidérer mon offre ? Vas-tu m'aider ?}
 {166}{}{'ui !}

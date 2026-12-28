@@ -91,7 +91,7 @@
 {221}{}{To zní pøesnì jako to, co hledám. Nashle.}
 {222}{}{Podívám se tam. Nebude vám vadit, kdy se mezitím na nìco zeptám?}
 {223}{}{Ne, myslím, e jsem na správném místì. Vidím, e tu odvádíte dobrou práci. Pøijímáte sponzorské dary?}
-{230}{}{(Doktor zamrká a poté zamrká ještì jednou.) Moná by nebyl špatnı nápad si o tom s nìkım promluvit. Bohuel já nejsem ten správnej doktor. O tı polici vám øeknu jenom to, e jestli smícháte nebo upravíte nìkterı z tìch pøedpisù, tak to nìjakej uboák pìknì odskáèe, pokud bude vùbec schopnej skákat. Radši na to nesahejte.}
+{230}{jub30}{(Doktor zamrká a poté zamrká ještì jednou.) Moná by nebyl špatnı nápad si o tom s nìkım promluvit. Bohuel já nejsem ten správnej doktor. O tı polici vám øeknu jenom to, e jestli smícháte nebo upravíte nìkterı z tìch pøedpisù, tak to nìjakej uboák pìknì odskáèe, pokud bude vùbec schopnej skákat. Radši na to nesahejte.}
 {231}{}{Spolehnìte se, doktore. Ale, eh, poslyšte... mám pøítele, kterému by se ty vaše pilulky na srdce docela hodily. Myslíte, e byste mi mohl nìjaké prodat?}
 {240}{}{Víte, }
 {241}{}{synku, }
@@ -141,6 +141,17 @@
 {321}{}{ dní, }
 {322}{}{ jednoho dne }
 {323}{}{a v ádném pøípadì nebudu mít èas na to, abych do té doby namíchal další várku.}
-{324}{}{(Mumlá si pro sebe.) Kam jsem sakra dal ty pilulky pro pana Westina? Bez nich mu to srdce dlouho nevydrí. (Podívá se vzhùru.) Och, promiòte. Co pro vás mùu udìlat?}
+{324}{jub46}{(Mumlá si pro sebe.) Kam jsem sakra dal ty pilulky pro pana Westina? Bez nich mu to srdce dlouho nevydrí. (Podívá se vzhùru.) Och, promiòte. Co pro vás mùu udìlat?}
 {325}{}{Nedalo se nepøeslechnout vaši zmínku o pilulcích na srdce. Vlastnì se vás chci na ty léky zeptat.}
 {330}{jub47}{(Mumlá si pro sebe.) Nemùu uvìøit, e je pan Westin mrtvı. To nemohla bıt pøece moje chyba, mìl jsem ty pilulky nadávkované správnì. (Podívá se vzhùru.) Och, promiòte. Co pro vás mùu udìlat?}
+
+{2000}{jub5}{Nemùete si vzít nìjakı pilulky nebo nìco a pøestat mì otravovat s takovıma blbostma? Bude vás to stát $50.}
+{2001}{jub6}{Ale prdlajz, vdy sotva krvácíte. Bude vás to stát $50.}
+{2002}{jub26}{Dávejte pozor, synku! S tím si nemùete zahrávat! Právì jsem odmìøil dávku pro pana Westina a nechceme pøeci, aby dostal špatné léky. Co si pro pána krále myslíte, e dìláte?}
+{2003}{jub27}{Dávejte pozor, sleèno! S tím si nemùete zahrávat! Právì jsem odmìøil dávku pro pana Westina a nechceme pøeci, aby dostal špatné léky. Co si pro pána krále myslíte, e dìláte?}
+{2006}{jub34}{Nìco si ujasníme, pane. Co pøesnì myslíte tím "sponzorské dary?"}
+{2007}{jub35}{Nìco si ujasníme, sleèno. Co pøesnì myslíte tím "sponzorské dary?"}
+{2008}{jub41}{Vy si myslíte, e se bavíte s nìjakım podplatitelnım vesnickım felèarem, synku, je to tak? Tak to jste vedle. Já jsem kvalifikovanı a povìøenı profesionální zdravotník NCR a to má vìtší cenu ne nìjaká hrst drobnıch.}
+{2009}{jub42}{Vy si myslíte, e se bavíte s nìjakım podplatitelnım vesnickım felèarem, dìvèe, je to tak? Tak to jste vedle. Já jsem kvalifikovanı a povìøenı profesionální zdravotník NCR a to má vìtší cenu ne nìjaká hrst drobnıch.}
+{2010}{jub43}{(Doktor Jubilee zaèíná rudnout.) Asi jsem se pøedtím špatnì vyjádøil, chlape, take nastrate poøádnì uši: Jsem doktor v NCR. Je to èestná práce a ta vyaduje èestnou pøísahu. Ještì jednou po mì budete chtít, abych se na tu pøísahu vysral a JEDINOU vìc, kterou z ní vyhodím, bude "Pøedevším neškodit." Chápete?}
+{2011}{jub44}{(Doktor Jubilee zaèíná rudnout.) Asi jsem se pøedtím špatnì vyjádøil, enská, take nastrate poøádnì uši: Jsem doktor v NCR. Je to èestná práce a ta vyaduje èestnou pøísahu. Ještì jednou po mì budete chtít, abych se na tu pøísahu vysral a JEDINOU vìc, kterou z ní vyhodím, bude "Pøedevším neškodit." Chápete?}

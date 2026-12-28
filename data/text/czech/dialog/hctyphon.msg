@@ -10,7 +10,7 @@
 {109}{TYPHN2}{Další dítì pustiny, co? Poslyš, prcku, chceš slyšet tajemství?}
 {110}{}{Jo!}
 {111}{}{Ne-e.}
-{112}{}{Tenkrát, když jsem ještì bìhal, jsem vyhrál nìkolik závodù a vydìlal slušný peníze.
+{112}{TYPHN3}{Tenkrát, když jsem ještì bìhal, jsem vyhrál nìkolik závodù a vydìlal slušný peníze.
  Pøed hodnì dávnou dobou jsem celou svou výhru ukryl nedaleko odsud. Když mi nìkdo prokáže jednu, dvì laskavosti, možná mu povím, kde ten "poklad" je.}
 {113}{}{Øíct!}
 {114}{}{Nezajímat.}
@@ -114,7 +114,7 @@
 {212}{}{Haha. Dobrej vtip. Mám další otázky.}
 {213}{}{Zapomeò na to.}
 {214}{}{Blbý! Naskle.}
-{215}{}{Copak dneska už se zátkama neplatí? Chceš øíct, že všechno to hromadìní, schovávání a strachování se, že mi to nìkdo ukradne, bylo k nièemu? Zatracenì! Promiò, že ses kvùli tomu tak nalítal. Kdybych to tak vìdìl...}
+{215}{TYPHN28}{Copak dneska už se zátkama neplatí? Chceš øíct, že všechno to hromadìní, schovávání a strachování se, že mi to nìkdo ukradne, bylo k nièemu? Zatracenì! Promiò, že ses kvùli tomu tak nalítal. Kdybych to tak vìdìl...}
 {216}{}{To v pohodì. Naskle!}
 {217}{}{Jo, to byla tvoje poslední chyba, dìdku. Èas chcípnout.}
 {218}{}{To se mùže stát každému. Mám další otázky.}
@@ -122,7 +122,7 @@
 {220}{}{Chybama se èlovìk uèí. Nashle.}
 {221}{}{Dobže. Gde prachyyy?}
 {222}{}{Páni, Typhone, to je od tebe tak milé. Takže kde jsou ty prachy?}
-{223}{}{Tak dobøe. Vzpomínám si, že jsem ty prachy schoval nìkde v Centru, ale už je to hodnì let a budovy se neustále pøestavovaly, takže si to pøesnì nevybavuju. Pokud ti to trochu pomùže, tak si vzpomínám, že jsem to dal nìkam, kde nehrozí žádný zboøení nebo zøícení. Možná na nìjakém nepostradatelném místì. Pøeju hodnì štìstí.}
+{223}{TYPHN24}{Tak dobøe. Vzpomínám si, že jsem ty prachy schoval nìkde v Centru, ale už je to hodnì let a budovy se neustále pøestavovaly, takže si to pøesnì nevybavuju. Pokud ti to trochu pomùže, tak si vzpomínám, že jsem to dal nìkam, kde nehrozí žádný zboøení nebo zøícení. Možná na nìjakém nepostradatelném místì. Pøeju hodnì štìstí.}
 {224}{}{Koneènì z Typhona vypadlo nìco o lokaci jeho skrytého bohatství.}
 {300}{plant28}{Ale Hegelova dialektika se nepovažuje za...}
 {301}{typhn29}{Hegel, Hegel, Hegel! Poøád jen samý Hegel!}

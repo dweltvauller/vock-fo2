@@ -214,3 +214,10 @@
 {709}{buck78}{Laisse-nous tranquille.}
 {710}{buck75}{Ouais, comme tu veux tribal. Occupe-toi de tes affaires.}
 {800}{}{J'ai trouvé ces pinces géantes de radscorpion dans la cabane près des pâturages. Tu sais d'où ça vient ?}
+
+{2200}{buck16}{Bon alors j't'explique : on a besoin d'aide pour... euh... libérer des Brahmines retenues par cet idiot de Torr. Tu peux essayer de le convaincre, sinon, tu cognes. Mais pas trop fort, ça risquerait de faire toute une histoire. On peut y aller ?}
+{2202}{buck61}{Quand Torr arrive, toi, tu l'emmènes loin d'ici pendant un moment. Tu peux lui parler ou le mettre K.O Mais ne le tue pas, sinon on risque de s'attirer des ennuis. Pendant ce temps-là, on s'occupera des Brahmines. Viens chercher ta récompense demain, au magasin.}
+{2203}{buck63}{Mais non, personne ne nous surveille. On y fait attention. Tu as la trouille et tu te dégonfles, c'est tout. Retournes-y et débarrasse-nous de cet imbécile de Torr !}
+{2204}{buck64}{Mais non, personne ne nous surveille. On y fait attention. Tu as la trouille et tu te dégonfles, c'est tout. Quand ce grand dadais de Torr arrivera, tu as intérêt à te débarrasser de lui.}
+{2205}{buck67}{Salut, Tribal. Moi c'est Chuck Dunton.}
+{2206}{buck68}{Salut, Tribal. Moi c'est Buck Dunton.}

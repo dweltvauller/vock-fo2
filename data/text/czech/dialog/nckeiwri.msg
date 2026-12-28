@@ -77,3 +77,8 @@
 {1220}{}{. Co se dìje?}
 {1252}{}{. Chovaj se k tobì všichni dobøe? Mùžu ti nìjak pomoct?}
 {1253}{}{. Jsme ti opravdu dlužni a Wrightovi svoje dluhy vždycky platí. Co pro tebe mùžu udìlat?}
+
+{1350}{keith3}{Nazdar. Co se dìje?}
+{1352}{keith9}{Díky za vypátrání Richardova vraha. Jsme ti opravdu dlužni a Wrightovi svoje dluhy vždycky platí. Co pro tebe mùžu udìlat?}
+{1355}{keith18}{Ne... nenabíráme nový lidi jako ostatní rodiny. Alespoò zatím ne. Radši zmiz.}
+{1356}{keith19}{Ne... my s otrokáøskou verbeží nespolupracujeme jako to dìlají ostatní rodiny. Radši zmiz.}

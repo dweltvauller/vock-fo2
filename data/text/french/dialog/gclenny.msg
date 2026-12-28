@@ -4,7 +4,7 @@
 {110}{lenny1}{Bonjour, je m'appelle Lenny. Je peux t'aider ?}
 {111}{lenny2}{Rebonjour. Je peux t'aider ?}
 {112}{lenny3}{J'ai entendu dire que tu descendais de l'Habitant de l'Abri. Tu sais, je l'ai rencontré une fois.}
-{113}{}{Bonjour. C'est incroyable comme tu ressembles à l'Habitant de l'Abri. Je peux t'aider ?}
+{113}{lenny4}{Bonjour. C'est incroyable comme tu ressembles à l'Habitant de l'Abri. Je peux t'aider ?}
 {114}{}{Grenny ? Saaluut.}
 {115}{}{Qu'est-ce tu fais ici ?}
 {116}{}{J'ai une blessure, peux-tu m'aider ?}
@@ -21,7 +21,7 @@
 {140}{lenny65}{Tu-tu d'vrais rentrer chez toi.}
 {141}{lenny66}{Je n'ai pas de temps à t'accorder.}
 {142}{lenny67}{Allez, va-t'en !}
-{150}{}{Un J'jardin d'Eden en K'kit ? J'ai entendu dire que la Cité de l'Abri en avait un. C'est la seule fois que j'en ai entendu parler.}
+{150}{lenny7}{Un J'jardin d'Eden en K'kit ? J'ai entendu dire que la Cité de l'Abri en avait un. C'est la seule fois que j'en ai entendu parler.}
 {151}{}{J'ai une blessure, peux-tu m'aider ?}
 {152}{}{Un des mes amis est blessé. Peux-tu l'aider ?}
 {153}{}{Eh bien, d'après mon ancêtre, l'Habitant de l'Abri, il y en aurait un à l'Abri 13. Il faut que je le trouve.}
@@ -45,7 +45,7 @@
 {183}{}{Merci, Lenny. Mais dis-moi...}
 {184}{}{Merci, Lenny. Au revoir.}
 {185}{lenny13}{T'ton ami semble m'mal en point. J'je peux s'soigner p'pour 30 dollars. C'est p'pour payer les f'fournitures.}
-{186}{}{Qu'est-ce que vous avez f'fabriqué !?? V'visiblement, vous avez b'besoin de soins. Ca f'fera 60 dollars pour soigner t'tout le monde.}
+{186}{lenny14}{Qu'est-ce que vous avez f'fabriqué !?? V'visiblement, vous avez b'besoin de soins. Ca f'fera 60 dollars pour soigner t'tout le monde.}
 {187}{lenny15}{T'ton ami m'a l'air en b'bon état.}
 {190}{lenny16}{E'eh bien. En fait, je n'ai jamais r'rencontré l'Habitant de l'Abri. Mais je l'ai vu. Une fois.}
 {191}{}{Tu as vu l'Habitant de l'Abri ? Où-ça ?}
@@ -53,7 +53,7 @@
 {200}{lenny17}{Eh bien, a'avant la guerre j'étais d'docteur.}
 {201}{}{Avant la guerre ? Mais ça doit faire près de 160 ans !}
 {202}{}{Oh, eh bien, je comprends. Merci et au revoir.}
-{210}{}{C'est v'vrai. M'mais les radiations semblent nous avoir permis, à nous les g'Goules, de vivre plus longtemps. Bien sûr, elles ont détruit tout le reste.}
+{210}{lenny18}{C'est v'vrai. M'mais les radiations semblent nous avoir permis, à nous les g'Goules, de vivre plus longtemps. Bien sûr, elles ont détruit tout le reste.}
 {211}{}{Tout le reste ?}
 {212}{}{Il y a du bon et du mauvais à tout. Au revoir.}
 {220}{lenny19}{E'eh bien, o'oui. Nous ressemblons à d'horribles m'monstres. Nous n'avons pas de p'peau.}
@@ -62,33 +62,33 @@
 {230}{lenny20}{Tu p'peux le d'dire. J'échangerais volontiers t'toutes ces années pour redevenir une personne n'normale.}
 {231}{}{Eh bien, je pense qu'il n'y a pas beaucoup d'espoir.}
 {232}{}{Je parie que tu pourrais le faire. Au revoir.}
-{240}{}{Si ces imb'b'b'éciles de la Cité de l'Abri voulaient bien p'partager leur technologie médicale, on pourrait certainement n'nettoyer les excès de r'radiations et nous soigner.}
+{240}{lenny21}{Si ces imb'b'b'éciles de la Cité de l'Abri voulaient bien p'partager leur technologie médicale, on pourrait certainement n'nettoyer les excès de r'radiations et nous soigner.}
 {241}{}{Ils ne veulent pas vous aider ?}
 {242}{}{Je pense en avoir assez entendu. Au revoir.}
-{250}{}{Tu connais la Cité de l'Abri ? Alors, dis-moi, quelle est la probabilité que ces sectaires nous aident ? Quand les poules auront des dents ?}
+{250}{lenny22}{Tu connais la Cité de l'Abri ? Alors, dis-moi, quelle est la probabilité que ces sectaires nous aident ? Quand les poules auront des dents ?}
 {251}{}{Je regrette d'entendre ça, mais je pense que tu as raison. Mais dis-moi...}
 {252}{}{Je regrette d'entendre ça. Au revoir.}
-{260}{}{N'non, pour la p'plupart des gens la v'vie est trop courte, pour perdre son temps avec des broutilles. Tu sais quoi ? Toute la vie c'est des broutilles. C'est g'gratuit.}
+{260}{lenny23}{N'non, pour la p'plupart des gens la v'vie est trop courte, pour perdre son temps avec des broutilles. Tu sais quoi ? Toute la vie c'est des broutilles. C'est g'gratuit.}
 {261}{}{Merci Lenny.}
-{270}{}{Il y a très longtemps. Dans un endroit appelé N'nécropolis. Beaucoup de g'Goules vivaient là. Un jour, j'ai vu quelqu'un traverser la ville en courant.}
+{270}{lenny24}{Il y a très longtemps. Dans un endroit appelé N'nécropolis. Beaucoup de g'Goules vivaient là. Un jour, j'ai vu quelqu'un traverser la ville en courant.}
 {271}{}{En courant ?}
 {272}{}{Eh bien, j'en ai assez de tes souvenirs vagues pour le moment. Au revoir.}
-{280}{}{Oui, en courant. Tu sais, nous les Goules, on ne peut plus courir. C'est pour ça que j'ai su que c'était un étranger. Il est passé si près de moi que j'aurais pu le toucher. Qu'est-ce que j'aurais aimé partir avec lui !}
+{280}{lenny25}{Oui, en courant. Tu sais, nous les Goules, on ne peut plus courir. C'est pour ça que j'ai su que c'était un étranger. Il est passé si près de moi que j'aurais pu le toucher. Qu'est-ce que j'aurais aimé partir avec lui !}
 {281}{}{Tu voulais aller avec mon ancêtre ?}
 {282}{}{Ouais, comme si mon ancêtre aurait laissé un monstre comme toi le rejoindre. Au revoir.}
 {283}{}{Euh, eh bien, j'aurais aimé entendre toute ton histoire, mais j'ai des choses à faire. Au revoir.}
 {290}{lenny26}{Oui. J-j'ai eu la chance de ma v'vie et je l'ai laissée passer.}
 {291}{}{Que veux-tu dire ?}
 {292}{}{Que veux-tu que j'te dise... c'est la vie. Allez, au revoir.}
-{300}{}{P'plus tard, j'ai entendu dire que l'Habitant de l'Abri avait réparé notre système d'eau. L'Habitant de l'Abri nous a tous sauvés. Tu comprends ? Le fait qu'on soit des Goules importait peu. Pour une fois. On était à nouveau considérées et respectées comme des gens normaux.}
+{300}{lenny27}{P'plus tard, j'ai entendu dire que l'Habitant de l'Abri avait réparé notre système d'eau. L'Habitant de l'Abri nous a tous sauvés. Tu comprends ? Le fait qu'on soit des Goules importait peu. Pour une fois. On était à nouveau considérées et respectées comme des gens normaux.}
 {301}{}{Mon ancêtre a fondé notre tribu. Mon peuple vénère sa mémoire.}
 {302}{}{Eh bien, la seule chose qui m'intéresse c'est de sauver ma tribu. Le reste du monde peut bien se débrouiller. Au revoir.}
-{310}{}{Après, j'ai entendu dire que l'Habitant de l'Abri avait détruit l'armée des m'mutants à sa source. Il nous a tous sauvés. Les humains comme les Goules. J'aurais pu y participer, mais j'ai manqué de courage. Je n'me l'suis jamais p'pardonné.}
+{310}{lenny28}{Après, j'ai entendu dire que l'Habitant de l'Abri avait détruit l'armée des m'mutants à sa source. Il nous a tous sauvés. Les humains comme les Goules. J'aurais pu y participer, mais j'ai manqué de courage. Je n'me l'suis jamais p'pardonné.}
 {311}{}{Je suis les traces de mon ancêtre. Veux-tu avoir une nouvelle chance ? Veux-tu te joindre à moi ?}
 {312}{}{Je sais que le travail que tu fais ici parmi les Goules est remarquable. C'est bon d'entendre parler de mon ancêtre. Permets-moi de te demander quelque chose.}
 {313}{}{Eh bien, beaucoup de gens sont lâches au fond d'eux-mêmes. Il n'y a pas à en avoir honte. Tu es faible, c'est tout. Au revoir.}
 {314}{}{Le bon chemin n'est pas toujours évident. Nous avons tous un rôle à jouer ici. Merci de m'avoir parlé de mon ancêtre. Au revoir.}
-{320}{}{Je suis plus heureux qu'un taureau b'Brahmine dans un champ plein de femelles Brahmines ! Ce serait un h'honneur de me joindre à toi. Je s'suis peut-être vieux et je n'avance pas très vite, mais j'je pourrai te soigner lorsque t'en auras besoin.}
+{320}{lenny29}{Je suis plus heureux qu'un taureau b'Brahmine dans un champ plein de femelles Brahmines ! Ce serait un h'honneur de me joindre à toi. Je s'suis peut-être vieux et je n'avance pas très vite, mais j'je pourrai te soigner lorsque t'en auras besoin.}
 {321}{}{C'est un plaisir que tu puisses te joindre à moi. Tes pouvoirs de guérison vont être certainement utiles.}
 {322}{}{Hum, ça va être trop éprouvant pour une personne de ton âge. Excuse-moi, mais je crois que tu devrais rester ici. Au revoir}
 {330}{lenny30}{J'ai du travail à faire ici. Je ne p'peux pas me joindre à toi.}
@@ -99,12 +99,12 @@
 {340}{lenny31}{J'aide H'harold à administrer la ville. Y a toujours de la p'paperasse à faire.}
 {341}{}{Que fais-tu d'autre ici déjà ?}
 {342}{}{C'est tout ce que je voulais savoir pour le moment. Au revoir.}
-{350}{}{T'avais pas assez d'argent... M'mais je voulais quand m'même t'aider. J'ne ne peux pas supporter de voir des gens s'souffrir.}
+{350}{lenny32}{T'avais pas assez d'argent... M'mais je voulais quand m'même t'aider. J'ne ne peux pas supporter de voir des gens s'souffrir.}
 {351}{}{Je ne pourrai jamais assez te remercier, Lenny. J'ai encore besoin de renseignements.}
 {352}{}{Merci, Lenny. J'te revaudrai ça. Au revoir.}
 {360}{lenny33}{Il y a t'tellement de monde ici. Tu n'as p'plus besoin de mon aide. Bonne chance.}
-{370}{}{J'aurais jamais cru qq'un j'jour j'aurais honte d'être avec toi. Tu déshonores la mémoire de l'Habitant de l'Abri. Au revoir.}
-{371}{}{Tu sais, je pensais qu'on f'ferait un b'beau voyage ensemble. Mais t'es aussi agréable et acariâtre qu'une b'Brahmine mâle avec un cactus dans le cul ! Et tu ne sens pas tellement meilleur non plus ! Au revoir.}
+{370}{lenny46}{J'aurais jamais cru qq'un j'jour j'aurais honte d'être avec toi. Tu déshonores la mémoire de l'Habitant de l'Abri. Au revoir.}
+{371}{lenny34}{Tu sais, je pensais qu'on f'ferait un b'beau voyage ensemble. Mais t'es aussi agréable et acariâtre qu'une b'Brahmine mâle avec un cactus dans le cul ! Et tu ne sens pas tellement meilleur non plus ! Au revoir.}
 {372}{}{Je regrette de te voir partir, Lenny.}
 {373}{}{Tu peux pas supporter ça, hein ? Alors, tu ferais mieux de traîner ta carcasse à moitié pourrie avant que je décide si c'est vraiment nécessaire de gaspiller une cartouche pour toi.}
 {374}{}{[Rot.] C'est ça ouais. T'as sûrement plein d'autres trucs à faire, comme passer ton temps à essayer de te souvenir comment c'était quand t'avais une peau digne de ce nom. Dégage, sale monstre.}
@@ -187,13 +187,13 @@
 {1200}{lenny37}{Je suis l'légèrement blessé mais je p'peux continuer.}
 {1300}{lenny38}{C'est une b'bonne idée. Je me d'demandais quand on s'arrêterait. J'ai v'vraiment mal.}
 {1400}{lenny39}{J'ai besoin de soins tout de suite sinon je v'vais mourir.}
-{1500}{}{Oh, Ok. Je vais a'attendre ici que t'tu reviennes. Laisse mes a'articulations d'douloureuses se reposer.}
+{1500}{lenny40}{Oh, Ok. Je vais a'attendre ici que t'tu reviennes. Laisse mes a'articulations d'douloureuses se reposer.}
 {1600}{lenny41}{Ok.}
 {1700}{lenny42}{J'je vais r'rester p'près de toi.}
 {1800}{lenny43}{J'imagine qu'il f'faut pas qu'on s'soit une c'cible trop facile, hein ?}
 {1900}{lenny44}{Ok, je vais r'rester un p'peu en retrait. De t'toute f'façon on d'dirait que les gens v'veulent te t'tuer.}
 {2000}{lenny33}{Il y a déjà bien assez d'monde ici. T'as p'plus besoin de mon aide. Je te s'souhaite bonne chance.}
-{2100}{}{J'aurais jamais cru qq'un j'jour j'aurais honte d'être avec toi. Tu déshonores la mémoire de l'Habitant de l'Abri. Au revoir.}
+{2100}{lenny46}{J'aurais jamais cru qq'un j'jour j'aurais honte d'être avec toi. Tu déshonores la mémoire de l'Habitant de l'Abri. Au revoir.}
 {2200}{lenny47}{J'pensais pas qu'tu reviendrais.}
 {2300}{}{Je peux pas aller plus vite que la musique !}
 {2301}{}{Oh, pardon. Je vais pas rester dans ton chemin.}

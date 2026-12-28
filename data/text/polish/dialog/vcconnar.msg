@@ -24,9 +24,9 @@
 {123}{}{Rób co uwa¿asz za konieczne.}
 {124}{cnr8}{I wierzysz im tak na s³owo? Musisz siê jeszcze du¿o nauczyæ o tym œwiecie.}
 {125}{}{Mogê wam w jakiœ sposób pomóc?}
-{126}{}{Ch³opcy z Kryptopolis nie nale¿¹ do najodwa¿niejszych. Jak tylko zwêsz¹ jak¹œ rozróbê podkulaj¹ ogon i wiej¹ do domu. Gdybyœmy mieli jak¹œ broñ, moglibyœmy trzymaæ ich na dystans.}
+{126}{cnr9}{Ch³opcy z Kryptopolis nie nale¿¹ do najodwa¿niejszych. Jak tylko zwêsz¹ jak¹œ rozróbê podkulaj¹ ogon i wiej¹ do domu. Gdybyœmy mieli jak¹œ broñ, moglibyœmy trzymaæ ich na dystans.}
 {127}{}{Mo¿e mogê wam pomóc, ale broñ nie jest tania. Jakiej broni potrzebujecie?}
-{128}{}{[Przygl¹da ci siê z niepewnym uœmiechem.] Naprawdê chcesz nam pomóc, prawda? Dobrze, jeœli siê tego podejmujesz, to trochê karabinów powinno wystarczyæ, dziêki temu moglibyœmy zacz¹æ œci¹gaæ ich na odleg³oœæ. A jeœli naprawdê chcesz nam pomóc, to przynieœ nam trochê karabinków automatycznych, cztery powinny wystarczyæ. A, i jeszcze przyda³aby siê strzelba, na wypadek brudnej walki na ma³ej odleg³oœci.}
+{128}{cnr10}{[Przygl¹da ci siê z niepewnym uœmiechem.] Naprawdê chcesz nam pomóc, prawda? Dobrze, jeœli siê tego podejmujesz, to trochê karabinów powinno wystarczyæ, dziêki temu moglibyœmy zacz¹æ œci¹gaæ ich na odleg³oœæ. A jeœli naprawdê chcesz nam pomóc, to przynieœ nam trochê karabinków automatycznych, cztery powinny wystarczyæ. A, i jeszcze przyda³aby siê strzelba, na wypadek brudnej walki na ma³ej odleg³oœci.}
 {129}{}{Zobaczê co siê da zrobiæ. Ale, jak ju¿ s³ysza³eœ, broñ nie jest tania, wiêc bêd¹ mi potrzebne pieni¹dze.}
 {130}{cnr11}{Nie chcemy ciê tutaj. OdejdŸ.}
 {131}{}{Mo¿e jednak zmieniê zdanie. Jak mogê wam pomóc?}
@@ -37,7 +37,7 @@
 {136}{}{Tak, proszê bardzo.}
 {137}{cnr13}{Potrzebujemy czterech karabinów szturmowych i strzelby. Im szybciej mo¿esz je nam dostarczyæ, tym lepiej.}
 {138}{}{W porz¹dku.}
-{139}{}{Œwietnie! Dziêki tym maleñstwom, w ci¹gu kilku miesiêcy powinniœmy byæ w stanie zrobiæ coœ z tym miejscem. Naprawdê dziêki ci, hej, jeœli bêdzie ci potrzebne miejsce ¿eby odpocz¹æ, zawsze bêdziemy ciê tu mi³o witaæ.}
+{139}{cnr14}{Œwietnie! Dziêki tym maleñstwom, w ci¹gu kilku miesiêcy powinniœmy byæ w stanie zrobiæ coœ z tym miejscem. Naprawdê dziêki ci, hej, jeœli bêdzie ci potrzebne miejsce ¿eby odpocz¹æ, zawsze bêdziemy ciê tu mi³o witaæ.}
 {140}{}{Ca³a przyjemnoœæ po mojej stronie.}
 {141}{cnr43}{Witaj! U nas wszystko w porz¹dku. Planujemy w przysz³ym miesi¹cu powiêkszyæ nasz¹ Wioskê.}
 {142}{}{Witaj ponownie! Jak widzisz u nas wszystko w najlepszym porz¹dku. Rozejrzyj siê trochê jeœli masz czas.}
@@ -50,13 +50,13 @@
 {149}{cnr46}{Wypuœæ mnie st¹d!!!}
 {150}{cnr47}{Co ja ci kiedykolwiek zrobi³em?}
 {151}{cnr48}{Pomó¿ mi!}
-{152}{}{Oczywiœcie. Proszê, to wszystko co mo¿emy na to przeznaczyæ. [Podaje ci 5000$.] Mo¿e jestem cholernym g³upcem, ¿e powierzam je obcemu, ale jesteœ nasz¹ jedyn¹ nadziej¹ na zachowanie wolnoœci. Porozmawiaj ze Starym Joe na podmurzu Kryptopolis. Przewa¿nie znajdziesz go w barze lub w jego pobli¿u. On bêdzie wiedzia³ co zrobiæ.}
+{152}{cnr17}{Oczywiœcie. Proszê, to wszystko co mo¿emy na to przeznaczyæ. [Podaje ci 5000$.] Mo¿e jestem cholernym g³upcem, ¿e powierzam je obcemu, ale jesteœ nasz¹ jedyn¹ nadziej¹ na zachowanie wolnoœci. Porozmawiaj ze Starym Joe na podmurzu Kryptopolis. Przewa¿nie znajdziesz go w barze lub w jego pobli¿u. On bêdzie wiedzia³ co zrobiæ.}
 {153}{}{Ju¿ idê.}
 {154}{}{Mogê ci zadaæ kilka pytañ?}
 {155}{cnr18}{Naturalnie, co chcesz wiedzieæ?}
 {156}{}{Sk¹d siê wziê³y te kretoszczury i czemu nie s¹ agresywne?}
 {157}{}{Ju¿ nic, czeœæ.}
-{158}{}{Có¿, to doœæ dziwna historia. Widzisz, pewnego dnia zjawi³a siê tu banda ghuli, be³kotali coœ o “odnowieniu” i rozdawali te dziwne amulety. [Pokazuje ci amulet Ankh.] Te wielkie gryzonie przysz³y z nimi, a ghule powiedzieli, ¿e od tej pory bêd¹ nas broni³y. Ghule odeszli prawdopodobnie z powrotem do Gecko, a gryzonie zosta³y tutaj, do dzisiaj. Jak ju¿ mówi³em, naprawdê dziwne. Trochê to k³opotliwe ci¹gle po nich sprz¹taæ, ale cholera, jeœli trzymaj¹ Kryptopolis z daleka od nas, to chyba mogê siê pogodziæ z odrobin¹ szczurzego gówna.}
+{158}{cnr19}{Có¿, to doœæ dziwna historia. Widzisz, pewnego dnia zjawi³a siê tu banda ghuli, be³kotali coœ o “odnowieniu” i rozdawali te dziwne amulety. [Pokazuje ci amulet Ankh.] Te wielkie gryzonie przysz³y z nimi, a ghule powiedzieli, ¿e od tej pory bêd¹ nas broni³y. Ghule odeszli prawdopodobnie z powrotem do Gecko, a gryzonie zosta³y tutaj, do dzisiaj. Jak ju¿ mówi³em, naprawdê dziwne. Trochê to k³opotliwe ci¹gle po nich sprz¹taæ, ale cholera, jeœli trzymaj¹ Kryptopolis z daleka od nas, to chyba mogê siê pogodziæ z odrobin¹ szczurzego gówna.}
 {159}{}{Bardzo interesuj¹ce. Czy mogê dostaæ jeden z tych amuletów?}
 {160}{cnr20}{Pewnie, dali ich nam od groma. Nie wiemy za bardzo, co z nimi wszystkimi zrobiæ. Proszê, weŸ jeden.}
 {161}{}{Dziêkujê! Do widzenia.}

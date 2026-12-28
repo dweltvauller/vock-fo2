@@ -73,7 +73,7 @@
 {172}{}{Zapomnij o tym. Bez urazy. To wszystko.}
 {173}{eo25}{To imponuj¹ce. I mimo, ¿e jak s¹dzê mówimy o dwóch ró¿nych rzeczach, to nadal uwa¿am, ¿e nale¿y ci siê bonus doœwiadczenia.}
 {174}{}{Tak!}
-{175}{}{Zrobione. Ale pamiêtaj, w ¿yciu liczy siê nie tylko zbieranie punktów doœwiadczenia na kolejny poziom. Jest tam jeszcze ca³y "prawdziwy" œwiat. A teraz, skoro mamy to ju¿ za³atwione, spróbujemy jeszcze raz?}
+{175}{eo26}{Zrobione. Ale pamiêtaj, w ¿yciu liczy siê nie tylko zbieranie punktów doœwiadczenia na kolejny poziom. Jest tam jeszcze ca³y "prawdziwy" œwiat. A teraz, skoro mamy to ju¿ za³atwione, spróbujemy jeszcze raz?}
 {176}{eo27}{Oœwieconych? Zaprawdê, jak niby mam tutaj g³osiæ s³owo, je¿eli nawet nie informuj¹ mnie na bie¿¹co o ostatniej obowi¹zuj¹cej doktrynie!?}
 {177}{}{(Dalej)}
 {178}{eo28}{Co to, spa³o siê na indoktrynacji? Hmm - nie nale¿ysz do oœwieconych!}

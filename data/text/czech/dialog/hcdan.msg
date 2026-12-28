@@ -49,9 +49,9 @@
 {148}{}{Promiò, kámo.}
 {149}{danbh17}{Nenávidím tì! Všichni tì nenávidí! Chcípni! ::vzlyká::}
 {150}{}{Našel jsem u tvé ženy dopis. Vypadá to, že se podílela na tajném plánu týkající se vyvraždìní mutantù v Broken Hills.}
-{151}{}{Ach mùj bože! Já... nemùžu uvìøit... že by... (Hluboce povzdechne.) Asi je to pravda. Nenávidìla všechny mutanty a ghouly, se kterými se dostala do kontaktu. Nechápal jsem proè.}
+{151}{danbh15}{Ach mùj bože! Já... nemùžu uvìøit... že by... (Hluboce povzdechne.) Asi je to pravda. Nenávidìla všechny mutanty a ghouly, se kterými se dostala do kontaktu. Nechápal jsem proè.}
 {152}{}{Jestli to tak bylo, pak bys mìl uvážit, že to nemusí skonèit u tvé ženy. Jestli do toho byla zapletená, proè ne i ty?}
-{153}{}{Chceš tím snad øíct, že mùj život je také v nebezpeèí? A sakra. To mì nenapadlo. V noci jsem pøed domem slyšel nìjaké divné zvuky. Asi šeptání a kroky.}
+{153}{danbh16}{Chceš tím snad øíct, že mùj život je také v nebezpeèí? A sakra. To mì nenapadlo. V noci jsem pøed domem slyšel nìjaké divné zvuky. Asi šeptání a kroky.}
 {154}{}{Co takhle vzít nohy na ramena? A dej na sebe pozor. Hodnì štìstí.}
 {155}{danbh18}{Díky za pomoc. Už tady nezùstanu ani minutu.}
 {156}{}{Dan byl informován o vraždì své ženy.}

@@ -73,8 +73,13 @@
 {461}{}{Köszi, Keith. Nem leszek soká bent...}
 {470}{keith31}{Na, várj... (Kopog a közeli ajtón.) Apa? (Bedugja a fejét, valami pusmogás hallatszik, aztán visszajön és az ajtó felé biccent.) Bemehetsz, de vigyázz! Apu elég paprikás hangulatban van.}
 {471}{}{Kösz.}
-{480}{}{He's Big Jesus' son. A bastard, more like. He mighta caught Richard alone, then pumped him fulla
+{480}{keith32}{He's Big Jesus' son. A bastard, more like. He mighta caught Richard alone, then pumped him fulla
  Jet outta spite. You looking for him, check out the Desperado. Little Jesus hangs out there with his old man.}
 {1220}{}{. Mi folyik itt?}
 {1252}{}{. Everybody treating you all right? Anything I can do for you?}
 {1253}{}{. Sokkal tartozunk neked, és a Wrightok mindig kifizetik az adósságukat. Mit tehetek érted?}
+
+{1350}{keith3}{Hé. Mi folyik itt?}
+{1352}{keith9}{Kösz, hogy megtaláltad Richard gyilkosát. Sokkal tartozunk neked, és a Wrightok mindig kifizetik az adósságukat. Mit tehetek érted?}
+{1355}{keith18}{Nem-nem... mi nem foglalkoztatunk bérenceket, mint a többi család. Legalábbis egyelõre. Jobb lenne, ha lépnél...}
+{1356}{keith19}{Nem... mi nem foglalkoztatunk hulladék hajcsárokat, mint a többi család. Jobb lenne, ha lépnél...}

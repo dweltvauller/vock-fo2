@@ -111,3 +111,16 @@
 {700}{}{Francis zosta³ pokonany w si³owaniu siê na rêkê.}
 {701}{}{Francis zosta³ skonfrontowany z notk¹ dla Zaiusa.}
 {800}{}{[Patrz¹c na masywnego mutanta zdajesz sobie sprawê, ¿e nie masz z nim ¿adnych szans. Czas odejœæ, gdy jeszcze masz przy sobie swoj¹ godnoœæ.]}
+
+{1400}{}{Urrgggh!}
+{1401}{}{Arrrrr!}
+{1402}{}{Aiiigggggg.}
+{1403}{}{Rnnrnrnrnnrrr.}
+{1404}{}{Hagggahaaaggga.}
+{1405}{}{Hominahominahomina.}
+{1406}{}{Eeeeech.}
+{1407}{}{Graaa!}
+{1408}{}{Uuuaa!}
+{1409}{}{A³!}
+{1410}{}{A³! Moje ramiê!}
+{1411}{}{Cha cha! Mam ciê!}

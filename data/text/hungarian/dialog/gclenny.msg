@@ -4,7 +4,7 @@
 {110}{lenny1}{Üdv, a nevem Lenny. M'miben s'segíthetek?}
 {111}{lenny2}{Ü'üdv minálunk. Miben s'segíthetek?}
 {112}{lenny3}{Úgy hallottam, a Menedéklakó leszármazottja vagy. Tudnod kell, hogy én már találkoztam egyszer a Menedéklakóval.}
-{113}{}{Üdvözlet! N'nem t'tudom fölfogni, m'mennyire hasonlítasz a Menedéklakóra. M'mit t'tehetek érted?}
+{113}{lenny4}{Üdvözlet! N'nem t'tudom fölfogni, m'mennyire hasonlítasz a Menedéklakóra. M'mit t'tehetek érted?}
 {114}{}{Grenny? Hahó!}
 {115}{}{Mit csinálsz itt?}
 {116}{}{Megsebesültem. Tudsz segíteni?}
@@ -21,7 +21,7 @@
 {140}{lenny65}{M'menj haza!}
 {141}{lenny66}{N'nem tudok idõt sz'szakítani rád.}
 {142}{lenny67}{Gy'gyagyás. Menj el innen!}
-{150}{}{Az Édenkert L'létrehozást Elõsegítõ T'táskát mondtad? Úgy hallottam, a Menedékekben van ilyesmi. Ennél többet én se tudok róla.}
+{150}{lenny7}{Az Édenkert L'létrehozást Elõsegítõ T'táskát mondtad? Úgy hallottam, a Menedékekben van ilyesmi. Ennél többet én se tudok róla.}
 {151}{}{Megsebesültem. Tudsz segíteni?}
 {152}{}{Az egyik társam megsebesült. Tudsz segíteni?}
 {153}{}{Az õsöm, akit a Menedéklakóként tiszteltek, azt mondta, hogy a 13-as Menedék tartozik nekünk egy ilyennel. Meg kell találnom azt a táskát.}
@@ -45,7 +45,7 @@
 {183}{}{Kösz, Lenny. Mit szólnál, ha kérdeznék ezt-azt?}
 {184}{}{Kösz, Lenny. Viszlát!}
 {185}{lenny13}{A barátod m'megsérült. Harminc d'dollárért összetákolom neked. A p'pénz k'kötszerre kell.}
-{186}{}{Hát ti meg mibe k'keveredtetek? R'rátok férne egy kis gyógykezelés. Hatvan dollár l'lesz összevissza.}
+{186}{lenny14}{Hát ti meg mibe k'keveredtetek? R'rátok férne egy kis gyógykezelés. Hatvan dollár l'lesz összevissza.}
 {187}{lenny15}{A b'barátod fittnek tûnik.}
 {190}{lenny16}{T'tulajdonképpen nem t'találkoztam a M'menedéklakóval, de egyszer már láttam.}
 {191}{}{Láttad a Menedéklakót? Hol?}
@@ -53,7 +53,7 @@
 {200}{lenny17}{Hát a h'háború elõtt orvos v'voltam.}
 {201}{}{A háború elõtt? Az legalább százhatvan éve volt.}
 {202}{}{Hát ez megmagyarázza. Kösz. Viszlát máskor.}
-{210}{}{Ez igaz, d'de a sugárzástól m'megnõtt a ghoulok élettartama. Persze m'minden egyéb r'rovására.}
+{210}{lenny18}{Ez igaz, d'de a sugárzástól m'megnõtt a ghoulok élettartama. Persze m'minden egyéb r'rovására.}
 {211}{}{Hogyhogy minden egyéb rovására?}
 {212}{}{Itt már senki nem tudja, mi a jó és mi a rossz. Viszlát!}
 {220}{lenny19}{Hát p'persze. Úgy n'nézünk ki, mint valami brutális sz'szörnyszülött. Még b'bõrünk sincs, az isten szerelmére...}
@@ -62,33 +62,33 @@
 {230}{lenny20}{Nem b'bánt, hogy ezt mondod. Ha újra n'normális ember lehetnék, odaadnám azokat az éveket cs'cserébe.}
 {231}{}{Aligha hinném, hogy erre sok esély van. Szerintem.}
 {232}{}{Meghiszem azt. Na, viszlát!}
-{240}{}{Ha azok a m'menedékvárosi tökkelütöttek megosztanák velünk a gy'gyógyászati technológiájukat, biztos vagyok benne, hogy m'megszabadíthatnánk magunkat a s'sugárbetegségtõl.}
+{240}{lenny21}{Ha azok a m'menedékvárosi tökkelütöttek megosztanák velünk a gy'gyógyászati technológiájukat, biztos vagyok benne, hogy m'megszabadíthatnánk magunkat a s'sugárbetegségtõl.}
 {241}{}{Nem akarnak segíteni?}
 {242}{}{Asszem, épp eleget hallottam. Viszlát!}
-{250}{}{V'voltál Menedékvárosban? Akkor megmondhatnád, mekkora esélyét látod, hogy az a földhözragadt n'népség segítsen rajtunk. Sz'szerintem majd akkor segítenek, ha p'piros hó esik.}
+{250}{lenny22}{V'voltál Menedékvárosban? Akkor megmondhatnád, mekkora esélyét látod, hogy az a földhözragadt n'népség segítsen rajtunk. Sz'szerintem majd akkor segítenek, ha p'piros hó esik.}
 {251}{}{Sajnálattal hallom, de asszem, igazad van. Kérdeznék még egy s mást.}
 {252}{}{Sajnálattal hallom ezt. Most mennem kell.}
-{260}{}{N'nem. Az élet túl r'rövid, legalábbis a legtöbb ember sz'számára, -- he, he -- hogy érdemes legyen apróságok miatt aggódni. T'tudod mit mondok? Az egész annyi, mint a l'légypiszok. És még csak n'nem is kérek semmit a t'tanácsért.}
+{260}{lenny23}{N'nem. Az élet túl r'rövid, legalábbis a legtöbb ember sz'számára, -- he, he -- hogy érdemes legyen apróságok miatt aggódni. T'tudod mit mondok? Az egész annyi, mint a l'légypiszok. És még csak n'nem is kérek semmit a t'tanácsért.}
 {261}{}{Kösz, Lenny.}
-{270}{}{Régen t'történt. Egy N'nekropolisz nevû helyen. Egy csomó ghoul élt ott egy r'rakáson. Egyik nap látom, hogy valaki rohan át a v'városon.}
+{270}{lenny24}{Régen t'történt. Egy N'nekropolisz nevû helyen. Egy csomó ghoul élt ott egy r'rakáson. Egyik nap látom, hogy valaki rohan át a v'városon.}
 {271}{}{Rohan?}
 {272}{}{Na, asszem, egy darabig elég lesz a ködös mesékbõl. Majd még jövök talán.}
-{280}{}{Igen, ott futott. T'tudod, mi ghoulok már nem nagyon tudunk futni. Így hát amikor m'megláttam, rögtön tudtam, hogy egy idegenrõl v'van szó. Olyan közel futott el, hogy m'megérinthettem volna. Bárcsak cs'csatlakoztam volna a M'menedéklakóhoz...}
+{280}{lenny25}{Igen, ott futott. T'tudod, mi ghoulok már nem nagyon tudunk futni. Így hát amikor m'megláttam, rögtön tudtam, hogy egy idegenrõl v'van szó. Olyan közel futott el, hogy m'megérinthettem volna. Bárcsak cs'csatlakoztam volna a M'menedéklakóhoz...}
 {281}{}{Tényleg megfordult a fejedben, hogy mellé állsz?}
 {282}{}{Hát persze, az õsöm majd biztos egy ilyen nyúzott szörnypofával szeretett volna sétálgatni. Na, minden jót.}
 {283}{}{Igazság szerint szívesen meghallgattam volna az egész történetet, de van még elég dolgom. Minden jót!}
 {290}{lenny26}{Bizony. Egyszer az életben r'rámmosolyog a sz'szerencse, és jól elbaltázom.}
 {291}{}{Ezt hogy érted?}
 {292}{}{Az élet valóban nem habostorta. Viszont most megyek...}
-{300}{}{K'késõbb hallottam, hogy a Menedéklakó megszerelte a v'vízrendszerünket. A M'menedéklakó megmentett minket. Mindannyiunkat. G'gondold végig! Nem tartotta vissza, hogy ghoulok v'vagyunk. Nem számított n'neki és emberszámba vett minket. Érdemesek v'voltunk, hogy valaki velünk is t'törõdjön.}
+{300}{lenny27}{K'késõbb hallottam, hogy a Menedéklakó megszerelte a v'vízrendszerünket. A M'menedéklakó megmentett minket. Mindannyiunkat. G'gondold végig! Nem tartotta vissza, hogy ghoulok v'vagyunk. Nem számított n'neki és emberszámba vett minket. Érdemesek v'voltunk, hogy valaki velünk is t'törõdjön.}
 {301}{}{A törzsünket az õsöm alapította. Nálunk ezt az eseményt nagy tisztelet övezi.}
 {302}{}{Hát engem csak az érdekel, hogy a törzsem megmeneküljön. A világ többi része oldja meg a saját problémáit. Ég veled.}
-{310}{}{Késõbb hallottam, hogy a Menedéklakó k'kifüstölte a mutáns hadsereg f'forrását. A Menedéklakó mindannyiunkat m'megmentett. Embert, ghoult v'válogatás nélkül... Részese lehettem volna, de inamba szállt a b'bátorságom. Ezt sosem b'bocsátom meg m'magamnak.}
+{310}{lenny28}{Késõbb hallottam, hogy a Menedéklakó k'kifüstölte a mutáns hadsereg f'forrását. A Menedéklakó mindannyiunkat m'megmentett. Embert, ghoult v'válogatás nélkül... Részese lehettem volna, de inamba szállt a b'bátorságom. Ezt sosem b'bocsátom meg m'magamnak.}
 {311}{}{Az õsöm nyomában járok. Mit szólnál, ha egy újabb esélyt kapnál az élettõl? Beállsz hozzám?}
 {312}{}{Biztos vagyok benne, hogy az itt végzett munka értékes és megbecsülnek érte. Jó érzés volt hallanom az õsömrõl. Most azonban kérdeznék egy-két dolgot.}
 {313}{}{Hát legbelül elég sok ember gyáva kukac. Nem kell szégyellni, egyszerûen csak a gyengékhez tartozol. Na, üdv neked.}
 {314}{}{Gyakran megesik, hogy a jó út majd kiüti a szemünket, mégsem látjuk. Mindannyiunknak megvan a maga küldetése. Kösz, hogy felemlítetted az õsömet, most viszont indulnom kell.}
-{320}{}{B'boldogabb vagyok, mint egy brahmin bika a t'tehenekkel teli k'karámban! M'megtisztelõ lenne, ha csatlakozhatnék. Lehet, hogy öreg v'vagyok és nem tudok elég f'fürgén mozogni, meg túl sokat se igazán, de az b'biztos, hogy ha m'megsebesülnél, én összefércellek.}
+{320}{lenny29}{B'boldogabb vagyok, mint egy brahmin bika a t'tehenekkel teli k'karámban! M'megtisztelõ lenne, ha csatlakozhatnék. Lehet, hogy öreg v'vagyok és nem tudok elég f'fürgén mozogni, meg túl sokat se igazán, de az b'biztos, hogy ha m'megsebesülnél, én összefércellek.}
 {321}{}{Örülök, hogy így döntöttél. Biztos vagyok, hogy az orvosi képességeid jól jönnek még.}
 {322}{}{Hmm, egy ilyen öreg embernek már nem kéne ennyire lelkesednie semmiért. Szerintem jobb lesz, ha ittmaradsz. Sajnálom, ég áldjon.}
 {330}{lenny30}{Van itt munkám elég, nem cs'csatlakozhatom.}
@@ -99,12 +99,12 @@
 {340}{lenny31}{Én s'segítek H'haroldnak a város irányításában. M'mindig akad egy cs'csomó p'papírmunka.}
 {341}{}{Mit mondtál, mi egyebet csinálsz itt?}
 {342}{}{Azt hiszem, ennél többet most nem akartam tudni. Viszlát!}
-{350}{}{N'nem volt elég pénzed... de azért s'segítettem. Nem t'tudom elnézni, ha emberek sz'szenvednek.}
+{350}{lenny32}{N'nem volt elég pénzed... de azért s'segítettem. Nem t'tudom elnézni, ha emberek sz'szenvednek.}
 {351}{}{Nem tudom eléggé megköszönni, Lenny. Mindenesetre elárulhatnál még egy-két dolgot.}
 {352}{}{Kösz, Lenny. Leköteleztél. Viszlát!}
 {360}{lenny33}{Annyi ember él itt. M'megleszel a segítségem n'nélkül is. Legyen sz'szerencséd.}
-{370}{}{Sosem g'gondoltam volna, hogy megérem a n'napot, hogy sz'szégyellni fogom a tetteidet. M'megszégyeníted a Menedéklakó emlékét. Menny', menny', ne is lássalak.}
-{371}{}{T'tudod, aszittem, h'hogy jó lenne v'veled utazgatni. De olyan csökönyös és kötekedõ v'vagy, mint a brahminbika, amikor k'kaktusz áll a seggébe. Mellesleg a szagod se j'jobb. Menny' el innét!}
+{370}{lenny46}{Sosem g'gondoltam volna, hogy megérem a n'napot, hogy sz'szégyellni fogom a tetteidet. M'megszégyeníted a Menedéklakó emlékét. Menny', menny', ne is lássalak.}
+{371}{lenny34}{T'tudod, aszittem, h'hogy jó lenne v'veled utazgatni. De olyan csökönyös és kötekedõ v'vagy, mint a brahminbika, amikor k'kaktusz áll a seggébe. Mellesleg a szagod se j'jobb. Menny' el innét!}
 {372}{}{Sajnálom, hogy itthagysz, Lenny.}
 {373}{}{Nem bírsz ezzel mit kezdeni, mi? Jobb lenne, ha elhordanád a félig rohadt testedet, mielõtt észbekapok és végiggondolom, hogy megérsz-e egy töltényt vagy sem.}
 {374}{}{*böff* Hát persze. Nyilván van más dolgod, mint például naphosszat azon elmélkedni, milyen volt a rendes bõröd, amikor még nem úgy nézett ki, mint a három hónapos útszéli dög július tájékán. Tûnés innen, kibaszott szörnyszülött!}
@@ -187,13 +187,13 @@
 {1200}{lenny37}{Van egy k'kisebb sérülésem, de oda se neki.}
 {1300}{lenny38}{Ez jó ötlet. Már azon g'gondolkodtam, mikor állunk m'meg. Sajog m'minden t'tagom.}
 {1400}{lenny39}{Kezelés kell, k'különben elpatkolok...}
-{1500}{}{R'rendben. Itt várok, amíg v'vissza nem jössz. Amúgy is r'rámfért már egy k'kiadós pihenõ.}
+{1500}{lenny40}{R'rendben. Itt várok, amíg v'vissza nem jössz. Amúgy is r'rámfért már egy k'kiadós pihenõ.}
 {1600}{lenny41}{Oké.}
 {1700}{lenny42}{A nyomodban f'fogok l'lihegni.}
 {1800}{lenny43}{G'gondolom nem akarunk k'könnyû célponttá v'válni.}
 {1900}{lenny44}{Rendben. K'kicsit lemaradok. Úgy t'tûnik egyébként, hogy az emberek leginkább téged akarnak h'holtan látni.}
 {2000}{lenny33}{Úgy látom, egy csomóan vannak m'ár itt. Nem kell n'neked az én segítségem. L'légy szerencsés.}
-{2100}{}{Sosem g'gondoltam volna, hogy megérem a n'napot, hogy sz'szégyellni fogom a tetteidet. M'megszégyeníted a Menedéklakó emlékét. Menny', menny', ne is lássalak.}
+{2100}{lenny46}{Sosem g'gondoltam volna, hogy megérem a n'napot, hogy sz'szégyellni fogom a tetteidet. M'megszégyeníted a Menedéklakó emlékét. Menny', menny', ne is lássalak.}
 {2200}{lenny47}{N'nem voltam benne b'biztos, hogy még visszajössz.}
 {2300}{}{Minek ez a hercehurca állandóan?}
 {2301}{}{Ó, sajnálom, eltûnök a képbõl.}

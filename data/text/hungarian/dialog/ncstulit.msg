@@ -31,10 +31,10 @@
 {248}{}{Semmi-semmi... csak körbenéztem errefelé.}
 {250}{STUL5}{(Beint egyet.) Na, akkor kopj le, seggfej! Csak az idõmet pazarlod!}
 {251}{}{Bzzzzzzz-bzzzzzz}
-{260}{}{(Sóhajt egyet, úgy néz ki, mondana valamit, aztán végigmér.) Te verekszel? Elég fittnek nézel ki.}
+{260}{STUL6}{(Sóhajt egyet, úgy néz ki, mondana valamit, aztán végigmér.) Te verekszel? Elég fittnek nézel ki.}
 {261}{}{Én harcol SOKSZOR. Én harcol veled?}
 {262}{}{Én nem lenni csinos. Fiúkat szeret? Vagyok benne}
-{270}{}{Nem, nem... a RINGBEN bunyózz! Tudod... RING! (Rámutat a szorítóra, és ütöget néhányat a levegõbe.) Érdekel a dolog?}
+{270}{STUL7}{Nem, nem... a RINGBEN bunyózz! Tudod... RING! (Rámutat a szorítóra, és ütöget néhányat a levegõbe.) Érdekel a dolog?}
 {271}{}{(Arcul ütöd az apró embert és elveszed az ebédpénzét)}
 {272}{}{(Bólogatsz)}
 {273}{}{Kapok jégkrém ha verekszek?}
@@ -43,16 +43,16 @@
 {280}{STUL8}{(Hátraugrik.) Vigyázz, seggfej! Ez ráér majd a ringben. Szóval beszállsz, vagy sem?}
 {281}{}{Beszáll}
 {283}{}{Nem száll befele}
-{290}{}{(Mosolyog.) Rendben van, akkor megegyeztünk. A nevem Stuart, a legtöbben Stuart Little-nek hívnak, de ez csak azért van, mert... mindegy, ez nem fontos, a lényeg, hogy én vagyok itt a fõmandró. Van neved, seggfej?}
+{290}{STUL9}{(Mosolyog.) Rendben van, akkor megegyeztünk. A nevem Stuart, a legtöbben Stuart Little-nek hívnak, de ez csak azért van, mert... mindegy, ez nem fontos, a lényeg, hogy én vagyok itt a fõmandró. Van neved, seggfej?}
 {291}{}{Én}
 {292}{}{Me... uh... me...}
 {293}{}{Én Nagy Stu}
 {296}{}{[Wander away in search of adventure.]}
 {300}{STUL10}{Én-öö-Én, mi? "Élõ Fény..." TETSZIK! TETSZIK! Rendben van, akkor csapjunk a lovak közé!}
-{301}{}{(Homlokát ráncolja.) Túlteng a bölcsesség benned, mi? Hmmm... nem adnak kellõ tiszteletet a városban. (Vállat von.) Rendben van, akkor csapjunk a lovak közé!}
+{301}{STUL11}{(Homlokát ráncolja.) Túlteng a bölcsesség benned, mi? Hmmm... nem adnak kellõ tiszteletet a városban. (Vállat von.) Rendben van, akkor csapjunk a lovak közé!}
 {302}{}{Na}
 {305}{}{[Run away and hide.]}
-{310}{}{(Sértõdötten felfújja magát.) Idefigyelj! Csak azért, mert nem tartozom az úgynevezett "átlagos magasságúak" közé, nem jelenti azt, hogy tûrnöm kéne a toszogatást.}
+{310}{STUL13}{(Sértõdötten felfújja magát.) Idefigyelj! Csak azért, mert nem tartozom az úgynevezett "átlagos magasságúak" közé, nem jelenti azt, hogy tûrnöm kéne a toszogatást.}
 {311}{}{Csakugyan?}
 {320}{}{Na, tûnj innen, seggfej! Ne is reménykedj, hogy viszed valamire a városban! Tûnés!}
 {321}{}{NEM SZABAD LETT VOLNA kockáztatnom veled! Micsoda elcseszett balfék vagy te! Na, most aztán tûnés a szemem elõl! Ne is lássalak!}
@@ -95,7 +95,7 @@
 {374}{}{Oké}
 {375}{}{Én akar pihenni kicsit elõbb}
 {376}{}{Neem}
-{380}{}{Hát erõltetni nem fogom, de pazar kis üzlet lett volna, száguldás a hírnév felé, igazi égi fõnyeremény... majd gyere vissza, ha meggondoltad magad. Te ugyanis aranyat érsz, kölyök.}
+{380}{STUL24}{Hát erõltetni nem fogom, de pazar kis üzlet lett volna, száguldás a hírnév felé, igazi égi fõnyeremény... majd gyere vissza, ha meggondoltad magad. Te ugyanis aranyat érsz, kölyök.}
 {390}{STUL25}{Akkor rendben! Kezdõdjék a cirkusz!}
 {391}{}{[Follow him.]}
 {400}{}{Mi a... nem hallottad, amit mondtam? Stuart, Stuart Little. A legnagyobb menedzser egész Renóban! }
@@ -122,35 +122,35 @@
 {435}{}{Készen állok az ütésváltásra!}
 {436}{}{Adj még egy esélyt, Stuart! Nem hagylak cserben! Kérlek...}
 {437}{}{Semmit nem akarok. Csak úgy körülnéztem.}
-{440}{}{Bokszolni akarsz? Ööö... rendbe', hadd legyek õszinte, kölyök. Egyszerûen nincs meg hozzá az alkatod.}
-{441}{}{Bokszolni akarsz? Rendbe', mindent tudok. A nõknek szánt renói állások többsége, hogyismondjam csak... hmmm. Szóval ahogy így megnézlek, lehet, hogy nem neked találták ki azokat.}
-{442}{}{Bokszolni akarsz? Rendbe', mindent tudok. Nem akarok itt szemétkedni vagy valami, de a boksz CSÚNYA sport... és hát a bokszolók is egyre csúnyábbak lesznek. A te esetedben ez nagy szó lenne.}
+{440}{STUL36}{Bokszolni akarsz? Ööö... rendbe', hadd legyek õszinte, kölyök. Egyszerûen nincs meg hozzá az alkatod.}
+{441}{STUL37}{Bokszolni akarsz? Rendbe', mindent tudok. A nõknek szánt renói állások többsége, hogyismondjam csak... hmmm. Szóval ahogy így megnézlek, lehet, hogy nem neked találták ki azokat.}
+{442}{STUL38}{Bokszolni akarsz? Rendbe', mindent tudok. Nem akarok itt szemétkedni vagy valami, de a boksz CSÚNYA sport... és hát a bokszolók is egyre csúnyábbak lesznek. A te esetedben ez nagy szó lenne.}
 {444}{}{Adj egy esélyt, és elfelejtem ezt a KIS beszólásodat!}
 {445}{}{Adj egy esélyt, Stuart!}
 {446}{}{Na, jó, hagyjuk ezt a brahminfost! Tûnök a francba innen.}
-{450}{}{Nem, sajnálom, kedvesem, túl nagy a kockázat... ami azt illeti, be sem engednének a ringbe. Na, menj haza, oké?}
+{450}{STUL39}{Nem, sajnálom, kedvesem, túl nagy a kockázat... ami azt illeti, be sem engednének a ringbe. Na, menj haza, oké?}
 {451}{STUL40}{Nem, sajnálom, barátom, túl nagy kockázat lenne... mészárlássá fajulna. Na, menj haza, oké?}
 {452}{}{Nincsenek nõi ökölvívók, Stuart, és én erre apellálok. Te leszel az elsõ menedzser, aki egy nõi bokszolót futtat. Az emberek ÖZÖNLENI fognak, hogy lássák.}
 {453}{}{Valszeg így van ez, Stu... ugye hívhatlak Stu-nak? ...mészárlás lenne, valóban. És tudod, mennyire vonzza az embereket a mészárlás? Olyan lenne, mintha kivégzést néznének az emberek!}
 {454}{}{Na, elég ebbõl a brahminfosból! Tûzök innen.}
-{460}{}{Nem, sajnálom, kedvesem, túl nagy a kockázat... ami azt illeti, be sem engednének a ringbe. Na, menj haza, oké?}
+{460}{STUL39}{Nem, sajnálom, kedvesem, túl nagy a kockázat... ami azt illeti, be sem engednének a ringbe. Na, menj haza, oké?}
 {461}{STUL42}{Nem, sajnálom, barátom, az a mészárlás nem lenne szórakoztató. Inkább menj haza, oké?}
 {462}{}{Kockázatos, tudom... de hát tudod, Stuart, egy kicsit akár "alulöltözött" is lehetnék a ringben. Alkalomadtán ez nagyobb tömeget vonzana, mint amihez hozzá vagy szokva...}
 {463}{}{Na, elég ebbõl a brahminfosból! Tûzök innen.}
-{470}{}{Hmmmm... rendbe', adok egy esélyt... de nem ígérek semmit. Ha ez megárt a üzletnek, akármilyen kicsit is, repülsz. (Csípõre teszi a kezét.) A nyeremény fele az enyém, és nincs vita!}
-{471}{}{Hmmmm... rendbe', adok egy esélyt... de nem ígérek semmit. Azzal, hogy egy zöldfülût bevállalok, szívességet teszek. A nyeremény fele az enyém, vita pedig nincs!}
+{470}{STUL43}{Hmmmm... rendbe', adok egy esélyt... de nem ígérek semmit. Ha ez megárt a üzletnek, akármilyen kicsit is, repülsz. (Csípõre teszi a kezét.) A nyeremény fele az enyém, és nincs vita!}
+{471}{STUL44}{Hmmmm... rendbe', adok egy esélyt... de nem ígérek semmit. Azzal, hogy egy zöldfülût bevállalok, szívességet teszek. A nyeremény fele az enyém, vita pedig nincs!}
 {472}{}{[Kész]}
 {473}{}{Legyen 25 százalék és megegyeztünk.}
 {474}{}{Na, elég ebbõl a brahminfosból! Tûzök innen.}
-{480}{}{(Stuart még a szokásosnál is jobban összehúzza a szemöldökét. Úgy néz ki, mint aki épp tiltakozni készül, aztán önelégülten megrázza a fejét.) Minek is vitatkoznánk... Ha végeztél a megkopasztásommal, akár az üzletrõl is beszélhetnénk.}
+{480}{STUL45}{(Stuart még a szokásosnál is jobban összehúzza a szemöldökét. Úgy néz ki, mint aki épp tiltakozni készül, aztán önelégülten megrázza a fejét.) Minek is vitatkoznánk... Ha végeztél a megkopasztásommal, akár az üzletrõl is beszélhetnénk.}
 {481}{}{Okay...}
 {490}{}{Rendbe'... (Stuart végigmér.) Szükséged lesz egy névre, tudod, egy becenévre. Valami dögös, jól hangzó név kell neked, mint például }
 {500}{STUL46}{(A törpe komor arcot vág.) Õ nem halt meg, amikor azzal az Orosz fickóval bunyózott? Nem mintha számítana. Mehetünk a ringbe?}
-{501}{}{(The midget smirks.) Looks like you and the "Masticator" will be getting along just fine. Just don't bite off too many
+{501}{STUL47}{(The midget smirks.) Looks like you and the "Masticator" will be getting along just fine. Just don't bite off too many
  ears. Well... shall we hit the ring?}
 {502}{STUL48}{(A törpe önelégült arcot vág.) Nem nézel ki Orosznak. Mondjuk tökmindegy, mi hajt... mehetünk a ringbe?}
 {503}{STUL49}{(A törpe önelégült arcot vág.) Megesett a szíved a szegény bolondon, mi? Na, jó... reméljük, a karriered nem fut zátonyra. Indulhatunk a ringbe?}
-{504}{}{(A törpe önelégült arcot vág.) Eye of the Tiger, mi? "Adrian," "Aaaadrian..." Hehe. Tetszik... jó nagy izomkötegek vannak benne. Na, mindegy... mehetünk a ringbe?}
+{504}{STUL50}{(A törpe önelégült arcot vág.) Eye of the Tiger, mi? "Adrian," "Aaaadrian..." Hehe. Tetszik... jó nagy izomkötegek vannak benne. Na, mindegy... mehetünk a ringbe?}
 {505}{}{(A törpe bólint.) }
 {506}{}{Készen.}
 {510}{STUL52}{Ne már! Fifti-fifti, vagy SEMMI! Ha nem tetszik, megyek a dolgomra.}
@@ -165,22 +165,22 @@
 {531}{}{Ööö... hát azt tudom, hogy New Reno polgárainak zöme úgy viselkedik, mintha épp most szalajtották volna a cirkuszból, ezért gondoltam, hogy...}
 {540}{STUL56}{Azt hiszed, attól, hogy kisnövésû vagyok, egyedül csak az úgynevezett csúcsszakmákat mûvelhetem?}
 {541}{}{Uh... well, now...}
-{550}{}{Azt hiszed, egy gyors pillantásból az egész életemet megítélheted? A világért sem jutna az eszedbe, hogy egy ilyen magasságú ember esetleg a Boksz Menedzsmentben is érvényesülhessen?}
+{550}{STUL57}{Azt hiszed, egy gyors pillantásból az egész életemet megítélheted? A világért sem jutna az eszedbe, hogy egy ilyen magasságú ember esetleg a Boksz Menedzsmentben is érvényesülhessen?}
 {551}{}{Elnézést, nem akartalak megbántani.}
-{560}{}{Miért kéne megsértõdnöm? Azért talán, mert szemlátomást mindenki azt a jó szokást vette itt fel magára, hogy az NJK-król csak úgy futó véleményt lehet alkotni a külseje alapján?}
+{560}{STUL58}{Miért kéne megsértõdnöm? Azért talán, mert szemlátomást mindenki azt a jó szokást vette itt fel magára, hogy az NJK-król csak úgy futó véleményt lehet alkotni a külseje alapján?}
 {561}{}{Hát én nem tudok semmiféle futó véleményrõl...}
 {570}{STUL59}{Én például ugyanezt csináltam veled.}
 {571}{}{Tényleg?}
-{580}{}{(Könyörgõen néz rád.) Érzed a TRAGÉDIA mibenlétét? Véletlenül egy sztereotíp, karikatúra-jellegû, közhelyes Fallout típusnak néztelek ahelyett, hogy egy egyedülálló, jellegzetes karaktert láttam volna benned.}
+{580}{STUL60}{(Könyörgõen néz rád.) Érzed a TRAGÉDIA mibenlétét? Véletlenül egy sztereotíp, karikatúra-jellegû, közhelyes Fallout típusnak néztelek ahelyett, hogy egy egyedülálló, jellegzetes karaktert láttam volna benned.}
 {581}{}{Ö..., de hát, Stuart, én egy tipikus hõstípus vagyok. Az a helyzet, hogy én vagyok ennek a játéknak a fõszereplõje.}
-{590}{}{Nem minden nõt vonzanak a kidolgozott felsõtestû, hatalmas izomzatú férfi modellek. Egész meglepõdnél, milyen sok nõ bukik az ilyen apró termetre.}
+{590}{STUL61}{Nem minden nõt vonzanak a kidolgozott felsõtestû, hatalmas izomzatú férfi modellek. Egész meglepõdnél, milyen sok nõ bukik az ilyen apró termetre.}
 {591}{}{Azon is meglepõdnél, milyen sok férfi bukna rá.}
-{600}{}{Bedõltem a nevetségesen túlizmosított alkatodnak, a kõkemény Mad Max koppintó stílusodnak, a minden leleményt nélkülözõ karakterpont felhasználásodnak és arra a végeredményre jutottam, hogy egy közönséges tápos disznó vagy.}
-{601}{}{I've taken in your over-pixilated breasts, your ridiculous sashay when you walk, your unimaginative character point
+{600}{STUL62}{Bedõltem a nevetségesen túlizmosított alkatodnak, a kõkemény Mad Max koppintó stílusodnak, a minden leleményt nélkülözõ karakterpont felhasználásodnak és arra a végeredményre jutottam, hogy egy közönséges tápos disznó vagy.}
+{601}{STUL63}{I've taken in your over-pixilated breasts, your ridiculous sashay when you walk, your unimaginative character point
  allocation and concluded you are a mini-maxing Laura Kroft wannabe... a "munchkin."}
 {602}{}{I...}
-{610}{}{Nem vagy egyéb, mint egy tipikus RPG férfi hõs, vagy ha jobban tetszik, egy olyasféle modell, amelybõl Dunát lehet rekeszteni ebben a világban.}
-{611}{}{Nem vagy egyéb, mint egy tipikus RPG hõsnõ, vagy ha jobban tetszik, egy olyasféle modell, amelybõl Dunát lehet rekeszteni ebben a világban.}
+{610}{STUL64}{Nem vagy egyéb, mint egy tipikus RPG férfi hõs, vagy ha jobban tetszik, egy olyasféle modell, amelybõl Dunát lehet rekeszteni ebben a világban.}
+{611}{STUL65}{Nem vagy egyéb, mint egy tipikus RPG hõsnõ, vagy ha jobban tetszik, egy olyasféle modell, amelybõl Dunát lehet rekeszteni ebben a világban.}
 {612}{}{Hát...}
 {1302}{}{ barátom, csapjunk a lovak közé!}
 {1322}{}{ NEM SEGGFEJ ÉN ÖL MEG ÉN ÖL MEG ÉN ÖL MEG ÉN...}
@@ -195,3 +195,16 @@
 {2490}{}{ a Pofozógép, vagy ilyesmi.}
 {2505}{}{... nem rossz, nem rossz. Illik hozzád. (A ring felé biccent.) Mehetünk akkor? Készen állsz?}
 {3422}{}{.}
+
+{7700}{STUL1}{Rendbe'... (Stuart végigmér.) Szükséged lesz egy névre, tudod, egy becenévre. Valami dögös, jól hangzó név kell neked, mint például a Hurrikán, a Pofozógép, vagy ilyesmi.}
+{7701}{STUL2}{(Ahogy odamész hozzá, a törpe végigmér és kiveszi a fogpiszkálót a szájából.) Igen, mit akarsz, nagyfiú?}
+{7702}{STUL3}{(Ahogy odamész hozzá, a törpe végigmér és kiveszi a fogpiszkálót a szájából.) Mit tehetek érted, kedvesem?}
+{7703}{STUL4}{(Ahogy odamész hozzá, a törpe végigmér és kiveszi a fogpiszkálót a szájából.) Üdv, hõsöm! Mit tehetek érted?}
+{7705}{STUL14}{(Miközben kipenderítenek a ringbõl, Stuart undorodva néz feléd.) Na, tûnj innen, seggfej! Ne is reménykedj, hogy viszed valamire a városban! Tûnés!}
+{7706}{STUL15}{(Miközben kipenderítenek a ringbõl, Stuart undorodva néz feléd.) NEM SZABAD LETT VOLNA kockáztatnom veled! Micsoda elcseszett balfék vagy te! Na, most aztán tûnés a szemem elõl! Ne is lássalak!}
+{7707}{STUL16}{(Céklavörös lesz.) Micsoda? A Húsdaráló leharapta a füled, fiam? Azt mondtam, TÛNÉS A SZEMEM ELÕL! Ki innen!}
+{7708}{STUL17}{(Céklavörös lesz.) Micsoda? A Húsdaráló leharapta a füled, lányom? Azt mondtam, TÛNÉS A SZEMEM ELÕL! Ki innen!}
+{7712}{STUL22}{(A törpe kényszeredetten mosolyog.) Hát hozhatok neked valami krémet, haver... leginkább a kurvás vagy a drogos verziót... de többre ne számíts. Most akkor bunyózol vagy mi lesz?}
+{7713}{STUL23}{(A törpe kényszeredetten mosolyog.) Hát hozhatok neked valami krémet, kedvesem... leginkább a kurvás vagy a drogos verziót... de többre ne számíts. Most akkor bunyózol vagy mi lesz?}
+{7714}{STUL26}{Mi a... nem hallottad, amit mondtam? Stuart, Stuart Little. A legnagyobb menedzser egész Renóban! Valaki jól kicseszett veled, haver, hogy nem mesélt elõre rólam. (Visszateszi a fogpiszkálót a szájába, és tovább rágódik rajta.) Neved van?}
+{7717}{STUL29}{Mi a... nem hallottad, amit mondtam? Stuart, Stuart Little. A legnagyobb menedzser egész Renóban! Valaki jól kicseszett veled, drágám, hogy nem mesélt elõre rólam. (Tetõtõl talpig végigmér.) Ezekhez a lábakhoz valami név is jár?}

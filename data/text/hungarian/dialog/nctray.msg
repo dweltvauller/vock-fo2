@@ -64,19 +64,19 @@
 {331}{}{A zidõ sohasoha megnem áll... a pillanyat e lillan, tovaszáááál }
 {333}{}{Ha még képes vagy esetleg kutyákat befogni, akkor nyugodtan csinálj velük bármit, ami eszedbe jut. Na, légy jó, és szobatiszta!}
 {334}{}{Az, hogy kutyákkal is szexelsz, egyáltalán nem lep meg. Na, csá...}
-{340}{}{A Highwaymanre gondolsz, odakinn? Hát az a kocsi eszméletlenül bejön. Pazar darab mondhatom, nemrég szerváltuk... gondoltuk, feldobjuk kicsit, ráhajítunk kisebb tuningokat, aztán eladjuk az öreg Bishopnak.}
+{340}{tray10}{A Highwaymanre gondolsz, odakinn? Hát az a kocsi eszméletlenül bejön. Pazar darab mondhatom, nemrég szerváltuk... gondoltuk, feldobjuk kicsit, ráhajítunk kisebb tuningokat, aztán eladjuk az öreg Bishopnak.}
 {341}{}{Miféle kisebb "tuningokról" beszél a szád?}
 {342}{}{BISHOPNAK akartátok eladni? Na, figyelj, idióta... Bishop megh... öö, úgy értem, az én ajánlatom is van olyan jó, mint a Bishopé.}
 {343}{}{BISHOPNAK akarjátok eladni? Francba! Az én ajánlatom is van olyan jó, mint Bishopé, sõt még rá is tudok dobni egy lapáttal.}
 {344}{}{Micsoda véletlen egybeesés! Én egész véletlenül Bishop embere vagyok, }
 {346}{}{Az a nagy helyzet, hogy te azt az autót senkinek nem fogod eladni. Ugyanis az az enyém.}
 {347}{}{Jó üzletnek tûnik. Késõbb még találkozunk.}
-{360}{}{A motort kissé felzizzentjük, kitakarítjuk az utasteret, rárakunk egy sárgaréz rendszámtáblát, és hogy legyen hely benne, kihajítunk egy-két szart, ami csak a helyet foglalja a csomagtartóban. Ha kész, egészen szép summát lehet leakasztani Mr. Bishopról.}
+{360}{tray11}{A motort kissé felzizzentjük, kitakarítjuk az utasteret, rárakunk egy sárgaréz rendszámtáblát, és hogy legyen hely benne, kihajítunk egy-két szart, ami csak a helyet foglalja a csomagtartóban. Ha kész, egészen szép summát lehet leakasztani Mr. Bishopról.}
 {361}{}{BISHOPNAK akarjátok eladni? Az én ajánlatom is van olyan jó, mint Bishopé, sõt még rá is tudok dobni egy lapáttal.}
 {362}{}{Micsoda véletlen egybeesés! Én egész véletlenül Bishop egyik embere vagyok: }
 {365}{}{Jól hangzik. Késõbb találkozunk.}
-{375}{}{Rá akarsz licitálni BISHOP ajánlatára? Nagy lérõl van ám szó, ember! Tömérdek dolcsiról. Ezenkívül õ a renói nagykutyák egyike, ha nem tudnád. Elviszem én neki a gépet, tudod... csurran-cseppen még más is.}
-{376}{}{Rá akarsz licitálni BISHOP ajánlatára? Nagy lérõl van ám szó, asszony! Tömérdek dolcsiról. Ezenkívül õ a renói nagykutyák egyike, ha nem tudnád. Elviszem én neki a gépet, tudod... csurran-cseppen még más is.}
+{375}{tray12}{Rá akarsz licitálni BISHOP ajánlatára? Nagy lérõl van ám szó, ember! Tömérdek dolcsiról. Ezenkívül õ a renói nagykutyák egyike, ha nem tudnád. Elviszem én neki a gépet, tudod... csurran-cseppen még más is.}
+{376}{tray13}{Rá akarsz licitálni BISHOP ajánlatára? Nagy lérõl van ám szó, asszony! Tömérdek dolcsiról. Ezenkívül õ a renói nagykutyák egyike, ha nem tudnád. Elviszem én neki a gépet, tudod... csurran-cseppen még más is.}
 {377}{tray14}{I'm listening...}
 {378}{}{1000 dolcsi esetleg megváltoztatná az álláspontodat?}
 {379}{}{750 dolcsi esetleg megváltoztatná az álláspontodat?}
@@ -92,7 +92,7 @@
 {399}{}{Figyelj, most nem tudok ajánlatot tenni, de ha egyszer összekaparom a pénzt...}
 {401}{}{Nem, de az életed igen. Ha most azonnal visszaadod az autómat, nem szabdallak darabokra.}
 {402}{}{Most nincs erre idõm. Viszlát!}
-{420}{}{Még mit nem! Már van egy kutyám, amit megfarkalhatok, és nem akarok kutyamenhelyet nyitni. Ha rádnézek, mindjárt látszik, hogy nincs semmid, ami felkelthetné az érdeklõdésemet.}
+{420}{tray17}{Még mit nem! Már van egy kutyám, amit megfarkalhatok, és nem akarok kutyamenhelyet nyitni. Ha rádnézek, mindjárt látszik, hogy nincs semmid, ami felkelthetné az érdeklõdésemet.}
 {421}{}{Te tudod... Viszont hadd nézzem meg az árudat...}
 {422}{}{Tudod mit? Tököm kivan már veled, meg a hülyeségeddel! Annyi cafatkára foglak most szabdalni, hogy saját hentesüzletet nyithatsz magadból.}
 {423}{}{Akkor jó. Most mennem kell.}
@@ -105,7 +105,7 @@
 {457}{}{Elég a huzavonából! Add vissza az autómat, különben...}
 {458}{}{Meggondoltam magam. Inkább megöllek.}
 {459}{}{Felejtsd el! Mennem kell...}
-{470}{}{Figyelj, miért fecsérled itt az idõmet? Ha nincs zséd, ne akarj üzletelni. Van nekem jobb dolgom is, mint egy olcsójánossal diskurálni.}
+{470}{tray20}{Figyelj, miért fecsérled itt az idõmet? Ha nincs zséd, ne akarj üzletelni. Van nekem jobb dolgom is, mint egy olcsójánossal diskurálni.}
 {471}{}{Itt csak egyetlen olcsó dolog van, az pedig a te kis tyúkszaros életed. Ha most rögtön visszaadod az autómat, nem szabdallak miszlikbe.}
 {472}{}{Hát tudod, ez volt az utolsó esélyed. Most meg foglak ÖLNI!}
 {485}{}{Márminthogy a TE autód? }
@@ -126,16 +126,16 @@
 {520}{tray25}{Igen, pont ERRE gondoltam. Jobb, ha hazaszaladsz, mielõtt a Mamád aggódni kezdene.}
 {521}{}{Igazából a te ANYUKÁDNAK kell mindjárt aggódni.}
 {522}{}{Hagyod és csendben távozol.}
-{530}{}{Akkor jó. Nyélbe ütöttük. (Gyorsan átszámolja a pénzt, és zsebre vágja.) A Highwayman mostantól a tied. Persze nincs benne nafta, és a különleges ketyerék, amiket be akartam szerelni, szintén hiányoznak belõle...}
+{530}{tray26}{Akkor jó. Nyélbe ütöttük. (Gyorsan átszámolja a pénzt, és zsebre vágja.) A Highwayman mostantól a tied. Persze nincs benne nafta, és a különleges ketyerék, amiket be akartam szerelni, szintén hiányoznak belõle...}
 {531}{}{Milyen ketyerékrõl beszélsz?}
 {532}{}{Kivagyok ettõl a sok baszakodástól! Itt van egy kis ólom, Rontó-Bontó gyerek...}
 {533}{}{Ó, már így is OLYAN sokat kaptam tõled. Most viszont lépnem kell.}
-{540}{}{(T-Ray letörli magáról az izzadságot.) A büdös életbe, asszony! Tied lett a Highwayman! Persze a különleges ketyerék, amiket bele akartam rakni, nincsenek benne...}
+{540}{tray27}{(T-Ray letörli magáról az izzadságot.) A büdös életbe, asszony! Tied lett a Highwayman! Persze a különleges ketyerék, amiket bele akartam rakni, nincsenek benne...}
 {541}{}{*Pöj-pöj* Miféle ketyerékrõl... *Pöj-pöj* ...beszélsz te itt nekem?}
 {542}{}{Elegem van ebbõl... *Pöj-pöj* ...a sok baromságból. Nesze... *zihálsz*... egy kis ólom, Rontó-Bontó gyerek...}
 {543}{}{Az autó... *Pöj-pöj* ...újra az enyém, és... *Pöj-pöj* ...én többet hozzád nem nyúlok. Már... lépek is...}
-{550}{}{Hát hogyne! A generátort felzizzentjük, a motort feltuningoljuk, kitakarítjuk az utasteret - ráfér egy kis törõdés -, aztán rárakunk egy sárgaréz rendszámtáblát, és kihajítunk egy keveset a sok szarból, ami csak a helyet foglalja a csomagtartóban. 500 dolcsi lesz.}
-{551}{}{Hát tudod, felzizzentjük a generátort, feltuningoljuk a motort, kitakarítjuk az utasteret - ráfér egy kis törõdés -, aztán rárakunk egy sárgaréz rendszámtáblát, és kihajítunk egy keveset a sok szarból, ami csak a helyet foglalja a csomagtartóban. Érdekel a dolog? Csak 500 dolcsiba kerül.}
+{550}{tray28}{Hát hogyne! A generátort felzizzentjük, a motort feltuningoljuk, kitakarítjuk az utasteret - ráfér egy kis törõdés -, aztán rárakunk egy sárgaréz rendszámtáblát, és kihajítunk egy keveset a sok szarból, ami csak a helyet foglalja a csomagtartóban. 500 dolcsi lesz.}
+{551}{tray29}{Hát tudod, felzizzentjük a generátort, feltuningoljuk a motort, kitakarítjuk az utasteret - ráfér egy kis törõdés -, aztán rárakunk egy sárgaréz rendszámtáblát, és kihajítunk egy keveset a sok szarból, ami csak a helyet foglalja a csomagtartóban. Érdekel a dolog? Csak 500 dolcsiba kerül.}
 {552}{}{Hogyne érdekelne, itt van az 500 dolcsi.}
 {553}{}{Mit szólnál 300-hoz?}
 {554}{}{Most nincs nálam annyi. Mi lenne, ha visszajönnék, ha megszereztem a pénzt?}
@@ -151,17 +151,17 @@
 {616}{}{Az a helyzet, hogy most azonnal kéne egy-két aksi.}
 {617}{}{Hát elkelne egy két aksi, de van egy ötletem. Nem akarok pénzzel fizetni... érdekelne esetleg valami... MÁSFAJTA fizetség?}
 {619}{}{Akkor jó. Késõbb találkozunk.}
-{630}{}{(Vállat von.) Most egy darab aksink sincs... egy vagy két hét múlva gyere vissza, talán akkorra elkõkerül néhány. Amúgy... ez ne zavarja az üzletmenetünket...}
+{630}{tray33}{(Vállat von.) Most egy darab aksink sincs... egy vagy két hét múlva gyere vissza, talán akkorra elkõkerül néhány. Amúgy... ez ne zavarja az üzletmenetünket...}
 {631}{}{Értem.}
 {632}{}{Bocs, de csak akkor ha ténylegesen üzletrõl van szó. Máskor találkozunk, T-Ray.}
 {640}{tray34}{A fenébe, te szajha! Még öt perc sem telt el az utolsó szeretkezésünk óta. Meg akarsz ölni?}
 {641}{tray35}{Now, hold on...}
 {642}{}{Ugyan már! Fel akarok töltõdni, és ezt csak tõled kaphatom meg!}
 {643}{}{Akkor hagyjuk. Legyen úgy.}
-{650}{}{Még mit nem! Már van egy kutyám, amit megfarkalhatok, és nem akarok kutyamenhelyet nyitni. Ha rádnézek, mindjárt látszik, hogy nincs semmid, ami felkelthetné az érdeklõdésemet. Ha fel akarod dobni a Highwaymant, akkor 500 dollárod bánja.}
+{650}{tray36}{Még mit nem! Már van egy kutyám, amit megfarkalhatok, és nem akarok kutyamenhelyet nyitni. Ha rádnézek, mindjárt látszik, hogy nincs semmid, ami felkelthetné az érdeklõdésemet. Ha fel akarod dobni a Highwaymant, akkor 500 dollárod bánja.}
 {651}{}{Legyen. Itt az 500 dollárod.}
 {653}{}{Mondok én valamit! Tököm kivan a baromságaiddal. Most lenyomlak, mint a bélyeget!}
-{660}{}{(Mielõtt elfordulnál, megállít.) Várj egy pillanatot, asszony! Azt nem mondtam, hogy nem vagyok benne egy kis szexelésben. Térjünk a tárgyra!}
+{660}{tray37}{(Mielõtt elfordulnál, megállít.) Várj egy pillanatot, asszony! Azt nem mondtam, hogy nem vagyok benne egy kis szexelésben. Térjünk a tárgyra!}
 {661}{tray38}{(Végigmér.) ...ha egy férfinek meg kell tenni valamit, hát meg kell tenni. Na, akkó repüjjünk rá a témára!}
 {662}{}{Akkor "rárepültök a témára".}
 {663}{}{Inkább ne, meggondoltam magam. Csá.}
@@ -174,12 +174,12 @@
 {691}{tray44}{Már MEGINT akarod? A fene egye meg, asszony! Hát már sosem csukódnak össze a lábaid?}
 {692}{tray45}{Hát...}
 {693}{}{Ugyan már! Lazítani akarok, és ezt csak tõled kaphatom meg.}
-{710}{}{(Végigtanulmányoz, és összevonja a szemöldökét) Hát "persze", hogy az vagy! Én ismerem Bishop összes emberét, és te nem tartozol közéjük. (Az ajtó felé biccent.) Tûnés innen, mielõtt kijövök a sodromból!}
+{710}{tray46}{(Végigtanulmányoz, és összevonja a szemöldökét) Hát "persze", hogy az vagy! Én ismerem Bishop összes emberét, és te nem tartozol közéjük. (Az ajtó felé biccent.) Tûnés innen, mielõtt kijövök a sodromból!}
 {711}{}{ÉN Bishop egyik embere vagyok. Most intézzük a dolgokat, vagy mifene?}
 {712}{}{Megyek, megyek...}
 {720}{tray47}{(Rádbámul) Persze, hogy intézzük! Elintézzük. Reméljük nincs családod, aki visszavárna...}
 {721}{}{De neked ugye van családod, akik majd összeszedik a darabjaidat?}
-{730}{}{(Megtanulmányoz.) Szóval Bishop egyik em-bõre volnál?! Aligha hiszem... egy kicsit magasabbnak, és egy kicsit... (szkeptikusnak tûnik) ...tökösebbnek kéne lenned.}
+{730}{tray48}{(Megtanulmányoz.) Szóval Bishop egyik em-bõre volnál?! Aligha hiszem... egy kicsit magasabbnak, és egy kicsit... (szkeptikusnak tûnik) ...tökösebbnek kéne lenned.}
 {731}{}{(Megtanulmányoz.) Te lennél }
 {732}{}{Az vagyok, aki vagyok! Belém akarsz kötni?}
 {733}{}{A nevem }
@@ -188,18 +188,18 @@
 {745}{tray50}{(Mintha megadná magát, felemeli a kezét.) Na, na, na... csak poénkodtam!}
 {746}{}{Beszéljünk akkor Mr. Bishop autójáról!}
 {747}{}{Legközelebb vigyázz a szádra! Most lépnem kell.}
-{755}{}{Jóvan, jóvan... itt az ajánlat: megcsinálunk minden tuningot, megturbózzuk kicsit, és pronto elvisszük Mr. Bishopnak. Hogy mi legyen az ár... (Vállat von és mosolyog) ...a kérdés az, hogy lehet ezek után árat adni a Highwaymanre?}
+{755}{tray51}{Jóvan, jóvan... itt az ajánlat: megcsinálunk minden tuningot, megturbózzuk kicsit, és pronto elvisszük Mr. Bishopnak. Hogy mi legyen az ár... (Vállat von és mosolyog) ...a kérdés az, hogy lehet ezek után árat adni a Highwaymanre?}
 {756}{}{Folytassa, kérem!}
 {757}{}{Nincs idõm a hülyeségekre. Add elõ a költségeket!}
 {758}{}{Igazad van. Ez neked nem oké. Magammal viszem az autót, és Mr. Bishop enged tovább tevékenykedni.}
 {759}{}{Erre most nincs idõm. Ráadásul dolgom is akadt...}
-{770}{}{Hát ami azt illeti, ez a Highwayman... minden kétséget kizáróan az utolsó mûködõ darab... legalább 3000 dolcsit ér... de tudod mit? (Rádkacsint) Az állapotát figyelembe véve hajlandó vagyok 2700-ért megválni tõle. Ja és a járulékos juttatásokról is beszélhetnénk: klubtagsági, szabad bejárás a bordélyba...}
+{770}{tray52}{Hát ami azt illeti, ez a Highwayman... minden kétséget kizáróan az utolsó mûködõ darab... legalább 3000 dolcsit ér... de tudod mit? (Rádkacsint) Az állapotát figyelembe véve hajlandó vagyok 2700-ért megválni tõle. Ja és a járulékos juttatásokról is beszélhetnénk: klubtagsági, szabad bejárás a bordélyba...}
 {771}{}{2700? Legyen. Itt a pénzed.}
 {772}{}{Mr. Bishop 1500 dollárt akar érte adni.}
 {773}{}{2700? Nem, nem... Mr. Bishop 900 dollárt hajlandó érte adni.}
 {774}{}{Van egy ellenajánlatom. Ingyen elviszem az autót, és Mr. Bishop továbbra is engedi, hogy itt tevékenykedjetek.}
 {775}{}{Elmondom Mr. Bishopnak és visszajövök a válasszal.}
-{780}{}{(T-Ray pislog, aztán, ahogy átnyújtod a pénzt, lassan, szélesen elmosolyogja magát.) Hát szeretem, ha az üzletet gyorsan és egyszerûen tudjuk nyélbe ütni. Öröm, ha együtt üzletelünk, öröm... és mi a helyzet a járulékos juttatásokkal...?}
+{780}{tray53}{(T-Ray pislog, aztán, ahogy átnyújtod a pénzt, lassan, szélesen elmosolyogja magát.) Hát szeretem, ha az üzletet gyorsan és egyszerûen tudjuk nyélbe ütni. Öröm, ha együtt üzletelünk, öröm... és mi a helyzet a járulékos juttatásokkal...?}
 {781}{}{Errõl Mr. Bishoppal kell beszélned. Mr. Bishopnak volna egy utolsó kérése amúgy. Ingyen aksikat akar. Én lennék a szállító.}
 {782}{}{A juttatásokról beszélj Mr. Bishoppal személyesen. Ne feledkezz meg jó alaposan felfegyverezni magad és hangosan követelni, amit akarsz. Nagyon tiszteli az olyan embereket.}
 {783}{}{Ezekrõl a járulékos juttatásokról Mr. Bishoppal személyesen kéne beszélned. Viszlát!}
@@ -223,7 +223,7 @@
 {832}{}{Mit tettem Bishop ellen, hogy ezt érdemlem? He?}
 {834}{}{Ezt Mr. Bishoppal rendezd le! Majd el felejtettem... Mr. Bishopnak volna még egy kérése. Ingyen aksikra van szüksége. Én lennék a szállító.}
 {835}{}{Hát nem volt semmi. Õ nem szeret téged túlságosan. Amúgy örülök, hogy üzletelhetünk.}
-{845}{}{Nem, nem, semmi ilyesmi...! Én és Mr. Bishop között nincs nézeteltérés. Jól bánt velem, ezt nyugodtan el is mondhatod neki... de... mégis... mi a helyzet a járulékos juttatásokkal, amiket említettem...?}
+{845}{tray60}{Nem, nem, semmi ilyesmi...! Én és Mr. Bishop között nincs nézeteltérés. Jól bánt velem, ezt nyugodtan el is mondhatod neki... de... mégis... mi a helyzet a járulékos juttatásokkal, amiket említettem...?}
 {846}{}{Ezt Mr. Bishoppal kell megbeszélned. Mr. Bishopnak lenne egy utolsó kérése egyébként. Ingyen aksikat szeretne tõled. Én lennék a szállító.}
 {847}{}{A juttatásokról Mr. Bishoppal kell beszélned. Ne feledkezz meg jó alaposan felfegyverezni magad és hangosan követelni, amit akarsz. Nagyon tiszteli az olyan embereket.}
 {855}{tray61}{(T-Ray arcáról lefagy a mosoly.) Hogyne... persze, persze... nem probléma.}
@@ -240,7 +240,7 @@
 {906}{}{Megnézhetem a készletedet?}
 {907}{}{Hát igazán elkelne egy, de nem akarok érte fizetni. Van valami EGYÉB... amivel fizethetnék?}
 {909}{}{Csak benéztem. Még látjuk egymást.}
-{915}{}{Gravi-szárnyak! Ezek a kis aranyos szerkentyûk keresztülrepítenek a pusztaságon, és energia-visszanyerõ chip is van bennük, szóval nem nagyon eszik a naftát. Hogy tetszik? Elfogadnád?}
+{915}{tray66}{Gravi-szárnyak! Ezek a kis aranyos szerkentyûk keresztülrepítenek a pusztaságon, és energia-visszanyerõ chip is van bennük, szóval nem nagyon eszik a naftát. Hogy tetszik? Elfogadnád?}
 {916}{}{Én teccik én elvisz}
 {918}{}{Jól hangzik, jöhet.}
 {919}{}{Most nem. Azért jöttem, hogy magammal vigyem Mr. Bishop ingyen aksijait.}
@@ -264,3 +264,18 @@
 {5731}{}{?!!! Én azt hallottam, hogy }
 {5733}{}{vagyok. Belém akarsz kötni?}
 {6731}{}{ egy kicsit magasabb, és egy kicsit... (szkeptikus arcot vág) ...tökösebb.}
+
+{2020}{tray15}{Ember, ez az összeg egy új öltönyre nem elég, nemhogy arra az autóra! Nyilván azt gondolod, az autók olcsók.}
+{2021}{tray16}{Asszony, ez az összeg egy új öltönyre nem elég, nemhogy arra az autóra! Nyilván azt gondolod, az autók olcsók.}
+{2022}{tray21}{Márminthogy a TE autód? Ember, neked fogalmad sincs, mirõl beszélsz! Az a Highwayman hulladék volt, valaki csak úgy otthagyta. Most már a mienk. Ha van valami KÖZÖD hozzá, itt és most letárgyalhatjuk...}
+{2023}{tray22}{Márminthogy a TE autód? Asszony, neked fogalmad sincs, mirõl beszélsz! Az a Highwayman hulladék volt, valaki csak úgy otthagyta. Most már a mienk. Ha van valami KÖZÖD hozzá, itt és most letárgyalhatjuk...}
+{2024}{tray23}{Eszem megáll! *Kalap szart nem ér?* *Bûzlik, mint egy gekkó?* Embör, milyen Jetet nyomtál magadba? Ez egy HIGHWAYMAN! Többet tud ez, mint egy hétköznapi autó, és ha egyszer megbuherálom, úgy fog duruzsolni, mint egy nõ az ágyamban.}
+{2025}{tray24}{Eszem megáll! *Kalap szart nem ér?* *Bûzlik, mint egy gekkó?* Asszony, milyen Jetet nyomtál magadba? Ez egy HIGHWAYMAN! Többet tud ez, mint egy hétköznapi autó, és ha egyszer megbuherálom, úgy fog duruzsolni, mint egy nõ az ágyamban.}
+{2026}{tray40}{Nahát, a nagy hõs besétált T-Ray kis kuckójába! Üdvözlet, üdvözlet... Szóval... van valamim az autódba, ami talán érdekelhet... mármint ha még mindig megvan a kocsi.}
+{2027}{tray42}{Hé, édesem! A világ lenyomása után jöttél Ray-hez egy kis kikapcsolódásra? Szóval... van valamim az autódba, ami talán érdekelhet... mármint ha még mindig megvan a kocsi.}
+{2029}{tray54}{Ember, ebbõl a pénzbõl egy rendes ruhát nem tudnék venni! Mi? Bishop azt hiszi, hogy az autók semmi pénzbe kerülnek?}
+{2030}{tray55}{Asszony, ebbõl a pénzbõl egy rendes ruhát nem tudnék venni! Mi? Bishop azt hiszi, hogy az autók semmi pénzbe kerülnek?}
+{2031}{tray56}{Kilencsz... te viccelsz, ember? Elég a szarakodásból! Ez egy HIGHWAYMAN! Nem gyártják már sehol a világon, felfogtad? A többi család annyit fizetne érte, amit az a sóher gyökér Bishop sosem fog...}
+{2032}{tray57}{Kilencsz... te viccelsz, asszony? Elég a szarakodásból! Ez egy HIGHWAYMAN! Nem gyártják már sehol a világon, felfogtad? A többi család annyit fizetne érte, amit az a sóher gyökér Bishop sosem fog...}
+{2033}{tray58}{(T-Ray megdermed. Egy pillanatra azt gondolod, hogy nekedugrik, aztán lenyugszik.) Ember, ez nem tisztességes üzlet. Mit tettem Bishop ellen, hogy ezt érdemlem? He?}
+{2034}{tray59}{(T-Ray megdermed. Egy pillanatra azt gondolod, hogy nekedugrik, aztán lenyugszik.) Asszony, ez nem tisztességes üzlet. Mit tettem Bishop ellen, hogy ezt érdemlem? He?}

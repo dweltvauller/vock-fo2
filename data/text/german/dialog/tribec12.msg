@@ -16,7 +16,7 @@
 {122}{}{Oh, ihn geht es gut. Er wartet auf mich, bis ich ein paar Dinge erledige.}
 {123}{}{Es tut mir leid, aber er ist tot.}
 {124}{chief7}{[Sulik und der Älteste begrüßen sich.] Es bereitet mir große Freude, Sulik wieder zu sehen. Die Knochengeister berichteten mir, dass er in Schwierigkeiten geraten ist. Aber was ist mit seiner Schwester, Kurisu?}
-{125}{}{Oh, es ist gut zu hören, dass es Sulik gut geht. Wir waren in Sorge, dass er in Schwierigkeiten kommt. Wird seine Schwester immer noch vermisst?
+{125}{chief8}{Oh, es ist gut zu hören, dass es Sulik gut geht. Wir waren in Sorge, dass er in Schwierigkeiten kommt. Wird seine Schwester immer noch vermisst?
  Sie ist ebenfalls ein Mitglied unseres Stammes.}
 {126}{chief9}{[Er runzelt die Stirn und pafft lange still an seiner Pfeife. Als du schon gehen willst. Spricht er endlich.] Die Geister waren mächtig in Sulik. Ich habe immer gedacht, er würde eines Tages meinen Platz einnehmen. Jetzt sehe ich, dass die Geister andere Pläne für Sulik hatten. Aber was ist mit seiner Schwester, Kurisu?}
 {127}{}{Ja, Sklavenhändler haben sie gefangen genommen. Ich habe Sulik angeboten, ihm bei der Suche nach ihr zu helfen. Weißt du vielleicht irgend etwas, was mir

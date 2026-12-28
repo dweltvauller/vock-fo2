@@ -3,7 +3,7 @@
 {150}{}{Tenhle otrok se zdá bıt pod pøísnım dohledem.}
 {151}{}{Tohle je Vic.}
 {152}{}{[MLUVIT]}
-{153}{}{Mùeš mu øíct, e nemùu... poèkat. Kdo jsi?
+{153}{vic1}{Mùeš mu øíct, e nemùu... poèkat. Kdo jsi?
  Ty nejsi otrokáø. Co tady dìláš?}
 {154}{}{Jmenuju se }
 {155}{}{. Chci tì dostat ven.}
@@ -14,18 +14,18 @@
 {160}{}{. Hned jsem zpìt.}
 {161}{}{Dubba iba }
 {162}{}{.}
-{163}{}{Metzger je na mì poøád naštvanı, i kdy jsem spravil to jeho podìlanı rádio. Vyhrouje, e mì prodá! Udìlám cokoliv budeš chtít, jen kdy mì dostaneš z tıdle šlamastiky.}
+{163}{vic2}{Metzger je na mì poøád naštvanı, i kdy jsem spravil to jeho podìlanı rádio. Vyhrouje, e mì prodá! Udìlám cokoliv budeš chtít, jen kdy mì dostaneš z tıdle šlamastiky.}
 {164}{}{Dobøe, dostanu tì ven.}
 {165}{}{Promiò, ale nemùu. Nashle.}
 {166}{}{Jùù.}
-{167}{}{Zdravím. Tohle podìlanı rádio se samo neopraví.
+{167}{vic3}{Zdravím. Tohle podìlanı rádio se samo neopraví.
  Jak to mám asi tak podle nìj udìlat?}
 {168}{}{Kde seenu náhradní díly?}
 {169}{}{Moná to dokáu opravit.}
 {170}{}{Mám tohle rádio. Mùeš ho pouít?}
 {171}{}{Uvidím, co se dá dìlat.}
 {172}{}{Spa pa?}
-{173}{}{Já vím, e to dokáu opravit. Potøebuju jenom nìjakı náhradní díly. V mojí chatì v Klamathu je starı rádio, kterı má v sobì pøesnì to, co potøebuju. Znáš to u bratrù Duntonovıch? Moje chata je... vlastnì byla na vıchod odtamtud.}
+{173}{vic4}{Já vím, e to dokáu opravit. Potøebuju jenom nìjakı náhradní díly. V mojí chatì v Klamathu je starı rádio, kterı má v sobì pøesnì to, co potøebuju. Znáš to u bratrù Duntonovıch? Moje chata je... vlastnì byla na vıchod odtamtud.}
 {174}{}{Myslíš tohle rádio?}
 {175}{}{Pùjdu se po nìm podívat.}
 {176}{}{Hmmm... ještì se vrátím.}
@@ -40,11 +40,11 @@
 {186}{}{Pojï se mnou, pomoc se vdy hodí.}
 {187}{}{To nic nebylo. Sbohem.}
 {188}{}{Bonbón?}
-{189}{}{Vault 13? Na vıchod odtud je Vault City.
+{189}{vic9}{Vault 13? Na vıchod odtud je Vault City.
  Obèas tam chodím obchodovat.}
 {190}{}{Chceš tam jít se mnou?}
 {191}{}{Dík. Mìj se.}
-{192}{}{Jasnì, rád se k tobì pøidám! Tenhle prïola má pøed sebou ještì jedno velkı dobrodruství, tím jsem si jistej! A taky jsem docela dobrej v opravování vìcí, a si Metzger øíká, co chce.}
+{192}{vic10}{Jasnì, rád se k tobì pøidám! Tenhle prïola má pøed sebou ještì jedno velkı dobrodruství, tím jsem si jistej! A taky jsem docela dobrej v opravování vìcí, a si Metzger øíká, co chce.}
 {193}{}{Skvìle, mùeme vyrazit.}
 {194}{}{Vítej na palubì.}
 {195}{}{Nevadí.}
@@ -65,12 +65,12 @@
 {352}{vic119}{Tohle u moc dlouho nesnesu.}
 {353}{vic120}{Udìlám pro tebe cokoliv, kdy mi pomùeš.}
 {354}{vic121}{Všechny vıdaje ti zaplatím!}
-{400}{}{Ještì jsi u mì nebyl, e? Já to rádio fakt potøebuju,
+{400}{vic16}{Ještì jsi u mì nebyl, e? Já to rádio fakt potøebuju,
  Metzger je na mì èím dál naštvanìjší.}
 {450}{}{Kde jsi pøišel k téhle lahvi na vodu?}
 {451}{}{Mìl jsem láhev na vodu, na které byla velká lutá tøináctka. Vzpomínáš si, kde jsi k ní pøišel?}
 {500}{vic17}{No jasnì, na to si vzpomínám. Koupil jsem ji od Eda. Obchoduje s brahmínama ve Vault City.}
-{501}{}{Lahev na vodu? Jo, poèkat, mìl jsem jich tucty. A dobøe jsem je prodal. Mìl jsem je od Eda.
+{501}{vic18}{Lahev na vodu? Jo, poèkat, mìl jsem jich tucty. A dobøe jsem je prodal. Mìl jsem je od Eda.
  Obchoduje s brahmínama ve Vault City.}
 {502}{}{Vault City?}
 {550}{}{Pøestal bys mi øíkat šéfe?}
@@ -80,15 +80,15 @@
 {650}{vic20}{Máš to mít, paráku!}
 {651}{}{Uggg!}
 {700}{}{Bıt pøítel já.}
-{710}{}{Øekni mu, e to bez náhradních dílù neopravím. Nevím... poèkat.
+{710}{vic21}{Øekni mu, e to bez náhradních dílù neopravím. Nevím... poèkat.
  Kdo vlastnì jsi? Nìjakı novı rekrut? Neposlal tì, aby mì zase zmáèknul, e ne?
  To si vùbec nepomùe. Tady to opravit nedokáu.}
-{750}{}{Joo?! Ty mì odsud dostaneš? Udìlám cokoliv, kdy mì vytáhneš z tıhle šlamastiky.
+{750}{vic22}{Joo?! Ty mì odsud dostaneš? Udìlám cokoliv, kdy mì vytáhneš z tıhle šlamastiky.
  Jedinı problém je, e mì sem Metzger zamkl, dokud mu nespravím tohle rádio
  a já nemám potøebné náhradní díly.}
 {753}{}{Kde se dají sehnat ty díly, které potøebuješ?}
 {754}{}{Uvidím, co se dá dìlat.}
-{760}{}{To je dlouhı pøíbìh. V podstatì mì tu Metzger drí, dokud mu neopravím tohle podìlanı rádio.
+{760}{vic23}{To je dlouhı pøíbìh. V podstatì mì tu Metzger drí, dokud mu neopravím tohle podìlanı rádio.
  Krystal vyhoøel a já nemám ádné náhradní díly.
  Jak to mám asi tak podle nìj opravit?}
 {761}{}{No, chci tì odsud dostat ven.}
@@ -147,7 +147,7 @@
 {1905}{vic67}{Rozptılíme se, šéfe.}
 {1906}{vic68}{Dobøe, šéfe.}
 {2000}{vic69}{Eh, šéfe? Vypadá to, e je vás u moc. Budu tu na tebe èekat.}
-{2100}{}{Ty mì dìsíš, šéfe. Co se ti stalo? Vypadáš... no,
+{2100}{vic198}{Ty mì dìsíš, šéfe. Co se ti stalo? Vypadáš... no,
  pøíšernì. Myslím, e tu radši ještì chvíli zùstanu...}
 {2200}{vic70}{To si piš, šéfe!}
 {2201}{vic71}{Tak to kadopádnì, šéfe.}
@@ -162,7 +162,7 @@
 {2210}{vic80}{Nezklamu tì, šéfe!}
 {2211}{vic81}{Jsi super, šéfe!}
 {2212}{vic82}{Já vìdìl, e na tohle ještì nejsem starej. To byly jenom ošklivı pomluvy! e jo, šéfe?}
-{2300}{}{Od Eda. Oobchoduje s brahmínama ve Vault City. U jsi tam nìkdy byl? Ukáu ti to na tı tvı mapì.}
+{2300}{vic83}{Od Eda. Oobchoduje s brahmínama ve Vault City. U jsi tam nìkdy byl? Ukáu ti to na tı tvı mapì.}
 {2305}{vic199}{Vault City. Tady. Ukáu ti to na tı tvı parádní mapì.}
 {2310}{vic84}{Mìl by bıt nìkde tady.}
 {2311}{vic85}{Vault City. Mrkni se do tı svojí parádní mapy.}
@@ -180,9 +180,9 @@
 {2603}{vic95}{Co pro tebe mùu udìlat, šéfe?}
 {2604}{vic96}{Zmìna plánu, šéfe?}
 {2605}{vic97}{Jiná strategie, šéfe?}
-{2700}{}{Šéfe, koupil jsem to. Musíš mì dostat k doktorovi. Nevím,
+{2700}{vic98}{Šéfe, koupil jsem to. Musíš mì dostat k doktorovi. Nevím,
  jestli ti mùu ještì krıt záda.}
-{2701}{}{Potøebuju doktora, šéfe. Jsem na tom fakt blbì. Nevím,
+{2701}{vic99}{Potøebuju doktora, šéfe. Jsem na tom fakt blbì. Nevím,
  jestli s tebou mùu ještì bojovat.}
 {2702}{vic100}{Šéfe, jsem na tom fakt blbì. Øekni Lennymu, a se na mì podívá.}
 {2800}{vic101}{Hej, šéfe. Chceš, abych se teï k tobì pøidal?}

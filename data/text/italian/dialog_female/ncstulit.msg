@@ -1,0 +1,210 @@
+{100}{}{Vedi una bella "personcina."}
+{101}{}{Vedi Stuart Little.}
+{150}{}{Vedi un nanerottolo che indossa dei vestiti da bambino. Sta masticando uno stuzzicadenti e ti osserva con attenzione.}
+{151}{}{Vedi Stuart Little, il minuscolo agente dei pugili. Sta masticando uno stuzzicadenti e ti osserva con attenzione.}
+{152}{}{Vedi Stuart Little, il minuscolo agente dei pugili. E' cosi' cariiino. Come un orsacchiotto di pezza, con il pelo rosso e puzzolente.}
+{200}{stul66}{Ragazza, sapevo che avresti fatto grandi cose, ma non avrei mai creduto che avresti addirittura salvato il mondo. Ottimo.}
+{201}{stul67}{Sono fiero di te, ragazza.}
+{202}{stul68}{Ce l'hai fatta, ragazza. Stuart e' fiero di te.}
+{210}{stul69}{Mi sarebbe piaciuto vederti sfondare l'Enclave a pugni.}
+{211}{stul70}{La battaglia contro l'Enclave dev'essere stata qualcosa di spettacolare. Diamine.}
+{212}{stul71}{Ah! Hai mai pensato di usare la tua forza sul RING, invece che per salvare il mondo?}
+{220}{stul72}{Come butta, campionessa?}
+{221}{stul73}{Mi sembri in forma, amica.}
+{222}{stul74}{I tuoi pugni sono pugni d'oro.}
+{223}{stul75}{Ragazza, tu mangi fulmini e cachi tuoni.}
+{224}{stul76}{Ti sei liberata di quel figlio di puttana come ci si libera di una cattiva abitudine. Ottimo lavoro.}
+{225}{stul77}{Sono felice di aver puntato su di te, dolcezza.}
+{226}{stul78}{Mi sembri in forma, cara.}
+{230}{stul79}{Mi serve qualche nuovo talento...}
+{231}{stul80}{Culi di piombo buoni a nulla...}
+{232}{stul81}{Se solo fossi un pochino piu' alto...}
+{233}{stul82}{Questi ragazzi combattono di merda...}
+{240}{}{(Il nanerottolo ti studia mentre ti avvicini a lui, poi si toglie lo stuzzicadenti dalla bocca.) }
+{241}{}{Gia'... Che cosa VUOI, ragazzona?}
+{242}{}{Cosa posso fare per te, zucchero?}
+{243}{}{Ehila', eroina. Cosa posso fare per te?}
+{244}{}{Hunh?}
+{245}{}{Perche' tu cooooosi' piccolo?}
+{246}{}{[Allontanati.]}
+{247}{}{Chi sei?}
+{248}{}{Niente. Stavo solo dando un'occhiata in giro.}
+{250}{STUL5}{(Ti fa cenno di smammare.) Sparisci, testa di cazzo. Mi stai facendo perdere del tempo.}
+{251}{}{Bzzzzzzz-bzzzzzz}
+{260}{STUL6}{(Sospira, sembra quasi essere sul punto di dire qualcosa, poi si blocca e osserva il tuo corpo.) Hai mai fatto dei combattimenti? Sembri piuttosto in forma.}
+{261}{}{Me combatte MOLTO. Me combatte te?}
+{262}{}{Me no sembrare bello. Tu piacere uomini? Me disposto}
+{270}{STUL7}{No, no... sto parlando di combattere sul RING! Sai, il ring? (Indica il ring e mima dei pugni.) E' una cosa che potrebbe interessarti?}
+{271}{}{(Dai un pugno sul muso all'ometto e prendi i suoi soldi per il pranzo)}
+{272}{}{Uh-huh}
+{273}{}{Me puo' avere gelato se me combatte?}
+{274}{}{Nuh-uh}
+{275}{}{Me sposato all'avenciura. Me andare}
+{280}{STUL8}{(Fa un salto indietro.) Ehi, testa di cazzo! Conserva queste cose per il ring. Ascolta: sei dentro o fuori?}
+{281}{}{Me dentro}
+{283}{}{Me fuori}
+{290}{STUL9}{(Sorride.) Bene, allora siamo d'accordo. Io sono Stuart; molti mi chiamano Stuart Little, ma solo perche'... beh, tutto quello che serve sapere A TE e' che sono grande in tutte le cose importanti. Hai un nome, testa di cazzo?}
+{291}{}{Me }
+{292}{}{Me... uh... me...}
+{293}{}{Me Grande Stu}
+{296}{}{[Allontanati in cerca di avventure.]}
+{300}{STUL10}{Me-a-me, eh? "Miami..." Mi PIACE. Mi PIACE. D'accordo, allora: vediamo di fare un po' di danni.}
+{301}{STUL11}{(Aggrotta le sopracciglia.) Facciamo gli spiritosi, eh? Hmmph... non si riesce ad avere il minimo rispetto, in questa citta'. (Alza le spalle.) D'accordo, allora: vediamo di fare un po' di danni.}
+{302}{}{, eh? D'accordo, }
+{305}{}{[Scappa e nasconditi.]}
+{310}{STUL13}{(Sbuffa con indignazione.) Guarda. Anche se la mia altezza non rientra nella cosiddetta "media", cio' non significa che debba ricorrere a metodi sostitutivi per avere un po' di eccitazione.}
+{311}{}{Ah, davvero?}
+{320}{}{Sparisci dalla mia vista, testa di cazzo. In questa citta' non c'e' speranza per te. Smamma!}
+{321}{}{Non avrei MAI dovuto darti la mia fiducia... che delusione assoluta. Adesso vattene! Smamma!}
+{322}{}{ME }
+{323}{}{E dove essere gelato?}
+{324}{}{[Scappa via piangendo.]}
+{326}{}{[Sorridi placidamente, annuisci, poi attaccalo.]}
+{327}{}{Dammi un'altra possibilita', Stuart. Dai, solo UNA. Posso farcela!}
+{328}{}{[Vattene.]}
+{329}{}{(Stuart ti guarda con disgusto mentre vieni trascinata fuori dal ring.) }
+{330}{}{Cosa c'e'? Il Masticatore ti ha per caso strappato le orecchie a morsi, ragazzo?! }
+{331}{}{Cosa c'e'? Il Masticatore ti ha per caso strappato le orecchie a morsi, ragazza?! }
+{332}{}{Ti ho detto di SMAMMARE! Vattene da qui!}
+{333}{}{[Picchia il chiassoso ometto dai capelli rossi.]}
+{334}{}{[Esci pestando i piedi per la rabbia.]}
+{336}{}{[Vattene.]}
+{337}{}{(Diventa rosso.) }
+{340}{}{Un'altra possibilita'. A me va il 75%... e niente discussioni. }
+{341}{}{Un'altra possibilita'. A me va sempre il 75%... e niente discussioni. }
+{342}{}{Ci sto. Sono pronta per combattere ancora. Fa' strada, Stuart.}
+{343}{}{Ci sto. Dammi un po' di tempo per riposarmi e saro' pronta per combattere ancora.}
+{344}{}{Non vale la pena soffrire cosi' tanto.}
+{345}{}{(Stuart diventa rosso, come se stesse per cominciare ad urlare, poi si calma.) D'accordo. }
+{346}{}{Sgarra un'altra volta e sei fuori.}
+{350}{}{(Stuart sta sorridendo come uno sciacallo.) Davvero un'ottima performance, }
+{351}{}{Me pronta ora PRONTA FARE DANNI ORA ORA}
+{352}{}{Me fa breve sonnellino poi me pronta combattere ancora}
+{353}{}{Me vuole gelato}
+{355}{}{Sono pronta. Mettiamoci al lavoro.}
+{356}{}{Lasciami riposare un attimo, poi saro' pronta.}
+{357}{}{Credo di averne abbastanza di questo mondo, Stuart... lassu', sul ring, ho visto la morte in faccia e mi ha fatto paura. Appendo i guantoni al chiodo.}
+{360}{STUL21}{(Il nanerottolo sbatte le palpebre, poi aggrotta le sopracciglia.) Gela-CHE?}
+{361}{}{Il Gelato Colato fa venire il Conato}
+{362}{}{Uh-uh. GELATO}
+{363}{}{[Allontanati in cerca di avventure.]}
+{370}{}{(Il nanerottolo sorride a disagio.) }
+{371}{}{Beh, qualcosa di "dolce" te lo posso anche procurare, amico... ma si tratta di prostitute o di droghe di vario tipo... nient'altro. }
+{372}{}{Beh, qualcosa di "dolce" te lo posso anche procurare, cara... ma si tratta di uomini da marciapiede o di droghe di vario tipo... nient'altro. }
+{373}{}{Ora... vuoi combattere o no?}
+{374}{}{Okay}
+{375}{}{Me vuole riposare un po' prima.}
+{376}{}{Nah}
+{380}{STUL24}{Beh, non voglio costringerti, ma avremmo formato proprio una bella coppia, io e te. Insieme saremmo arrivati in men che non si dica al top dei top, dritti nel firmamento dei grandi campioni... torna da me, se cambi idea. Tu sei oro puro, ragazza.}
+{390}{STUL25}{D'accordo, allora! Diamo inizio alle danze!}
+{391}{}{[Seguilo.]}
+{400}{}{Cos... non hai MAI sentito parlare di me? Stuart, Stuart Little? Il piu' grande agente di tutta Reno? }
+{401}{}{Qualcuno ti ha fatto un bel dispetto, amico, non parlandoti di me. }
+{402}{}{Qualcuno ti ha fatto un bel dispetto, cara, non parlandoti di me. }
+{404}{STUL30}{Hmmmph. Ok. Come ti chiami?}
+{405}{}{Sono }
+{407}{}{Hai mai lavorato in un circo, Stuart?}
+{408}{}{"Stuart Little?"}
+{409}{}{Oltre alle gambe c'e' di piu', Stuart. Quindi fa' il bravo, altrimenti per te sara' ancora piu' difficile avere un appuntamento galante in questa citta'. Siamo intesi?}
+{410}{}{Veramente stavo solo dando un'occhiata in giro. Ci vediamo dopo, Stuart.}
+{411}{}{(Si rimette lo stuzzicadenti in bocca e lo mastica.) Hai un nome?}
+{412}{}{(Ti squadra da capo a piedi.) Ce l'hai un nome da abbinare a quelle gambe?}
+{420}{}{(Stuart annuisce.) }
+{421}{}{D'accordo, }
+{422}{}{... }
+{423}{}{Cosa posso fare per te?}
+{424}{}{Vorrei boxare. Tu puoi aiutarmi?}
+{430}{STUL33}{(Stuart annuisce e sorride mentre ti avvicini.) Ehi, eroina! Ho sentito quello che hai fatto. Congratulazioni. Cosa ti porta qui?}
+{431}{}{(Stuart annuisce mentre ti avvicini.) Eeeeehi, }
+{432}{}{(Stuart ghigna mentre ti avvicini.) Beh, che mi venga un colpo se non e' "}
+{433}{}{Me vuole combattere ancora}
+{434}{}{Il cielo. Ciaaaaao}
+{435}{}{Sono prooooonta alla lotta.}
+{436}{}{Dammi un'altra possibilita', Stuart. POSSO farcela! Dai...}
+{437}{}{Niente. Stavo solo dando un'occhiata in giro.}
+{440}{STUL36}{Vuoi BOXARE? Uh... d'accordo, voglio essere onesto con te, ragazzo. Non credo proprio che tu abbia il fisico adatto.}
+{441}{STUL37}{Vuoi BOXARE? Beh, adesso le ho proprio sentite tutte. Ascolta, a Reno la maggior parte dei lavori per le donne sono... hmmm. Beh, a guardarti, forse quei lavori non fanno per te.}
+{442}{STUL38}{Vuoi BOXARE? Beh, adesso le ho proprio sentite tutte. Senti, non voglio essere scortese o altro, e' solo che la boxe e' uno sport BRUTTO... e rende brutti anche quelli che lo praticano. Nel tuo caso, sarebbe un vero peccato.}
+{444}{}{Dammi una possibilita', e io dimentichero' la PICCOLA battuta che hai appena fatto.}
+{445}{}{Dammi una possibilita', Stuart.}
+{446}{}{Oh, al diavolo queste stronzate. Me ne vado.}
+{450}{STUL39}{No, mi dispiace, cara, troppi rischi... probabilmente non ti lascerebbero nemmeno combattere. Adesso tornatene a casa, okay?}
+{451}{STUL40}{No, mi dispiace, amico, troppi rischi... sarebbe un massacro. Ora tornatene a casa, okay?}
+{452}{}{Non esistono donne pugili, Stuart, ed e' proprio questo il punto. Tu saresti il primo agente a gestire una donna pugile. La gente accorrerebbe a FROTTE per vedermi.}
+{453}{}{Ma e' proprio quello che voglio dirti, Stu... posso chiamarti Stu, vero?... sarebbe un VERO massacro. Sai quanta attenzione potrebbe catalizzare? Sarebbe come andare ad assistere ad un'esecuzione!}
+{454}{}{Oh, queste sono soltanto stronzate. Me ne vado.}
+{460}{STUL39}{No, mi dispiace, cara, troppi rischi... probabilmente non ti lascerebbero nemmeno combattere. Adesso tornatene a casa, okay?}
+{461}{STUL42}{No, mi dispiace, amica, non sarebbe un massacro divertente. Adesso tornatene a casa, okay?}
+{462}{}{Ci sono dei rischi, certo... ma sai, Stuart, potrei anche *spogliarmi un po'* mentre mi trovo sul ring. Una cosa del genere attirerebbe piu' gente di quanta si sia mai vista qui dentro...}
+{463}{}{Oh, queste sono soltanto stronzate. Me ne vado.}
+{470}{STUL43}{Hmmmmm... d'accordo, ti daro' una possibilita'... ma non ti prometto nulla. Se questo danneggia i miei affari, anche in maniera lieve, tu sei fuori. (Mette le mani sui fianchi.) Io prendo la meta' della vincita, e niente discussioni su questo punto.}
+{471}{STUL44}{Hmmmmm... ti daro' una possibilita'... ma non ti prometto nulla; ti sto facendo un favore, prendendo uno sconosciuto qualsiasi sotto la mia ala. Io prendo la meta' delle vincite... niente discussioni su questo punto.}
+{472}{}{Fatto.}
+{473}{}{Accontentati del 25%, e l'accordo e' fatto.}
+{474}{}{Oh, queste sono soltanto stronzate. Me ne vado.}
+{480}{STUL45}{(Stuart si acciglia ancora di piu'. Sembra stia per protestare, poi scuote la testa con un sorrisetto.) D'accordo, allora! Se hai finito di ridurre all'osso i miei mezzi di sostentamento, parliamo di come gestirti.}
+{481}{}{Okay...}
+{490}{}{D'accordo... (Stuart ti squadra.) Ti serve un nome... sai, un soprannome facile da ricordare. Qualcosa che sembri "tosto". "Cattivo". Tipo }
+{500}{STUL46}{(Il nanerottolo aggrotta le sopracciglia.) Ma non era morto tempo fa contro quel tipo che veniva dalla Russia? Aw, lasciamo perdere. Possiamo andare sul ring?}
+{501}{STUL47}{(Il nanerottolo fa un sorrisetto.) Credo proprio che tu e il "Masticatore" andrete d'amore e d'accordo. Vedi solo di non mordere via troppe orecchie. Bene... possiamo andare sul ring?}
+{502}{STUL48}{(Il nanerottolo fa un sorrisetto.) Non hai l'aspetto di un russo. Ma se sta bene a te... possiamo andare sul ring?}
+{503}{STUL49}{(Il nanerottolo fa un sorrisetto.) "Pity the fool", eh? Beh, okay... ma speriamo che la TUA carriera vada da qualche parte. Possiamo andare sul ring, adesso?}
+{504}{STUL50}{(Il nanerottolo fa un sorrisetto.) Gli occhi della tigre, eh? "Adriaaanaaaaa", "Adriaaanaaaaa"... Eh eh. Mi piace... e' un nome di un certo peso. Possiamo salire sul ring?}
+{505}{}{(Il nanerottolo annuisce.) }
+{506}{}{Cominciamo.}
+{510}{STUL52}{Scordatelo. Fifty-fifty o NIENTE. Se non ti piace la cosa, vattene.}
+{511}{}{Va bene. Anche se non sapevo che esistessero vampiri della tua taglia.}
+{512}{}{Okay. 50/50. E adesso?}
+{513}{}{Ho detto 25/75? VOLEVO dire 50/50. Divideremo i profitti esattamente a meta'. Nessun problema.}
+{514}{}{[Vattene.]}
+{520}{STUL54}{Si', si', lo so, "Stuart Little". Mia madre leggeva molto E. B. White. Ora... ce l'hai un nome?}
+{521}{STUL53}{Hmmpph. Ce l'hai un nome?}
+{526}{}{Piacere di conoscerti, Stu. Non ho tempo per parlare, adesso. Ci vediamo dopo.}
+{530}{STUL55}{E che cosa ti fa pensare che io abbia mai visto uno spettacolo circense, o, peggio ancora, che sia stato schiavo di un circo?}
+{531}{}{Uh... beh, mi pare che molti dei cittadini di New Reno si comportino come se fossero appena usciti da un circo, e quindi pensavo che...}
+{540}{STUL56}{Tu pensavi che, solo perche' sono di bassa statura, l'unica carriera che potessi ottenere fosse confinata sotto il cosiddetto 'tendone del circo.'}
+{541}{}{Uh... beh, insomma...}
+{550}{STUL57}{Mi hai dato solo una RAPIDA occhiata e hai pensato di conoscere la mia intera vita. Non ti sarebbe mai passato per l'anticamera del cervello che una persona della mia statura potesse far carriera come *agente di pugili.*}
+{551}{}{Mi dispiace, non volevo offenderti.}
+{560}{STUL58}{E perche' avrei dovuto offendermi? Solo perche' sembra che tutti, in questo gioco, abbiano il vizio di dare giudizi istantanei sugli altri PNG, basandosi solamente sul loro aspetto fisico?}
+{561}{}{Beh, ISTANTANEO mi sembra esagerato...}
+{570}{STUL59}{Beh, io ho fatto la stessa cosa con te, ad esempio.}
+{571}{}{Oh?}
+{580}{STUL60}{(Ti guarda pietosamente.) Ma non capisci la TRAGEDIA? Io ti avevo erroneamente ridotto ad uno stereotipo, ad una caricatura, ad un generico modello umano di Fallout, piuttosto che considerarti come una persona unica e particolare.}
+{581}{}{Uh, ma Stuart, io SONO il tipico modello di eroe. Infatti io sono il personaggio giocante di questo gioco.}
+{590}{STUL61}{Non tutte le donne sono attratte dai modelli umani maschili dal torace possente e dai muscoli super-pompati. Rimarresti sorpresa nello scoprire quante donne trovino la mia taglia affascinante e ATTRAENTE.}
+{591}{}{E tu rimarresti sorpreso nello scoprire quanti maschi la pensino come loro.}
+{600}{STUL62}{Ho osservato il tuo fisico ridicolmente super-muscoloso, il tuo atteggiamento da Mad Maxx dei poveri, la tua distribuzione di punti-personaggio priva di fantasia, e ho concluso che sei un "munchkin" fissato col min-max.}
+{601}{STUL63}{Ho osservato il tuo seno iper-pixellato, la tua ridicola andatura sculettante, la tua distribuzione di punti-personaggio priva di fantasia, e ho concluso che sei una Laura Kroft dei poveri fissata col min-max... una "munchkin".}
+{602}{}{Io...}
+{610}{STUL64}{Non sei nient'altro che il tipico "Modello Maschile di Eroe di GdR" e, se vuoi, uno di TANTI modelli simili; cosi' tanti che sembrano essere presenti in massa, in questo mondo.}
+{611}{STUL65}{Non sei nient'altro che il tipico "Modello Femminile di Eroe di GdR" e, se vuoi, uno di TANTI modelli simili; cosi' tanti che sembrano essere presenti in massa, in questo mondo.}
+{612}{}{Beh...}
+{1302}{}{ vediamo di fare un po' di danni.}
+{1322}{}{ NO TESTA CAZZO ME UCCIDE TE UCCIDE TE UCCIDE T--}
+{1350}{}{... tutto bene, ti senti in forma? Fammi sapere quando sei pronta per il prossimo incontro.}
+{1405}{}{.}
+{1406}{}{, e voglio boxare. Puoi aiutarmi?}
+{1421}{}{. Piacere di fare la tua conoscenza. }
+{1422}{}{... Mi piace. E' un bel nome. Beh, e' un piacere fare la tua conoscenza, }
+{1431}{}{! Come va? Sei pronta per tornare sul ring?}
+{1432}{}{". Che cosa ti riporta da queste parti?}
+{1490}{}{ il Tifone, }
+{2490}{}{ la Rissosa... sai, cose di questo genere.}
+{2505}{}{... non male, non male. Ti si addice. (Fa un cenno con la testa verso il ring.) Possiamo cominciare, allora? Sei pronta?}
+{3422}{}{. }
+
+{7700}{STUL1}{D'accordo... (Stuart ti squadra.) Ti serve un nome... sai, un soprannome facile da ricordare. Qualcosa che sembri "tosto". "Cattivo". Tipo il Tifone, la Rissosa... sai, cose di questo genere.}
+{7701}{STUL2}{(Il nanerottolo ti studia mentre ti avvicini a lui, poi si toglie lo stuzzicadenti dalla bocca.) Gia'... Che cosa VUOI, ragazzona?}
+{7702}{STUL3}{(Il nanerottolo ti studia mentre ti avvicini a lui, poi si toglie lo stuzzicadenti dalla bocca.) Cosa posso fare per te, zucchero?}
+{7703}{STUL4}{(Il nanerottolo ti studia mentre ti avvicini a lui, poi si toglie lo stuzzicadenti dalla bocca.) Ehila', eroina. Cosa posso fare per te?}
+{7705}{STUL14}{(Stuart ti guarda con disgusto mentre vieni trascinata fuori dal ring.) Sparisci dalla mia vista, testa di cazzo. In questa citta' non c'e' speranza per te. Smamma!}
+{7706}{STUL15}{(Stuart ti guarda con disgusto mentre vieni trascinata fuori dal ring.) Non avrei MAI dovuto darti la mia fiducia... che delusione assoluta. Adesso vattene! Smamma!}
+{7707}{STUL16}{(Diventa rosso.) Cosa c'e'? Il Masticatore ti ha per caso strappato le orecchie a morsi, ragazzo?! Ti ho detto di SMAMMARE! Vattene da qui!}
+{7708}{STUL17}{(Diventa rosso.) Cosa c'e'? Il Masticatore ti ha per caso strappato le orecchie a morsi, ragazza?! Ti ho detto di SMAMMARE! Vattene da qui!}
+{7709}{STUL18}{(Stuart diventa rosso, come se stesse per cominciare ad urlare, poi si calma.) D'accordo. Un'altra possibilita'. A me va il 75%... e niente discussioni. Sgarra un'altra volta e sei fuori.}
+{7710}{STUL19}{(Stuart diventa rosso, come se stesse per cominciare ad urlare, poi si calma.) D'accordo. Un'altra possibilita'. A me va sempre il 75%... e niente discussioni. Sgarra un'altra volta e sei fuori.}
+{7712}{STUL22}{(Il nanerottolo sorride a disagio.) Beh, qualcosa di "dolce" te lo posso anche procurare, amico... ma si tratta di prostitute o di droghe di vario tipo... nient'altro. Ora... vuoi combattere o no?}
+{7713}{STUL23}{(Il nanerottolo sorride a disagio.) Beh, qualcosa di "dolce" te lo posso anche procurare, cara... ma si tratta di uomini da marciapiede o di droghe di vario tipo... nient'altro. Ora... vuoi combattere o no?}
+{7714}{STUL26}{Cos... non hai MAI sentito parlare di me? Stuart, Stuart Little? Il piu' grande agente di tutta Reno? Qualcuno ti ha fatto un bel dispetto, amico, non parlandoti di me. (Si rimette lo stuzzicadenti in bocca e lo mastica.) Hai un nome?}
+{7717}{STUL29}{Cos... non hai MAI sentito parlare di me? Stuart, Stuart Little? Il piu' grande agente di tutta Reno? Qualcuno ti ha fatto un bel dispetto, cara, non parlandoti di me. (Ti squadra da capo a piedi.) Ce l'hai un nome da abbinare a quelle gambe?}

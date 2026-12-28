@@ -22,7 +22,7 @@
 {121}{quin5}{Sólo caben en el hangar o en el exterior. A partir de ahí te dejo que lo averigües, ¿vale?}
 {122}{}{Oh... vale.}
 {123}{}{Oh, de acuerdo. Capto el mensaje.}
-{124}{}{Bueno... Tengo una copia de los planos pero no puedo dársela a cualquiera que me la pida. ¿Para qué los quieres?}
+{124}{quin6}{Bueno... Tengo una copia de los planos pero no puedo dársela a cualquiera que me la pida. ¿Para qué los quieres?}
 {125}{}{Tengo amigos en el sur que quieren.}
 {126}{}{Eh... bueno...}
 {127}{}{Tengo unos amigos al sur de aquí que quieren hacerse con ellos.}
@@ -30,8 +30,8 @@
 {129}{quin7}{Al sur... ¡Hostia puta! ¡Tenemos un espía aquí! ¡Guardias! ¡Alerta!}
 {130}{}{Ups.}
 {131}{}{Ups. Esta vez metí la pata.}
-{132}{}{Eres un poco corto, ¿no? Bueno, os llaman carne de cañón por algo. Mira, Einstein, no puedo darte los planos sin una autorización, ¿vale? Así que vuelve a donde quiera que te hayan enviado y trae los papeles necesarios.}
-{133}{}{Mira, Einstein, no puedo darte los planos sin una autorización, ¿vale? Así que vuelve a donde quiera que te hayan enviado y trae los papeles necesarios.}
+{132}{quin8}{Eres un poco corto, ¿no? Bueno, os llaman carne de cañón por algo. Mira, Einstein, no puedo darte los planos sin una autorización, ¿vale? Así que vuelve a donde quiera que te hayan enviado y trae los papeles necesarios.}
+{133}{quin9}{Mira, Einstein, no puedo darte los planos sin una autorización, ¿vale? Así que vuelve a donde quiera que te hayan enviado y trae los papeles necesarios.}
 {134}{}{Vale, marcho.}
 {135}{}{No. Uno: te disparo a tú. Dos: encuentro planos, y... ¿cuál es después de dos?}
 {136}{}{Eh, tienes razón.}
@@ -41,7 +41,7 @@
 {140}{}{Uh, no.}
 {141}{}{Sí, ese es el tipo.}
 {142}{}{No, no creo que fuera Raúl.}
-{143}{}{¡Maldita sea! Mira, Raúl perdería la cabeza si no estuviera yo para sujetársela. ¡Esta es la tercera vez este trimestre que pierde los dichosos planos! ¿Y ahora ni siquiera tiene los huevos de venir aquí y pedírmelos? Bien, están en la taquilla de ahí. Ah, y cuando se los des, dile a ese gilipollas que quiero verle.}
+{143}{quin11}{¡Maldita sea! Mira, Raúl perdería la cabeza si no estuviera yo para sujetársela. ¡Esta es la tercera vez este trimestre que pierde los dichosos planos! ¿Y ahora ni siquiera tiene los huevos de venir aquí y pedírmelos? Bien, están en la taquilla de ahí. Ah, y cuando se los des, dile a ese gilipollas que quiero verle.}
 {144}{}{Gracias.}
 {145}{quin12}{Así que has vuelto. ¿Has conseguido la autorización?}
 {146}{quin13}{¿Tú otra vez? ¿Qué pasa ahora?}

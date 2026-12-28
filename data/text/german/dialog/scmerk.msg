@@ -173,3 +173,6 @@
 {272}{}{Du hast die Papiere von Dr. Henry beschafft.}
 {300}{merk86}{Wo zum Teufel glaubst du eigentlich gehst du hin?! Versuch das nochmal und du kriegst den Arsch voll.}
 {301}{merk87}{Ich habe dich gewarnt!}
+
+{2200}{merk59}{Stimmt. Wurde schon etwas langweilig hier. Zeit für etwas Abwechslung. Auf, Lenny, töte diesen Typ.}
+{2201}{merk60}{Stimmt. Wurde schon etwas langweilig hier. Zeit für etwas Abwechslung. Auf, Lenny, töte diesen Mieze.}

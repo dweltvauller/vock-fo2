@@ -76,9 +76,9 @@
 {175}{vort42}{Mi a faszom...? Õrség! Fogtam egy behatolót!}
 {176}{vort43}{Csak menj be oda, és lerobbantom a fejedet! Megértetted?}
 {177}{vort44}{It's late and we're closed. Come back in the morning.}
-{200}{}{Good work. One more thing though. You're a slaver, right? How 'bout you lend a hand and wipe out those safe houses for me. I could
+{200}{vort28}{Good work. One more thing though. You're a slaver, right? How 'bout you lend a hand and wipe out those safe houses for me. I could
  pay you for the job - say $1000.}
-{201}{vort29}{Good work. One more thing though. You look like a mean sonuvabith. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
+{201}{vort29}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
 {202}{}{Persze.}
 {203}{}{Nem érdekel a dolog.}
 {204}{vort30}{Excellent. Here, let me mark these coordinates on your map thingy. Report back when you're done.}
@@ -96,7 +96,7 @@
 {221}{}{I never said I couldn't handle it. I just thought your men would like to join in on the fun. But whatever, I'll handle it on my own, no problem. I'll report back when I'm done.}
 {222}{}{Fine, you can count me out, asshole. I'm not gonna be your dog. Bye.}
 {223}{}{You calling me chicken? No one calls me that and lives!}
-{225}{}{Well, alright. I think I can round up some boys to aid you in this. They'll meet you on the way. You ready to start
+{225}{vort35}{Well, alright. I think I can round up some boys to aid you in this. They'll meet you on the way. You ready to start
  now?}
 {226}{}{Give me some time. I'll be back when I am ready.}
 {227}{}{I was born ready. Let's rumble.}

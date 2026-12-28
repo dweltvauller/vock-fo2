@@ -11,7 +11,7 @@
 {108}{}{Pues, no... más bien no.}
 {109}{}{¿Y tú eres...?}
 {110}{}{Eh, no, y no quiero. Adiós. }
-{111}{}{La palabra, amigo mío... la palabra es EGOÍSMO. Mézclala con un montón
+{111}{moore2}{La palabra, amigo mío... la palabra es EGOÍSMO. Mézclala con un montón
  de arrogancia, ¿y qué es lo que obtienes? Ciudad Refugio... en toda su auto-justificada
  y esclavizadora gloria.}
 {112}{}{¿Por qué vives aquí si lo odias tanto?}
@@ -19,18 +19,18 @@
 {114}{}{Me parece que ya he oído bastante. Adiós.}
 {115}{}{Ve a vender tu locura en otro lugar, compadre... aquí tenemos más que de sobra.}
 {116}{}{¡Sí! }
-{117}{}{¡Es HORA de escuchar el llanto de nuestros parientes del exterior y dejarlos entrar! Tenemos más
+{117}{moore4}{¡Es HORA de escuchar el llanto de nuestros parientes del exterior y dejarlos entrar! Tenemos más
  que suficiente para alimentar y albergar a nuestros hermanos... no necesitamos ser ricos cuando hay TANTOS pobres.}
 {118}{}{¡Te escucho!}
 {119}{}{¡Al fin alguien habla con sentido! ¿Por qué deben sufrir otros cuando la ayuda se encuentra entre estas paredes?}
 {120}{}{Ya he oído bastante. Adiós.}
-{121}{}{Amigo... cuando te veo hoy, veo FUERZA. Veo
+{121}{moore5}{Amigo... cuando te veo hoy, veo FUERZA. Veo
  FE. ¿Me engañan mis ojos? ¿O ven a un alma gemela que comparte mi causa?}
 {122}{}{¡Jodidamente cierto!}
 {123}{}{¡Sí! ¡Sabemos que es la HORA... la hora para que esta ciudad, construida sobre el pecado y la esclavitud, abra sus puestas
  a todos! }
 {124}{}{Tengo que irme. Me ha alegrado hablar cont... er, escucharte.}
-{125}{}{Entonces déjame preguntarte algo, amigo mío:
+{125}{moore6}{Entonces déjame preguntarte algo, amigo mío:
  ¿hasta DÓNDE llegarías para difundir la palabra?}
 {126}{}{Bueno, eso depende de cuánto dinero tengas encima... "amigo".}
 {127}{}{Ninguna distancia es demasiado larga... ni demasiado grande, cuando la causa es justa, y la palabra es cierta.
@@ -42,33 +42,33 @@
 {131}{}{¡Lo que sea por liberar a mis semejantes de sus ataduras!}
 {132}{}{No lo sé... ¿qué me estás pidiendo que haga?}
 {133}{}{Hmmm. Bien, desde que te pusiste de esa forma, no, supongo que no. Buenos días.}
-{134}{}{(Se inclina). Tengo un maletín... con información vital para nuestra causa.
+{134}{moore8}{(Se inclina). Tengo un maletín... con información vital para nuestra causa.
  ¿Lo entregarías en Nuevo Reno por mí? Lo haría yo, pero los Ciudadanos me vigilan...}
 {135}{}{Así que admites que tienes vínculos con Nuevo Reno, ¿eh? Eso te va a costar... "amigo".}
 {136}{}{Claro. Dámelo.}
 {137}{}{No, gracias... eso es un poco demasiado arriesgado para mí. No cuentes conmigo.}
-{138}{}{Aquí está... entrégaselo
+{138}{moore9}{Aquí está... entrégaselo
  a un hombre, John Bishop, en Nuevo Reno. Ve con cuidado, hijo mío, y lleva la palabra contigo.}
 {139}{}{¿Entregar este maletín a John Bishop? No hay problema.}
-{140}{}{¿Mi nombre? Soy Thomas Moore, predicador de la palabra y la verdad. ¿Y qué te trae hasta mí
+{140}{moore10}{¿Mi nombre? Soy Thomas Moore, predicador de la palabra y la verdad. ¿Y qué te trae hasta mí
  hoy, amigo? ¿BUSCAS la palabra?}
 {141}{}{¿La palabra?}
 {142}{}{Eh, no, hoy no, gracias. Adiós.}
-{143}{}{Incluso aquellos que parecen los más inocentes pueden engañar a un mensajero de la palabra...
+{143}{moore11}{Incluso aquellos que parecen los más inocentes pueden engañar a un mensajero de la palabra...
  ¿cómo sé que eres un VERDADERO creyente?}
 {144}{}{¡Serás un verdadero creyente cuando mi pie se ponga en contacto con tu culo!}
 {145}{}{SOY un verdadero creyente, hermano. ¿Cómo puedo demostrarte mi devoción?}
 {146}{}{¡Sé que esta ciudad se construyó sobre cimientos de pecado y esclavitud, y que sólo los justos
  pueden solucionarlo!}
 {147}{}{Bueno, quizá hablemos más tarde.}
-{148}{}{¡Pagano ignorante! ¡Tienes oídos, pero no escuchas! Tienes ojos,
+{148}{moore12}{¡Pagano ignorante! ¡Tienes oídos, pero no escuchas! Tienes ojos,
  pero estás ciego! ¡Sal de mi vista, sucio cerdo!}
 {149}{}{Sucio... eh... cer... ¿qué? ¡Nadie me habla así! Espero que no tengas ningún familiar que pueda echarte de
  menos, porque estás muerto...}
 {150}{}{Nadie me habla así, y menos un aspirante a predicador del tres al cuarto. Creo
  que es el momento de que aprendas una lección, futuro cadáver.}
 {151}{}{Cálmate. Ya me marcho.}
-{152}{}{Hmmmmmm. Uno debe cuidarse de las serpientes que se hacen eco de las palabras de la verdad, pero
+{152}{moore13}{Hmmmmmm. Uno debe cuidarse de las serpientes que se hacen eco de las palabras de la verdad, pero
  la falsedad se refugia dentro de tu corazón.}
 {153}{}{¡Amén, hermano! }
 {154}{}{Si no va a haber confianza entre nosotros, me iré. Adiós.}
@@ -81,14 +81,14 @@
 {161}{}{¡Exacto! Esta ciudad está construida sobre el pecado y la esclavitud y necesita la fortaleza de los justos para
  solucionarlo!}
 {162}{}{Eh... cierto. Bueno, ha estado bien hablar contigo. Adiós.}
-{163}{}{Aquí está... este maletín tiene mis
+{163}{moore16}{Aquí está... este maletín tiene mis
  números de cuenta. Entrégaselo a John Bishop en Nuevo Reno, y él te dará acceso a dichas
  cuentas.}
 {164}{}{Olvídalo. Voy a entregarte de todos modos.}
 {165}{}{Que le jodan al pago, entonces. No voy a ir a Reno.}
 {166}{}{¡Genial! Pero mejor será que merezca mi tiempo.}
 {167}{moore17}{Parece que la naturaleza ya te ha castigado, esclavista. Tal vez algún día te redimas.}
-{168}{}{Eh... no es eso. Camina con cuidado por el Yermo, mi sencillo
+{168}{moore18}{Eh... no es eso. Camina con cuidado por el Yermo, mi sencillo
  amigo.}
 {169}{}{Urf}
 {170}{moore19}{Así que, amigo, ¿lo has reconsiderado?}
@@ -106,12 +106,12 @@
 {181}{}{¡Quiero escuchar la palabra, hermano!}
 {182}{}{Esta ciudad está construida sobre el pecado y la esclavitud y he venido aquí para solucionarlo!}
 {183}{}{Hoy nada, gracias.}
-{184}{}{Sé que están tratando de revivir la verdad y la justicia, y no levantaremos
+{184}{moore22}{Sé que están tratando de revivir la verdad y la justicia, y no levantaremos
  una sola mano para ayudar.}
 {185}{}{¿Qué puedo hacer?}
 {186}{}{Eso suena mucho a traición.}
 {187}{}{Eso es una vergüenza. Oh, bueno, adiós.}
-{188}{}{¡Podemos abrir nuestras puertas de par en par y darles la bienvenida! Necesitan nuestra ayuda, y
+{188}{moore23}{¡Podemos abrir nuestras puertas de par en par y darles la bienvenida! Necesitan nuestra ayuda, y
  AÚN ASÍ hacemos la vista gorda!}
 {189}{}{¡Amén! La avanzada tecnología de Ciudad Refugio debe ser compartida, no atesorada.}
 {190}{}{Hmm... No sé. Estamos bastante bien aquí. ¿Realmente los necesitamos? Después de todo, ellos
@@ -124,7 +124,7 @@
 {195}{}{¡Deberíamos liberar a los esclavos, y abrazarlos como hermanos!}
 {196}{}{Bah, no me vengas con esas mierdas de brahmin. La esclavitud... y Ciudad Refugio... van a estar aquí mucho tiempo.}
 {197}{}{Interesantes palabras. Quizá hablemos de nuevo.}
-{198}{}{Veo que eres un comerciante de seres humanos. No tengo NADA que decirle
+{198}{moore25}{Veo que eres un comerciante de seres humanos. No tengo NADA que decirle
  a alguien como tú.}
 {199}{}{Uurmph}
 {200}{}{Ecch}
@@ -151,11 +151,11 @@
 {220}{}{¿Por qué trabajarías para la RNC? Pensaba que eras un hombre de honor.}
 {221}{}{Sí... mira, Bishop dijo que trabajaste para la RNC. ¿Eso es verdad?}
 {222}{}{Sí, sólo quería hacerte saber que me encargado de ello.}
-{223}{}{Me agrada oír que mis palabras han sembrado en tu corazón. Tal vez nuestros caminos
+{223}{moore30}{Me agrada oír que mis palabras han sembrado en tu corazón. Tal vez nuestros caminos
  se crucen de nuevo.}
 {224}{}{Tal vez así sea. No pierdas la fe, hermano.}
 {225}{}{Adiós.}
-{226}{}{¡La RNC está intentando traer el honor y el gobierno a toda California,
+{226}{moore31}{¡La RNC está intentando traer el honor y el gobierno a toda California,
  y Ciudad Refugio tiene el poder para hacer que suceda! ¡Piensa en el bien que podríamos hacer con el acceso a la tecnología
  de Ciudad Refugio!}
 {227}{}{Me da lo mismo. Creo que debería cambiar eso... a menos, claro está, que quieras pagar por mi silencio.}
@@ -164,7 +164,7 @@
  años... no sigas ese camino, ¿de acuerdo?}
 {230}{}{Hmm. Tengo que pensar sobre esto.}
 {231}{}{Estás en lo cierto. Lamento haber dudado de ti.}
-{232}{}{TODOS los hombres tienen derecho a los frutos del viejo mundo. La tecnología es para compartir, no
+{232}{moore32}{TODOS los hombres tienen derecho a los frutos del viejo mundo. La tecnología es para compartir, no
  para atesorar.}
 {233}{}{Sencillamente NO lo entiendes, ¿verdad, Moore? Tal vez una buena y vieja patada en el culo te aportará
  un poco de sentido común.}
@@ -172,7 +172,7 @@
  te entregaré.}
 {235}{}{Tendré que pensar en ello. Adiós.}
 {236}{moore34}{Por favor, entrega el maletín en Nuevo Reno, amigo. ¡El tiempo es esencial!}
-{237}{}{¿Qué hacer? Pues difundir la palabra, y será suficiente.
+{237}{moore33}{¿Qué hacer? Pues difundir la palabra, y será suficiente.
  Camina con cuidado y con un propósito en el Yermo, amigo mío. Con la palabra como tu luz, no
  te extraviarás.}
 {238}{}{Gracias, hermano. Haré lo que has dicho.}
@@ -182,3 +182,5 @@
 {242}{moore38}{¡Debemos abrir las puertas de Ciudad Refugio y abrazar el mundo exterior!}
 {243}{moore39}{¡¿Por qué no podemos compartir nuestra riqueza?! }
 {244}{moore40}{¡¿No puedes oír los gritos de los que sufren tras nuestros muros?!}
+
+{2116}{moore3}{¡Sí! ¡Es HORA de escuchar el llanto de nuestros parientes del exterior y dejarlos entrar! Tenemos más que suficiente para alimentar y albergar a nuestros hermanos... no necesitamos ser ricos cuando hay TANTOS pobres.}

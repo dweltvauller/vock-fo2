@@ -30,7 +30,7 @@
 {190}{}{Przestañ gadaæ, tylko wszystko zepsujesz. Siadaj wygodnie i baw siê dobrze.}
 {191}{}{To chyba jakieœ nieporozumienie. Chcê zadaæ ci tylko kilka pytañ.}
 {192}{}{Dziêki za propozycjê, ale nie. Uuuch... Muszê ju¿ lecieæ.}
-{193}{}{O Bo¿e! Bierz mnie! Bierz mnie natychmiast! [Zdziera z siebie ubranie, potem z ciebie... a potem... u¿yj swej
+{193}{davin19}{O Bo¿e! Bierz mnie! Bierz mnie natychmiast! [Zdziera z siebie ubranie, potem z ciebie... a potem... u¿yj swej
  wyobraŸni]}
 {194}{davin20}{[Chichocze] Ja bêdê "ciuchci¹"! Ty mo¿esz ni¹ byæ nastêpnym razem.}
 {195}{}{[Dwie godziny póŸniej: ziemia zadr¿a³a, a to ³ó¿ko nigdy ju¿ nie bêdzie takie, jak dawniej]}
@@ -58,7 +58,7 @@
 {1009}{}{Dziêki. I tak zaczyna³o robiæ siê nudno. Co teraz, kochanie?}
 {1010}{davin30}{W rzeŸni zwyk³em zdejmowaæ skóry bramin, wiêc dobrze sobie radzê z no¿em. Kiedyœ tata kaza³ mi pobiæ braminê na œmieræ za pomoc¹ ³omu. Chyba móg³bym u¿ywaæ te¿ pa³ki. Ach, no tak, tata zabra³ mnie kiedyœ, ¿eby postrzelaæ z pistoletu, ale siê przestraszy³em i o ma³o go nie zastrzeli³em.}
 {1020}{}{Davin, potrzebujê trochê wiêcej przestrzeni.}
-{1100}{davin31}{Jestem ju¿ uleczona i gotowa do drogi.}
+{1100}{davin31}{Jestem zupe³nie zdrowy i gotowy do drogi.}
 {1200}{davin32}{Zosta³y tylko jakieœ drobne zadrapania.}
 {1300}{davin33}{No có¿, jestem prawie zdrowy, ale przyda³oby mi siê trochê wiêcej leczenia, kiedy bêdzie na to szansa.}
 {1400}{davin34}{Zrobi³am co mog³am, ale wci¹¿ ledwie zipiê.}

@@ -52,8 +52,8 @@
 {410}{SHAM4}{Aah! Bordel ! Casse-toi d'ici ! Dégage !}
 {411}{}{Haha-haha ! Saluu-uut !}
 {420}{}{Je te l'ai dit déjà, l'Etre Neuneu, va-t'en et laisse-moi tranquille.}
-{500}{}{Tu m'as donné le courage dont j'avais besoin pour servir ce village. Je ne pourrai jamais assez te remercier.}
-{501}{}{Je te serai éternellement reconnaissant.}
+{500}{sham25}{Tu m'as donné le courage dont j'avais besoin pour servir ce village. Je ne pourrai jamais assez te remercier.}
+{501}{sham26}{Je te serai éternellement reconnaissant.}
 {600}{SHAM16}{Merci de nous avoir aidés à sauver Serin. Je lui ai donné des herbes médicinales pour l'aider à dormir et apaiser ses souffrances. Il devrait revenir à lui dans deux jours.}
 {601}{}{C'est bon d'entendre ça. Puis-je faire autre chose ?}
 {602}{}{Je suis heureux que Serin soit bientôt sur pied. A bientôt.}
@@ -62,7 +62,7 @@
 {612}{}{C'est ton jour de chance. J'ai déjà tout ça sur moi. Tiens les voilà.}
 {613}{}{Je suis désolé, je suis trop occupé pour m'amuser à me balader dans les bois à récolter des herbes pour toi.}
 {614}{}{Pourquoi un montant si précis ?}
-{620}{}{Parce que je suis très... méticuleux sur les choses. Tout est une question d'équilibre, certains nombres sont... [Il fronce des sourcils.] Ecoute, je ne te demande pas de comprendre, j'ai mes raisons, c'est tout. J'ai besoin de cinq racines de Xandre et trois fleurs de Broc, ni plus, ni moins. Alors ?}
+{620}{SHAM18}{Parce que je suis très... méticuleux sur les choses. Tout est une question d'équilibre, certains nombres sont... [Il fronce des sourcils.] Ecoute, je ne te demande pas de comprendre, j'ai mes raisons, c'est tout. J'ai besoin de cinq racines de Xandre et trois fleurs de Broc, ni plus, ni moins. Alors ?}
 {630}{SHAM19}{As-tu récolté les plantes dont j'ai besoin ?}
 {631}{}{Oui, j'ai là tout ce qu'il faut.}
 {632}{}{Je continue à chercher. Salut.}
@@ -70,5 +70,5 @@
 {641}{}{Merci. Au revoir.}
 {1000}{}{Tu as délivré le shaman de ses ennuis.}
 {2000}{}{Tu as apporté les herbes au shaman.}
-{3000}{}{J'ai toujours su que tu étais un grand héros... les esprits me l'ont soufflé.}
-{3001}{}{Je suis heureux d'apprendre que mes poudres de soins furent un secours pour toi face à l'Enclave.}
+{3000}{sham27}{J'ai toujours su que tu étais un grand héros... les esprits me l'ont soufflé.}
+{3001}{sham28}{Je suis heureux d'apprendre que mes poudres de soins furent un secours pour toi face à l'Enclave.}

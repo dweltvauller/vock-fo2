@@ -121,3 +121,5 @@
 {220}{}{Ni. Ja iœæ.}
 {221}{}{Cholera. Zgadzaæ siê.}
 {222}{}{OK. Iœæ teraz.}
+
+{1110}{MAT3}{Jak mogê ci pomóc?}

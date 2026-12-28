@@ -54,7 +54,7 @@
 {298}{}{¿Son resultados de pruebas lo que tienes en ese portapapeles? ¿Puedo verlos? Yo soy una especie de investigadora.}
 {300}{}{Muy bien. Lamento haberte molestado.}
 {310}{marj57}{¡Guardias! ¡Guardias, detened a esta persona!}
-{315}{}{MÁS guardias. ¡Ja! Como si sirvieran para algo… verás, DEBERÍAS haber recibido instrucciones de quienquiera que te haya enviado aquí. Habla
+{315}{marj6}{MÁS guardias. ¡Ja! Como si sirvieran para algo… verás, DEBERÍAS haber recibido instrucciones de quienquiera que te haya enviado aquí. Habla
  con los demás guardias para que te otorguen un puesto. Ahora vete.}
 {316}{}{No soy un guardia; soy una de los nuevos investigadores. ¿Tienes una tarea para mí?}
 {317}{}{Perdona, pero esperaba que TÚ me enseñases la zona. Te he visto aquí de pie y me he sentido
@@ -68,7 +68,7 @@
 {335}{marj8}{¡Ja! Creo que voy a ver cómo te vas, y punto. Márchate antes de que llame a los guardias.}
 {336}{}{De acuerdo.}
 {337}{}{Me marcho… ::murmuras::… zorra calva.}
-{345}{}{Hmmmm. Muy bien entonces. Déjame que te ponga al día con lo que hacemos aquí: probamos los efectos y la potencia de una metanfetamina
+{345}{marj9}{Hmmmm. Muy bien entonces. Déjame que te ponga al día con lo que hacemos aquí: probamos los efectos y la potencia de una metanfetamina
  llamada Jet.}
 {346}{}{Ya veo. Y ¿cómo va la investigación?}
 {347}{}{Creo que me hago una idea. Examinaré el resto de la zona de pruebas por mí mismo.}
@@ -85,13 +85,13 @@
 {386}{}{Así que… ¿quién controla las drogas?}
 {395}{marj14}{¿Quién controla las drogas? Los Mordino. Por supuesto, Myron estableció toda la base para la composición del Jet. Nosotros hacemos todo el resto del trabajo.}
 {396}{}{¿Myron es vuestro jefe?}
-{405}{}{PODRÍAS llamarlo así. Es inteligente, eso lo admito, pero no le importa demasiado lo que pasa
+{405}{marj15}{PODRÍAS llamarlo así. Es inteligente, eso lo admito, pero no le importa demasiado lo que pasa
  por aquí. Está casi siempre en la bóveda del sótano… no recibe visitas, excepto el tren de prostitutas. El típico jefe de proyecto.}
 {406}{}{¿Puedo verlo?}
 {407}{}{Sí, aunque el marketing es peor. De todas formas, gracias por la información. Volveré más tarde.}
-{415}{}{Supongo… te voy a dar un pase temporal; simplemente enséñaselo a los guardias. Pero que sea rápido, a Myron no le
+{415}{marj16}{Supongo… te voy a dar un pase temporal; simplemente enséñaselo a los guardias. Pero que sea rápido, a Myron no le
  gusta que la gente se quede mucho tiempo.}
-{416}{}{Supongo… te voy a dar un pase temporal; simplemente enséñaselo a los guardias. Pero que sea rápido, a Myron no le
+{416}{marj17}{Supongo… te voy a dar un pase temporal; simplemente enséñaselo a los guardias. Pero que sea rápido, a Myron no le
  gusta que la gente se quede mucho tiempo… aunque puede que haga una excepción en tu caso.}
 {417}{}{Gracias por el pase. Te veré más tarde.}
 {425}{marj18}{Oye, estoy MUY ocupada, así que si no te importa…}
@@ -111,11 +111,11 @@
 {455}{marj22}{¿Eso ha sido un pobre intento de hacer un chiste?}
 {456}{}{Sólo preguntaba. Quiero decir, ¿que pasaría si te hubieran vendido como esclava, traída aquí, y llenada de drogas?}
 {457}{}{Eh, sí. Tengo que irme.}
-{465}{}{Yo estoy a ESTE lado del establo, ellos están en el OTRO lado. Ya que estamos con cuestiones hipotéticas, ¿te gustaría
+{465}{marj23}{Yo estoy a ESTE lado del establo, ellos están en el OTRO lado. Ya que estamos con cuestiones hipotéticas, ¿te gustaría
  a TI saber lo que es para ellos? Tenemos uno o dos puestos extra.}
 {466}{}{Espera un momento…}
 {467}{}{Eh, no gracias. Lamento haberte molestado.}
-{475}{}{¿Muertes de esclavos? Algunas. La mayoría por sobredosis accidentales -normalmente un fallo técnico- o lesiones auto-infligidas.
+{475}{marj24}{¿Muertes de esclavos? Algunas. La mayoría por sobredosis accidentales -normalmente un fallo técnico- o lesiones auto-infligidas.
  Algunos ingieren demasiado Jet, y entonces vuelan de VERDAD.}
 {476}{}{Aparte de eso, ¿cómo van las pruebas de drogas?}
 {477}{}{Apuesto a que sí. Bien, gracias por la información. Has sido de mucha ayuda.}

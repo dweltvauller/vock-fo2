@@ -85,11 +85,11 @@
 {201}{}{Bevor ich gehe habe ich noch einige Informationen die dich bestimmt Interessieren werden.}
 {202}{elise33}{In Ordnung, lass hören.}
 {203}{}{Ich habe zufällig die Koordinaten für eines von Metzgers größten Sklavenlager. Es ist nordwestlich von hier, ein paar Tagesreisen von Den.}
-{204}{}{Meinst du das im Ernst? Unsere Ranger im Norden versuchen schon lange Metzgers Sklavenlager aufzuspüren. Das ist eine hervorragende Nachricht, jetzt müssen wir diesen fürchterlichen Ort nur noch zerstören. Weißt du wie gut er bewacht wird?}
+{204}{elise34}{Meinst du das im Ernst? Unsere Ranger im Norden versuchen schon lange Metzgers Sklavenlager aufzuspüren. Das ist eine hervorragende Nachricht, jetzt müssen wir diesen fürchterlichen Ort nur noch zerstören. Weißt du wie gut er bewacht wird?}
 {205}{}{Die Einzigen, die diesen Ort noch bewachen, sind Leichen. Ich habe das Lager bereits vollständig vernichtet.}
 {206}{}{Ich habe etwa ein Dutzend Wachen gesehen.}
 {207}{}{Ich kann es dir nicht sagen - ich war noch nicht dort.}
-{208}{}{Tatsächlich? Das ist erstaunlich! Ich muss es den anderen Rangern erzählen. Jetzt ist der richtige Zeitpunkt für uns, aufzustehen und sie anzugreifen, während sie damit beschäftigt sind, ihre Wunden zu lecken. Ich kann dir nicht genug danken. Wir stehen tief in deiner Schuld.}
+{208}{elise35}{Tatsächlich? Das ist erstaunlich! Ich muss es den anderen Rangern erzählen. Jetzt ist der richtige Zeitpunkt für uns, aufzustehen und sie anzugreifen, während sie damit beschäftigt sind, ihre Wunden zu lecken. Ich kann dir nicht genug danken. Wir stehen tief in deiner Schuld.}
 {209}{}{Ihr Dank ist alles was ich brauche. Auf Wiedersehen}
 {210}{}{Wenn du von meiner Arbeit so begeistert bist, wie wär's mit etwas Bargeld als Belohnung?}
 {211}{elise36}{Wir müssen sie sofort angreifen. Willst du diese Drecksäcke für uns beseitigen?}

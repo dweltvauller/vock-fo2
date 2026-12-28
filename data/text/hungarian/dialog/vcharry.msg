@@ -19,7 +19,7 @@
 {121}{hhary6}{Rendben van, azonnal intézkedem. Mindent a kedves vevõért.}
 {122}{hhary17}{Azt hiszed, csak úgy elviheted? Piszkos csirkefogó! Õrség! Õrség!!!}
 {123}{}{Dave sent me. We're trying to fix a broken water pump, and he said you'd have a replacement motor.}
-{124}{}{Working with Dave, eh? Yeah, I know the fella. I see he's still got a knack for getting others to do his leg work--lazy bastard.
+{124}{hhary7}{Working with Dave, eh? Yeah, I know the fella. I see he's still got a knack for getting others to do his leg work--lazy bastard.
  [He chuckles.] Anyway, I think I got what you're lookin for, but lemme just go back an' check. [Harry goes into his back room where you
  hear boxes being shuffled and moved around. He returns a minute later.] Yep, got it right here. $500 and she's all yours.}
 {125}{}{Sure. Here's the money.}

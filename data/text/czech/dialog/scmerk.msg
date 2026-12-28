@@ -173,3 +173,6 @@
 {272}{}{Podaøilo se ti získat dokumenty Dr. Henryho.}
 {300}{merk86}{Kam si sakra myslíš, že jdeš?! Zkus to ještì jednou a nakopu ti prdel.}
 {301}{merk87}{Varoval jsem tì!}
+
+{2200}{merk59}{Pravda. Je tu nuda. Èas na "jeden na jednoho" tady ve sklepì. Pojï, Lenny, chci vidìt, jak sejmeš tuhle padavku.}
+{2201}{merk60}{Pravda. Je tu nuda. Èas na "jeden na jednoho" tady ve sklepì. Pojï, Lenny, chci vidìt, jak sejmeš tuhle koèku.}

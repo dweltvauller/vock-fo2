@@ -15,7 +15,7 @@
 {161}{}{Elõször is volna néhány kérdésem.}
 {162}{}{A válasz még mindig "nem".}
 {163}{}{Igen-igen... Úgy döntöttem, mégis segítek nektek.}
-{165}{}{Thank you for helping us. You will always be welcome here. For your services, I offer this as a
+{165}{veger4}{Thank you for helping us. You will always be welcome here. For your services, I offer this as a
  reward. [Vegeir hands you an assault rifle.]}
 {166}{veger5}{Köszönöm, hogy számíthattunk rád. Mindig is szívesen látott vendég leszel nálunk.}
 {167}{}{Megfelel nektek, ha Jonnyt hazaviszem a szüleinek?}
@@ -27,7 +27,7 @@
 {173}{veger8}{Egyszerû kérésrõl van szó. Kapcsolatba kell lépnünk a dél-nyugat felé esõ várossal, úgy tudom, Modocnak hívják. Megtennéd nekünk ezt a szívességet?}
 {174}{}{Mire számíthatok, ha igen?}
 {175}{}{Attól tartok, sok kérdésem lenne, mielõtt elvállalnám ezt a küldetést.}
-{176}{}{Fair enough. I wouldn't expect anyone to blindly accept tasks from strangers without first
+{176}{veger9}{Fair enough. I wouldn't expect anyone to blindly accept tasks from strangers without first
  learning a little bit about them. Ask your questions, and I will answer them as best I can.}
 {177}{}{Miért nem az egyik emberedet küldöd el az üzenettel?}
 {178}{}{Mesélj a népedrõl.}

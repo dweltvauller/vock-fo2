@@ -55,3 +55,5 @@
 {310}{cmdr23}{Tohle je Navarro. Naše skrytá základna na pevninì. Jsme pøímo na pobøeží Kalifornie a Tichého oceánu. Nìjaké další otázky?}
 {320}{cmdr24}{Jen když ji sundáš z mého mrtvého tìla. Pøeju hodnì štìstí, mutante. Nìjaké další otázky?}
 {330}{cmdr25}{To je dobøe, protože mì už unavuje plýtvat dechem na tlachání s mutantem. Popravdì, celá tahle záležitost je jen plýtvání mým drahocenným èasem, protože je mi úplnì jedno, co mi chceš sdìlit. Stráže! Zabijte toho mutanta!}
+
+{2100}{cmdr11}{Èas zemøít.}

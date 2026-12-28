@@ -104,7 +104,7 @@
 {382}{}{¿En serio? ¿Gratis? ¿Qué tengo que hacer por ti?}
 {383}{}{Déjame hacerte otra pregunta.}
 {384}{}{Me voy a probar esto. Adiós.}
-{390}{}{Bueno, verás, necesito un maldito transformador trifásico de plasma. Y el único lugar donde puedo conseguir uno
+{390}{skeet37}{Bueno, verás, necesito un maldito transformador trifásico de plasma. Y el único lugar donde puedo conseguir uno
  es en el cuarto de suministros.}
 {391}{}{Entonces, ¿por qué no lo sacas tú de ahí?}
 {400}{skeet38}{No soy bienvenido por allí. Y sólo fue un pequeño fuego. Podría haberle pasado a cualquiera. De todas formas, ahora nadie me permite entrar dentro del reactor. Necesito a otro que me consiga la pieza. }
@@ -148,9 +148,9 @@
 {617}{}{Demasiado para mis posibilidades. Volveré cuando tenga más dinero.}
 {620}{skeet50}{[Skeeter estudia tu rifle y asiente lentamente].}
 {621}{skeet51}{Puedo ponerle una buena mira telescópica a ese rifle de caza por }
-{622}{}{Nada mejor que tener un rifle de asalto con el cargador ampliado. Puedo ponérselo
+{622}{skeet52}{Nada mejor que tener un rifle de asalto con el cargador ampliado. Puedo ponérselo
  por }
-{623}{}{Esa FN FAL es una buena arma. Oye, tengo una mira telescópica de visión nocturna para ella.
+{623}{skeet53}{Esa FN FAL es una buena arma. Oye, tengo una mira telescópica de visión nocturna para ella.
  Es tuya por $}
 {624}{}{De acuerdo entonces... pon una mira telescópica en el rifle de asalto Colt.}
 {625}{}{Coloca la recámara expandida en el rifle de asalto AK-112.}
@@ -158,19 +158,19 @@
 {627}{}{Demasiado para mis posibilidades. Volveré cuando tenga más dinero.}
 {630}{skeet54}{¿Quieres que ese arma cuerpo a cuerpo haga papilla? Puedo *supercargarla* por }
 {631}{}{Claro.}
-{640}{}{[Skeeter toma el objeto y le echa un vistazo con un brillo extraño en sus
+{640}{skeet55}{[Skeeter toma el objeto y le echa un vistazo con un brillo extraño en sus
  ojos]. Bueno, es un reto, pero creo que puedo mejorarlo realmente
  bien para ti. Siéntate durante un rato. [Skeeter tiende el arma sobre su
  mesa de trabajo y la inmoviliza con un gran torno].}
 {641}{}{Vale.}
-{650}{}{[Mientras esperas, ves cómo Skeeter te da la espalda mientras trabaja con tu arma. No
+{650}{skeet56}{[Mientras esperas, ves cómo Skeeter te da la espalda mientras trabaja con tu arma. No
  sabes exactamente qué está haciendo pero su extraña risa y todos los martillazos
  te están poniendo nervioso].}
 {651}{}{Esperas...}
 {660}{skeet57}{[Más martillazos y carcajadas mientras sigues esperando...]}
 {661}{}{[Silbas una pequeña melodía y proyectas sombras chinescas con las manos sobre la pared de
  la tienda de Skeeter...]}
-{670}{}{Aquí tienes [te despiertas repentinamente cuando Skeeter toma tu arma desde
+{670}{skeet58}{Aquí tienes [te despiertas repentinamente cuando Skeeter toma tu arma desde
  la mesa de trabajo: puedes ver un pequeño número brillante y pieza de metal que quedan sobre
  la mesa mientras Skeeter te devuelve tu arma]. Esto *debería* funcionar, creo. Dale
  una oportunidad.}
@@ -180,9 +180,9 @@
 {680}{skeet59}{[Toma tu revolver mágnum]. Puedo insertar gratis un cargador rápido en esta mágnum.}
 {681}{skeet60}{Mmm, esa Desert Eagle seguro que sería una buena arma con un cargador ampliado. Puedo hacerlo gratis.}
 {682}{skeet61}{Puedo poner gratis una mira telescópica en ese rifle de caza.}
-{683}{}{Nada mejor que tener un rifle de asalto con un cargador ampliado. Puedo ponerle
+{683}{skeet62}{Nada mejor que tener un rifle de asalto con un cargador ampliado. Puedo ponerle
  uno gratis.}
-{684}{}{Esa FN FAL es una buena arma. Oye, tengo una mira telescópica de visión nocturna para ella.
+{684}{skeet63}{Esa FN FAL es una buena arma. Oye, tengo una mira telescópica de visión nocturna para ella.
  Es tuya gratis.}
 {685}{skeet64}{¿Quieres que ese arma cuerpo a cuerpo haga papilla? Puedo *supercargarla* gratis.}
 {700}{}{Le has entregado la pieza a Skeeter.}

@@ -37,32 +37,32 @@
 {326}{}{Ich will dich dann noch was anderes fragen.}
 {327}{}{Sie müssen dir ein richtiges Vermögen eingebracht haben. Mal sehen was du so hast.}
 {328}{}{Hab mich nur umgesehen. Also, auf Wiedersehen Flick.}
-{340}{}{Wovon redest du? Denkst du, ich bin ein beschissener pirla? Ein dummer filio di puttana?
+{340}{flick10}{Wovon redest du? Denkst du, ich bin ein beschissener pirla? Ein dummer filio di puttana?
  Denkst du, ich bin sowas wie 'n Clown? Bin ich hier zu deinem Vergnügen, oder was?}
 {341}{}{Äh, nein. Entschuldigung, ich war nur neugierig. Ich möcht dich noch was anderes fragen.}
 {342}{}{Genau, Dumpfbacke. Und nichts wird mich mehr amüsieren als deine Todeszuckungen.}
 {343}{}{Also, wenn du deswegen total eingeschnappt bist... Ich gehe.}
-{360}{}{Vault, häh? Vielleicht weiß Momma was drüber, ich jedenfalls nicht. Aber diesen Typen
+{360}{flick11}{Vault, häh? Vielleicht weiß Momma was drüber, ich jedenfalls nicht. Aber diesen Typen
  Vic, den kenn ich. Metzger hat diese porca pistola.}
 {361}{flick12}{Vic? Isser das nich' da bei dir? Du idiota. Aber Momma, die kenne ich.}
 {362}{}{Wer ist Metzger?}
 {363}{}{Wer ist Momma?}
 {364}{}{Danke. Ich hätte da noch 'ne Frage.}
 {365}{}{Danke, das ist alles, was ich wissen wollte. Auf Wiedersehen.}
-{380}{}{Momma betreibt einen Imbiss im Osten der Stadt. Gleich hinter dem Friedhof. Netter Laden,
+{380}{flick13}{Momma betreibt einen Imbiss im Osten der Stadt. Gleich hinter dem Friedhof. Netter Laden,
  sie hat gute Pasta, Mama mia}
 {381}{}{Danke. Was ist mit dem Typen Metzger, der Vic hat?}
 {382}{}{Danke. Ich hätte da noch 'ne Frage.}
 {383}{}{Danke, das ist alles, was ich wissen wollte. Auf Wiedersehen.}
 {400}{flick14}{Ja, Metzger, der stronzo, der ist tot. Ich weiß nicht, was mit Vic passiert ist.}
-{401}{}{Metzger, der ist ein richtiger rompiballe. Leitet die Sklavenhändlergilde. Im Osten der
+{401}{flick15}{Metzger, der ist ein richtiger rompiballe. Leitet die Sklavenhändlergilde. Im Osten der
  Stadt, nördlich von Momma's. Und ich weiß, er hat Vic.}
 {402}{}{Danke, und was ist mit Momma?}
 {403}{}{Danke. Ich hätte da noch 'ne Frage.}
 {404}{}{Danke, das ist alles, was ich wissen wollte. Auf Wiedersehen.}
-{410}{}{Ja da leck mich doch einer, sieh mal wer da kommt. Der barmherzige Samariter, der "die Kinder gerettet hat", beehrt mich mit seiner Anwesenheit. Weißt du, ich bin selbst ein 
+{410}{flick16}{Ja da leck mich doch einer, sieh mal wer da kommt. Der barmherzige Samariter, der "die Kinder gerettet hat", beehrt mich mit seiner Anwesenheit. Weißt du, ich bin selbst ein 
 guter Samurai-ter. Hab mich um die Kinder und das alles gekümmert. Das ging gut, bis du vorbei gekommen bist und die Idee von dem beschissenen Waisenhaus umgesetzt hast.}
-{411}{}{Ja da leck mich doch einer, sieh mal wer da kommt. Der barmherzige Samariter, der "die Kinder gerettet hat", beehrt mich mit seiner Anwesenheit. Weißt du, ich bin selbst ein 
+{411}{flick17}{Ja da leck mich doch einer, sieh mal wer da kommt. Der barmherzige Samariter, der "die Kinder gerettet hat", beehrt mich mit seiner Anwesenheit. Weißt du, ich bin selbst ein 
 guter Samurai-ter. Hab mich um die Kinder und das alles gekümmert. Das ging gut, bis du vorbei gekommen bist und die Idee von dem beschissenen Waisenhaus umgesetzt hast.}
 {412}{}{Bietest du mir kleine Pianos an?}
 {413}{}{Du hörst dich so an, als würd es dir nicht gefallen, dass die Kinder sich nicht mehr auf der Straße rumtreiben.}
@@ -76,7 +76,7 @@ guter Samurai-ter. Hab mich um die Kinder und das alles gekümmert. Das ging gut,
 {441}{}{Und du hast eine Abmachung mit ihnen?}
 {450}{flick8}{Sie bringen mir Zeug, das sie finden. Klitzekleine Sachen. Zeug, das keiner mehr braucht. Dafür kümmere ich mich um sie.}
 {451}{}{Hört sich ja nach einer guten Abmachung an.}
-{460}{}{Ja...das Geschäft lief bis du gekommen bist. Sieh, deine Heldentat kostet mich Geld. Meine Geschäfte leiden wegen dir. Deshalb, mag ich dich nicht besonders.
+{460}{flick22}{Ja...das Geschäft lief bis du gekommen bist. Sieh, deine Heldentat kostet mich Geld. Meine Geschäfte leiden wegen dir. Deshalb, mag ich dich nicht besonders.
  In der Tat, hasse ich dich mordsmäßig. Aber, ich bin Geschäftsmann, also wenn du Handeln willst, tu es, wenn nicht, verpiss dich.}
 {461}{}{Ganz richtig, dann lass mal sehen was du auf Lager hast.}
 {462}{}{Ich denke, ich hab alles was ich brauche. Auf Wiedersehen.}

@@ -16,23 +16,23 @@
 {212}{bmatt20}{Neb strážci vìdìní, každý z nás byl obdaøen.}
 {213}{bmatt21}{Nyní se prosím na chvíli zamyslete nad mými slovy.}
 {224}{}{Nyní se prosím na chvíli zamyslete nad mými slovy.}
-{300}{}{Vítám tì, pøíteli. Ještì nikdy jsem tì tu pøedtím nevidìl. Jsem bratr Mathew a pomáhám šíøit slovo o dùležitosti zachování moudra a vìdìní starších.}
+{300}{bmatt1}{Vítám tì, pøíteli. Ještì nikdy jsem tì tu pøedtím nevidìl. Jsem bratr Mathew a pomáhám šíøit slovo o dùležitosti zachování moudra a vìdìní starších.}
 {301}{}{Tìší mì, Matte. Jmenuju se }
 {302}{}{ a mým posláním je najít svatý GECK.}
 {303}{}{Promiò, už musím jít.}
-{400}{}{GECK, jo? Vzpomínám si, že jsem na nìj narazil pøi jednom pøepisování, takže o nìm musí být zmínka v naší databázi, ale obávám se, že pøístup k našim poèítaèùm je omezen. Nicménì, pokud si promluvíš s Opatem, je možné, že ti udìlí pøístup. Za pokus nic nedáš. Jo a klidnì si projdi sbírku našich pøedváleèných relikvií. Požádal bych tì, abys nic nepoškodil, ale obávám se, že vše již bylo nenapravitelnì poškozeno.}
+{400}{bmatt2}{GECK, jo? Vzpomínám si, že jsem na nìj narazil pøi jednom pøepisování, takže o nìm musí být zmínka v naší databázi, ale obávám se, že pøístup k našim poèítaèùm je omezen. Nicménì, pokud si promluvíš s Opatem, je možné, že ti udìlí pøístup. Za pokus nic nedáš. Jo a klidnì si projdi sbírku našich pøedváleèných relikvií. Požádal bych tì, abys nic nepoškodil, ale obávám se, že vše již bylo nenapravitelnì poškozeno.}
 {401}{}{Myslím, že se ho zeptám, ale mám ještì nìjaké otázky.}
 {402}{}{Dìkuju. Pùjdu se ho hned zeptat.}
 {500}{bmatt3}{Jsem ti k službám. Co chceš vìdìt?}
 {501}{}{Co mi mùžeš øíct o tomto místì?}
 {502}{}{Jsi pøi svém kázání velmi poetický. Máš k tomu nìjaký dùvod?}
 {503}{}{Ale nic. Mìj se.}
-{600}{}{Opatství je domovem pro každého, kdo se chová slušnì. Jsme nezávislá komunita a návštìvníky, jako jsi ty, tu míváme jen velmi zøídka. Vìtšina z tìch, které tady vidíš, jsou potomky pùvodních zakladatelù, kteøí se usadili v tomto starém klášteøe krátce po Ohnivé záplavì.}
+{600}{bmatt4}{Opatství je domovem pro každého, kdo se chová slušnì. Jsme nezávislá komunita a návštìvníky, jako jsi ty, tu míváme jen velmi zøídka. Vìtšina z tìch, které tady vidíš, jsou potomky pùvodních zakladatelù, kteøí se usadili v tomto starém klášteøe krátce po Ohnivé záplavì.}
 {601}{}{Pokraèuj.}
-{602}{}{Ticho a mírumilovnost tohoto místa již v prùbìhu let pøilákalo mnohé cestovatele toužící uniknout z temného chaosu pustiny. Ale samozøejmì pravá hodnota tohoto místa je ukryta v rozsáhlé knihovnì, která je zaplnìna starými svazky obsahujícími neobvyklou moudrost ztraceného vìku. Postupem èasu jsme se pasovali do role strážcù a ochráncù tohoto vìdìní.}
+{602}{bmatt5}{Ticho a mírumilovnost tohoto místa již v prùbìhu let pøilákalo mnohé cestovatele toužící uniknout z temného chaosu pustiny. Ale samozøejmì pravá hodnota tohoto místa je ukryta v rozsáhlé knihovnì, která je zaplnìna starými svazky obsahujícími neobvyklou moudrost ztraceného vìku. Postupem èasu jsme se pasovali do role strážcù a ochráncù tohoto vìdìní.}
 {603}{}{Velmi zajímavé. Mám další otázku.}
 {604}{}{Zajímavé, ale už musím jít.}
-{700}{}{(Pousmìje se nad tvojí otázkou.) Ne, nemám k tomu žádný konkrétní dùvod. Jen jsem za svùj život pøeèetl mnoho poezie a baví mì ji využívat pøi svých kázáních. Pomáhá to zanechat v posluchaèích hlubší dojem.}
+{700}{bmatt6}{(Pousmìje se nad tvojí otázkou.) Ne, nemám k tomu žádný konkrétní dùvod. Jen jsem za svùj život pøeèetl mnoho poezie a baví mì ji využívat pøi svých kázáních. Pomáhá to zanechat v posluchaèích hlubší dojem.}
 {701}{}{Dobøe. Mám další otázku.}
 {800}{}{Rád tì znovu vidím }
 {801}{}{. Co pro tebe mohu udìlat?}

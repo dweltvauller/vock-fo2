@@ -104,7 +104,7 @@
 {203}{}{W takim razie zapytam ich.}
 {204}{zaius40}{Jest porz¹dku. Ale... mog³oby byæ lepiej.}
 {205}{}{Heh. Dziêki za informacje.}
-{206}{}{Có¿, skoro mutanci nie starzej¹ siê i nie starzej¹ siê -- gaz sprawia ¿e nadal s¹ m³odzi, czy jakoœ tak.
+{206}{zaius41}{Có¿, skoro mutanci nie starzej¹ siê i nie starzej¹ siê -- gaz sprawia ¿e nadal s¹ m³odzi, czy jakoœ tak.
  Muszê powiedzieæ, ¿e jest ca³kiem nieŸle. To znaczy, nie chcemy zabijaæ wszystkich, a z tego co wiem, ludzie nie maj¹ o nas zbyt z³ego zdania. Oczywiœcie, to nie dotyczy ludzi
  z innych miejsc w okolicy... To dopiero s¹ dranie.}
 {207}{}{Dobra, dziêki. Na razie.}
@@ -124,3 +124,5 @@
 {407}{}{Ja te¿. Mam parê pytañ.}
 {408}{}{Ja te¿. Do widzenia.}
 {1130}{}{!}
+
+{2118}{zaius5}{Có¿, mam nadziejê, ¿e podoba ci siê w Broken Hills. Dobrze. Có¿, jestem Zaius. Skoro siê ju¿ przedstawiliœmy... Znasz siê na naprawianiu? Mamy problem z naszym systemem oczyszczania powietrza na dolnym poziomie kopalni, ale nie mamy czêœci, by go naprawiæ ani sprzêtu, który ochroni³by nas przed gazem radonowym.}

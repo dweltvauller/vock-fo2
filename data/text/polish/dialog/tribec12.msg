@@ -16,7 +16,7 @@
 {122}{}{Och, nic mu nie jest. Czeka na mnie a¿ za³atwiê pewne sprawy.}
 {123}{}{Przykro mi, ale on nie ¿yje.}
 {124}{chief7}{[Sulik i wódz wymieniaj¹ powitania.] Wielka to dla mnie radoœæ znowu móc zobaczyæ Sulika. Duchy Koœci powiedzia³y mi, ¿e wpad³ w k³opoty. Ale co z jego siostr¹, Kurisu?}
-{125}{}{Dobrze s³yszeæ, ¿e Sulik ma siê dobrze. Martwiliœmy siê, ¿e ma k³opoty. Wiêc, jego siostra nadal siê nie odnalaz³a? Ona te¿ jest cz³onkiem naszego plemienia.}
+{125}{chief8}{Dobrze s³yszeæ, ¿e Sulik ma siê dobrze. Martwiliœmy siê, ¿e ma k³opoty. Wiêc, jego siostra nadal siê nie odnalaz³a? Ona te¿ jest cz³onkiem naszego plemienia.}
 {126}{chief9}{[Marszczy brwi i pali swoj¹ fajkê przez d³u¿sz¹ chwilê. I kiedy ju¿ rozwa¿asz wyjœcie. W koñcu siê odzywa.] Duchy by³y silne z Sulikiem. Zawsze myœla³em, ¿e móg³by pewnego dnia zaj¹æ moje miejsce. Teraz, widzê, ¿e duchy mia³y inne plany dla Sulika. Ale co z jego siostr¹, Kurisu?}
 {127}{}{Zosta³a z³apana przez ³owców niewolników. Sulik poprosi³ mnie o pomoc w jej znalezieniu. Czy wiesz cokolwiek co mog³oby pomóc w poszukiwaniach?}
 {128}{chief10}{[Zamyka oczy na d³u¿sz¹ chwilê. A kiedy ju¿ zaczynasz myœleæ, ¿e móg³ zasn¹æ, zaczyna mówiæ.] £owcom niewolników przewodzi cz³owiek o czarnej duszy. Metzger. Mieszka w zrujnowanych skorupach miasta Pradawnych. Nazywaj¹ je Nora. [Otwiera oczy.] Mo¿e, tam j¹ trzyma. Duchy Koœci nic wiêcej nie mówi¹.}

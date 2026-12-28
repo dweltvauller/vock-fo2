@@ -121,3 +121,5 @@
 {220}{}{Žádný pøípad. Já teï jít.}
 {221}{}{Ale co. Já udìlat.}
 {222}{}{Dobøe. Já jít.}
+
+{1110}{MAT3}{Co pro tebe mohu udìlat?}

@@ -138,7 +138,7 @@
 {1160}{grish88}{Pass gut auf meine Nichte auf.}
 {1161}{grish89}{Pass gut auf meinem Neffen auf.}
 {1228}{grish49}{Junge, versuche erst gar nicht mir das zu erklären. Ich will das nicht hören. Ich geh 'n Priester holen, um das hier nach Gesetz ablaufen zu lassen, wenn er fertig ist nimmst du meinen Neffen und verschwindest.}
-{1229}{grish50}{Ich kann nicht leugnen dass mich das nicht anmacht, aber ich muss das tun was Grisham getan hätte. Ihr zwei werdet heiraten und dann gehen.}
+{1229}{grish50}{Ich kann nicht leugnen, dass mich das ein bisschen anmacht, aber ich muss tun, was Grisham gewollt hätte. Ihr zwei müsst heiraten und dann gehen.}
 {1230}{grish51}{Könntest du mir mal erklären, was du mit meiner Nichte machst?}
 {1231}{grish52}{Könntest du mir mal erklären, was du mit meinem Neffen machst?}
 {1232}{}{Lass es mich dir einfach erklären Onkel, es gibt da die Vöglein und die Bienen, du weißt schon }
@@ -151,3 +151,10 @@
 {1413}{}{Sohn.}
 {1600}{}{. Ich hoffe, du passt gut auf meine Tochter Miria auf. Sie ist das Licht meines Lebens, und es würde mir das Herz brechen, wenn ihr etwas zustoßen würde. Wo ist sie eigentlich? Ich wollte sie eigentlich wiedersehen.}
 {1601}{}{. Wie bekommt dir das Eheleben denn so? Wie ich sehe, reist mein Sohn Davin nicht mit dir zusammen. Ich vermisse ihn schon sehr. Vielleicht kannst du ihn ja beim nächsten Besuch mitbringen. Das wär eine große Freude für einen alten Mann, wenn er seinen einzigen Sohn wiedersehen könnte.}
+
+{470}{grish71}{Ach du Scheiße! Ich hab gewusst, dass Miria anders ist, aber das ist nur auf eine Art zu richten!}
+{471}{grish72}{Ach du Scheiße! Ich hab gewusst, dass Davin anders ist, aber das ist nur auf eine Art zu richten!}
+{472}{grish73}{Wie kannst du die Ehre von Miria. besudeln! Das ist nur auf eine Art zu richten!}
+{473}{grish74}{Wie kannst du die Ehre von Davin. besudeln! Das ist nur auf eine Art zu richten!}
+{476}{grish78}{Zwing mich nicht Miria zur Witwe machen.}
+{477}{grish79}{Zwing mich nicht Davin zum Witwer machen.}

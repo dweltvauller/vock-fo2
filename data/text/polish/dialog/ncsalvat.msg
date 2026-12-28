@@ -5,14 +5,14 @@
 {201}{salva41}{::Fiuu::}
 {202}{salva42}{*Kaszle* *Kaszle*}
 {210}{salva43}{Stra¿! Stra... *eghym* *eghymhym*... Stra¿!}
-{215}{}{(Salvatore zwraca siê do ciebie z kamiennym wyrazem twarzy. Patrzy na ciebie przez u³amek sekundy, po czym wykonuje dziwny ruch rêk¹. W mgnieniu oka w kasynie rozlega siê wycie alarmu.)}
+{215}{SALVA2}{(Salvatore zwraca siê do ciebie z kamiennym wyrazem twarzy. Patrzy na ciebie przez u³amek sekundy, po czym wykonuje dziwny ruch rêk¹. W mgnieniu oka w kasynie rozlega siê wycie alarmu.)}
 {216}{}{Auuuuæ! Wy³¹cz wycie! Uszy bol¹! USZY BOL¥!}
 {217}{}{MY NIE MO¯E MÓWIÆ, GDY WYJE. WY£¥CZ, MY ROZMAWIAÆ}
 {218}{}{OKALECZÊ ciê, staruszku! Nigdy ju¿ nie bêdziesz chodziæ!}
 {219}{}{Nale¿a³o najpierw poprosiæ o pozwolenie...}
 {220}{}{Kurwa!}
 {221}{}{Ech, proszê mi powiedzieæ, ¿e to by³a obs³uga hotelowa.}
-{230}{}{(Starszy cz³owiek przygl¹da ci siê. Twarz ma mizern¹, pokryt¹ plamami. Trzyma maskê do oddychania, która jest po³¹czona z butl¹ tlenow¹, stoj¹c¹ przy jego boku.) Czego... Czego chcesz ode mnie?}
+{230}{SALVA3}{(Starszy cz³owiek przygl¹da ci siê. Twarz ma mizern¹, pokryt¹ plamami. Trzyma maskê do oddychania, która jest po³¹czona z butl¹ tlenow¹, stoj¹c¹ przy jego boku.) Czego... Czego chcesz ode mnie?}
 {231}{}{Ja chce... ja nie wiem co chce.}
 {232}{}{Ja chce}
 {233}{}{Ja }
@@ -24,8 +24,8 @@
 {239}{}{Chcê wiedzieæ, sk¹d bierzecie miotacze œwiat³a.}
 {240}{}{Prawda jest taka, ¿e otru³ pan syna pana Wrighta. Dlaczego?}
 {241}{}{Chyba pomyli³em pokoje. Proszê wybaczyæ.}
-{250}{}{Poda³em ci powody, dla których ch³opak zgin¹³. To nie mo¿e opuœciæ tego pokoju. (Salvatore robi dziwny ruch rêk¹. W mgnieniu oka w kasynie rozlega siê wycie alarmu.)}
-{251}{}{(Salvatore przez u³amek sekundy przygl¹da ci siê ze wstrêtem, po czym robi dziwny ruch rêk¹. W mgnieniu oka w kasynie rozlega siê wycie alarmu.)}
+{250}{SALVA4}{Poda³em ci powody, dla których ch³opak zgin¹³. To nie mo¿e opuœciæ tego pokoju. (Salvatore robi dziwny ruch rêk¹. W mgnieniu oka w kasynie rozlega siê wycie alarmu.)}
+{251}{SALVA5}{(Salvatore przez u³amek sekundy przygl¹da ci siê ze wstrêtem, po czym robi dziwny ruch rêk¹. W mgnieniu oka w kasynie rozlega siê wycie alarmu.)}
 {254}{}{OKALECZÊ ciê, staruszku! Nigdy ju¿ nie bêdziesz chodziæ!}
 {270}{}{(Bierze g³êboki oddech przez maskê, po czy potrz¹sa g³ow¹) Nie wiesz nic... co mog³oby mi siê przydaæ, }
 {271}{}{Hmm, o ile dobrze pamiêtam, nie przedstawiono nas sobie. Sk¹d zna pan moje imiê?}
@@ -33,16 +33,16 @@
 {276}{}{W³aœciwie to chyba zasz³a pomy³ka. Nie ten pokój. Przepraszam.}
 {290}{}{(Przygl¹da ci siê w ciszy przez minutê. Jest albo rozbawiony, albo zirytowany twoim pytaniem... trudno stwierdziæ.) Znów, }
 {291}{}{Eee... hmmm. Wiec, yyy, szukam pracy.}
-{305}{}{(Bierze oddech przez maskê tlenowej, po czym uœmiecha siê nieznacznie) No tak... A DLACZEGO mia³bym ciê zatrudniæ?}
+{305}{SALVA8}{(Bierze oddech przez maskê tlenowej, po czym uœmiecha siê nieznacznie) No tak... A DLACZEGO mia³bym ciê zatrudniæ?}
 {306}{}{A dlaczego nie? Przyjmê jakakolwiek pracê. Jestem bardzo pracowity i mam wiele umiejêtnoœci.}
 {307}{}{Czy ja powiedzia³em, ¿e szukam pracy? Chcia³em powiedzieæ, ¿e szukam drzwi.}
-{315}{}{(Bierze oddech przez maskê tlenow¹, po czym uœmiecha siê nieznacznie) No tak. Ale wymagam... dowodu twojej lojalnoœci. Próbkê twojej... dobrej woli.}
+{315}{SALVA9}{(Bierze oddech przez maskê tlenow¹, po czym uœmiecha siê nieznacznie) No tak. Ale wymagam... dowodu twojej lojalnoœci. Próbkê twojej... dobrej woli.}
 {316}{}{Ja mam najpierw coœ zrobiæ dla ciebie? Na przyk³ad co?}
 {317}{}{Czego pan ode mnie oczekuje, panie Salvatore?}
-{325}{}{(Nieznacznie krêci g³ow¹) Twoja naiwnoœæ jest... nie na miejscu. S³owa s¹ niewystarczaj¹ce: Chcesz pracowaæ dla Louisa Salvatore? Muszê wiêc wiedzieæ, jak bardzo mogê na tobie polegaæ.}
+{325}{SALVA10}{(Nieznacznie krêci g³ow¹) Twoja naiwnoœæ jest... nie na miejscu. S³owa s¹ niewystarczaj¹ce: Chcesz pracowaæ dla Louisa Salvatore? Muszê wiêc wiedzieæ, jak bardzo mogê na tobie polegaæ.}
 {326}{}{Mo¿e pan na mnie LICZYÆ.}
 {327}{}{Proszê mi pozwoliæ to udowodniæ, panie Salvatore. Proszê mi wyznaczyæ jakieœ zadanie.}
-{335}{}{(Bierze g³êboki oddech przez maskê tlenow¹) Jest pewien... cz³owiek... który u¿y³ swoich... umiejêtnoœci karcianych, by mnie okraœæ. Chodzi o... niewielka sumê, ale OBRA¯ONO mnie. Masz go zabiæ i odzyskaæ skradzione pieni¹dze.}
+{335}{SALVA11}{(Bierze g³êboki oddech przez maskê tlenow¹) Jest pewien... cz³owiek... który u¿y³ swoich... umiejêtnoœci karcianych, by mnie okraœæ. Chodzi o... niewielka sumê, ale OBRA¯ONO mnie. Masz go zabiæ i odzyskaæ skradzione pieni¹dze.}
 {336}{}{Kim jest ten z³odziej?}
 {338}{}{Ile panu ukrad³?}
 {339}{}{To mo¿e byæ trochê trudne: czy dostanê jedn¹ z tych broni laserowych, których u¿ywa pañska rodzina?}
@@ -74,7 +74,7 @@
 {410}{}{Nie, panie Salvatore, nie uda³o mi siê ich odnaleŸæ.}
 {411}{}{Nie, panie Salvatore, Lloyd zd¹¿y³ ju¿ je wydaæ.}
 {412}{}{Tak, panie Salvatore.}
-{420}{}{Twoim zadaniem by³o odzyskaæ skradzione pieni¹dze. Nie zrobi³eœ tego?}
+{420}{SALVA18}{Twoim zadaniem by³o odzyskaæ skradzione pieni¹dze. Nie zrobi³eœ tego?}
 {421}{}{Wiêc, nie, poniewa¿...}
 {422}{}{Mam pieni¹dze...}
 {423}{}{Wiêc, widzi pan, ja nie...}
@@ -86,9 +86,9 @@
 {435}{}{Daj mu 1000 kawa³ków.}
 {436}{}{Daj mu 1000 kawa³ków. (To jest w³aœciwa suma.)}
 {437}{}{(Spróbuj szczêœcia.)}
-{450}{}{Ta suma... nie jest w³aœciwa. Mo¿e nie wiesz, ile mi skradziono. Albo robisz mi nadziejê. W przeciwnym razie...}
+{450}{SALVA20}{Ta suma... nie jest w³aœciwa. Mo¿e nie wiesz, ile mi skradziono. Albo robisz mi nadziejê. W przeciwnym razie...}
 {451}{}{Och, musia³a nast¹piæ pomy³ka...}
-{455}{}{(Salvatore patrzy jak wyci¹gasz rêkê z pieniêdzmi, ale nie ma zamiaru wzi¹æ ich od ciebie) Poczekaj... nale¿y ci siê po³owa.}
+{455}{SALVA21}{(Salvatore patrzy jak wyci¹gasz rêkê z pieniêdzmi, ale nie ma zamiaru wzi¹æ ich od ciebie) Poczekaj... nale¿y ci siê po³owa.}
 {456}{}{Hej, dziêki.}
 {468}{}{Dziêkujê, panie Salvatore.}
 {475}{SALVA22}{(Pan Salvatore bierze oddech przez maskê) Mam kolejn¹... sprawê, która wymaga twojej uwagi.}
@@ -96,7 +96,7 @@
 {477}{}{Bardzo mnie interesuje praca, panie Salvatore. Co mam zrobiæ?}
 {478}{}{Nie, koñczê z tym. Robiê sobie d³u¿sz¹ przerwê.}
 {479}{}{Nie chcê wiêcej pracy, panie Salvatore. Muszê ju¿ iœæ.}
-{485}{}{Pewien cz³owiek z mojego... rejonu nie p³aci mi... podatku... za us³ugi, które mu oferuje. Œci¹gnij te pieni¹dze. Jeœli bêdzie protestowa³, poinformuj go, ¿e jesteœ moim... reprezentantem w tej sprawie. O szczegó³ach porozmawiaj z Masonem.}
+{485}{SALVA23}{Pewien cz³owiek z mojego... rejonu nie p³aci mi... podatku... za us³ugi, które mu oferuje. Œci¹gnij te pieni¹dze. Jeœli bêdzie protestowa³, poinformuj go, ¿e jesteœ moim... reprezentantem w tej sprawie. O szczegó³ach porozmawiaj z Masonem.}
 {487}{}{Tak, panie Salvatore. Ju¿ do niego idê.}
 {488}{}{Nie, dziêki, nie œci¹gam haraczy.}
 {495}{SALVA24}{Ty mnie... ok³amujesz. Wiem, ¿e on ci¹gle ¿yje.}
@@ -110,22 +110,22 @@
 {527}{}{Daj mu 900 kawa³ków.}
 {528}{}{Daj mu 800 kawa³ków.}
 {529}{}{Prawdê mówi¹c, nie mam pieniêdzy PRZY sobie...}
-{540}{}{Ta suma... nie jest w³aœciwa. Mo¿e nie wiesz, ile mi skradziono. Albo robisz mi nadziejê. W przeciwnym razie...}
-{545}{}{(Salvatore kiwa g³ow¹, kiedy dajesz mu pieni¹dze) Bardzo... dobrze. 25% jest twoje.}
-{546}{}{(Salvatore kiwa g³ow¹, kiedy dajesz mu pieni¹dze) Dobrze. 10% jest twoje.}
-{555}{}{(Bierze oddech przez maskê) To wszystko, czego od ciebie oczekiwa³em. Na razie nie potrzebujê twoich... us³ug. (Zmierza do drzwi) Teraz wyjdŸ.}
+{540}{SALVA28}{Ta suma... nie jest w³aœciwa. Mo¿e nie wiesz, ile mi skradziono. Albo robisz mi nadziejê. W przeciwnym razie...}
+{545}{SALVA29}{(Salvatore kiwa g³ow¹, kiedy dajesz mu pieni¹dze) Bardzo... dobrze. 25% jest twoje.}
+{546}{SALVA30}{(Salvatore kiwa g³ow¹, kiedy dajesz mu pieni¹dze) Dobrze. 10% jest twoje.}
+{555}{SALVA31}{(Bierze oddech przez maskê) To wszystko, czego od ciebie oczekiwa³em. Na razie nie potrzebujê twoich... us³ug. (Zmierza do drzwi) Teraz wyjdŸ.}
 {556}{}{Uch... dobra.}
 {557}{}{Czy mogê dostaæ jeden z tych laserowych pistoletów jako czêœæ mojej zap³aty?}
-{565}{}{(Bierze g³êboki oddech przez maskê) Mam kolejn¹... sprawê, w której mo¿esz mi pomóc.}
+{565}{SALVA32}{(Bierze g³êboki oddech przez maskê) Mam kolejn¹... sprawê, w której mo¿esz mi pomóc.}
 {566}{}{Pewnie, czemu nie? Co to za praca - kolejny haracz?}
 {568}{}{Nie, koñczê ze œci¹ganiem haraczy. Robiê sobie d³u¿sza przerwê.}
-{575}{}{Wkrótce bêdzie mia³a miejsce... delikatna transakcja. Potrzebujê dodatkowego... stra¿nika, który zadba, by wszystko posz³o g³adko. Porozmawiasz z Masonem i zrobisz dok³adnie to, co ci powie.}
+{575}{SALVA33}{Wkrótce bêdzie mia³a miejsce... delikatna transakcja. Potrzebujê dodatkowego... stra¿nika, który zadba, by wszystko posz³o g³adko. Porozmawiasz z Masonem i zrobisz dok³adnie to, co ci powie.}
 {576}{}{Co to za transakcja?}
 {577}{}{Gdzie bêdzie mia³a miejsce ta transakcja?}
 {578}{}{Czy dostanê jedn¹ z tych broni laserowych?}
 {579}{}{Nie mogê panu teraz pomóc, panie Salvatore. Muszê ju¿ iœæ.}
 {585}{SALVA34}{Mason zna wszystkie... szczegó³y. IdŸ ju¿.}
-{595}{}{Taaak. Tym razem tak. Ale bêdziesz mieæ tak¿e inne uzbrojenie. Porozmawiaj z Masonem o szczegó³ach. Da ci jeden z "miotaczy œwiat³a".}
+{595}{SALVA35}{Taaak. Tym razem tak. Ale bêdziesz mieæ tak¿e inne uzbrojenie. Porozmawiaj z Masonem o szczegó³ach. Da ci jeden z "miotaczy œwiat³a".}
 {596}{}{W takim razie w porz¹dku.}
 {605}{}{Usi¹dŸ, }
 {607}{}{To dla mnie zaszczyt, panie Salvatore.}
@@ -136,7 +136,7 @@
 {617}{}{Tak? Tylko spróbuj coœ zrobiæ, Starcze.}
 {620}{SALVA1}{Bardzo dobrze. Musisz wybraæ sobie imiê...}
 {621}{}{Co pan powie na...}
-{630}{}{(Kiwa g³ow¹) To... dobre imiê. Teraz idŸ, porozmawiaj z Masonem. Bêdzie mia³... coœ dla ciebie.}
+{630}{SALVA38}{(Kiwa g³ow¹) To... dobre imiê. Teraz idŸ, porozmawiaj z Masonem. Bêdzie mia³... coœ dla ciebie.}
 {640}{}{Pozdrawiam ciê, }
 {645}{}{Nie potrzebujê wiêcej twoich us³ug, }
 {650}{}{...}
@@ -150,7 +150,7 @@
 {658}{salva51}{...ja...}
 {659}{}{::Przestaje oddychaæ.::}
 {660}{}{Heh-heh. Uwielbiam zabijaæ starych ludzi.}
-{675}{}{(Pan Salvatore patrzy na ciebie przez d³u¿szy czas w milczeniu, po czym mówi) My, rodzina Salvatore... bêdziemy rz¹dziæ Nowym Reno. Jeœli dziecko musi zgin¹æ, by tak siê sta³o, to... zginie. Nie ma innego powodu.}
+{675}{SALVA39}{(Pan Salvatore patrzy na ciebie przez d³u¿szy czas w milczeniu, po czym mówi) My, rodzina Salvatore... bêdziemy rz¹dziæ Nowym Reno. Jeœli dziecko musi zgin¹æ, by tak siê sta³o, to... zginie. Nie ma innego powodu.}
 {676}{}{Co zabójstwo syna Wrighta ma coœ do rz¹dów w Nowym Reno? To nie ma SENSU.}
 {677}{}{Zabi³eœ czyjegoœ SYNA, Salvatore. Równie dobrze mog³eœ podpisaæ swój wyrok œmierci...}
 {678}{}{Aha. Po prostu mnie to ciekawi³o.}

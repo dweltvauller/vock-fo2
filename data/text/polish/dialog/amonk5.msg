@@ -56,7 +56,7 @@
 {4210}{}{Yyy, nie, jakoœ mi to umknê³o. To... interesuj¹ce.}
 {4211}{paul16}{A czy wiesz, ¿e ogórek sk³ada siê w 96% z wody?}
 {4212}{}{Ja, 96%, naprawdê? Fascynuj¹ce. Ale, eee, co to jest ogórek?}
-{4213}{}{Nigdy ¿adnego nie widzia³em, ale czyta³em o nich. [Rozgl¹da siê naoko³o i œcisza g³os.] Ja wiem, ¿e
+{4213}{paul17}{Nigdy ¿adnego nie widzia³em, ale czyta³em o nich. [Rozgl¹da siê naoko³o i œcisza g³os.] Ja wiem, ¿e
  w³aœciwie nie powinienem studiowaæ tych ksi¹¿ek, ale kiedy przepisywa³em ksi¹¿kê o botanice, po prostu nie mog³em siê powstrzymaæ,
  to taka wci¹gaj¹ca lektura. Œwiat roœlin jest taki porywaj¹cy. Jeœli podró¿uj¹c trafisz na jakieœ informacje z dziedziny botaniki, proszê przynieœ mi je? Bêdê bardzo wdziêczny. Oczywiœcie, to musi pozostaæ nasz¹ tajemnic¹.}
 {4220}{}{Myœlê, ¿e nie przy³o¿ê rêki to twojej obsesji na punkcie roœlin. Przepraszam.}

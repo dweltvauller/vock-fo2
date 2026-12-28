@@ -45,7 +45,7 @@
 {144}{hol13}{Bude se cítit jako znovuzrozený... ::sípavì:: za smìšných $50.}
 {145}{}{Zaplatím.}
 {146}{}{Zapomeò na to.}
-{147}{}{Dostali jste se do pìkné šlamastiky, že? Také jsem byl v mládí horká hlava a pár jich koupil.
+{147}{hol14}{Dostali jste se do pìkné šlamastiky, že? Také jsem byl v mládí horká hlava a pár jich koupil.
  Tohle neštìstí tì pøijde na $100.}
 {148}{}{Zaplatím.}
 {149}{}{Zapomeò na to.}

@@ -18,46 +18,46 @@
 {168}{}{Ez az az óra, amit keresett?}
 {169}{}{Szõrmókoknak annyi!}
 {170}{}{Érdem?}
-{171}{}{Jaj ne, már megint! Hány embert fog még küldeni Cornelius az órájáért? Nem én loptam el. Az az igazság, hogy ugyanaz a tolvaj engem is megrövidített. Amikor az óra eltûnt, a szerszámaim némelyikének is lába kélt. Tudom, hogy nem hisz nekem, de akár körül is nézhet, különben tudom, sosem megy el. Csinálja csak!}
+{171}{far3}{Jaj ne, már megint! Hány embert fog még küldeni Cornelius az órájáért? Nem én loptam el. Az az igazság, hogy ugyanaz a tolvaj engem is megrövidített. Amikor az óra eltûnt, a szerszámaim némelyikének is lába kélt. Tudom, hogy nem hisz nekem, de akár körül is nézhet, különben tudom, sosem megy el. Csinálja csak!}
 {172}{}{Asszem, körülnézek.}
-{173}{}{Miria mondta ezt magának? Majd jól elfenekelem, ha megint pletykálkodik! ha megint pletykálok! Nézze, lehet, hogy szegény ember vagyok, de van arcom. Segítettem az egyik kereskedõnek megszerelni a kocsiját, ezért cserébe pedig adott néhány szerszámot.}
+{173}{far4}{Miria mondta ezt magának? Majd jól elfenekelem, ha megint pletykálkodik! ha megint pletykálok! Nézze, lehet, hogy szegény ember vagyok, de van arcom. Segítettem az egyik kereskedõnek megszerelni a kocsiját, ezért cserébe pedig adott néhány szerszámot.}
 {174}{}{Vallja be, hogy bûnös!}
 {175}{}{Milyen bizonyítéka van, hogy igaz, amit mond?}
 {176}{}{Ezt el kéne hinnem?}
 {177}{far5}{A becsületem az igazi bizonyíték, hogy igazat beszélek. Többet nem mondhatok.}
 {178}{}{Ha nem maga tette el, akkor ki lehetett?}
-{179}{}{Azt gyanítom, hogy egy tolvaj jár a városban, és elvitte az órát. Aztán meglépett. El nem tudom képzelni, milyen okból kifolyólag kellhetnek neki az én ócska szerszámaim.}
+{179}{far6}{Azt gyanítom, hogy egy tolvaj jár a városban, és elvitte az órát. Aztán meglépett. El nem tudom képzelni, milyen okból kifolyólag kellhetnek neki az én ócska szerszámaim.}
 {180}{}{Ezt el kéne hinnem?}
 {181}{far7}{Nem, de mivel tudom, hogy nem én tettem, csak ezt az egy teóriát tudom felhozni.}
 {182}{}{Feltehetek még néhány kérdést?}
-{183}{}{Na, hiszen! Ha maga szerint bûnös vagyok, miért nem lõ le, és esünk túl rajta?! Kis gyökér barátom, gyere oszt kapj el!}
-{184}{}{Hogy találta meg? Úgy eldugtam azt a széfet, hogy senki ne találhassa meg. Maga profi tolvaj! Hmm... Hol is volt éppen, amikor eltûnt az aranyóra? Szerintem jobban tenné, ha most lelépne, és a széfbõl nem hiányozna semmi, különben magára eresztem Jo seriffet. Most pedig kifelé!}
-{185}{}{Modoc földmûvelõk és állattenyésztõk kicsiny közössége. Azzal, hogy a terményünket különféle alapanyagokra cseréljük be, mi látjuk el a környezõ városokat élelemmel. Az igazat megvallva ez egy igen jól kialakult rendszer, de egycsapásra megváltozhat az aszály miatt. Lassan a saját élelmünkre sem futja, és kereskednivalónk sincs már.}
-{187}{}{Fõleg a kertben szöszmötölök, és próbálom elérni, hogy azok a nyavalyás növények víz nélkül is nõjenek. Most nem tudok mit tenni, mert egy nagy valami költözött be oda és nemigen tudok tõle megszabadulni. Mindennek a tetejébe senki nem segít nekem, mert a jónép azt hiszi, hogy én loptam el Cornelius aranyóráját.}
-{188}{}{Fõleg a kertben szöszmötölök, és próbálom elérni, hogy azok a nyavalyás növények víz nélkül is nõjenek. Most viszont nem tudom megcsinálni, mert valami nagy lény beköltözött oda és esélyem sincs, hogy kifüstöljem onnan. Ha nem tudok a kertben termeszteni, éhezni fogok.}
+{183}{far8}{Na, hiszen! Ha maga szerint bûnös vagyok, miért nem lõ le, és esünk túl rajta?! Kis gyökér barátom, gyere oszt kapj el!}
+{184}{far9}{Hogy találta meg? Úgy eldugtam azt a széfet, hogy senki ne találhassa meg. Maga profi tolvaj! Hmm... Hol is volt éppen, amikor eltûnt az aranyóra? Szerintem jobban tenné, ha most lelépne, és a széfbõl nem hiányozna semmi, különben magára eresztem Jo seriffet. Most pedig kifelé!}
+{185}{far10}{Modoc földmûvelõk és állattenyésztõk kicsiny közössége. Azzal, hogy a terményünket különféle alapanyagokra cseréljük be, mi látjuk el a környezõ városokat élelemmel. Az igazat megvallva ez egy igen jól kialakult rendszer, de egycsapásra megváltozhat az aszály miatt. Lassan a saját élelmünkre sem futja, és kereskednivalónk sincs már.}
+{187}{far11}{Fõleg a kertben szöszmötölök, és próbálom elérni, hogy azok a nyavalyás növények víz nélkül is nõjenek. Most nem tudok mit tenni, mert egy nagy valami költözött be oda és nemigen tudok tõle megszabadulni. Mindennek a tetejébe senki nem segít nekem, mert a jónép azt hiszi, hogy én loptam el Cornelius aranyóráját.}
+{188}{far12}{Fõleg a kertben szöszmötölök, és próbálom elérni, hogy azok a nyavalyás növények víz nélkül is nõjenek. Most viszont nem tudom megcsinálni, mert valami nagy lény beköltözött oda és esélyem sincs, hogy kifüstöljem onnan. Ha nem tudok a kertben termeszteni, éhezni fogok.}
 {189}{}{Segíthetek magán, ha fizet érte.}
 {190}{}{Boldogan segítek.}
 {191}{}{Vallja be, hogy maga lopta el az órát, és akkor segítek!}
-{193}{}{Nézzen körül! Én csak egy öregember vagyok. Alig futja élelemre, nemhogy még fizetni is tudjak magának.}
+{193}{far13}{Nézzen körül! Én csak egy öregember vagyok. Alig futja élelemre, nemhogy még fizetni is tudjak magának.}
 {194}{}{Igazából... örülök, ha segíthetek.}
 {195}{}{Már megbocsásson, de akkor nincs segítség.}
-{196}{}{Ez csodálatos lenne. Nem tudom eléggé megköszönni. A kertem nem messze van ide keletre. Jöjjön velem, megmutatom!}
-{197}{}{Köszönöm! Maga aztán a hõsök hõse! Nem sokan kockáztatnák az életüket egy vadidegen emberért. Köszönöm! Köszönöm! Köszönöm... [boldog melegség önt el egészen a lábujjad hegyéig]}
+{196}{far14}{Ez csodálatos lenne. Nem tudom eléggé megköszönni. A kertem nem messze van ide keletre. Jöjjön velem, megmutatom!}
+{197}{far15}{Köszönöm! Maga aztán a hõsök hõse! Nem sokan kockáztatnák az életüket egy vadidegen emberért. Köszönöm! Köszönöm! Köszönöm... [boldog melegség önt el egészen a lábujjad hegyéig]}
 {198}{}{Feltehetek néhány további kérdést?}
 {199}{far16}{Inkább éhezem, de nem szennyezem be a jóhíremet! Eridjen a pokolba!}
-{200}{}{Cornelius mindig is a barátom volt, sosem venném el az óráját. Én magam is tûvé tettem érte az egész várost, hogy újra barátok lehessünk, de sajnos nem jártam szerencsével.}
+{200}{far17}{Cornelius mindig is a barátom volt, sosem venném el az óráját. Én magam is tûvé tettem érte az egész várost, hogy újra barátok lehessünk, de sajnos nem jártam szerencsével.}
 {201}{}{Itt leszek még egy darabig. Ha rálelek, szólok.}
 {202}{}{Hát ez elkeserítõ. Kérdezhetek még?}
-{203}{}{Tényleg megtenné? Senki nem segít nekem, mert azt hiszik, hogy én loptam el az órát. Jó lenne, ha valaki legalább egyszer az én pártomat fogná. Én már egyszer végigkérdeztem mindenkit, de nem hinném, hogy probléma lenne újra végigjárni õket. Talán elmondanak magának olyasmit is, amit elõlem elhallgattak. Az sem ártana szerintem, ha egy kicsit körbeszaglászná a Rose Panziót. Cornelius következetesen letesz dolgokat, és már egy perccel késõbb sem tudja, hova tette.}
-{205}{}{Hadd nézzem csak! Igen, ez az! Azt állítja, hogy egy latrinában lakó patkány lopta el? Maga meg lemászott és visszahozta? A mindenségit! Most azonnal megyek és odaadom Corneliusnak! Újra barátok leszünk. Köszönöm.}
-{206}{}{Úga neked is. Mit szólnál, ha tennél Farrelnek egy kis szívességet, hombárfejû barátom? A kertem nyüzsög a rágcsálóktól. Ha megszabadítasz tõlük, megjutalmazlak.}
+{203}{far18}{Tényleg megtenné? Senki nem segít nekem, mert azt hiszik, hogy én loptam el az órát. Jó lenne, ha valaki legalább egyszer az én pártomat fogná. Én már egyszer végigkérdeztem mindenkit, de nem hinném, hogy probléma lenne újra végigjárni õket. Talán elmondanak magának olyasmit is, amit elõlem elhallgattak. Az sem ártana szerintem, ha egy kicsit körbeszaglászná a Rose Panziót. Cornelius következetesen letesz dolgokat, és már egy perccel késõbb sem tudja, hova tette.}
+{205}{far19}{Hadd nézzem csak! Igen, ez az! Azt állítja, hogy egy latrinában lakó patkány lopta el? Maga meg lemászott és visszahozta? A mindenségit! Most azonnal megyek és odaadom Corneliusnak! Újra barátok leszünk. Köszönöm.}
+{206}{far20}{Úga neked is. Mit szólnál, ha tennél Farrelnek egy kis szívességet, hombárfejû barátom? A kertem nyüzsög a rágcsálóktól. Ha megszabadítasz tõlük, megjutalmazlak.}
 {207}{}{Nem, nem, nem... én nem tenni.}
 {208}{}{Rendbe'. Megtesz.}
 {209}{}{Viszlát!}
 {210}{far21}{Akkor kifelé, te agyalágyult barlanglakó!}
-{211}{}{Olyan jó hozzám, kedves barátom. [Megragadja a kezed, és elmentek a kerthez]. Nem szeretném, ha eltévedne. Nézzen be újra, ha kiirtotta õket.}
-{212}{}{Édes, kedves kisasszony, annyira jó az öregemberhez. [Megragadja a kezed, és elmentek a kerthez]. Nem szeretném, ha eltévedne. Nézzen be újra, ha kiirtotta õket.}
-{213}{}{Fantasztikus! Itt van a jutalmad. [Belekotor a zsebébe, és elõhalász egy félig megrágott sütit]. Most pedig légy jó, kedves barlanglakó barátom, vidd a sütit és kint játssz!}
+{211}{far22}{Olyan jó hozzám, kedves barátom. [Megragadja a kezed, és elmentek a kerthez]. Nem szeretném, ha eltévedne. Nézzen be újra, ha kiirtotta õket.}
+{212}{far23}{Édes, kedves kisasszony, annyira jó az öregemberhez. [Megragadja a kezed, és elmentek a kerthez]. Nem szeretném, ha eltévedne. Nézzen be újra, ha kiirtotta õket.}
+{213}{far24}{Fantasztikus! Itt van a jutalmad. [Belekotor a zsebébe, és elõhalász egy félig megrágott sütit]. Most pedig légy jó, kedves barlanglakó barátom, vidd a sütit és kint játssz!}
 {300}{far31}{Megölöm azt a kurafit!}
 {301}{far32}{Gyûlölöm...}
 {302}{far33}{Grrr...}

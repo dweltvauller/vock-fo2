@@ -15,7 +15,7 @@
 {114}{bhead11}{Je crois que ces fourmis pierrenivores vont me dévorer.}
 {115}{bhead12}{"Deviens une grosse tête en pierre, qu'ils disaient !", "Tu verras du pays !", Foutaises !}
 {116}{bhead13}{Comment je me suis retrouvé dans le désert, ça reste un vrai mystère !}
-{117}{}{Je ne vois toujours pas pourquoi je dois rester dans le désert alors que l'autre tête peut se promener dans le village.}
+{117}{bhead14}{Je ne vois toujours pas pourquoi je dois rester dans le désert alors que l'autre tête peut se promener dans le village.}
 {118}{bhead15}{Il est adulé, nettoyé, prié... et moi je ne fais rien d'autre que de regarder du sable toute la journée.}
 {119}{bhead16}{J'ai entendu dire que ces types de l'Ile de Pâques se la coulent douce.}
 {120}{bhead17}{Je parie que Stonehenge reçoit plus de visiteurs que moi.}

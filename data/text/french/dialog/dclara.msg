@@ -1,6 +1,6 @@
 {100}{}{Tu vois Lara.}
 {150}{}{C'est la chef de ce gang.}
-{200}{}{Je m'appelle Lara, je suis à la tête de ce gang. Si tu viens nous chercher des noises, gare à toi !}
+{200}{larad1}{Je m'appelle Lara, je suis à la tête de ce gang. Si tu viens nous chercher des noises, gare à toi !}
 {201}{larad2}{Rebonjour. T'as besoin de quelque chose ?}
 {202}{}{T'aurais pas du travail ?}
 {203}{}{Je ne fais que passer.}
@@ -28,7 +28,7 @@
 {263}{}{Peut-être plus tard.}
 {270}{larad12}{Fais-moi savoir si tu changes d'avis.}
 {271}{}{Très bien.}
-{280}{}{Il y a une église à l'Est. Metzger a posté ses hommes à l'extérieur pour garder je ne sais quoi. Si tu trouves ce qu'il cache, je te paie $200.}
+{280}{larad13}{Il y a une église à l'Est. Metzger a posté ses hommes à l'extérieur pour garder je ne sais quoi. Si tu trouves ce qu'il cache, je te paie $200.}
 {281}{}{C'est facile. Je sais déjà.}
 {282}{}{Certainement.}
 {283}{}{Je vais voir ce que je peux faire.}
@@ -52,7 +52,7 @@
 {351}{}{Oh, d'accord. Merci.}
 {360}{larad20}{Tu veux gagner de l'argent sans te fatiguer ? Disons... encore $50. Très facile.}
 {361}{}{Certainement.}
-{362}{}{Fais vite.}
+{362}{}{Dépêche toi.}
 {370}{larad21}{Je veux que tu ailles voir si Metzger serait d'accord si Tyler et moi on réglait un vieux problème. Il comprendra ce que je veux dire.}
 {371}{}{Pourquoi veux-tu que je demande ?}
 {372}{}{Si ça m'est possible.}
@@ -76,7 +76,7 @@
 {422}{}{Qu'y a-t-il ?}
 {430}{larad28}{Tu trouveras une solution, il n'y a aucun doute là-dessus.}
 {431}{}{D'accord. Qu'est-ce que c'est ?}
-{440}{}{On ne peut pas se mesurer à eux, ils sont trop forts. Ils ont des réserves et ils sont un peu plus nombreux que nous. Si tu pouvais trouver leur point faible, ça équilibrerait les chances de réussite...}
+{440}{larad29}{On ne peut pas se mesurer à eux, ils sont trop forts. Ils ont des réserves et ils sont un peu plus nombreux que nous. Si tu pouvais trouver leur point faible, ça équilibrerait les chances de réussite...}
 {441}{}{Heu... Trouver leur point faible ? Comment je fais ?}
 {442}{}{Combien ?}
 {443}{}{C'est comme si c'était fait.}
@@ -91,9 +91,9 @@
 {472}{}{Pas encore. Je t'avertirai.}
 {473}{}{Gra.}
 {474}{}{Non.}
-{480}{}{Parfait ! Il n'y aura presque plus personne sur place. C'est un avantage pour nous. On cueillera ceux qui sont à la fête après être passé à l'église.}
+{480}{larad33}{Parfait ! Il n'y aura presque plus personne sur place. C'est un avantage pour nous. On cueillera ceux qui sont à la fête après être passé à l'église.}
 {481}{}{Et mon argent ?}
-{490}{}{Tu nous accompagnes si tu veux ton fric. Tu ne devras pas te battre mais assure-toi que ce n'est pas un guet-apens. Je te donnerai $300 en tout.}
+{490}{larad34}{Tu nous accompagnes si tu veux ton fric. Tu ne devras pas te battre mais assure-toi que ce n'est pas un guet-apens. Je te donnerai $300 en tout.}
 {491}{larad35}{C'est bon ?}
 {492}{}{D'accord, ça marche.}
 {493}{}{Laisse-moi un instant pour me préparer.}
@@ -153,7 +153,7 @@
 {618}{larad76}{On devrait vite partir au cas où Metzger penserait qu'on a tué ses gardes.}
 {619}{larad77}{Tu connais New Reno ? On peut peut-être aller là-bas... ou au Nord.}
 {650}{larad78}{D'accord ! Allons-y ! Suivez-moi tous !}
-{700}{}{Très bien, on s'est fait une bonne partie de la bande ici, mais il reste encore Tyler et ses potes dans la Zone Résidentielle. Ils doivent être complètement saouls à l'heure qu'il est et nous devrions avoir aucun mal à nous les faire pendant qu'ils ne sont pas sur leurs gardes. T'es prêt à finir le boulot ?}
+{700}{larad46}{Très bien, on s'est fait une bonne partie de la bande ici, mais il reste encore Tyler et ses potes dans la Zone Résidentielle. Ils doivent être complètement saouls à l'heure qu'il est et nous devrions avoir aucun mal à nous les faire pendant qu'ils ne sont pas sur leurs gardes. T'es prêt à finir le boulot ?}
 {701}{}{Laisse-moi un moment pour me soigner. J'te dirai quand je serai prêt.}
 {702}{}{C'est parti.}
 {710}{larad47}{T'es prêt à défoncer Tyler et ses potes ?}

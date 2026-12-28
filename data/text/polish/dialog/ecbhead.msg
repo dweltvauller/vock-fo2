@@ -15,7 +15,7 @@
 {114}{bhead11}{Jestem pewien, ¿e te kamienio¿erne mrówki zjawi¹ siê tu za chwilê, aby mnie po¿reæ.}
 {115}{bhead12}{"Zostañ wielk¹ kamienn¹ g³ow¹! Zwiedzisz œwiat!" Co za brednie. A ja siê da³em wrobiæ!}
 {116}{bhead13}{Nadal pozostaje dla mnie zagadk¹, jak siê znalaz³em na pustyni.}
-{117}{}{Nadal nie wiem, czemu tkwiê na œrodku tej zapyzia³ej pustyni, podczas gdy wszyscy inni zaprawiaj¹ w pobliskich wioskach.}
+{117}{bhead14}{Nadal nie wiem, czemu tkwiê na œrodku tej zapyzia³ej pustyni, podczas gdy wszyscy inni zaprawiaj¹ w pobliskich wioskach.}
 {118}{bhead15}{To znaczy, modl¹ siê do niego, czyszcz¹ go i okadzaj¹... a ja mogê sobie tylko ca³ymi dniami ogl¹daæ piasek.}
 {119}{bhead16}{S³ysza³em, ¿e ci goœcie z Wyspy Wielkanocnej s¹ naprawdê w porz¹dku.}
 {120}{bhead17}{Za³o¿ê siê, ¿e Stonehenge jest odwiedzane przez du¿o wiêcej osób.}

@@ -114,3 +114,5 @@
 {2903}{}{un espíritu andante}
 {2904}{}{un trampero desaparecido}
 {2905}{}{. Klamath ha convertido en un verdadero punto caliente de los últimos tiempos.}
+
+{2915}{sajag42}{Klamath ha convertido en un verdadero punto caliente de los últimos tiempos.}

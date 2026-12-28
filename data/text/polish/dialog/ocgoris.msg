@@ -168,3 +168,7 @@ kto zna odpowiedzi na wiele pytañ.}
 {2000}{goris50}{Chyba mam z³aman¹ koñczynê. Niezbêdna bêdzie pomoc medyczna.}
 {2001}{goris51}{S¹dzê, ¿e cierpiê z powodu napromieniowania. Czy masz mo¿e coœ, czym mo¿esz mi pomóc?}
 {2002}{goris52}{S¹dzê, ¿e cierpiê z powodu zatrucia. Czy masz mo¿e coœ, czym mo¿esz mi pomóc?}
+
+{2112}{goris3}{Wiêc rozmawia³eœ ju¿ z Grutharem. Jego opinia o mnie jest raczej przesadna. W rzeczywistoœci nie wiem nawet po³owy tego, co jemu siê wydaje. Poza tym... A wiêc jesteœ z zewn¹trz! Widzia³em kilkoro z was. Niektórzy zostaj¹ tu, w Krypcie, ale ty wygl¹dasz inaczej. Sprawiasz wra¿enie kogoœ bardziej "wyroœniêtego", jeœli wiesz, co mam na myœli. Za³o¿ê siê, ¿e znasz wiele miejsc i masz na koncie wiele sukcesów. Mam racjê?}
+{2120}{goris5}{Umowa stoi! Z chêci¹ wys³ucham wszystkiego, co mi powiesz. Co chcesz wiedzieæ?}
+{2121}{goris6}{Poza tym nie móg³bym odmówiæ ¿adnemu z przyjació³ Gruthara. Co chcesz wiedzieæ?}

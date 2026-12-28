@@ -8,16 +8,16 @@
 {106}{}{Niemand Wichtiges.}
 {107}{}{Ich bin auf Raubzug.}
 {108}{}{Nichts. Niemand. Tschüss.}
-{109}{}{Bitte nicht in meinem Haus. Draußen auf der Straße kannst du schlafen und alles andere
+{109}{danbh2}{Bitte nicht in meinem Haus. Draußen auf der Straße kannst du schlafen und alles andere
  machen, was ihr "besonderen" Leute so macht.}
 {110}{}{Phhh!}
-{111}{}{Ich bin begeistert. Schön, dich kennenzulernen. [Sieht zerstreut aus.] Sag mal...du bist
+{111}{danbh3}{Ich bin begeistert. Schön, dich kennenzulernen. [Sieht zerstreut aus.] Sag mal...du bist
  doch so ein Abenteurer, oder?}
 {112}{}{Ja.}
 {113}{}{Erkennst du etwa das Auserwählte Wesen nicht?}
 {114}{}{Nein.}
 {115}{}{Was geht dich das an?}
-{116}{}{Ich frage ja nur, weil meine Frau vermisst ist. Ich weiß nicht, wo sie ist. Sie ist schon
+{116}{danbh4}{Ich frage ja nur, weil meine Frau vermisst ist. Ich weiß nicht, wo sie ist. Sie ist schon
  seit Tagen weg. Ich hab in der Stadt herumgefragt, aber niemand hat sie gesehen. Kannst du sie
  nicht für mich finden?}
 {117}{}{Wieviel ist für mich drin?}
@@ -32,10 +32,10 @@
 {126}{danbh7}{Hier ist das Geld. Und jetzt find BITTE meine Frau und sag mir, wo sie ist. Vielleicht hat sie sich mit einem anderen eingelassen und hat mich verlassen...aber ich muss wissen, was los ist.}
 {127}{}{Alles klar, Mann. Wie sieht sie denn aus?}
 {128}{}{Kein Problem. Ich werd mein Bestes tun.}
-{129}{}{::schluchzt einen Augenblick lang hemmungslos:: Ich hab verstanden. Geh. Dir ist
+{129}{danbh8}{::schluchzt einen Augenblick lang hemmungslos:: Ich hab verstanden. Geh. Dir ist
  hoffentlich klar, dass du mein Herz gebrochen hast. }
 {130}{}{Bis dann, du Verlierer.}
-{131}{}{Sie ist blond, sexy und hat eine unglaubliche Singstimme... Ich hab sie zuletzt hier im
+{131}{danbh9}{Sie ist blond, sexy und hat eine unglaubliche Singstimme... Ich hab sie zuletzt hier im
  Viertel gesehen. Sie konnte Mutanten und Ghuls nicht leiden, denen wär sie also nicht zu nahe
  gekommen. Keiner weiß, wo sie ist, als wenn sie einfach verschwunden wäre.}
 {132}{}{Das sollte eigentlich reichen.}
@@ -58,12 +58,12 @@
 {149}{danbh17}{Ich hasse dich! Alle hassen dich! Kratz doch ab! ::schluchz::}
 {150}{}{Ich hab einen Brief bei deiner Frau gefunden. Es sieht so aus, als ob sie zu einer
  Verschwörung gehörte, die die Mutanten in Broken Hills umbringen wollte.}
-{151}{}{Mein Gott! Das...kann ich nicht glauben... Das stimmt nicht... [Seufzt tief]. Du kannst
+{151}{danbh15}{Mein Gott! Das...kann ich nicht glauben... Das stimmt nicht... [Seufzt tief]. Du kannst
  natürlich recht haben. Sie schien alle Mutanten und Ghuls zu hassen, mit denen sie zu tun
  hatte. Ich hab das nie so genau verstanden.}
 {152}{}{Wie dem auch sei, du solltest dir überlegen, dass die Mörder vielleicht nicht bei deiner
  Frau halt machen. Wenn sie in der Sache drinsteckte, kann das auch für dich gelten.}
-{153}{}{Willst du damit sagen, dass mein Leben in Gefahr ist? Ach du lieber Gott. Da kannst du
+{153}{danbh16}{Willst du damit sagen, dass mein Leben in Gefahr ist? Ach du lieber Gott. Da kannst du
  natürlich recht haben. Ich hab nachts schon komische Geräusche ums Haus herum gehört. Flüstern
  und Schritte.}
 {154}{}{Du solltest vielleicht hier weggehen. Sei auf der Hut. Viel Glück.}

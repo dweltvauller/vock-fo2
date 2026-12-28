@@ -52,8 +52,8 @@
 {410}{SHAM4}{Zatracenì! Vypadni odtud! Bì!}
 {411}{}{Hehe! Ahoj!}
 {420}{}{U jsem ti jednou øekl, Jednoduchı, a odejdeš a necháš mì na pokoji.}
-{500}{}{Díky tobì jsem získal odvahu slouit této vesnici. Nedokáu ti za to dostateènì podìkovat.}
-{501}{}{Jsem navdy tvım dluníkem.}
+{500}{sham25}{Díky tobì jsem získal odvahu slouit této vesnici. Nedokáu ti za to dostateènì podìkovat.}
+{501}{sham26}{Jsem navdy tvım dluníkem.}
 {600}{SHAM16}{Dìkuji ti za pomoc pøi záchranì Serina. Dal jsem mu nìjaké byliny, které utiší jeho bolest a pomohou mu s odpoèinkem. Kdy duchové svolí, bude zpìt na nohou za nìkolik dní.}
 {601}{}{Rádo se stalo. Mùu ještì nìco udìlat?}
 {602}{}{To je dobøe, e to Serin zvládne. Mìj se.}
@@ -62,7 +62,7 @@
 {612}{}{Zdá se, e máš dnes šastnı den. Náhodou je mám všechny u sebe. Vezmi si je, jsou tvoje.}
 {613}{}{Promiò, ale nemám èas se potulovat po lesích a sbírat pro tebe bylinky.}
 {614}{}{Proè chceš zrovna takové pøesné mnoství?}
-{620}{}{Protoe jsem velmi... peèlivı co se tıèe vìcí. Vše je o vyváení, pøesnıch èíslech... (Zamraèí se.) Podívej, neèekám, e to pochopíš, ale u jsem prostì takovı. Potøebuji pìt koøenù Xander a tøi kvìtiny Broc, ne víc, ne míò. Pomùeš mi?}
+{620}{SHAM18}{Protoe jsem velmi... peèlivı co se tıèe vìcí. Vše je o vyváení, pøesnıch èíslech... (Zamraèí se.) Podívej, neèekám, e to pochopíš, ale u jsem prostì takovı. Potøebuji pìt koøenù Xander a tøi kvìtiny Broc, ne víc, ne míò. Pomùeš mi?}
 {630}{SHAM19}{U máš všechno, co potøebuji?}
 {631}{}{Jo, všechno mám tady.}
 {632}{}{Stále hledám. Nashle.}
@@ -70,5 +70,5 @@
 {641}{}{Díky. Nashle.}
 {1000}{}{Podaøilo se ti oprostit vesnického šamana od jeho problémù.}
 {2000}{}{Donesl jsi šamanovi bylinky.}
-{3000}{}{Já vìdìl, e jsi velkı hrdina... duchové mi to øekli.}
-{3001}{}{Jsem rád, e tì mé léèivé prášky ochránily pøed Enklávou.}
+{3000}{sham27}{Já vìdìl, e jsi velkı hrdina... duchové mi to øekli.}
+{3001}{sham28}{Jsem rád, e tì mé léèivé prášky ochránily pøed Enklávou.}

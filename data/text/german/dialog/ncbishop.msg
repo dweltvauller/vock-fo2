@@ -23,12 +23,12 @@
 {227}{}{Ich suche einen Ort namens Vault 13. Hast du schon mal davon gehört?}
 {228}{}{Ich dachte, du könntest vielleicht Arbeit für mich haben.}
 {229}{}{Tut mir leid — falsches Zimmer.}
-{240}{}{(Sieht dich prüfend an.) Selbst unter dem ganzen Putz siehst du noch aus wie eins von diesen Sippenwesen. (Schnaubt.) Die Jungs sagen, du hast 'ne Aktentasche für mich. Von einem gemeinsamen "Bekannten". Lass mal sehen.}
+{240}{bishp5}{(Sieht dich prüfend an.) Selbst unter dem ganzen Putz siehst du noch aus wie eins von diesen Sippenwesen. (Schnaubt.) Die Jungs sagen, du hast 'ne Aktentasche für mich. Von einem gemeinsamen "Bekannten". Lass mal sehen.}
 {241}{}{Bitte schön.}
 {242}{}{Äh... komisch, das... sieht so aus, als ob ich sie irgendwo zwischen der Tür und hier verlegt habe.}
 {243}{}{Eigentlich behalte ich sie lieber. Ich bring sie in 'ner Weile noch mal wieder.}
-{250}{}{((Öffnet die Aktentasche, überprüft den Inhalt, schnappt sie wieder zu.) Sie ist wirklich von Moore. Nur sagt dieser Zettel hier, dass man dir nicht weiter trauen kann, als 'ne Schlange pinkelt. Du bist in das FALSCHE Zimmer spaziert, Sippling.}
-{251}{}{(Öffnet die Aktentasche, überprüft den Inhalt, schnappt sie wieder zu.) Sie ist wirklich von Moore. Sagt, du bist OK. Dein Glück... (lächelt) ...wenn du hier mit 'nem schlechten Ruf reinkommst, bettelst du geradezu nach einem schnellen Trip in den Himmel.}
+{250}{bishp6}{((Öffnet die Aktentasche, überprüft den Inhalt, schnappt sie wieder zu.) Sie ist wirklich von Moore. Nur sagt dieser Zettel hier, dass man dir nicht weiter trauen kann, als 'ne Schlange pinkelt. Du bist in das FALSCHE Zimmer spaziert, Sippling.}
+{251}{bishp7}{(Öffnet die Aktentasche, überprüft den Inhalt, schnappt sie wieder zu.) Sie ist wirklich von Moore. Sagt, du bist OK. Dein Glück... (lächelt) ...wenn du hier mit 'nem schlechten Ruf reinkommst, bettelst du geradezu nach einem schnellen Trip in den Himmel.}
 {252}{}{Vielleicht, aber ich werde hier als einziger wieder rausgehen.}
 {253}{}{Also gut, ich hab die Aktentasche abgeliefert, wie Moore es mir gesagt hat... und was ist jetzt mit Bezahlung?}
 {254}{}{Was ist überhaupt in der Aktentasche?}
@@ -38,14 +38,14 @@
 {267}{}{(Sieht dich prüfend an.) Also... woher kennst DU denn Moore? Versucht er jetzt etwa, mit den Sippen Politik zu machen? Ha! Der Junge hat seine Berufung verfehlt.}
 {268}{}{Ich hab ihn in Vault City getroffen, da hat er gerade seine Reden geschwungen. Ich hab ihm angeboten, ihm zu helfen, indem ich dir die Aktentasche bringe.}
 {269}{}{Ich bin zufällig auf meinen Reisen über ihn gestolpert. Ich hab ihm angeboten, ihm zu helfen, indem ich dir die Aktentasche bringe.}
-{275}{}{Häh... wie wahnsinnig menschlich von dir... mit seiner ganzen Predigerei kann der olle Tom Moore offensichtlich nicht lange genug von seiner Seifenkiste runtersteigen, um mal 'n bisschen Beinarbeit selbst zu erledigen. Hä... na, damit ist er auch nich' anders als jeder andere Typ aus der NCR.}
+{275}{bishp10}{Häh... wie wahnsinnig menschlich von dir... mit seiner ganzen Predigerei kann der olle Tom Moore offensichtlich nicht lange genug von seiner Seifenkiste runtersteigen, um mal 'n bisschen Beinarbeit selbst zu erledigen. Hä... na, damit ist er auch nich' anders als jeder andere Typ aus der NCR.}
 {276}{}{Er predigt wirklich 'ne Menge. Trotzdem, er scheint auch 'ne Menge Sinnvolles zu sagen.}
 {277}{}{Er hat so 'ne gewisse... Art mit Wörtern.}
 {278}{}{Ja, naja, irgendwann muss die Arbeit ja getan werden, und ich werd gerufen, wenn was abgeliefert werden soll... wie diese Aktentasche.}
-{285}{}{(Zu sich selbst.) 'türlich, wenn man 'ne Menge auf Touren bringen kann, das is' nich' falsch, wenn man in die Politik gehen will... (Sieht dich misstrauisch an.) Du bist doch nich' auch aus der NCR, oder? Tom is' so ziemlich der Einzige von da, den ich im Moment ertragen kann.}
+{285}{bishp11}{(Zu sich selbst.) 'türlich, wenn man 'ne Menge auf Touren bringen kann, das is' nich' falsch, wenn man in die Politik gehen will... (Sieht dich misstrauisch an.) Du bist doch nich' auch aus der NCR, oder? Tom is' so ziemlich der Einzige von da, den ich im Moment ertragen kann.}
 {286}{}{Doch, ich bin auch aus der NCR. Is' nich' das Tollste, aber man kann leben. Ich bin sozusagen mein eigener Mann.}
 {287}{}{Nein, ich bin nur 'n Reisender. Ich hab Moore meine Hilfe angeboten, weil ich Arbeit brauchte.}
-{295}{}{(Nickt zur Tasche hin.) Naja, die Aktentasche war's wert. 'N kleines Stück Vault City drin, so 'n Stück dieser wertvollen Technik, die diese blöde Schlampe Lynette nich' hergeben will... aber hey, Sippling, ich hab dich ja noch gar nich' bezahlt. Hier is' dein Anteil.}
+{295}{bishp12}{(Nickt zur Tasche hin.) Naja, die Aktentasche war's wert. 'N kleines Stück Vault City drin, so 'n Stück dieser wertvollen Technik, die diese blöde Schlampe Lynette nich' hergeben will... aber hey, Sippling, ich hab dich ja noch gar nich' bezahlt. Hier is' dein Anteil.}
 {296}{}{Sag mal... Ich hab gerade keinen Job mehr. Hast du zufällig Arbeit für mich?}
 {297}{}{Ja... danke. Hör mal, ich muss los.}
 {305}{}{Nein... Ich hab keine Arbeit mehr für dich... aber hey, danke für alles, was du getan hast. }
@@ -54,28 +54,28 @@
 {308}{}{Ich bring dir diese blöde Aktentasche den ganzen weiten Weg von Vault City hierher, und dann willst du mich einfach loswerden? Ich glaube, ich nehme den REST meiner Bezahlung einfach aus deinem Safe.}
 {309}{}{Nein, ich gehe, glaub ich, noch nicht gleich. Du hast da noch ein GESCHÄFT mit mir offen... toter Mann.}
 {310}{}{Also gut. Ich gehe.}
-{315}{}{Warte noch mal 'n Moment, Sippling... (Lächelt, klopft auf die Tasche.) Der olle Tom sagt, du bist 'n guter Teamspieler. Solche Leute brauche ich. Ich hab einen Job für dich, wenn du Interesse hast.}
+{315}{bishp15}{Warte noch mal 'n Moment, Sippling... (Lächelt, klopft auf die Tasche.) Der olle Tom sagt, du bist 'n guter Teamspieler. Solche Leute brauche ich. Ich hab einen Job für dich, wenn du Interesse hast.}
 {316}{}{Ich bin ganz Ohr.}
 {317}{}{Nein, ich muss wirklich weiter.}
 {325}{}{(Sieht dich einen Moment prüfend an, nickt dann.) Ja... ich hab einen Job für dich. }
-{326}{}{Ich hab da dieses... "Problem" unten im Süden, in der NCR. Dieser Typ, Westin, hat 'ne große Klappe, die geschlossen werden muss... dauerhaft. Einen halben Riesen, leicht verdientes Geld.}
+{326}{bishp17}{Ich hab da dieses... "Problem" unten im Süden, in der NCR. Dieser Typ, Westin, hat 'ne große Klappe, die geschlossen werden muss... dauerhaft. Einen halben Riesen, leicht verdientes Geld.}
 {327}{}{Kein Problem. Dieser Westin ist schon so gut wie tot.}
 {328}{}{Kein Interesse. Such dir jemand anderen.}
 {335}{bishp18}{Moment. Ich hab dir ja noch gar nicht ALLES erzählt. Ich will den Kerl tot, aber es soll nicht so aussehen, als ob er in die Pfanne gehauen wurde, verstehst du, was ich meine? Jag ihm keine Kugel in den Kopf, erstich ihn nicht, mach GAR nichts, das nach einem Mord aussieht.}
 {336}{}{Was? Wie —}
 {337}{}{Das kostet aber ex—}
 {338}{}{Weil...?}
-{345}{}{Weil es so gemacht werden MUSS. Wenn du da unten irgend jemandem steckst, dass ich IRGEND ETWAS mit dem Ableben dieses Hundesohns zu tun haben könnte, sorge ich dafür, dass niemand mehr deinen Leichnam identifizieren kann.}
+{345}{bishp19}{Weil es so gemacht werden MUSS. Wenn du da unten irgend jemandem steckst, dass ich IRGEND ETWAS mit dem Ableben dieses Hundesohns zu tun haben könnte, sorge ich dafür, dass niemand mehr deinen Leichnam identifizieren kann.}
 {346}{}{Wie zum Teufel soll ich denn jemanden erledigen, OHNE dass es nach Mord aussieht?}
 {347}{}{Vergiss es... das ist nicht mein Stil. Such dir jemand anderen. Ich hau ab.}
-{355}{}{Das ist DEIN Problem, Urwaldmensch, nicht meins. Mach doch 'n bisschen Voodoo-Zauber oder so, misch ein paar giftige Pflanzen und tu sie in seinen Drink, erstick ihn mit seinem Kissen, stoß ihn von einem Hochhaus, is' mir egal wie. Solange es nur nich' nach 'nem Mord aussieht.}
-{356}{}{Also gut... und noch einmal, falls ich es bisher noch nicht KRISTALLKLAR gemacht habe: es muss wie ein Unfall aussehen, sonst hat es keinen Zweck.}
+{355}{bishp20}{Das ist DEIN Problem, Urwaldmensch, nicht meins. Mach doch 'n bisschen Voodoo-Zauber oder so, misch ein paar giftige Pflanzen und tu sie in seinen Drink, erstick ihn mit seinem Kissen, stoß ihn von einem Hochhaus, is' mir egal wie. Solange es nur nich' nach 'nem Mord aussieht.}
+{356}{bishp21}{Also gut... und noch einmal, falls ich es bisher noch nicht KRISTALLKLAR gemacht habe: es muss wie ein Unfall aussehen, sonst hat es keinen Zweck.}
 {357}{}{Schon erledigt. Ich komm wieder, sobald Westin seinen... "Unfall" gehabt hat.}
 {358}{}{Ich hab ja GEHÖRT. Ich komm wieder, sobald Westin seinen... "Unfall" gehabt hat.}
 {359}{}{Wenn du nicht willst, dass ich ihm eine Kugel in den Kopf jage, hebt das den Preis ein wenig.}
 {360}{}{Du willst also, dass ich es nach einem Unfall aussehen lasse, was? Dann muss ich aber etwas mehr über diesen "Westin" wissen.}
 {361}{}{Ich bin nicht geeignet für diesen Job. Vergiss es.}
-{370}{}{Also gut. Ich erwarte, bald von dir zu hören. Und denk dran, Eingeborener, du kennst mich nicht, wir haben diese Unterhaltung nie gehabt. Wenn irgend jemand davon erfährt, bist du tot.}
+{370}{bishp22}{Also gut. Ich erwarte, bald von dir zu hören. Und denk dran, Eingeborener, du kennst mich nicht, wir haben diese Unterhaltung nie gehabt. Wenn irgend jemand davon erfährt, bist du tot.}
 {371}{}{Mach dir um MICH mal keine Sorgen, Bishop. Sieh einfach zu, dass du das Geld für mich bereit hältst, wenn ich zurückkomme.}
 {372}{}{Kein Problem. Ich komme wieder.}
 {380}{bishp23}{Ich zahl dir schon mehr, als DEIN Leben wert ist, Neandertaler. Mach keinen Ärger.}
@@ -87,7 +87,7 @@
 {390}{bishp24}{Du willst WAS? Mann, du hast Glück, dass du überhaupt so viel bekommst.}
 {391}{}{Hör zu, zum letzten Mal: Das kostet dich mehr als 500 Chips.}
 {393}{}{Dann vergiss es. Such dir jemand anderen. Ich verschwinde.}
-{400}{}{Also gut! Du solltest es besser GUT machen, Sippenwesen, Wenn du es vermasselst oder IRGEND JEMAND etwas über diesen Deal erfährt, kriegst du für jeden Chip, den du wolltest, ein Loch in den Bauch.}
+{400}{bishp25}{Also gut! Du solltest es besser GUT machen, Sippenwesen, Wenn du es vermasselst oder IRGEND JEMAND etwas über diesen Deal erfährt, kriegst du für jeden Chip, den du wolltest, ein Loch in den Bauch.}
 {401}{}{Kein Problem. Westin ist ein toter Mann.}
 {402}{}{Wirklich? Tja, dann such dir jemand anderen, der dein Problem für dich löst. Ich verschwinde.}
 {410}{bishp26}{Hmmmm. Gut, in Ordnung... was willst du wissen?}
@@ -103,17 +103,17 @@
 {435}{bishp29}{Keine Kinder, keine Frau, praktisch keine Familie. Er könnte ein paar Hilfen auf der Ranch haben, aber die sollten nicht zuviel Ärger machen.}
 {437}{}{Warte mal 'ne Minute... "Hilfen auf der Ranch"? Sind die BEWAFFNET? Und wie viele sind EIN PAAR?}
 {438}{}{Also gut, das sollte reichen. Westin ist ein toter Mann.}
-{445}{}{Wahrscheinlich bewaffnet... und wie viele es genau sind, weiß ich nicht. Ich weiß, dass er Arbeiter hat, und wahrscheinlich ist das mehr als einer. Aber das ist DEIN Problem.}
+{445}{bishp30}{Wahrscheinlich bewaffnet... und wie viele es genau sind, weiß ich nicht. Ich weiß, dass er Arbeiter hat, und wahrscheinlich ist das mehr als einer. Aber das ist DEIN Problem.}
 {446}{}{Toll, das hilft mir ja viel weiter. Hör zu, ich hab da noch ein paar Fragen über Westin...}
 {447}{}{Tja, das sollte reichen. Westin ist ein toter Mann.}
-{455}{}{Naja... man sagt, dass er nicht viel ausgeht. Ich glaube, ich hab mal gehört, dass er ein schwaches Herz hat, und deshalb vermeidet er Anstrengungen. (Schnaubt.) Entweder das, oder er mag die Sonne nicht.}
+{455}{bishp31}{Naja... man sagt, dass er nicht viel ausgeht. Ich glaube, ich hab mal gehört, dass er ein schwaches Herz hat, und deshalb vermeidet er Anstrengungen. (Schnaubt.) Entweder das, oder er mag die Sonne nicht.}
 {456}{}{Hmmmm. Ich hab da noch ein paar Fragen über Westin...}
 {457}{}{'N schwaches Herz, was? Hat er einen Arzt? Nimmt er irgendwelche Medikamente?}
-{465}{}{(Lächelt.) Ich mag das, wie du mitdenkst, Wilder... tja, ich weiß nicht, ob er irgendwelche Medikamente für sein Herz nimmt, aber ich weiß, dass er mit dem Herz besser aufpassen sollte, WAS er überhaupt schluckt.}
+{465}{bishp32}{(Lächelt.) Ich mag das, wie du mitdenkst, Wilder... tja, ich weiß nicht, ob er irgendwelche Medikamente für sein Herz nimmt, aber ich weiß, dass er mit dem Herz besser aufpassen sollte, WAS er überhaupt schluckt.}
 {475}{bishp33}{(Runzelt die Stirn.) Er ist ein Brahmin-Rancher. Ein Viehzüchter. Und?}
 {476}{}{Also gut. Ich hab da noch ein paar Fragen über Westin...}
 {477}{}{Nein, er ist noch etwas MEHR. Sonst hätten wir diese Unterhaltung jetzt nicht.}
-{485}{}{(Starrt dich zornig an.) Er ist auch ein Abgeordneter im Kongress der NCR. Macht dir das ANGST, Sippenkröte? Sollte es aber nicht. Mach deine Arbeit, und du brauchst dir um nichts Sorgen zu machen. Vermassele es, und Westin ist deine geringste Sorge.}
+{485}{bishp34}{(Starrt dich zornig an.) Er ist auch ein Abgeordneter im Kongress der NCR. Macht dir das ANGST, Sippenkröte? Sollte es aber nicht. Mach deine Arbeit, und du brauchst dir um nichts Sorgen zu machen. Vermassele es, und Westin ist deine geringste Sorge.}
 {488}{}{Ein "Abgeordneter im Kongress der NCR?" Vergiss es. Such dir jemand anderen... jemand mit Todessehnsucht.}
 {495}{bishp35}{Also gut. Sei jetzt kein Frosch... ich hab immer Arbeit für jemanden, der auch Ergebnisse vorweisen kann.}
 {496}{}{Das werde ich mir merken. Wiedersehn.}
@@ -137,15 +137,15 @@
 {547}{}{Nein, danke. Kein Interesse.}
 {550}{}{(Sieht dich einen Moment prüfend an, nickt dann.) }
 {551}{}{Ja... Ich hab 'n Job für dich. }
-{552}{}{Ich hab da noch ein... "Problem" unten in der NCR. Kaum löst du das eine, da ist auch schon das nächste da. Dieser tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist.}
+{552}{bishp53}{Ich hab da noch ein... "Problem" unten in der NCR. Kaum löst du das eine, da ist auch schon das nächste da. Dieser tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist.}
 {553}{bishp54}{Ich hab ein... "Problem" unten in der NCR. Der tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist.}
 {554}{}{Erledige das, und du bist um 500 Chips reicher.}
 {555}{}{Kein Problem. Dieser Carlson ist schon so gut wie tot.}
 {556}{}{NOCH ein Mord?}
-{565}{}{Das ist doch kein Mord. Mord ist so ein hässliches Wort. Das ist das Geschäft. Politik, wenn du willst. Beides respektable Sachen. Willst du den Job jetzt, oder was?}
-{575}{}{Und noch was: Is' mir egal, ob du Carlson mit Blei vollpumpst. Nach der Sache mit Westin hat der sich sicher gut eingebunkert; es muss also nicht hübsch aussehen, sondern nur ERLEDIGT werden, verstehste?}
-{576}{}{Is' mir egal, ob du Carlson mit Blei vollpumpst. Der hat sich jetzt gut in seinem Haus eingebunkert; es muss also nicht hübsch aussehen, sondern nur ERLEDIGT werden, verstehste?}
-{577}{}{Und noch mal, falls ich mich nicht ganz klar ausgedrückt habe: Is' mir egal, WIE du diesen Hundesohn erledigst, solange er nur tot ist und das auch bleibt.}
+{565}{bishp57}{Das ist doch kein Mord. Mord ist so ein hässliches Wort. Das ist das Geschäft. Politik, wenn du willst. Beides respektable Sachen. Willst du den Job jetzt, oder was?}
+{575}{bishp58}{Und noch was: Is' mir egal, ob du Carlson mit Blei vollpumpst. Nach der Sache mit Westin hat der sich sicher gut eingebunkert; es muss also nicht hübsch aussehen, sondern nur ERLEDIGT werden, verstehste?}
+{576}{bishp59}{Is' mir egal, ob du Carlson mit Blei vollpumpst. Der hat sich jetzt gut in seinem Haus eingebunkert; es muss also nicht hübsch aussehen, sondern nur ERLEDIGT werden, verstehste?}
+{577}{bishp60}{Und noch mal, falls ich mich nicht ganz klar ausgedrückt habe: Is' mir egal, WIE du diesen Hundesohn erledigst, solange er nur tot ist und das auch bleibt.}
 {578}{}{Verstehe. Ich bin dabei.}
 {579}{}{Also GUT... Ich hab dich schon das erste Mal verstanden. Ich bin dabei.}
 {580}{}{Wenn es denn sein muss... und jetzt lass uns über den Preis reden.}
@@ -157,7 +157,7 @@
 {592}{}{1000 Chips. Das ist alles, was du ausgeben musst, um Carlson in Frührente zu schicken.}
 {593}{}{500 Chips also. Carlson ist ein toter Mann.}
 {594}{}{Dann vergiss es. Such dir jemand anderen.}
-{600}{}{Also gut... eintausend Chips. Und das ist alles. Ich will nichts mehr von dem Mist hören. Die nächsten Worte, die über deine Lippen kommen, sollten besser "Ja, Mr. Bishop, ich tu's" sein.}
+{600}{bishp62}{Also gut... eintausend Chips. Und das ist alles. Ich will nichts mehr von dem Mist hören. Die nächsten Worte, die über deine Lippen kommen, sollten besser "Ja, Mr. Bishop, ich tu's" sein.}
 {601}{}{Ja, Mr. Bishop, ich tu's.}
 {602}{}{Na gut, ich geb mich mal mit 1000 Chips zufrieden. Dieses Mal.}
 {603}{}{1000 Chips? Machst du Witze? Mach 1500 daraus, und du hast ein Geschäft.}
@@ -169,13 +169,13 @@
 {630}{bishp65}{Er ist in der Präsidentenvilla in der NCR verbarrikadiert. Kannste gar nicht verfehlen. Dein Job ist es, reinzukommen und den Kerl umzulegen.}
 {631}{}{Ich hab da noch ein paar Fragen über Carlson.}
 {632}{}{Also gut, das soll mir reichen. Carlson ist ein toter Mann.}
-{640}{}{Seine Frau ist tot, aber er hat einen Sohn, der ist erst sieben oder acht Jahre alt und wohnt bei ihm im Haus... (denkt nach) ...das Haus ist aber bestimmt bewacht, also halt Ausschau nach Sicherheitskräften.}
+{640}{bishp66}{Seine Frau ist tot, aber er hat einen Sohn, der ist erst sieben oder acht Jahre alt und wohnt bei ihm im Haus... (denkt nach) ...das Haus ist aber bestimmt bewacht, also halt Ausschau nach Sicherheitskräften.}
 {642}{}{Wart mal 'n Moment... wie VIELE Wachen?}
-{650}{}{Weiß nicht genau, wie viele. Ich würd mir den Ort mal ansehen und das abschätzen. Mit denen fertig zu werden, ist natürlich DEIN Problem, Sippling.}
+{650}{bishp67}{Weiß nicht genau, wie viele. Ich würd mir den Ort mal ansehen und das abschätzen. Mit denen fertig zu werden, ist natürlich DEIN Problem, Sippling.}
 {651}{}{Toll, das ist ja 'ne große Hilfe. Hör mal, ich hab da noch ein paar Fragen zu Carlson...}
 {652}{}{Tja, das sollte reichen. Carlson ist ein toter Mann.}
-{660}{}{Nein, nichts in die Richtung... soweit ich weiß. Er ist ein paranoider Spinner, klar, aber ich glaub nich', dass er krank ist oder sowas. (Runzelt die Stirn.) Andererseits ist er schon ganz schön ALT, also kann er ja so gesund nicht sein.}
-{670}{}{(Starrt dich wütend an.) Er ist der Vizepräsident der NCR. Mach dir darum keine Sorgen... einfach ein gut platzierter Schuss, und schon nehmen sie Maß für seinen Sarg. Sieh einfach zu, dass du überhaupt dazu KOMMST, einen Schuss zu platzieren.}
+{660}{bishp68}{Nein, nichts in die Richtung... soweit ich weiß. Er ist ein paranoider Spinner, klar, aber ich glaub nich', dass er krank ist oder sowas. (Runzelt die Stirn.) Andererseits ist er schon ganz schön ALT, also kann er ja so gesund nicht sein.}
+{670}{bishp69}{(Starrt dich wütend an.) Er ist der Vizepräsident der NCR. Mach dir darum keine Sorgen... einfach ein gut platzierter Schuss, und schon nehmen sie Maß für seinen Sarg. Sieh einfach zu, dass du überhaupt dazu KOMMST, einen Schuss zu platzieren.}
 {671}{}{Also gut. Ich hab da noch ein paar Fragen zu Carlson...}
 {673}{}{Der "Vizepräsident der NCR"? Vergiss es. Such dir jemand anderen... jemanden mit Todessehnsucht.}
 {680}{bishp70}{Hast du Carlson schon erledigt?}
@@ -183,11 +183,11 @@
 {682}{bishp72}{Du Neandertaler, bald reißt mein Geduldsfaden. Hast du Carlson nun getötet oder nicht?}
 {683}{}{Sie nehmen an Carlson gerade Maß für seinen Sarg. Na ja, an dem, was von ihm übrig ist.}
 {695}{bishp42}{(Lächelt.) Gute Arbeit. Ich bin beeindruckt... und ich bin nicht leicht zu beeindrucken. }
-{705}{}{Nicht direkt... (Lächelt.) Ich hab ein ANGEBOT. Wie wär's damit, wenn du ein Teil meiner Familie wirst? Ich hab große Pläne, und ich könnte dich gebrauchen: Du weißt dir zu helfen, bist zäh, und du ERLEDIGST deine Arbeit. Das ist genau die Art Soldat, die ich brauche.}
+{705}{bishp73}{Nicht direkt... (Lächelt.) Ich hab ein ANGEBOT. Wie wär's damit, wenn du ein Teil meiner Familie wirst? Ich hab große Pläne, und ich könnte dich gebrauchen: Du weißt dir zu helfen, bist zäh, und du ERLEDIGST deine Arbeit. Das ist genau die Art Soldat, die ich brauche.}
 {706}{}{Ich bin interessiert. Was springt dabei für mich raus?}
 {707}{}{Danke, aber ich kann mich nicht binden... mein Dorf und meine Leute zählen auf mich.}
-{715}{}{Warte mal... du hast doch wohl nicht etwa geglaubt, dass ich dich hier mit deinem Wissen RAUSSPAZIEREN lasse, oder? Hey. Nun komm schon... da müssen noch ein paar Leichen begraben werden, bevor diese Sache abgeschlossen ist. Es wäre doch schlechte Taktik, dich weiter lebend draußen rumlaufen zu lassen.}
-{716}{}{Warte mal... du glaubst doch wohl nicht etwa, dass wir quitt sind, oder? Hey. Nun komm schon... nach meiner Rechnung ist da noch 'ne MENGE, die du begleichen musst. Außerdem kann ich dich mit deinem Wissen nicht gehen lassen... wär schlechte Taktik.}
+{715}{bishp74}{Warte mal... du hast doch wohl nicht etwa geglaubt, dass ich dich hier mit deinem Wissen RAUSSPAZIEREN lasse, oder? Hey. Nun komm schon... da müssen noch ein paar Leichen begraben werden, bevor diese Sache abgeschlossen ist. Es wäre doch schlechte Taktik, dich weiter lebend draußen rumlaufen zu lassen.}
+{716}{bishp75}{Warte mal... du glaubst doch wohl nicht etwa, dass wir quitt sind, oder? Hey. Nun komm schon... nach meiner Rechnung ist da noch 'ne MENGE, die du begleichen musst. Außerdem kann ich dich mit deinem Wissen nicht gehen lassen... wär schlechte Taktik.}
 {717}{}{Jetzt mal kein Gelaber, Bishop. Lass mich gehen, oder dein Hinterwäldler-Kasino wird zum Inferno. Kapiert?}
 {718}{}{Klingt logisch. Lass mich dir meine 9 mm-Taktik vorstellen.}
 {719}{}{"Schlechte Taktik"? Ich ZEIG dir, WAS SCHLECHTE TAKTIK IST, DU ELENDER HUNDES —}
@@ -195,11 +195,11 @@
 {726}{}{Du magst gern Mädels? Ich sorg schon dafür, dass du nie mehr einsam bist. Vielleicht magst du keine Schlampen, das is' OK, ich besorg dir 'n paar Goldjungs, mit denn du deinen Spaß haben kannst.}
 {727}{}{Haste Lust auf irgendeinen jungen Hengst? Ich besorg dir so viele hübsche Jungs, wie du willst. Oder vielleicht biste ja auch vom anderen Ufer, was? Ich besorg dir für jeden Wochentag eine Begleitung.}
 {728}{}{Sprich weiter.}
-{735}{}{Fliegst du gern, bist du gern high, aufgedreht? Ich kann dir das alles besorgen. Willste Waffen, neue Hardware, ein besseres Stück Eisen, mit dem du ordentlich was erledigen kannst? All dieser Mist... gehört dir. WENN... (Hebt einen Finger.) WENN du der Familie beitrittst.}
+{735}{bishp78}{Fliegst du gern, bist du gern high, aufgedreht? Ich kann dir das alles besorgen. Willste Waffen, neue Hardware, ein besseres Stück Eisen, mit dem du ordentlich was erledigen kannst? All dieser Mist... gehört dir. WENN... (Hebt einen Finger.) WENN du der Familie beitrittst.}
 {736}{}{Klingt gut. Ich bin dabei... Boss.}
 {740}{bishp79}{Also gut...! Haste 'n Namen, den du gern hättest?}
 {741}{}{...}
-{745}{}{...Gefällt mir, gefällt mir. Gut, wenn du deinem Ruf gerecht werden willst, beehr die Bar unten, oder geh die Virgin Street zum Cat's Paw runter. Wenn du Waffen willst, geh rüber zum Waffenladen, New-Reno-Waffen.}
+{745}{bishp80}{...Gefällt mir, gefällt mir. Gut, wenn du deinem Ruf gerecht werden willst, beehr die Bar unten, oder geh die Virgin Street zum Cat's Paw runter. Wenn du Waffen willst, geh rüber zum Waffenladen, New-Reno-Waffen.}
 {746}{}{Werd ich tun... Boss.}
 {750}{}{Hey... }
 {751}{}{. Behandeln dich alle OK?}
@@ -220,14 +220,14 @@
 {773}{}{Komm zur SACHE, Bishop.}
 {774}{}{Komm zur SACHE, Bishop. Ich hab keine Zeit für deine falsche Eifersucht, alles klar?}
 {775}{}{Wie wär's, wenn ich deiner ganzen Familie einen Gefallen tue und dich jetzt gleich umniete?}
-{785}{}{Meine Frau gehört MIR. Und jeder, der meine Frau BERÜHRT, gehört auch MIR. Du hast die Wahl, Sippenratte: entweder du gibst mir ein Pfund Fleisch, oder du übernimmst den Job, und dann sind wir quitt.}
-{786}{}{Meine Frau gehört MIR. Und alles, was an meine Frau RANKOMMT, gehört auch MIR. Du hast die Wahl, Sippenratte: entweder du gibst mir ein Pfund Fleisch, oder du übernimmst den Job, und dann sind wir quitt.}
-{787}{}{Meine Tochter gehört MIR. Und alles, was an meine Tochter RANKOMMT, gehört auch MIR. Du hast die Wahl: entweder du gibst mir ein Pfund Fleisch, oder du übernimmst den Job, und dann sind wir quitt.}
+{785}{bishp86}{Meine Frau gehört MIR. Und jeder, der meine Frau BERÜHRT, gehört auch MIR. Du hast die Wahl, Sippenratte: entweder du gibst mir ein Pfund Fleisch, oder du übernimmst den Job, und dann sind wir quitt.}
+{786}{bishp87}{Meine Frau gehört MIR. Und alles, was an meine Frau RANKOMMT, gehört auch MIR. Du hast die Wahl, Sippenratte: entweder du gibst mir ein Pfund Fleisch, oder du übernimmst den Job, und dann sind wir quitt.}
+{787}{bishp88}{Meine Tochter gehört MIR. Und alles, was an meine Tochter RANKOMMT, gehört auch MIR. Du hast die Wahl: entweder du gibst mir ein Pfund Fleisch, oder du übernimmst den Job, und dann sind wir quitt.}
 {788}{}{Du kannst das Pfund Fleisch haben... komm doch und hol's dir.}
 {789}{}{Also gut. Ich tu's...}
 {790}{}{Deine Frau ist so viel nicht WERT.}
 {791}{}{Deine Tochter ist so viel nicht WERT.}
-{800}{}{Hey, aber bevor du gehst... ich mag deine Waffen da, Sippling... erinnern mich an so 'n Gerücht, das ich vor nicht allzu langer Zeit gehört hab.}
+{800}{bishp89}{Hey, aber bevor du gehst... ich mag deine Waffen da, Sippling... erinnern mich an so 'n Gerücht, das ich vor nicht allzu langer Zeit gehört hab.}
 {801}{}{Gerücht?}
 {805}{}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, diese Banditen südlich von Vault City erledigt haben soll. }
 {806}{}{Hatte einen Mutanten mit breitem Hintern und einem Schraubstock an der Schulter dabei. }
@@ -256,6 +256,48 @@
 {950}{}{Du hast Carlson umgelegt.}
 {975}{}{Du bist jetzt ein gemachter Mann in der Bishop-Familie.}
 {1805}{}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, geholfen hat diese Banditen südlich von Vault City zu erledigen. }
-{1820}{}{Also bist du der durchtrieben Hurensohn, der ihren Führer überredet hat sie nicht mehr durch die Berge zu geleiten. Und es könnte gut sein, dass ich das nicht mag was du da gemacht hast.}
+{1820}{bishp101}{Also bist du der durchtrieben Hurensohn, der ihren Führer überredet hat sie nicht mehr durch die Berge zu geleiten. Und es könnte gut sein, dass ich das nicht mag was du da gemacht hast.}
 {1836}{bishp107}{Ich sehe schon, du schuldest mir viel, Sippling. Ich mag Leute nicht, die ihre Nase in fremde Angelegenheiten hineinstecken. }
 {1840}{}{Ich schulde dir gar nichts, und ich denke nicht daran deine Schmutzarbeit zu erledigen. Verstanden?}
+
+{2000}{bishp1}{Du hast vielleicht Nerven, hierher zu kommen. Warum haste dir nich' gleich 'n Schild umgehängt, auf dem "Doofer Spinner" steht?' Friss Blei, du Bastard.}
+{2001}{bishp2}{Du hast vielleicht Nerven. Warum haste dir nich' gleich 'n Schild umgehängt, auf dem "Doofer Spinner" steht?' Friss Blei, du blöder Hundesohn.}
+{2002}{bishp3}{Du hast vielleicht Nerven. Warum haste dir nich' gleich 'n Schild umgehängt, auf dem "Doofer Spinner" steht?' Friss Blei, du Schlampe.}
+{2003}{bishp8}{Immer langsam, Sippling... wir haben noch nicht über die Bezahlung geredet. (Sieht dich prüfend an.) Also... woher kennst DU denn Moore? Versucht er jetzt etwa, mit den Sippen Politik zu machen? Ha! Der Junge hat seine Berufung verfehlt.}
+{2004}{bishp9}{Immer langsam, Sippling... ich hab da noch ein paar Fragen. (Sieht dich prüfend an.) Also... woher kennst DU denn Moore? Versucht er jetzt etwa, mit den Sippen Politik zu machen? Ha! Der Junge hat seine Berufung verfehlt.}
+{2005}{bishp13}{Nein... Ich hab keine Arbeit mehr für dich... aber hey, danke für alles, was du getan hast. (Nickt in Richtung Ausgang.) Jetzt solltest du aber wirklich besser gehen. Ich hab noch andere Sachen, um die ich mich kümmern muss.}
+{2006}{bishp14}{Nein... Ich hab nichts für dich. 'Ne Menge Todesfälle unten in der NCR haben mein Leben in letzter Zeit etwas einfacher gemacht... aber, hey, danke für die Lieferung. (Nickt in Richtung Ausgang.) Jetzt solltest du aber wirklich besser gehen. Ich hab noch andere Sachen, um die ich mich kümmern muss.}
+{2007}{bishp39}{Du blöder Hammel... Du hast ja Nerven, hier wieder aufzukreuzen, nachdem du in der NCR solchen Mist gebaut hast. Warum hast du Westin nicht gleich ein Schild umgehängt, auf dem "Auftragsmord" steht? Du wirst langsam sterben.}
+{2008}{bishp40}{Du dumme Kuh... Du hast ja Nerven, hier wieder aufzukreuzen, nachdem du in der NCR solchen Mist gebaut hast. Warum hast du Westin nicht gleich ein Schild umgehängt, auf dem "Auftragsmord" steht? Du wirst langsam sterben.}
+{2009}{bishp43}{(Lächelt.) Gute Arbeit. Ich bin beeindruckt... und ich bin nicht leicht zu beeindrucken. Hier ist deine Bezahlung.}
+{2010}{bishp45}{(Sieht dich einen Moment prüfend an, nickt dann.) Ja... ich hab einen Job für dich. Ich hab da noch ein... "Problem" unten in der NCR. Kaum löst du das eine, da ist auch schon das nächste da. Dieser tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist.}
+{2011}{bishp46}{(Sieht dich einen Moment prüfend an, nickt dann.) Ja... ich hab einen Job für dich. Ich hab da noch ein... "Problem" unten in der NCR. Kaum löst du das eine, da ist auch schon das nächste da. Dieser tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist. Erledige das, und du bist um 500 Chips reicher.}
+{2012}{bishp47}{(Sieht dich einen Moment prüfend an, nickt dann.) Ja... ich hab einen Job für dich. Ich hab ein... "Problem" unten in der NCR. Der tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist.}
+{2013}{bishp48}{(Sieht dich einen Moment prüfend an, nickt dann.) Ja... ich hab einen Job für dich. Ich hab ein... "Problem" unten in der NCR. Der tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist. Erledige das, und du bist um 500 Chips reicher.}
+{2014}{bishp45}{Ja... Ich hab 'n Job für dich. Ich hab da noch ein... "Problem" unten in der NCR. Kaum löst du das eine, da ist auch schon das nächste da. Dieser tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist.}
+{2015}{bishp46}{Ja... Ich hab 'n Job für dich. Ich hab da noch ein... "Problem" unten in der NCR. Kaum löst du das eine, da ist auch schon das nächste da. Dieser tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist. Erledige das, und du bist um 500 Chips reicher.}
+{2016}{bishp47}{Ja... Ich hab 'n Job für dich. Ich hab ein... "Problem" unten in der NCR. Der tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist.}
+{2017}{bishp48}{Ja... Ich hab 'n Job für dich. Ich hab ein... "Problem" unten in der NCR. Der tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist. Erledige das, und du bist um 500 Chips reicher.}
+{2018}{bishp55}{Ich hab da noch ein... "Problem" unten in der NCR. Kaum löst du das eine, da ist auch schon das nächste da. Dieser tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist. Erledige das, und du bist um 500 Chips reicher.}
+{2019}{bishp56}{Ich hab ein... "Problem" unten in der NCR. Der tote Mann heißt Carlson. Er weiß aber noch nicht, dass er tot ist. Erledige das, und du bist um 500 Chips reicher.}
+{2020}{bishp76}{Also gut, das kommt unterm Strich raus: Du magst gern Mädels? Ich sorg schon dafür, dass du nie mehr einsam bist. Vielleicht magst du keine Schlampen, das is' OK, ich besorg dir 'n paar Goldjungs, mit denn du deinen Spaß haben kannst.}
+{2021}{bishp77}{Also gut, das kommt unterm Strich raus: Haste Lust auf irgendeinen jungen Hengst? Ich besorg dir so viele hübsche Jungs, wie du willst. Oder vielleicht biste ja auch vom anderen Ufer, was? Ich besorg dir für jeden Wochentag eine Begleitung.}
+{2023}{bishp82}{Hey, bevor du gehst... machst du immer noch Station bei meiner Frau, Sippenkröte? Ein kleines Stammestreffen? Hä? (Bishop lächelt, aber es ist ein völlig humorloses Lächeln.)}
+{2024}{bishp83}{Hey, bevor du gehst... machst du immer noch für einen Höhenflug Station bei meiner Tochter, Sippenkröte? Ein kleines Stammestreffen? Hä? (Bishop lächelt, aber es ist ein völlig humorloses Lächeln.)}
+{2025}{bishp90}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, diese Banditen südlich von Vault City erledigt haben soll. Was hast du dazu zu sagen?}
+{2026}{bishp91}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, diese Banditen südlich von Vault City erledigt haben soll. Hatte einen Mutanten mit breitem Hintern und einem Schraubstock an der Schulter dabei. Was hast du dazu zu sagen?}
+{2027}{bishp92}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, diese Banditen südlich von Vault City erledigt haben soll. Hatte einen Sippenheini mit einem Knochen durch die Nase dabei. Was hast du dazu zu sagen?}
+{2028}{bishp93}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, diese Banditen südlich von Vault City erledigt haben soll. Hatte 'n Roboter mit 'nem Hirn in 'ner Glaskugel dabei. Was hast du dazu zu sagen?}
+{2029}{bishp94}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, geholfen hat diese Banditen südlich von Vault City zu erledigen. Was hast du dazu zu sagen?}
+{2030}{bishp95}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, geholfen hat diese Banditen südlich von Vault City zu erledigen. Hatte einen Mutanten mit breitem Hintern und einem Schraubstock an der Schulter dabei. Was hast du dazu zu sagen?}
+{2031}{bishp96}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, geholfen hat diese Banditen südlich von Vault City zu erledigen. Hatte einen Sippenheini mit einem Knochen durch die Nase dabei. Was hast du dazu zu sagen?}
+{2032}{bishp97}{Ja... in der Öde gibt's 'n Gerücht, dass jemand, auf den deine Beschreibung passt, geholfen hat diese Banditen südlich von Vault City zu erledigen. Hatte 'n Roboter mit 'nem Hirn in 'ner Glaskugel dabei. Was hast du dazu zu sagen?}
+{2033}{bishp102}{Tatsächlich? Ich glaube, du warst da. Ich glaube, du bist verantwortlich. So wie ich das sehe, SCHULDEST du mir ordentlich was, Sippenkröte. Du musst für zwanzig arbeiten, um die Schuld zu begleichen.}
+{2034}{bishp103}{Tatsächlich? Ich glaube, du warst da. Ich glaube, du bist verantwortlich. So wie ich das sehe, SCHULDEST du mir ordentlich was, Sippenkröte. Du musst für zwanzig arbeiten, um die Schuld zu begleichen. Du übernimmst den Job, und vielleicht... sind wir dann quitt.}
+{2035}{bishp104}{Tatsächlich? Ich glaube, du warst da. Ich glaube, du bist verantwortlich. Ich sehe schon, du schuldest mir viel, Sippling. Ich mag Leute nicht, die ihre Nase in fremde Angelegenheiten hineinstecken.}
+{2036}{bishp105}{Tatsächlich? Ich glaube, du warst da. Ich glaube, du bist verantwortlich. Ich sehe schon, du schuldest mir viel, Sippling. Ich mag Leute nicht, die ihre Nase in fremde Angelegenheiten hineinstecken. Du übernimmst den Job, und vielleicht... sind wir dann quitt.}
+{2037}{bishp108}{So wie ich das sehe, SCHULDEST du mir ordentlich was, Sippenkröte. Du musst für zwanzig arbeiten, um die Schuld zu begleichen. Du übernimmst den Job, und vielleicht... sind wir dann quitt.}
+{2038}{bishp109}{Ich sehe schon, du schuldest mir viel, Sippling. Ich mag Leute nicht, die ihre Nase in fremde Angelegenheiten hineinstecken. Du übernimmst den Job, und vielleicht... sind wir dann quitt.}
+{2039}{bishp16}{(Sieht dich einen Moment prüfend an, nickt dann.) Ja... ich hab einen Job für dich. Ich hab da dieses... "Problem" unten im Süden, in der NCR. Dieser Typ, Westin, hat 'ne große Klappe, die geschlossen werden muss... dauerhaft. Einen halben Riesen, leicht verdientes Geld.}
+{2040}{bishp98}{Naja, du musst schon ein ziemlicher Brocken sein, dass du all die Jungs ganz alleine so fertigmachst. Könnte ja sein, dass mir nicht GEFÄLLT, was du da unten gemacht hast. KÖNNTE sein, dass ich 'n paar meiner besten Leute in dem Lager da hatte.}
+{2041}{bishp99}{Naja, du musst schon 'n ziemliches Früchtchen sein, dass du all die Jungs ganz alleine so fertigmachst. Könnte ja sein, dass mir nicht GEFÄLLT, was du da unten gemacht hast. KÖNNTE sein, dass ich 'n paar meiner besten Leute in dem Lager da hatte.}

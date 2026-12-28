@@ -22,7 +22,7 @@
 {138}{}{Ale nudy.}
 {139}{}{Mam wiêcej pytañ.}
 {140}{}{Dziêki. Na razie.}
-{141}{}{Opowiedzieæ ci o Broken Hills? Có¿... Przeprowadzi³em siê tu kilka lat temu. Dosta³em pracê u Billa --
+{141}{chad7}{Opowiedzieæ ci o Broken Hills? Có¿... Przeprowadzi³em siê tu kilka lat temu. Dosta³em pracê u Billa --
  to nasz Zaopatrzeniowiec -- i przenios³em siê tu, gdzie ¿yjê do dzisiaj. Jestem podw³adnym Marcusa i Billa, ale
  odpowiadam za utrzymanie miasta.}
 {142}{}{Mam wiêcej pytañ.}
@@ -78,3 +78,5 @@
 {300}{}{Pozwalasz Chadowi uciec z miasta.}
 {400}{chad34}{Zostaw mnie w spokoju.}
 {2040}{chad23}{A cholera wiedzia³em, ¿e to nie mo¿e trwaæ wiecznie. [Rozgl¹da siê i œcisza g³os.] Dobra s³uchaj. Nikomu, o tym ani s³owa. Masz to 1000$ za twoj¹ dyskrecjê. [Podaje ci pieni¹dze, a ty jemu teczkê.] A teraz wybacz, ale muszê ju¿ iœæ.}
+
+{2200}{chad21}{O, naprawdê?...Myœla³em, ¿e ciê rozpozna³em. O naprawdê? Pozwól, ¿e pomogê. Dokumenty których szukasz s¹ w teczce zamkniêtej w najni¿szej szufladzie tamtej komody. Ale nigdy jej nie dostaniesz, bo cie zabijê, cholerne zbawienie pustkowi. Gdyby nie ty, móg³bym oskubywaæ karawany jeszcze przez kilka miesiêcy. Ale nie, bo ktoœ musia³ siê wmieszaæ w nie swoje cholerne sprawy. A teraz bêdê musia³ uciec z miasta, ale przynajmniej bêdê mia³ przyjemnoœæ zostawienia po sobie twoich zw³ok.}

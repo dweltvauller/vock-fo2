@@ -91,7 +91,7 @@
 {221}{}{Suena justo lo que estoy buscando. Bye.}
 {222}{}{Voy a ver 'em hacia fuera. En el ínterin, sin embargo, ¿te importa si te pregunto un par de cosas?}
 {223}{}{No, yo creo que he venido al lugar correcto. Veo que estás haciendo un buen trabajo aquí. Pensé que podría ofrecer una donación.}
-{230}{}{(El médico parpadea. Él parpadea de nuevo.) Probablemente, usted debe hablar con alguien sobre eso. Por desgracia,
+{230}{jub30}{(El médico parpadea. Él parpadea de nuevo.) Probablemente, usted debe hablar con alguien sobre eso. Por desgracia,
  No soy el tipo de médico. Todo que usted necesita saber sobre que plataforma es, que si se mezcla o contaminación de cualquiera de los
  recetas, algunas pobre chico del responsable de acabar en un mundo de dolor, si todavía están en este mundo. Mejor mantener
  en tus manos para ti mismo.}
@@ -145,7 +145,18 @@
 {321}{}{ días, }
 {322}{}{ día, }
 {323}{}{y estoy demasiado ocupado como para mezclar otro lote en el tiempo.}
-{324}{}{(Mutters y una serie de a sí mismo.) Donde el infierno puse las pastillas para el Señor Westin. Su corazón no va a durar mucho tiempo sin ellos. (Mira hacia arriba).
+{324}{jub46}{(Mutters y una serie de a sí mismo.) Donde el infierno puse las pastillas para el Señor Westin. Su corazón no va a durar mucho tiempo sin ellos. (Mira hacia arriba).
  Oh, lo siento. ¿Qué puedo hacer por usted hoy?}
 {325}{}{Yo no podía oír lo que usted dijo sobre el corazón de las píldoras. Yo iba a preguntar sobre el medicamento.}
 {330}{jub47}{(Mutters y una serie de a sí mismo.) No puedo creer que el Señor de Westin muertos. No podía haber sido mi culpa, yo medí las pastillas precisamente. (Mira hacia arriba) Oh, lo siento. ¿Qué puedo hacer por usted hoy?}
+
+{2000}{jub5}{¿Por qué no coges unas pastillas o algo y dejas de aburrirme con esa cháchara? Te costará 50 dólares.}
+{2001}{jub6}{Demonios, tienes una gran hemorragia. Te costará 50 dólares.}
+{2002}{jub26}{Whoa allí, hijo! No se puede estar jugando con esas cosas! Yo sólo miden el Señor de Westin dosis y no queremos conseguir la mal meds ahora. Lo que en arde, ¿crees que estás haciendo?}
+{2003}{jub27}{Whoa allí, missy! No se puede estar jugando con esas cosas! Yo sólo miden el Señor de Westin dosis y no queremos conseguir la mal meds ahora. Lo que en arde, ¿crees que estás haciendo?}
+{2006}{jub34}{Seamos claros aquí, señor. ¿Qué es exactamente lo que quieres decir por "donación?"}
+{2007}{jub35}{Seamos claros aquí, missy. ¿Qué es exactamente lo que quieres decir por "donación?"}
+{2008}{jub41}{Usted piensa que usted está tratando con algunos shifty bartertown sawbones, hijo, es que es? No. Soy una formación y acreditación de NCR profesional de la medicina, y que vale mucho más que los bolsillos llenos o' calderilla.}
+{2009}{jub42}{Usted piensa que usted está tratando con algunos shifty bartertown sawbones, chicas, es que es? No. Soy una formación y acreditación de NCR profesional de la medicina, y que vale mucho más que los bolsillos llenos o' calderilla.}
+{2010}{jub43}{(Doc Jubileo comienza a ponerse roja.) No creo que usted me ha oído la primera vez, muchacho, así que escuchen con atención: yo soy un médico de la NCR. Es un deber solemne, y llegó con un solemne juramento. Usted me pregunta una vez más a la mierda en ese juramento, la ÚNICA parte de ella que salía por la ventana "primero, no hacer daño". Me tienes?}
+{2011}{jub44}{(Doc Jubileo comienza a ponerse roja.) No creo que usted me ha oído la primera vez, mujer, así que escuchen con atención: yo soy un médico de la NCR. Es un deber solemne, y llegó con un solemne juramento. Usted me pregunta una vez más a la mierda en ese juramento, la ÚNICA parte de ella que salía por la ventana "primero, no hacer daño". Me tienes?}

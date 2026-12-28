@@ -5,7 +5,7 @@
 {201}{eld44}{::Il tire en l'air, pousse des hurlements de joie et braille:: L'Enclave est MORTE ! MORTE ! MORTE ! Youpi !}
 {202}{eld45}{::Ding-dong, l'Enclave est morte, l'Enclave est morte::}
 {203}{eld46}{L'Enclave est une bonne raison pour que tous les citoyens aient le droit de porter une arme.}
-{204}{}{La prochaine fois, passe ici avant d'aller à l'Enclave... Je te donnerai toute la puissance de feu dont tu auras BESOIN.}
+{204}{eld47}{La prochaine fois, passe ici avant d'aller à l'Enclave... Je te donnerai toute la puissance de feu dont tu auras BESOIN.}
 {210}{eld48}{Sacré nom d'un chien ! Une SuperArmure !}
 {211}{eld49}{Ho là là là ! ::Se frotte les yeux:: C'est une SuperArmure ?!}
 {212}{eld50}{Pince-moi. C'est une SUPERARMURE ?!}
@@ -26,7 +26,7 @@
 {232}{eld65}{Il va bientôt falloir faire le ménage.}
 {233}{eld66}{J'ai vraiment hâte de commencer la chasse aux gangs la semaine prochaine.}
 {234}{eld67}{J'ai des mitrailleuses, des pistolets, de la dynamite, des grenades... et il y en a encore qui veulent des épées et des arbalètes.}
-{240}{}{Je te souhaite la bienvenue ! Tu as fait un sacré bon boulot à l'Enclave... Tu as sauvé notre peau, je te remercie. Mon nom, c'est Eldridge. Tu cherches du plomb pour remplir ton chargeur ? }
+{240}{eld1}{Je te souhaite la bienvenue ! Tu as fait un sacré bon boulot à l'Enclave... Tu as sauvé notre peau, je te remercie. Mon nom, c'est Eldridge. Tu cherches du plomb pour remplir ton chargeur ? }
 {241}{eld2}{Bienvenue, jeune homme... Je m'appelle Eldridge. Tu cherches du plomb pour remplir ton chargeur ?}
 {242}{eld3}{Bienvenue, globe-trotter... Je m'appelle Eldridge. Tu cherches du plomb pour remplir ton chargeur ?}
 {243}{}{Heiiiiin ? Chaa-argeur ?}
@@ -62,7 +62,7 @@
 {310}{}{C'est Jules qui t'envoie, hein ?}
 {311}{}{Ce salaud fait enfin son boulot. C'est pas trop tôt. Qu'est-ce que ça sera pour toi, mon gars ?}
 {312}{}{Ce salaud fait enfin son boulot... Oh, excuse mon langage. C'est pas trop tôt. Qu'est-ce que ça sera pour toi, ma belle ?}
-{330}{}{Non, non... C'est ce qu'on faisait avant, mais... [Il a l'air peiné.] Eh bien, il y a eu un petit accident... et on ne le fait plus. Je peux faire autre chose pour toi ?}
+{330}{eld13}{Non, non... C'est ce qu'on faisait avant, mais... [Il a l'air peiné.] Eh bien, il y a eu un petit accident... et on ne le fait plus. Je peux faire autre chose pour toi ?}
 {331}{}{Bon, d'accord. C'est autre chose qui m'intéresse...}
 {340}{eld14}{Bien sûr. Pas de problème. Que veux-tu ?}
 {341}{}{Peux-tu faire quelque chose de ces pistolets ?}
@@ -87,17 +87,17 @@
 {371}{}{Fixe cette lunette à infra-rouge sur le FN FAL.}
 {385}{eld21}{Tu veux mettre un peu de jus dans ce bâton d'élevage ? Je peux le charger au maximum pour $}
 {386}{}{Certainement.}
-{395}{}{[Eldridge saisit l'objet et l'examine d'un oeil critique.] D'accord. Attends un instant, je vais voir ce que je peux faire. [Il disparaît dans la salle du fond.]}
+{395}{eld22}{[Eldridge saisit l'objet et l'examine d'un oeil critique.] D'accord. Attends un instant, je vais voir ce que je peux faire. [Il disparaît dans la salle du fond.]}
 {396}{}{Ok.}
 {400}{eld23}{[Tu attends...]}
 {401}{}{Attends...}
 {405}{eld24}{[Et tu attends encore et encore...]}
 {406}{}{Tam ta tam ta tam ta tam...}
-{410}{}{[Tu es sur le point de partir quand Eldridge réapparaît.] Excuse-moi de t'avoir fait attendre... et voilà. Ca te donnera une avance sur ces fils de putes qui essaient de te faire de l'ombre.}
+{410}{eld25}{[Tu es sur le point de partir quand Eldridge réapparaît.] Excuse-moi de t'avoir fait attendre... et voilà. Ca te donnera une avance sur ces fils de putes qui essaient de te faire de l'ombre.}
 {411}{}{Merci. Tu pourrais aussi améliorer mes autres armes ?}
 {412}{}{Merci. Je voudrais autre chose...}
 {413}{}{Merci. Je vais aller l'essayer.}
-{420}{}{Oh... Voilà un client difficile ! Eh bien, de temps en temps, des pièces remarquables arrivent jusque chez nous... Regarde ça, par exemple. [Il tient un truc... bizarre.] Technologie d'avant-guerre, authentique. C'est pas beau ça ?}
+{420}{eld26}{Oh... Voilà un client difficile ! Eh bien, de temps en temps, des pièces remarquables arrivent jusque chez nous... Regarde ça, par exemple. [Il tient un truc... bizarre.] Technologie d'avant-guerre, authentique. C'est pas beau ça ?}
 {423}{}{Heu, oui, c'est beau. Je peux y jeter un coup d'oeil ?}
 {424}{}{Ca, c'est vrai. Mais je m'intéresse à autre chose...}
 {425}{}{Ca ne m'intéresse pas. Merci quand même. }
@@ -129,11 +129,11 @@
 {482}{}{Rien d'autre ?}
 {485}{}{Ouais, je m'intéresse à autre chose.}
 {486}{}{C'est tout pour aujourd'hui, merci.}
-{495}{}{[Il cligne des yeux, surpris, puis rit.] Ha ! Non, non... Ces armes, c'est autre chose, hein ? J'aimerais BIEN en prendre une dans mes mains... pour vérifier la portée, la puissance, la cadence de tir... [Il regarde au loin et soupire...]}
+{495}{eld35}{[Il cligne des yeux, surpris, puis rit.] Ha ! Non, non... Ces armes, c'est autre chose, hein ? J'aimerais BIEN en prendre une dans mes mains... pour vérifier la portée, la puissance, la cadence de tir... [Il regarde au loin et soupire...]}
 {496}{}{Et si je t'en rapportais une ?}
 {497}{}{Ca me plairait d'en avoir une. Ecoute, je cherchais autre chose...}
 {498}{}{Tant pis, j'ai essayé. Merci, Eldridge.}
-{505}{}{[Il plisse les yeux comme s'il évaluait la confiance qu'il devait t'accorder.] Je ne dirais pas non, si tu le faisais... discrètement. Je te paierai pour le dérangement... [Il fronce les sourcils.] ... si tout se passe BIEN, évidemment.}
+{505}{eld36}{[Il plisse les yeux comme s'il évaluait la confiance qu'il devait t'accorder.] Je ne dirais pas non, si tu le faisais... discrètement. Je te paierai pour le dérangement... [Il fronce les sourcils.] ... si tout se passe BIEN, évidemment.}
 {506}{}{Ca ne me dérange pas. J'en ai une sur moi. Et voilà.}
 {507}{}{Je le ferai. Mais avant, il y a quelque chose que je voulais...}
 {508}{}{Tant pis. Tu peux peut-être m'aider pour autre chose.}
@@ -144,7 +144,7 @@
 {522}{}{[Il te donne une poignée de jetons et prend le pistolet.] Purée ! Bizarre ce truc, hein ? [Il examine le barillet.] Hum...}
 {523}{}{Je voulais autre chose.}
 {524}{}{Faire des affaires avec toi est un vrai plaisir, Eldridge. Amuse-toi bien.}
-{530}{}{[Eldridge te dévisage de haut en bas, et le ton de sa voix devient plus respectueux.] Bien sûr, évidemment. Je vais te montrer ma réserve spéciale, au prix spécial, bien sûr.}
+{530}{eld39}{[Eldridge te dévisage de haut en bas, et le ton de sa voix devient plus respectueux.] Bien sûr, évidemment. Je vais te montrer ma réserve spéciale, au prix spécial, bien sûr.}
 {532}{}{En fait, je m'intéresse à autre chose...}
 {533}{}{Peu importe, je reviendrai.}
 {545}{eld68}{Les chiens, la ferme !}
@@ -171,8 +171,18 @@
 {800}{}{Tu as livré un pistolet laser à Eldridge.}
 {801}{eld40}{Hé, est-ce que je ressemble à un magicien ? Tu vas avoir besoin d'un flingue si tu veux l'améliorer. Maintenant barre-toi et va trouver un fusil que je peux améliorer... Allez, ouste !}
 {802}{eld41}{Reviens quand tu auras l'argent.}
-{1340}{}{Bien sûr. Pas de problème. [Il jette un oeil sur ton équipement.] Tu n'as pas l'air de casser des briques. Apporte quelques pistolets et fusils vierges... Heu je veux dire *ordinaires*, et je pourrais peut-être t'aider.}
+{1340}{eld42}{Bien sûr. Pas de problème. [Il jette un oeil sur ton équipement.] Tu n'as pas l'air de casser des briques. Apporte quelques pistolets et fusils vierges... Heu je veux dire *ordinaires*, et je pourrais peut-être t'aider.}
 {1345}{}{D'accord. Je m'intéresse à autre chose.}
 {1346}{}{C'est ce que je vais faire. Au revoir.}
 {5256}{}{... m'a dit de passer par là, et que tu m'aiderais...}
 {5500}{}{.}
+
+{245}{eld4}{Ca fait plaisir de te revoir ! Tu as fait un sacré bon boulot à l'Enclave... Tu as sauvé notre peau, je te remercie. Si tu vois quelque chose qui te plaît, dis-le-moi. Je te ferai un prix *spécial*, d'accord ?}
+{313}{eld11}{C'est Jules qui t'envoie, hein ? Ce salaud fait enfin son boulot. C'est pas trop tôt. Qu'est-ce que ça sera pour toi, mon gars ?}
+{314}{eld12}{C'est Jules qui t'envoie, hein ? Ce salaud fait enfin son boulot... Oh, excuse mon langage. C'est pas trop tôt. Qu'est-ce que ça sera pour toi, ma belle ?}
+{483}{eld33}{[Il sourit, se frotte les mains pendant que tu allonges les billets sur la table.] D'accord, voilà. Rien d'autre ?}
+{484}{eld34}{[Il réfléchit un instant, t'observe, puis acquiesce.] D'accord. C'est du vol, mais je te le laisse à ce prix. Voilà. [Il te tend le module et tu prends l'argent.] Rien d'autre ?}
+{525}{eld37}{C'est ça, tu crois vraiment que je suis stupide à ce point ?! [Il te donne une poignée de jetons et prend le pistolet.] Purée ! Bizarre ce truc, hein ? [Il examine le barillet.] Hum...}
+{526}{eld38}{Bon, voilà ! Fidèle à mes promesses, voilà pour ta peine... [Il te donne une poignée de jetons et prend le pistolet.] Purée ! Bizarre ce truc, hein ? [Il examine le barillet.] Hum...}
+{602}{eld83}{Mon gars, on est fermé... Je te suggère de foutre le camp d'ici, sinon je te tue.}
+{603}{eld84}{Ma belle, on est fermé... Je te suggère de foutre le camp d'ici, sinon je te tue.}

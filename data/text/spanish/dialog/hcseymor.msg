@@ -31,13 +31,13 @@
 {130}{plant9}{¡Eeen-cantador! Estoy muy, muy contento. Sólo tienes que encontrar una pala y regresar. Cuando lo hayas hecho, quizá te pueda contar un secreto. Amigo mío, espero que sigas floreciendo.}
 {131}{}{Um, de acuerdo. Hasta luego.}
 {132}{}{He cambiado de opinión.}
-{133}{}{Ah, sí, el Profesor. Él creció para mí a partir de una pequeña espora y se nutre de mí... pero me di cuenta de que desde una edad temprana que si yo fuera a actuar tan inteligente como yo realmente
+{133}{plant10}{Ah, sí, el Profesor. Él creció para mí a partir de una pequeña espora y se nutre de mí... pero me di cuenta de que desde una edad temprana que si yo fuera a actuar tan inteligente como yo realmente
  soy, él me había cortado en pedazos para examinar mí. Por lo tanto, tocaba tonto y tengo plantado aquí. Es bueno... pero me gustaría ampliar un poco.
  Sabes, tal vez obtener plantado en algún otro lugar...}
 {134}{}{"Extenderte". Desde luego.}
 {135}{}{De acuerdo. ¿Qué quieres?}
 {136}{}{Uh... huh. He de irme. Adiós.}
-{137}{}{¿Así que aún tiene el escorpión? Esa cosa es un apreciable jugador de ajedrez... tiene mucha corteza y le encanta morder,
+{137}{plant11}{¿Así que aún tiene el escorpión? Esa cosa es un apreciable jugador de ajedrez... tiene mucha corteza y le encanta morder,
  si sabes a qué me refiero... pero sé cómo ganarle. Si me haces un favor, te diré cómo.}
 {138}{}{¿En serio? ¿Cómo?}
 {139}{}{Eso es fascinante. Una planta jugadora de ajedrez. Qué prosaico. Adiós.}
@@ -48,7 +48,7 @@
 {144}{}{¿Aje-drez?}
 {145}{}{¿Qué era eso que mencionaste sobre el ajedrez?}
 {146}{}{Adiós.}
-{147}{}{Bueno, era sobre cómo vencer al ajedrez al escorpión del Profesor. Amigo mío, es la simplicidad en sí misma.
+{147}{plant14}{Bueno, era sobre cómo vencer al ajedrez al escorpión del Profesor. Amigo mío, es la simplicidad en sí misma.
  La apertura Fegatello es como una trampa para moscas para ese bicho: camina recto hacia ella y no puede librarse. Te garantizo el éxito.}
 {148}{}{¡G-gracias! ¡Adiós!}
 {149}{}{¡Agradezco la información! ¡Adiós!}
@@ -59,16 +59,16 @@
 {154}{}{He cambiado de opinión. No quiero ayudarte.}
 {155}{plant16}{¡Estoy tan excitado que podría liberar una nube de esporas sobre mí mismo! ¡Adelante!}
 {156}{}{-hecho-}
-{157}{}{Eso es una lástima, una auténtica lástima. Espero que en algún momento cambies de opinión. Quizá el polen de tu
+{157}{plant17}{Eso es una lástima, una auténtica lástima. Espero que en algún momento cambies de opinión. Quizá el polen de tu
  indecisión volará hacia mí de nuevo. Buenos días.}
 {158}{}{Uh.}
 {159}{}{Buenos días, por cierto.}
-{160}{}{Oooh... el suelo aquí es tan... diferente. Más limpio, de algún modo. Probablemente porque no tengo que compartirlo con
+{160}{plant18}{Oooh... el suelo aquí es tan... diferente. Más limpio, de algún modo. Probablemente porque no tengo que compartirlo con
  aquellas otras plantas. Ahhh. ¡Oh! ¡Sí! Si alguna vez te encuentras con el Profesor y su escorpión, recuerda esta maniobra
  de ajedrez: se llama apertura Fegatello, y el escorpión no puede romperla.}
 {161}{}{¡G-gracias!}
 {162}{}{Gracias. Lo probaré. ¡Adiós!}
-{163}{}{También me gustaría decirte que resulta que me he enterado de que el necrófago Typhon, que está dentro de este edificio, conoce el paradero
+{163}{plant19}{También me gustaría decirte que resulta que me he enterado de que el necrófago Typhon, que está dentro de este edificio, conoce el paradero
  de un tesoro oculto. Tal vez pueda serte útil algún día.}
 {164}{}{¡G-racias! ¡Adioos!}
 {165}{plant20}{¿Has tenido tiempo de reconsiderarlo? ¿Te gustaría ayudarme?}

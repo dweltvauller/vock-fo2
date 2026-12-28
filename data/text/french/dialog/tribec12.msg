@@ -16,7 +16,7 @@
 {122}{}{Ho, il va bien. Je lui ai demandé de m'attendre le temps de régler quelques trucs.}
 {123}{}{Je suis désolé, il est mort.}
 {124}{chief7}{[Sulik et le chef de la tribu s'échangent des politesses.] C'est bon de revoir Sulik. Nous craignions qu'il ne lui soit arrivé des problèmes. Ainsi, sa soeur est toujours introuvable ? Elle aussi est membre de notre tribu.}
-{125}{}{C'est bon d'entendre que Sulik va bien. Nous craignions qu'il ne lui soit arrivé des problèmes. Ainsi, sa soeur est toujours introuvable ? Elle aussi est membre de notre tribu..}
+{125}{chief8}{C'est bon d'entendre que Sulik va bien. Nous craignions qu'il ne lui soit arrivé des problèmes. Ainsi, sa soeur est toujours introuvable ? Elle aussi est membre de notre tribu..}
 {126}{chief9}{C'est une bien triste nouvelle. Sulik était un homme remarquable. Ainsi, sa soeur est toujours introuvable ? Elle aussi est membre de notre tribu.}
 {127}{}{Oui, les esclavagistes l'ont capturée. J'ai proposé à Sulik de l'aider à la retrouver. Saurais-tu quelque chose qui pourrait m'aider dans mes recherches ?}
 {128}{chief10}{Eh bien, le chef des esclavagistes se nomme Metzger et on peut le trouver à la Fosse. Peut-être la détient-il captive là-bas ou sait-il où elle pourrait se trouver.}

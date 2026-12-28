@@ -73,9 +73,9 @@
 {172}{}{Ne is törõdjön vele! Nincsenek kemény gondolatok bennem. Ez minden.}
 {173}{eo25}{That's impressive. Though I believe we are speaking about two different things, it still sounds like you deserve an experience bonus.}
 {174}{}{Yes!!}
-{175}{}{It's done. Just remember though, there's more to life than gaining enough experience points to reach the next level. There's a whole "real" world out there.
+{175}{eo26}{It's done. Just remember though, there's more to life than gaining enough experience points to reach the next level. There's a whole "real" world out there.
  Now that we have that out of the way, shall we try again?}
-{176}{}{Transzcendencia? Õszintén megvallva nem tudom, hogy várják el tõlem az ige hirdetését, ha nem 
+{176}{eo27}{Transzcendencia? Õszintén megvallva nem tudom, hogy várják el tõlem az ige hirdetését, ha nem 
 értesítenek a legújabb doktrínákról!?}
 {177}{}{(Folytatás)}
 {178}{eo28}{Maga aludt az betanítás során? Hmm... Maga nem tartozik a Megvilágosodottak közé!}

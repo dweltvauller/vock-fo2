@@ -31,11 +31,11 @@
 {248}{}{Nada. Sólo pasaba por aquí.}
 {250}{STUL5}{(Hace un gesto como de disparo). Piérdete, caraculo. Me haces perder el tiempo.}
 {251}{}{Bzzzzzzz-bzzzzzz}
-{260}{}{(Suspira, parece a punto de decir algo, y entonces hace una pausa y te estudia tu constitución). ¿Luchas habitualmente? Pareces
+{260}{STUL6}{(Suspira, parece a punto de decir algo, y entonces hace una pausa y te estudia tu constitución). ¿Luchas habitualmente? Pareces
  bastante en forma.}
 {261}{}{Peleo MUCHO. ¿Te peleo a ti?}
 {262}{}{No en forma yo. ¿Gustas hombres? Yo dispuesto.}
-{270}{}{No, no… ¡luchar en el CUADRILÁTERO! ¿Entiendes, el cuadrilátero? (Señala el cuadrilátero de boxeo, y hace movimientos de golpes en el aire.)
+{270}{STUL7}{No, no… ¡luchar en el CUADRILÁTERO! ¿Entiendes, el cuadrilátero? (Señala el cuadrilátero de boxeo, y hace movimientos de golpes en el aire.)
  ¿Algo así te interesaría?}
 {271}{}{(Le pegas un puñetazo en la cara al pequeñajo y le robas el dinero de su almuerzo).}
 {272}{}{A-já.}
@@ -45,18 +45,18 @@
 {280}{STUL8}{(Salta hacia atrás). ¡Eh, caraculo! Guárdatelo para el cuadrilátero. Entonces: ¿estás dentro o fuera?}
 {281}{}{Estoy d-dentro.}
 {283}{}{Estoy f-fuera.}
-{290}{}{(Sonríe). Muy bien, es un trato. Me llamo Stuart, la mayoría me llama Pequeño Stuart, pero eso sólo es porque… bien, todo lo que
+{290}{STUL9}{(Sonríe). Muy bien, es un trato. Me llamo Stuart, la mayoría me llama Pequeño Stuart, pero eso sólo es porque… bien, todo lo que
  necesitas saber es que soy grande en las cuestiones importantes. ¿Tienes un nombre, caraculo?}
 {291}{}{Yo }
 {292}{}{Yo... eh... yo...}
 {293}{}{Yo Gran Stu.}
 {296}{}{[Te alejas en busca de aventuras].}
 {300}{STUL10}{Mi-a-mi, ¿eh? "Miami…" Me GUSTA. Me GUSTA. Está bien, hagamos un poco de daño.}
-{301}{}{(Frunce el ceño). Sabihondo, ¿eh? Hmmph… no vas a conseguir el respeto de esta ciudad. (Se encoge de hombros). De acuerdo entonces, vamos a hacer un poco de
+{301}{STUL11}{(Frunce el ceño). Sabihondo, ¿eh? Hmmph… no vas a conseguir el respeto de esta ciudad. (Se encoge de hombros). De acuerdo entonces, vamos a hacer un poco de
  daño.}
 {302}{}{, ¿eh? De acuerdo entonces, }
 {305}{}{[Huyes y te escondes]}
-{310}{}{(Se yergue indignado). Oye. Sólo porque no estoy en la "estatura media" no significa que tenga que obtener mis emociones
+{310}{STUL13}{(Se yergue indignado). Oye. Sólo porque no estoy en la "estatura media" no significa que tenga que obtener mis emociones
  indirectamente.}
 {311}{}{¿Es así?}
 {320}{}{Largo de mi vista, caraculo. No hay esperanza para ti en esta ciudad. ¡Desaparece!}
@@ -100,7 +100,7 @@
 {374}{}{Vale.}
 {375}{}{Descanso primero un poco.}
 {376}{}{No.}
-{380}{}{Bien, no voy a obligarte, pero habría sido un negocio redondo, un cohete que sube hasta el cielo, un premio gordo en el
+{380}{STUL24}{Bien, no voy a obligarte, pero habría sido un negocio redondo, un cohete que sube hasta el cielo, un premio gordo en el
  cielo… vuelve si cambias de opinión. Eres oro puro, chico.}
 {390}{STUL25}{¡De acuerdo entonces! ¡Pongamos este circo en la carretera!}
 {391}{}{[Le sigues]}
@@ -129,16 +129,16 @@
 {435}{}{Liiiiisto para pelear.}
 {436}{}{Dame otra oportunidad, Stuart. ¡Puedo MARCAR la diferencia! Vamos…}
 {437}{}{Nada. Sólo pasaba por aquí.}
-{440}{}{¿Quieres BOXEAR? Eh… está bien, déjame evaluarte, muchacho. No pareces tener
+{440}{STUL36}{¿Quieres BOXEAR? Eh… está bien, déjame evaluarte, muchacho. No pareces tener
  condiciones para ello.}
-{441}{}{¿Quieres BOXEAR? Vaya, ahora sí que lo he oído todo. Mira, la mayoría de oportunidades de trabajo en Reno para mujeres son… hmmm.
+{441}{STUL37}{¿Quieres BOXEAR? Vaya, ahora sí que lo he oído todo. Mira, la mayoría de oportunidades de trabajo en Reno para mujeres son… hmmm.
  Bien, por lo que parece, quizá esos trabajos no fueron hechos para ti.}
-{442}{}{¿Quieres BOXEAR? Vaya, ahora sí que lo he oído todo. Mira, no es por desanimarte ni nada, es sólo que el boxeo es un
+{442}{STUL38}{¿Quieres BOXEAR? Vaya, ahora sí que lo he oído todo. Mira, no es por desanimarte ni nada, es sólo que el boxeo es un
  deporte FEO… y también hace fea a la gente. En tu caso, eso sería una puñetera lástima.}
 {444}{}{Dame una oportunidad, y olvidaré esa PEQUEÑO chiste que acabas de hacer.}
 {445}{}{Dame una oportunidad, Stuart.}
 {446}{}{Oh, olvida toda esta mierda. Me largo de aquí.}
-{450}{}{No, lo siento, cariño, demasiado riesgo… ni siquiera tendrías la oportunidad de que te dejaran pelear. Ahora vete
+{450}{STUL39}{No, lo siento, cariño, demasiado riesgo… ni siquiera tendrías la oportunidad de que te dejaran pelear. Ahora vete
  a casa, ¿vale?}
 {451}{STUL40}{No, lo siento, amigo, demasiado riesgo… sería una masacre. Ahora vete a casa, ¿vale?}
 {452}{}{No hay mujeres boxeadoras, Stuart, y ahí es donde quiero llegar. Serás el primer agente que patrocine a una mujer boxeadora. La gente
@@ -146,28 +146,28 @@
 {453}{}{Pero de eso se trata, Stu… puedo llamarte Stu, ¿no?… SERÍA una masacre. ¿Sabes cuánta atención
  suscitaría? ¡Sería como ir a ver una ejecución!}
 {454}{}{Oh, esto es una mierda. Me largo de aquí.}
-{460}{}{No, lo siento, cariño, demasiado riesgo… ni siquiera tendrías la oportunidad de que te dejaran pelear. Ahora vete
+{460}{STUL39}{No, lo siento, cariño, demasiado riesgo… ni siquiera tendrías la oportunidad de que te dejaran pelear. Ahora vete
  a casa, ¿vale?}
 {461}{STUL42}{No, lo siento, amigo, incluso aunque sería una masacre entretenida. Ahora vete a casa, ¿vale?}
 {462}{}{Es un riesgo, cierto… pero ya sabes, Stuart, podría *desnudarme* un poco en el cuadrilátero. Eso podría atraer a una multitud mayor de lo que estáis
  acostumbrados…}
 {463}{}{Oh, esto es una mierda. Me largo de aquí.}
-{470}{}{Hmmmmm… está bien, te daré una oportunidad… pero no prometo nada. Si esto perjudica al negocio,
+{470}{STUL43}{Hmmmmm… está bien, te daré una oportunidad… pero no prometo nada. Si esto perjudica al negocio,
  aunque sea un poco, te quedas fuera. (Se pone las manos en las caderas). Mi parte es la mitad de las ganancias, y sin discusiones.}
-{471}{}{Hmmmmm… te daré una oportunidad… pero no prometo nada; te estoy haciendo un favor
+{471}{STUL44}{Hmmmmm… te daré una oportunidad… pero no prometo nada; te estoy haciendo un favor
  cobijándote bajo mi ala. Mi parte es la mitad de las ganancias… sin discusiones.}
 {472}{}{Hecho.}
 {473}{}{Baja tu parte al 25%, y tenemos un trato.}
 {474}{}{Oh, esto es una mierda. Me largo de aquí.}
-{480}{}{(Stuart frunce el ceño profundamente. Parece a punto de protestar, pero luego mueve la cabeza y sonríe con suficiencia). ¡Vale ya!
+{480}{STUL45}{(Stuart frunce el ceño profundamente. Parece a punto de protestar, pero luego mueve la cabeza y sonríe con suficiencia). ¡Vale ya!
  Ahora, si YA has terminado de menoscabarme, hablemos de gestión.}
 {481}{}{De acuerdo...}
 {490}{}{Está bien… (Stuart te mira). Vas a necesitar un hombre, ya sabes, un apodo. Algo que suene duro. Es decir, algo como }
 {500}{STUL46}{(El enano frunce el ceño). ¿No murió a manos de aquel tipo ruso hace tiempo? Bah, lo que sea. ¿Vamos a calentar el cuadrilátero?}
-{501}{}{(El enano sonríe con suficiencia). Parece que tú y el "Masticador" os vais a llevar bastante bien. Pero no arranques demasiadas orejas. Bueno… ¿vamos a calentar el cuadrilátero?}
+{501}{STUL47}{(El enano sonríe con suficiencia). Parece que tú y el "Masticador" os vais a llevar bastante bien. Pero no arranques demasiadas orejas. Bueno… ¿vamos a calentar el cuadrilátero?}
 {502}{STUL48}{(El enano sonríe con suficiencia). No pareces ruso. Pero lo que sea que valga para ti… ¿vamos a calentar el cuadrilátero?}
 {503}{STUL49}{(El enano sonríe con suficiencia). "Pity el entusiasta", ¿eh? Bueno, vale… pero esperemos que TU carrera vaya a alguna parte. ¿Vamos a calentar el cuadrilátero?}
-{504}{}{(El enano sonríe con suficiencia). Ojo del Tigre, ¿eh? "Aaaydrian," "Aaaaydrian…" Je, je. Me gusta… tiene interesantes asociaciones.
+{504}{STUL50}{(El enano sonríe con suficiencia). Ojo del Tigre, ¿eh? "Aaaydrian," "Aaaaydrian…" Je, je. Me gusta… tiene interesantes asociaciones.
  ¿nos dirigimos al cuadrilátero?}
 {505}{}{(El enano asiente). }
 {506}{}{Hagámoslo.}
@@ -183,27 +183,27 @@
 {531}{}{Eh… bien, sé que la mayoría de los ciudadanos de Nuevo Reno actúan como salidos de un circo, y pensé…}
 {540}{STUL56}{PENSASTE que porque soy una persona de poca estatura, la única carrera que podría conseguir sería el estar confinado bajo lo que llaman 'la carpa'.}
 {541}{}{Uh... bien, ahora...}
-{550}{}{Me miraste por ENCIMA y pensaste que podías saberlo todo sobre mi vida. Nunca se te hubiera ocurrido que una
+{550}{STUL57}{Me miraste por ENCIMA y pensaste que podías saberlo todo sobre mi vida. Nunca se te hubiera ocurrido que una
  persona de mi altura podría haber obtenido un título en "Gestión Boxística".}
 {551}{}{Lo siento, no pretendía ofender.}
-{560}{}{¿Por qué debería ofenderme? ¿Sólo porque parece que el hábito de todo el mundo en este juego es hacer juicios instantáneos
+{560}{STUL58}{¿Por qué debería ofenderme? ¿Sólo porque parece que el hábito de todo el mundo en este juego es hacer juicios instantáneos
  de los demás NPCs basándose únicamente en su apariencia física?}
 {561}{}{Bueno, yo no diría un juicio INSTANTÁNEO…}
 {570}{STUL59}{Puesto que yo he hecho lo mismo contigo, por ejemplo.}
 {571}{}{¿Oh?}
-{580}{}{(Te mira con lástima). ¿No ves la TRAGEDIA? Te he reducido por error a un estereotipo, una caricatura,
+{580}{STUL60}{(Te mira con lástima). ¿No ves la TRAGEDIA? Te he reducido por error a un estereotipo, una caricatura,
  un modelo genérico de Fallout, en lugar de considerarte como personaje específico y único.}
 {581}{}{Eh, pero Stuart, SOY un típico modelo de héroe. De hecho, soy el personaje del jugador de este juego.}
-{590}{}{No todas las mujeres se sienten atraídas por modelos masculinos de pecho fornido y excesivamente musculados. Te sorprendería cuántas mujeres
+{590}{STUL61}{No todas las mujeres se sienten atraídas por modelos masculinos de pecho fornido y excesivamente musculados. Te sorprendería cuántas mujeres
  encuentran mi tamaño curiosamente ATRAYENTE.}
 {591}{}{Y a ti te sorprendería a cuántos hombres también les pasa.}
-{600}{}{He reparado en tu físico ridículamente sobre-musculado, tu enérgica actitud de aprendiz de Mad Max, tu poco imaginativa
+{600}{STUL62}{He reparado en tu físico ridículamente sobre-musculado, tu enérgica actitud de aprendiz de Mad Max, tu poco imaginativa
  asignación de puntos de personaje, y he concluido que eres un "enano" a medio terminar.}
-{601}{}{He reparado en tus pechos sobre-pixelados, tu ridículo vaivén cuando caminas, tu poco imaginativa asignación de puntos de personaje, y he concluido que eres una aprendiz de Laura Kroft a medio terminar… una "munchkin".}
+{601}{STUL63}{He reparado en tus pechos sobre-pixelados, tu ridículo vaivén cuando caminas, tu poco imaginativa asignación de puntos de personaje, y he concluido que eres una aprendiz de Laura Kroft a medio terminar… una "munchkin".}
 {602}{}{Yo...}
-{610}{}{No eres más que el típico 'modelo masculino de héroe de RPG', si lo prefieres, uno de los MUCHOS modelos que parecen llenar este
+{610}{STUL64}{No eres más que el típico 'modelo masculino de héroe de RPG', si lo prefieres, uno de los MUCHOS modelos que parecen llenar este
  mundo a borbotones.}
-{611}{}{No eres más que la típica 'modelo femenina de heroína de RPG', si lo prefieres, una de los MUCHOS modelos que parecen llenar este
+{611}{STUL65}{No eres más que la típica 'modelo femenina de heroína de RPG', si lo prefieres, una de los MUCHOS modelos que parecen llenar este
  mundos a borbotones.}
 {612}{}{Bueno...}
 {1302}{}{ hagamos un poco de daño.}
@@ -219,3 +219,18 @@
 {2490}{}{ el Camorrista, ya sabes.}
 {2505}{}{… no está mal, no está mal. Se ajusta. (Señala el cuadrilátero con la cabeza). ¿Vamos a ello, entonces? ¿Estás listo?}
 {3422}{}{. }
+
+{7700}{STUL1}{Está bien (Stuart te mira). Vas a necesitar un hombre, ya sabes, un apodo. Algo que suene duro. Es decir, algo como Huracán, el Camorrista, ya sabes.}
+{7701}{STUL2}{(El enano te estudia mientras se acerca y se saca el palillo de dientes de la boca). ¿Sí? ¿Qué quieres, grandullón?}
+{7702}{STUL3}{(El enano te estudia mientras se acerca y se saca el palillo de dientes de la boca). ¿Qué puedo hacer por ti, cariño?}
+{7703}{STUL4}{(El enano te estudia mientras se acerca y se saca el palillo de dientes de la boca). Hola, héroe. ¿Qué puedo hacer por ti?}
+{7705}{STUL14}{(Stuart parece disgustado contigo por la forma en que te sacaron del cuadrilátero). Largo de mi vista, caraculo. No hay esperanza para ti en esta ciudad. ¡Desaparece!}
+{7706}{STUL15}{(Stuart parece disgustado contigo por la forma en que te sacaron del cuadrilátero). NUNCA debí haberme arriesgado contigo. Menuda puñetera decepción. ¡Ahora sal de aquí! ¡Largo!}
+{7707}{STUL16}{(Enrojece). ¡¿Qué pasa, que el Masticador de arrancó las orejas, chico?! ¡Te dije que DESAPARECIERAS! ¡Lárgate de aquí!}
+{7708}{STUL17}{(Enrojece). ¡¿Qué pasa, que el Masticador de arrancó las orejas, chica?! ¡Te dije que DESAPARECIERAS! ¡Lárgate de aquí!}
+{7709}{STUL18}{(Stuart enrojece, como si estuviera a punto de comenzar a gritar, pero luego se calma). De acuerdo. Una oportunidad más. Me quedo el 75%, sin discusiones. Vuelve a joderla y sales de aquí.}
+{7710}{STUL19}{(Stuart enrojece, como si estuviera a punto de comenzar a gritar, pero luego se calma). De acuerdo. Una oportunidad más. Me sigo quedando el 75%, sin discusiones. Vuelve a joderla y sales de aquí.}
+{7712}{STUL22}{(El enano sonríe con inquietud). Bueno, puedo conseguirte algo, amigo en su mayor parte prostitutas o drogas pero eso es todo. ¿Entonces vas a luchar o qué?}
+{7713}{STUL23}{(El enano sonríe con inquietud). Bueno, puedo conseguirte algo, encanto en su mayor parte gigolós o drogas pero eso es todo. ¿Entonces vas a luchar o qué?}
+{7714}{STUL26}{¿Pero q no has OÍDO hablar de mí? ¿Stuart, Pequeño Stuart? ¿El mejor agente de todo Reno? Alguien te ha hecho un flaco favor no hablándote de mí, amigo. (Se pone el palillo en la boca de nuevo y lo mastica). ¿Tienes un nombre?}
+{7717}{STUL29}{¿Pero q no has OÍDO hablar de mí? ¿Stuart, Pequeño Stuart? ¿El mejor agente de todo Reno? Alguien te ha hecho un flaco favor no hablándote de mí, querida. (Te mira de arriba abajo). ¿Tiene un nombre lo que acompaña a esas piernas?}

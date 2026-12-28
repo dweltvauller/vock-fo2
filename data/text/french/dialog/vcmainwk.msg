@@ -25,7 +25,7 @@
 {124}{}{Ouais ?!!}
 {125}{}{Bon, tu VOULAIS quelque chose, ou tu vas juste rester là à faire la potiche ?}
 {126}{}{Pooo-tich ?!}
-{127}{}{Dégage !}
+{127}{}{[S'en aller en traînant les pieds]}
 {128}{}{Oh, là, calmos. Je passais juste pour voir de quoi cet endroit avait l'air.}
 {129}{}{Fais gaffe. J'suis pas d'humeur à me laisser emmerder aujourd'hui.}
 {130}{}{Je cherchais l'Abri. Peux-tu me dire où il se trouve ?}
@@ -36,11 +36,11 @@
 {135}{}{Merci. Salut.}
 {136}{VCVAL4}{Comme si la Cité de l'Abri n'avait pas assez de Brahmines humaines... Ecoute, tu NE PEUX PAS RESTER LA, COMPRIS ? Tu pourrais te faire MAL ! ALLEZ, DEGAGE ! ALLEZ !}
 {137}{}{[Sniff...] Toi pas yenti... [Sniff...] Moi va partir et pis faire la fête avec des clowns... [Sniff...] ... et pis la glassse... et le ggâteau... et pis moi invite pas michants côme TOI !}
-{138}{}{Dégage !}
+{138}{}{[S'en aller en traînant les pieds]}
 {139}{VCVAL5}{Fiche le camp d'ici, ou j'appelle les gardes pour te FAIRE dégager !}
 {140}{}{Essaie un peu. Ca va me plaire.}
 {141}{}{Bon, je m'en vais.}
-{142}{}{C'est l'atelier d'entretien de la Cité de l'Abri. T'as pas lu l'immense pancarte sur le côté du bâtiment ?}
+{142}{VCVAL6}{C'est l'atelier d'entretien de la Cité de l'Abri. T'as pas lu l'immense pancarte sur le côté du bâtiment ?}
 {143}{}{Non, j'regrette. Je croyais que c'était un genre de magasin.}
 {144}{}{Laisse tomber. Je voulais pas te déranger.}
 {145}{VCVAL7}{Pour le *un genre de*, t'as pas tort, en tout cas. Ecoute, t'as besoin de faire réparer quelque chose ou t'es juste là pour me poser des questions débiles ?}
@@ -78,7 +78,7 @@
 {177}{}{Merci. Dis, j'avais une ou deux questions...}
 {178}{}{Tu peux peut-être utiliser ces outils pour réparer ton sale caractère.}
 {179}{}{Pas de problème. Ca fait toujours plaisir d'être utile.}
-{180}{}{Ouais, ouais... écoute, j'ai du boulot. Reviens dans un jour ou deux, d'accord. Là, j'aurai le temps de discuter.}
+{180}{VCVAL17}{Ouais, ouais... écoute, j'ai du boulot. Reviens dans un jour ou deux, d'accord. Là, j'aurai le temps de discuter.}
 {181}{}{Bon, à demain, alors.}
 {182}{}{Euh, d'accord. Salut.}
 {183}{VCVAL18}{Tu vas pas en revenir. Un JOUR à peine après que tu m'aies filé ces outils, le Super kit à outils que j'avais commandé est arrivé. Mais pas tout seul. Ils m'en ont envoyé CINQ. C'est quoi, c'te zone au bureau des commandes ?!?}
@@ -246,12 +246,12 @@
 {345}{}{Tu reviens ici te mettre un peu au vert, M le Héros ?}
 {346}{}{Tu reviens ici te mettre un peu au vert, Mlle l'Héroïne ?}
 {347}{}{Hé-rro ? Yi-hi ! Ouais !}
-{348}{}{Dégage !}
+{348}{}{[S'en aller en traînant les pieds]}
 {349}{}{J'ai pensé que j'allais revenir et poser un peu mes valises à la Cité de l'Abri. Un peu de calme, c'est pas mal, non plus. Mais, d'abord, il me faut un truc...}
 {350}{}{Rien aujourd'hui, merci. Porte-toi bien.}
 {351}{VCVAL46}{Bien, tu vas faire un peu attention ici, hein ? Si tu peux éviter de faire sauter la Cité de l'Abri, ce sera pas plus mal. Et... hé, merci de nous avoir tous sauvés !}
 {352}{}{Bien chuure ! Saaluut !}
-{353}{}{Dégage !}
+{353}{}{[S'en aller en traînant les pieds]}
 {354}{}{Tant pis. Je te parlerai plus tard.}
 {355}{}{Tu as aidé Valérie à trouver de nouveaux outils.}
 {356}{}{Tu as convaincu Val de laisser une chance à son père.}
@@ -259,3 +259,11 @@
 {358}{}{}
 {359}{}{Hé, j'ai les outils que tu voulais.}
 {360}{VCVAL31}{On dirait que tu n'as pas grand-chose que je pourrais rafistoler. Je m'occupe surtout des pistolets, des fusils, de ce genre de choses.}
+
+{7700}{VCVAL1}{Tiens, ce serait pas le *chef* de mon vieux ? Bon, tu VOULAIS quelque chose, ou tu vas juste rester là à faire la potiche ?}
+{7701}{VCVAL2}{Ouais ?!! Bon, tu VOULAIS quelque chose, ou tu vas juste rester là à faire la potiche ?}
+{7702}{VCVAL26}{Héé-hé. Tu es plutôt du genre sarcastique, toi. Ca me plaît. Bon, pour le *vieux*... Bon... Hum... Je vais essayer d'être un peu plus aimable. Pour quelque temps, en tout cas. Hum... Veille à ce qu'il ne se mette pas dans d'sales draps, d'accord ?}
+{7703}{VCVAL32}{Pour $800, je peux mettre un chargeur rapide sur ton Magnum. Hum. Cet Desert Eagle, que tu as là... Je pourrais lui adapter un plus gros chargeur, si tu veux. Ca te coûtera $1 000.}
+{7704}{VCVAL35}{Ce fusil d'assaut, que tu as là... Je peux lui mettre un plus gros chargeur pour $1 500. Hum. J'ai une lunette infra-rouge que je peux fixer sur ton FN FAL pour $3 500.}
+{7705}{VCVAL44}{Hé ! Ca fait plaisir qu'tu sois de retour. Dernière fois que j'ai entendu parler de toi, tu te baladais dans le Sud, à tirer sur des vieilles citernes et à faire exploser des derricks. Tu reviens ici te mettre un peu au vert, M le Héros ?}
+{7706}{VCVAL45}{Hé ! Ca fait plaisir qu'tu sois de retour. Dernière fois que j'ai entendu parler de toi, tu te baladais dans le Sud, à tirer sur des vieilles citernes et à faire exploser des derricks. Tu reviens ici te mettre un peu au vert, Mlle l'Héroïne ?}

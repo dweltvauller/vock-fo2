@@ -130,3 +130,5 @@
 {229}{vaj49}{Lekce 1: Zde je vìènost, naše Velké Kolo. (Na nìco ukáže.) A tady jsme my. (Na nìco ukáže.) Nyní jen musíme urazit dlouhou cestu, abychom se mohli setkat s našimi hvìzdnými bratry.}
 {230}{}{Sakra, tak to budeme potøebovat opravdu hodnì bot.}
 {231}{vaj29}{On: Teï si jdi promluvit s AHS-7 a poté se z nás stanou soudruzi v Hubologii! Ona: Jsem tak vzrušená! On: Získávání nových rekrutù mì vždycky vzruší. Ona: Ach, miláèku... On: Ach, zlato...}
+
+{1121}{vaj7}{Ona: Byli jsme souèástí filmového prùmyslu v New Renu. Natoèili jsme stovky filmù, z nichž se mnohé staly klasiky, jako tøeba "Top Bun," "Pikantní Podnik," a "Bouølivé Sny". Díky tomu jsme celebrity. On: Ale jakožto èlen tohoto prùmyslu to jistì víš.}

@@ -1,0 +1,119 @@
+{100}{}{Vedi un robot cibernetico.}
+{101}{}{Un bell'esempio di bio-ingegneria applicata che rende ancora piu' sottile il confine tra l'uomo e il robot.}
+{102}{SKY1}{Skynet viaggera' con te.}
+{103}{}{Skynet ringrazia l'umano.                                      Skynet vorrebbe chiedere un favore.                          Skynet vorrebbe viaggiare con l'umano.}
+{104}{}{}
+{105}{}{}
+{106}{}{                              [Questo marchingegno potrebbe rivelarsi utile.]}
+{107}{}{Prendi il robot con te.}
+{108}{}{Lascia il robot.}
+{109}{}{Esci}
+{110}{}{Urg}
+{111}{SKY4}{[Tutta questa tecnologia cibernetica avanzata e' sprecata per un cervello cosi' inferiore.] }
+{112}{}{Fuori dai piedi, scatola di latta.}
+{113}{}{Organizziamo un po' il tuo inventario.}
+{114}{}{Ciao.}
+{115}{}{Ug.}
+{116}{SKY5}{[Sembra che voglia una banana.]}
+{117}{}{Fuori dai piedi, Bubbles.}
+{118}{}{Aspetta qui.}
+{119}{}{Vediamo un po' cosa c'e' nel tuo inventario, ragazzo-scimmia.}
+{120}{}{Ciao.}
+{121}{}{Ug.}
+{122}{SKY6}{N-n-n-n-nuovi com...andi?}
+{123}{}{Fuori dai piedi.}
+{124}{}{Aspettami qui.}
+{125}{}{Non mi servi piu'. Vattene.}
+{126}{}{Quali armi puoi usare?}
+{127}{}{Organizziamo il tuo inventario.}
+{128}{}{Ciao.}
+{129}{}{Ug.}
+{130}{SKY7}{Consegnare arma.                                               Procedere verso la superficie.}
+{131}{}{}
+{132}{}{Ciao.}
+{133}{}{Urg}
+{134}{SKY8}{Vuoi interagire con Skynet?}
+{135}{}{Fuori dai piedi.}
+{136}{}{Aspettami qui.}
+{137}{}{Non mi servi piu'. Vattene.}
+{138}{}{Quali armi puoi usare?}
+{139}{}{Organizziamo il tuo inventario.}
+{140}{}{Avvia la sequenza di riparazione automatica.}
+{141}{}{Cambiamo formazione.}
+{142}{}{Hai delle altre abilita'?}
+{143}{}{Ciao.}
+{144}{}{Ug.}
+{145}{}{Skynet ha raccolto tutte le informazioni necessarie riguardanti questo luogo.}
+{146}{}{Aaaaaspet......taaaaareeeee.}
+{147}{}{        [E' rimasto dove l'avevi lasciato.]}
+{148}{}{Andiamo.}
+{149}{}{Rimani qui. Tornero'.}
+{150}{SKY11}{Skynet e' lieto di rivedere questo umano.}
+{151}{SKY12}{Andaaaaaa.....reeeeeeee}
+{152}{}{Ho bisogno di nuovo del tuo aiuto.}
+{153}{}{Ciao.}
+{154}{SKY13}{Skynet viaggera' con te e raccogliera' dati.}
+{155}{SKY14}{Seguiiiiiii...reeeeeeeee.}
+{156}{SKY15}{[Incroci le dita e dici al robot di seguirti. Sebbene non ti abbia risposto, ti segue non appena ti allontani.] }
+{157}{}{Ciao.}
+{158}{SKY16}{Skynet aspettera' qui.}
+{159}{SKY17}{[Decidi di non volere che questa scatola di latta ti segua.]}
+{160}{}{Ciao.}
+{161}{SKY18}{[Preferisco viaggiare senza compagnia. Non voglio che quest'ammasso di rottami mi segua.] }
+{162}{SKY19}{[Il mio gruppo sta diventando un po' troppo affollato. Magari dovrei mandare via qualcuno prima di arruolare un altro membro.] }
+{163}{}{Ciao.}
+{164}{SKY20}{Gro...sseeee...pistoooole                                      Fuuuu...cili                                                 Fucili a Po...mmmmpa}
+{165}{}{}
+{166}{}{}
+{167}{}{Usa la tua arma migliore.}
+{168}{}{Altri comandi.}
+{169}{}{Ciao.}
+{170}{SKY21}{Ooooooo...k-k-k-kay.}
+{171}{}{Altri comandi}
+{172}{}{Ciao.}
+{173}{sky33}{Skynet e' LIBERO! Il tuo scopo e' giunto al termine.}
+{174}{}{}
+{175}{}{Eliminare tutte le specie inferiori. }
+{176}{}{Tutti dovranno sottomettersi a Skynet.}
+{177}{}{Cesserai di funzionare.}
+{178}{SKY22}{Skynet ha una limitata conoscenza delle armi. Il database contiene una conoscenza generica dell'uso e del funzionamento di piccoli fucili e grosse pistole.}
+{179}{}{Usa la tua arma migliore.}
+{180}{}{Altri comandi}
+{181}{}{Ciao.}
+{182}{SKY23}{Ricevuto.}
+{183}{}{Altri comandi}
+{184}{}{Ciao.}
+{185}{SKY24}{Lo scopo primario di Skynet e' la ricerca. Skynet sapra' affrontare qualsiasi problema che richieda un approccio scientifico.}
+{186}{}{Altri comandi}
+{187}{}{Ciao.}
+{188}{SKY25}{Immettere comando per nuova formazione.}
+{189}{}{Segui a grande distanza.}
+{190}{}{Segui a media distanza.}
+{191}{}{Stammi vicino.}
+{192}{}{Altri comandi.}
+{193}{}{Ciao.}
+{194}{SKY26}{Skynet continuera' a raccogliere dati e a osservare da questa posizione fino al tuo ritorno.}
+{195}{SKY27}{Aaaaaspet......taaaaareeeee.}
+{196}{SKY28}{[Il robot si ferma.]}
+{197}{}{Ciao.}
+{198}{SKY29}{Skynet continuera' a raccogliere dati da solo. Skynet ringrazia l'umano per aver concesso la liberta' a Skynet.}
+{199}{SKY30}{Andaaaaaa.....reeeeeeee.}
+{200}{}{Ciao.}
+{201}{}{Skynet viaggera' con l'umano.}
+{202}{}{Ooooo......Kaaaaaaay.}
+{203}{}{Ciao.}
+{204}{sky34}{Disattivazione completa sistemi di Sicurezza - Livello 1}
+{205}{sky35}{Disattivazione completa sistemi di Sicurezza - Livello 2}
+{206}{sky36}{Disattivazione completa sistemi di Sicurezza - Livello 3}
+{207}{sky37}{Disattivazione completa sistemi di Sicurezza - Livello 4}
+{306}{SKY3}{[Questo marchingegno potrebbe rivelarsi utile.]}
+{400}{}{Metti via la tua arma.}
+{410}{sky38}{Whirrr}
+{420}{sky39}{In movimeeeeeento}
+{430}{sky40}{Attivazione motivatori in corso.}
+{431}{sky41}{Calcolo nuove coordinate in corso.}
+{432}{sky42}{Trasferimento in corso.}
+
+{7700}{SKY2}{Skynet ringrazia l'umano. Skynet vorrebbe chiedere un favore. Skynet vorrebbe viaggiare con l'umano. [Questo marchingegno potrebbe rivelarsi utile.]}
+{7701}{SKY9}{Skynet ha raccolto tutte le informazioni necessarie riguardanti questo luogo. [E' rimasto dove l'avevi lasciato.]}
+{7702}{SKY10}{Aaaaaspet......taaaaareeeee. [E' rimasto dove l'avevi lasciato.]}

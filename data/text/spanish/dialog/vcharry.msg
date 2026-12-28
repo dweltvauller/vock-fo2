@@ -11,7 +11,7 @@
 {110}{}{Trato hecho. Me lo llevaré.}
 {111}{}{Eh, ¿ochocientos? Volveré... con el dinero.}
 {112}{}{Olvídalo. Los Smith se pueden morir de hambre.}
-{113}{}{Es tuyo. [Se embolsa el dinero]. ¿Te lo vas a llevar, o necesitas que lo
+{113}{hhary3}{Es tuyo. [Se embolsa el dinero]. ¿Te lo vas a llevar, o necesitas que lo
  enviemos a alguna parte?}
 {114}{}{Llévaselo a los Smith.}
 {115}{hhary4}{Lo siento, amigo. Te va a costar ochocientos.}
@@ -20,7 +20,7 @@
 {121}{hhary6}{Es igual. Tengo que entregarlo ahora mismo.}
 {122}{hhary17}{Pensabas en servirte tú mismo, ¿eh? Maldito ladrón... ¡guardias! ¡Guardias!}
 {123}{}{Dave me envió. Estamos tratando de arreglar un roto la bomba de agua, y él dijo que había que tener un reemplazo del motor.}
-{124}{}{Trabajando con Dave, ¿eh? Sí, sé que el chico. Veo que todavía tiene una habilidad especial para llegar a los demás a hacer su trabajo de la pierna--vago hijo de puta.
+{124}{hhary7}{Trabajando con Dave, ¿eh? Sí, sé que el chico. Veo que todavía tiene una habilidad especial para llegar a los demás a hacer su trabajo de la pierna--vago hijo de puta.
  [Se ríe entre dientes.] De todos modos, creo que tengo lo que usted está buscando, pero déjame regresar un' cheque. [Harry se va a su cuarto de atrás donde
  escuchar cuadros se barajan y se mueven alrededor. Él devuelve un minuto más tarde.] Sí, lo tengo justo aquí. $500 y es toda tuya.}
 {125}{}{Por supuesto. Aquí está el dinero.}

@@ -138,7 +138,7 @@
 {1160}{grish88}{Prenez bien soin de ma nièce.}
 {1161}{grish89}{Prenez bien soin de mon neveu.}
 {1228}{grish49}{Bon sang, n'essayez même pas de vous expliquer. Je ne veux rien entendre. Je vais aller chercher le prêtre pour que tout soit fait dans les règles. Vous partirez en emmenant mon neveu avec vous.}
-{1229}{grish50}{Je ne peux pas dire que je ne sois pas bouleversé par ça, mais je dois faire ce que Grisham aurait souhaité. Vous deux, il va falloir vous marier et partir.}
+{1229}{grish50}{Je ne peux pas dire que ça ne m'excite pas un peu, mais je dois faire ce que Grisham aurait souhaité. Vous deux, il va falloir vous marier et partir.}
 {1230}{grish51}{Ca vous ferait rien de m'expliquer ce que vous faites avec ma nièce ?}
 {1231}{grish52}{Ca vous ferait rien de m'expliquer ce que vous faites avec mon neveu ?}
 {1232}{}{Je vais vous expliquer ça gentiment, oncle Biff. Vous voyez, il y a les oiseaux et les abeilles... }
@@ -151,3 +151,10 @@
 {1413}{}{mon fils ?}
 {1600}{}{. J'espère que tu prends bien soin de ma fille Miria. Elle est le soleil de ma vie et ça me briserait vraiment le coeur s'il lui arrivait quoi que ce soit. Où est-elle, d'ailleurs ? J'espérais bien pouvoir la revoir.}
 {1601}{}{. Comment ça se passe, la vie de couple ? Je vois que mon fils Davin ne t'accompagne pas. On peut dire qu'il me manque. Peut-être qu'à ta prochaine visite, tu l'amèneras avec toi. Ca ferait vraiment le bonheur d'un vieil homme, s'il pouvait revoir son seul fils.}
+
+{470}{grish71}{Merde alors... Je savais que Miria était différent, mais on peut encore redresser la situation !}
+{471}{grish72}{Merde alors... Je savais que Davin était différent, mais on peut encore redresser la situation !}
+{472}{grish73}{Vous avez souillé l'honneur de Miria. Il faut redresser la situation !}
+{473}{grish74}{Vous avez souillé l'honneur de Davin. Il faut redresser la situation !}
+{476}{grish78}{J'aimerais pas que Miria devienne veuve.}
+{477}{grish79}{J'aimerais pas que Davin devienne veuf.}

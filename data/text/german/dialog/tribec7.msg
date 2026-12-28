@@ -8,7 +8,7 @@
  gefühlsbetonten Wiedersehen etwas Privatsphäre zu geben. Kurz darauf knackt ein Zweig außerhalb des Gebäudes. Sulik lässt
  seine Schwester los, und greift nach seinen Waffen während er die Tür beobachtet. Es dringen keine weiteren Geräusche herein.]}
 {203}{}{[Mehr]}
-{204}{}{[Suliks Schwester dreht sich zu dir um] Die Knochengeister sagen dass du Sulik anführst. Mein Name ist Kurisu, aber jetzt ist nicht die Zeit für eine richtige Begrüßung.
+{204}{kur2}{[Suliks Schwester dreht sich zu dir um] Die Knochengeister sagen dass du Sulik anführst. Mein Name ist Kurisu, aber jetzt ist nicht die Zeit für eine richtige Begrüßung.
  Bitte, du musst uns aus dem Käfig und von den gemeinen Männern, die von den Geistern der Begierde beherrscht werden, fortschaffen. [Sie grinst und spuckt in den Dreck.] Die dreckigen Hunde werden uns nie wieder begrapschen. [Als Sulik das hört, reißt er die Augen auf. Unvorstellbare Wut verzerrt sein Gesicht. Fest umklammert er seine Waffe.]}
 {205}{}{Warte Sulik, wir sind in der Unterzahl. Lass mich versuchen diese Tür aufzusperren, damit wir uns hier unbemerkt rausschleichen können.}
 {206}{}{Warte Sulik, wir sind in der Unterzahl. Ich hole die Schlüssel zu dieser Tür. Bewahren Ruhe und wir können
@@ -51,7 +51,7 @@
 {601}{}{Gern geschehen. Wie bist du hier her gekommen?}
 {602}{kur12}{Ich war in einem Nachbardorf um zu Handeln. Dann kamen die Sklavenhändler. Es gab ein blutiges Chaos. Dann wurde mir schwarz vor Augen. Ich erwachte in einem brechend vollen Käfig, der nach Scheiße stank. Bald steckten sie mich in einen kleineren Käfig, zu denen die sie behalten möchten. Ich sah viele Sklaven kommen und gehen. Es ist schrecklich wenn Menschen wie Tiere behandelt werden.}
 {603}{}{Ja, die Sklaverei ist eine wirklich schreckliche Sache. Es tut mir leid, dass du das erleben musstest, Kurisu. Also, was willst du jetzt tun?}
-{604}{}{Die Sklavenhändler verletzten mich tief, aber sie konnten mich nicht brechen. Die Geister lenkten dich um meine Rettung zu ermöglichen. Die Geister planen eindeutig etwas großes für mich.
+{604}{kur13}{Die Sklavenhändler verletzten mich tief, aber sie konnten mich nicht brechen. Die Geister lenkten dich um meine Rettung zu ermöglichen. Die Geister planen eindeutig etwas großes für mich.
  Sie haben auch für dich große Pläne. Und meinen Bruder Sulik. Er wird uns sehr fehlen, aber die Geister sagen, sein Platz ist an deiner Seite. Bei allen Geistern, selbst Großvater Knochen mag dich, also weiß ich Sulik in guten Händen. Pass auf dich auf.}
 {605}{}{Danke Kurisu, man sieht sich.}
 {606}{kur14}{Die Sklavenhändler verletzten mich tief, aber sie konnten mich nicht brechen. Die Geister lenkten dich um meine Rettung zu ermöglichen. Die Geister planen eindeutig etwas großes für mich. Bald, denke ich, werde ich mich auf die Suche nach meinem Bruder machen. Ich kenne Sulik, er bekam wahrscheinlich Ärger, als er versucht hat mir zu helfen. Jetzt, kann ich ihm vielleicht helfen.}

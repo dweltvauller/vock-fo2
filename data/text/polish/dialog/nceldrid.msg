@@ -5,7 +5,7 @@
 {201}{eld44}{::Strzela w powietrze, zaczyna wiwatowaæ:: Ju¿ po Enklawie, ju¿ po Enklawie! Hurrra!}
 {202}{eld45}{::Hura, hura! Enklawa zniszczona! Hura!::}
 {203}{eld46}{Enklawa to najlepszy dowód na to, ¿e ka¿dy obywatel powinien nosiæ przy sobie broñ.}
-{204}{}{Nastêpnym razem zanim wyruszysz do Enklawy - zajrzyj do mnie. Wyposa¿ê ciê w tak¹ si³ê ognia, ¿e ho ho!}
+{204}{eld47}{Nastêpnym razem zanim wyruszysz do Enklawy - zajrzyj do mnie. Wyposa¿ê ciê w tak¹ si³ê ognia, ¿e ho ho!}
 {210}{eld48}{Maaatko Œwiêta. Pancerz wspomagany!}
 {211}{eld49}{Jeeejku. ::Przeciera oczy:: To¿ to pancerz wspomagany?!}
 {212}{eld50}{Niech mnie ktoœ uszczypnie. Czy to jest pancerz wspomagany?!}
@@ -26,7 +26,7 @@
 {232}{eld65}{Trzeba wreszcie uprz¹tn¹æ te pó³ki...}
 {233}{eld66}{Na szczêœcie w przysz³ym tygodniu znów bêdzie wojna gangów...}
 {234}{eld67}{Mam tu karabiny maszynowe, pistolety, dynamit, granaty... a ludzie i tak przychodz¹ i prosz¹ o miecze i kusze.}
-{240}{}{Witaj, bohaterze! Œwietna robota w Enklawie... nie ma co - ¿yjemy wy³¹cznie dziêki tobie. Piêknie dziêkujê. Nazywam siê Eldridge. Chcesz trochê uzupe³niæ ubytki w amunicji?}
+{240}{eld1}{Witaj, bohaterze! Œwietna robota w Enklawie... nie ma co - ¿yjemy wy³¹cznie dziêki tobie. Piêknie dziêkujê. Nazywam siê Eldridge. Chcesz trochê uzupe³niæ ubytki w amunicji?}
 {241}{eld2}{Dzieñ dobry panu... Nazywam siê Eldridge. Szuka pan nowej spluwy, czy trochê amunicji?}
 {242}{eld3}{Witaj... Nazywam siê Eldridge. Szukasz nowej spluwy, czy trochê amunicji?}
 {243}{}{Eeeech? Ma-mu-ni-cji?}
@@ -62,7 +62,7 @@
 {310}{}{Jules ciê przys³a³, tak? }
 {311}{}{Najwy¿szy czas, ¿eby ten sukinsyn wzi¹³ siê do roboty... I co mogê dla pana zrobiæ?}
 {312}{}{Najwy¿szy czas, ¿eby ten skurwiel wzi¹³ siê do roboty... przepraszam za ³acinê. Co mogê dla pani zrobiæ?}
-{330}{}{Nie, nie... kiedyœ siê tym zajmowaliœmy, ale... (krzywi siê) ...có¿, mieliœmy ma³y wypadek... i ju¿ siê tym nie zajmujemy. Mogê s³u¿yæ czymœ innym?}
+{330}{eld13}{Nie, nie... kiedyœ siê tym zajmowaliœmy, ale... (krzywi siê) ...có¿, mieliœmy ma³y wypadek... i ju¿ siê tym nie zajmujemy. Mogê s³u¿yæ czymœ innym?}
 {331}{}{Trudno. Interesuje mnie coœ jeszcze...}
 {340}{eld14}{Jasna sprawa. Co chcesz przerobiæ?}
 {341}{}{Dasz radê ulepszyæ któryœ z moich pistoletów?}
@@ -87,17 +87,17 @@
 {371}{}{Doczep noktowizor do FN FAL.}
 {385}{eld21}{Mam podkrêciæ tego elektrycznego pastucha? Mogê mu dodaæ trochê kopa za $}
 {386}{}{Jasne.}
-{395}{}{(Eldridge bierze broñ, obrzuca j¹ krytycznym spojrzeniem) Dooobra... poczekaj chwilê, zobaczê, co siê da zrobiæ. (Znika na zapleczu)}
+{395}{eld22}{(Eldridge bierze broñ, obrzuca j¹ krytycznym spojrzeniem) Dooobra... poczekaj chwilê, zobaczê, co siê da zrobiæ. (Znika na zapleczu)}
 {396}{}{W porz¹dku.}
 {400}{eld23}{(Czekasz...)}
 {401}{}{Czekaj...}
 {405}{eld24}{(Ci¹gle czekasz...)}
 {406}{}{Tum tum turu...}
-{410}{}{(Masz w³aœnie zapaœæ w drzemkê, kiedy nagle wraca Eldridge) Przepraszam, ¿e tak d³ugo... proszê bardzo. To powinno ci pomóc w walce z ka¿dym skurczybykiem, który zechce ci wejœæ w drogê.}
+{410}{eld25}{(Masz w³aœnie zapaœæ w drzemkê, kiedy nagle wraca Eldridge) Przepraszam, ¿e tak d³ugo... proszê bardzo. To powinno ci pomóc w walce z ka¿dym skurczybykiem, który zechce ci wejœæ w drogê.}
 {411}{}{Dziêki. Czy mo¿esz poprawiæ jak¹œ inn¹ broñ?}
 {412}{}{Dziêki. Interesuje mnie coœ jeszcze...}
 {413}{}{Dziêki. Pójdê to wypróbowaæ.}
-{420}{}{Och... widzê, ¿e mamy tu wybrednego klienta, co? Có¿, od czasu do czasu trafiaj¹ siê ma³e rarytasy... o, na przyk³ad to cacko. (Pokazuje ci coœ... dziwnego) Przedwojenny autentyk. Niez³y sprzêt, nie?}
+{420}{eld26}{Och... widzê, ¿e mamy tu wybrednego klienta, co? Có¿, od czasu do czasu trafiaj¹ siê ma³e rarytasy... o, na przyk³ad to cacko. (Pokazuje ci coœ... dziwnego) Przedwojenny autentyk. Niez³y sprzêt, nie?}
 {423}{}{Eee... JAKIŒ sprzêt, na pewno. Mogê siê mu bli¿ej przyjrzeæ?}
 {424}{}{Jasne, ale interesuje mnie coœ innego...}
 {425}{}{To nie dla mnie. Do widzenia.}
@@ -129,11 +129,11 @@
 {482}{}{Coœ jeszcze?}
 {485}{}{Tak interesuje mnie jeszcze coœ...}
 {486}{}{Nie dzisiaj, dziêki.}
-{495}{}{(Mruga zaskoczony, œmieje siê.) Ha ha! Nie, nie... To inny rodzaj broni! Oczywiœcie chêtnie rzuci³bym na nie okiem. Sprawdzi³ si³ê ognia, zasiêg, szybkostrzelnoœæ... (Patrzy przed siebie, wzdycha.)}
+{495}{eld35}{(Mruga zaskoczony, œmieje siê.) Ha ha! Nie, nie... To inny rodzaj broni! Oczywiœcie chêtnie rzuci³bym na nie okiem. Sprawdzi³ si³ê ognia, zasiêg, szybkostrzelnoœæ... (Patrzy przed siebie, wzdycha.)}
 {496}{}{A jeœli zdobêdê dla ciebie takie cacko?}
 {497}{}{Zgadza siê, taka broñ to prawdziwy skarb. Interesuje mnie coœ jeszcze...}
 {498}{}{No trudno. Dziêki, Eldridge.}
-{505}{}{(Przygl¹da ci siê, jakby zastanawia³ siê, czy mo¿na ci ufaæ) Có¿, nie odmówi³bym... gdyby ci siê uda³o zrobiæ to po cichu. Zap³aci³bym ci uczciw¹ sumkê... (marszczy brew) ...jeœli uda³oby ci siê za³atwiæ to dyskretnie.}
+{505}{eld36}{(Przygl¹da ci siê, jakby zastanawia³ siê, czy mo¿na ci ufaæ) Có¿, nie odmówi³bym... gdyby ci siê uda³o zrobiæ to po cichu. Zap³aci³bym ci uczciw¹ sumkê... (marszczy brew) ...jeœli uda³oby ci siê za³atwiæ to dyskretnie.}
 {506}{}{Nie ma sprawy... Mam jeden przy sobie. Proszê bardzo.}
 {507}{}{Mo¿esz na mnie liczyæ, ale najpierw chcê jeszcze coœ za³atwiæ...}
 {508}{}{Zapomnijmy o tym. Mo¿e móg³byœ mi pomóc w czymœ jeszcze...}
@@ -144,7 +144,7 @@
 {522}{}{(Daje ci garœæ ¿etonów, bierze pistolet) Cholera... dziwny sprzêt, nie? (Ogl¹da lufê) Hmmm...}
 {523}{}{Interesuje mnie coœ jeszcze...}
 {524}{}{Mi³o robiæ z tob¹ interesy, Eldridge. Trzymaj siê.}
-{530}{}{(Eldridge ogl¹da ciê od stóp do g³ów, zaczyna mówiæ z szacunkiem) Oczywiœcie. Poka¿ê ci moj¹ ofertê specjaln¹... oczywiœcie za ni¿sz¹ cenê.}
+{530}{eld39}{(Eldridge ogl¹da ciê od stóp do g³ów, zaczyna mówiæ z szacunkiem) Oczywiœcie. Poka¿ê ci moj¹ ofertê specjaln¹... oczywiœcie za ni¿sz¹ cenê.}
 {532}{}{Prawdê mówi¹c, interesuje mnie coœ jeszcze...}
 {533}{}{Niewa¿ne. Wrócê innym razem.}
 {545}{eld68}{Zamknijcie siê, cholerne kundle!!!}
@@ -171,8 +171,18 @@
 {800}{}{Dostarczasz pistolet Eldridgeowi.}
 {801}{eld40}{Hej, czy ja ci wygl¹dam na magika? Musisz mieæ broñ, ¿eby j¹ modyfikowaæ. A teraz idŸ ju¿ st¹d i znajdŸ coœ co mogê ulepszyæ...Phi!}
 {802}{eld41}{Wróæ z pieniêdzmi.}
-{1340}{}{Jasna sprawa. (Obrzuca spojrzeniem twoje wyposa¿enie) Ale chyba nie masz przy sobie nic, co móg³bym przerobiæ. Przynieœ jakieœ dziewicze... eee, "normalne" pistolety i karabiny, to zobaczê co siê da zrobiæ.}
+{1340}{eld42}{Jasna sprawa. (Obrzuca spojrzeniem twoje wyposa¿enie) Ale chyba nie masz przy sobie nic, co móg³bym przerobiæ. Przynieœ jakieœ dziewicze... eee, "normalne" pistolety i karabiny, to zobaczê co siê da zrobiæ.}
 {1345}{}{W porz¹dku. Interesuje mnie coœ jeszcze...}
 {1346}{}{Tak zrobiê. Do widzenia.}
 {5256}{}{... kaza³ mi do ciebie zajrzeæ. Powiedzia³, ¿e mo¿esz mnie "zaopatrzyæ".}
 {5500}{}{.}
+
+{245}{eld4}{Witaj ponownie, bohaterze! Œwietna robota w Enklawie... nie ma co - ¿yjemy wy³¹cznie dziêki tobie. Piêknie dziêkujê. Jak coœ ci wpadnie w oko, daj znaæ. Porozmawiamy o *specjalnej* zni¿ce, jasne?}
+{313}{eld11}{Jules ciê przys³a³, tak? Najwy¿szy czas, ¿eby ten sukinsyn wzi¹³ siê do roboty... I co mogê dla pana zrobiæ?}
+{314}{eld12}{Jules ciê przys³a³, tak? Najwy¿szy czas, ¿eby ten skurwiel wzi¹³ siê do roboty... przepraszam za ³acinê. Co mogê dla pani zrobiæ?}
+{483}{eld33}{(Widz¹c, ¿e wyci¹gasz pieni¹dze uœmiecha siê i zaciera rêce) Œwietnie, proszê bardzo. Coœ jeszcze?}
+{484}{eld34}{(Zastanawia siê przez chwilê, obserwuje ciê, kiwa g³ow¹) No dobra... Znaj moje dobre serce. (Daje ci modu³, bierze pieni¹dze.) Coœ jeszcze?}
+{525}{eld37}{A niech mnie mole ze¿r¹! (Daje ci garœæ ¿etonów, bierze pistolet) Cholera... dziwny sprzêt, nie? (Ogl¹da lufê) Hmmm...}
+{526}{eld38}{Jasny szlag! Zgodnie z umow¹, oto nagroda za twoje trudy... (Daje ci garœæ ¿etonów, bierze pistolet) Cholera... dziwny sprzêt, nie? (Ogl¹da lufê) Hmmm...}
+{602}{eld83}{Ch³opcze, zamkniête... Wiêc sugerujê wyniesienie siê st¹d, zanim ciê rozwalê.}
+{603}{eld84}{Panienko, zamkniête... Wiêc sugerujê wyniesienie siê st¹d, zanim ciê rozwalê.}

@@ -143,3 +143,5 @@
 {242}{moore38}{Ki kell tárnunk Menedékváros kapuit és befogadni a külvilágot!}
 {243}{moore39}{Osztozzunk a javainkban!}
 {244}{moore40}{Nem hallod a falakon kívüliek jajveszékelését?}
+
+{2116}{moore3}{Igen! Itt az idõ, hogy meghalljuk eme falakon kívül élõ rokonaink jajveszékelését és beengedjük õket. Több, mint elég erõforrás áll a rendelkezésünkre, hogy befogadjuk és etessük testvéreinket. Hisz' nem kell gazdagnak lennünk, ha oly HATALMAS odakint a szegénység.}

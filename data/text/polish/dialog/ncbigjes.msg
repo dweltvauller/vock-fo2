@@ -233,3 +233,6 @@
 {1291}{}{Bardzo dobrze. Interesuje ciê kupno niewolników?}
 {1621}{}{A wiêc... dobrze. Zrobiê to.}
 {5268}{}{?!! No TO CHOD, SPRÓBUJ SZCZÊŒCIA, T£USTY SKURWYSY...}
+
+{1335}{bgjes19}{(Przygl¹da ci siê) Nie... znam ciê, ale ciê... wys³ucham. (Ociera pot z czo³a) Masz niewolników na sprzeda¿?}
+{1680}{bgjes68}{Tak s³ysza³em. (Kiwa g³ow¹ z uznaniem) Uda³o... ci siê. Nie pomyli³em siê ufaj¹c ci. Oto... twoja zap³ata. Piêæset... dolców. I... zbrojê oraz broñ, która ci siê... przyda.}

@@ -37,11 +37,11 @@
 {1200}{dogr2}{Ouaf ? <Boing> Scratch ?}
 {1300}{dogr3}{<Clic> ::Gémissements::}
 {1400}{dogr8}{Oua-houuuuuuuuu ! <Clic-clic> Oua-houuuuuuuuu !}
-{1500}{}{Ii-bii-dii-bii-ii-bii-dii-bii !}
-{1600}{}{Certainement, je le range.}
-{1700}{}{Ouaf ouaf réglage de la distance sur proche !}
-{1800}{}{Ouaf ouaf réglage de la distance sur moyenne !}
-{1900}{}{Ouaf ouaf réglage de la distance sur éloignée !}
+{1500}{dogr9}{Ii-bii-dii-bii-ii-bii-dii-bii !}
+{1600}{dogr10}{Certainement, je le range.}
+{1700}{dogr11}{Ouaf ouaf réglage de la distance sur proche !}
+{1800}{dogr12}{Ouaf ouaf réglage de la distance sur moyenne !}
+{1900}{dogr13}{Ouaf ouaf réglage de la distance sur éloignée !}
 {2000}{dogr14}{<Fffffrrrrr...> Je suis pas Daggit.}
 {2100}{dogr32}{GRRR OAUF !}
 {2200}{dogr4}{Ouaf ! Hou-hou-hou- <Clic> Ouaf ?}

@@ -162,3 +162,5 @@
 {261}{}{Sin agujas no hay forma, cómo no. Me arriesgaré.}
 {262}{curl47}{Nunca lograrás salvar a tu pueblo a menos que estés vacunada. ¿Cuál es el problema? ¿Le temes a un pequeño pinchazo?}
 {263}{}{No, supongo que no. Mientras no te vea hacerlo. ¡Caramba! Entonces, ¿qué ocurrirá cuando la toxina VEF se libere?}
+
+{2246}{curl44}{Cuando las estrellas arrojaron sus lanzas, y mojaron el cielo con sus lágrimas, ¿sonrió al contemplar su obra? ¿Aquel que hizo al cordero, te hizo a ti?}

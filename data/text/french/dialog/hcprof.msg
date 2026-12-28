@@ -46,7 +46,7 @@
 {145}{}{Très bien, très bien. Bon, j'aimerais confronter mes connaissances à celle du radscorpion.}
 {146}{}{Très bien, je te crois. Je vais m'en aller maintenant.}
 {147}{prof13}{Comment... comment as-tu pu tuer mon radscorpion ? J'étais proche... si proche...}
-{148}{}{Dégage !}
+{148}{}{[S'en aller en traînant les pieds]}
 {200}{}{Wou hou! Fais mieux que ça, M. Exosquelette.}
 {201}{}{Woooouuu Hoouu !}
 {202}{}{Saleté !}
@@ -78,3 +78,5 @@
 {405}{}{Echec et mat !}
 {406}{scorp2}{::Tricheur:: Tuer plante ! <Clic clac clic>}
 {407}{}{Tu as prouvé que tu peux surpasser un radscorpion plus intelligent que toi.}
+
+{1103}{prof12}{Encore toi ? Qu'est-ce tu veux ? Allez, accouche, j'ai pas qu'ça à faire !}

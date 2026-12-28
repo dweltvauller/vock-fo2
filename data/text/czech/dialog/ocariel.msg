@@ -26,31 +26,31 @@
 {125}{}{}
 {126}{ariel5}{Tak dobøe.}
 {127}{ariel6}{Co chceš vìdìt?}
-{128}{}{Ty vìzeò?}
+{128}{female_addressee}{Ty vìzeòkynì?}
 {129}{}{Páraèi s ty zacházet dobøe?}
 {130}{}{Chtít odejít?}
 {131}{}{Tak proè ty smutná?}
 {132}{}{Jak ty sem dostala?}
 {133}{}{Muset teï jít.}
-{134}{}{Jsi tu vìzeò?}
+{134}{female_addressee}{Jsi tu vìzeòkynì?}
 {135}{}{Zachází s tebou páraèi dobøe?}
 {136}{}{Chtìla bys opustit vault?}
 {137}{}{Povìz, Ariel, proè jsi tak smutná?}
 {138}{}{Jak ses dostala do Vaultu?}
 {139}{}{U musím jít.}
-{140}{}{Ne, mùu odejít kdy chci. Páraèi mi to dali jasnì najevo. Nikoho tu nedrí proti jeho vùli, alespoò co já vím.}
+{140}{ariel7}{Ne, mùu odejít kdy chci. Páraèi mi to dali jasnì najevo. Nikoho tu nedrí proti jeho vùli, alespoò co já vím.}
 {141}{}{Eh, dobøe.}
 {142}{}{Chápat. Já jít.}
 {143}{}{Aha.}
 {144}{}{Myslím, e leš, ty dìvko!}
 {145}{}{Chápu. Pokud by ti to nevadilo, chci se zeptat ještì na pár vìcí.}
-{146}{}{Ano. Poskytují mi jídlo, vodu, pøístøeší a ochranu. Cítím se tady bezpeènì a to je víc, ne bych si mohla kdy pøát.}
+{146}{ariel8}{Ano. Poskytují mi jídlo, vodu, pøístøeší a ochranu. Cítím se tady bezpeènì a to je víc, ne bych si mohla kdy pøát.}
 {147}{}{Dobøe. Muset u jít.}
 {148}{}{Dobøe. Ptát další.}
 {149}{}{Aha. Chci se ještì na nìco zeptat.}
 {150}{}{Dobøe, tak teï nìco úplnì jiného.}
 {151}{}{No bezva. Ještìrkofil.}
-{152}{}{Uvaovala jsem o tom, ale musím øíct, e ne. Cítím se tu bezpeènìji ne kdekoliv jinde, kde jsem kdy ila. Stıská se mi po spoleènosti lidí, jako jsem já, ale doufám, e sem pøijdou další takoví lidé a moje potøeba tak bude ukojena.}
+{152}{ariel9}{Uvaovala jsem o tom, ale musím øíct, e ne. Cítím se tu bezpeènìji ne kdekoliv jinde, kde jsem kdy ila. Stıská se mi po spoleènosti lidí, jako jsem já, ale doufám, e sem pøijdou další takoví lidé a moje potøeba tak bude ukojena.}
 {153}{}{Já jít. Pápá.}
 {154}{}{Øíct víc.}
 {155}{}{Bezva, pro mì za mì tady klidnì shnij.}
@@ -63,7 +63,7 @@
 {162}{}{To naštve. Ještì se uvidíme.}
 {163}{}{Tak u to chodí, e lidi chcípaj. Obvykle kdy jsem poblí já.}
 {164}{ariel11}{U jsem ti o tom nájezdu øíkala. Stalo se to pøi nìm.}
-{165}{}{Mùj manel a já jsme cestovali s karavanou do NCR. Chtìli jsme zaèít novı ivot pro sebe i naši dceru Sandy. Bohuel byla karavana jedné noci pøepadena nájezdníky. Byli neskuteènì brutální. Zabili kadého: mue, eny, dìti. Rand, mùj manel, zemøel, kdy se pokoušel ochránit mì a Sandy. U jsme mìly na kahánku, kdy se v poslední chvíli stal zázrak. }
+{165}{ariel12}{Mùj manel a já jsme cestovali s karavanou do NCR. Chtìli jsme zaèít novı ivot pro sebe i naši dceru Sandy. Bohuel byla karavana jedné noci pøepadena nájezdníky. Byli neskuteènì brutální. Zabili kadého: mue, eny, dìti. Rand, mùj manel, zemøel, kdy se pokoušel ochránit mì a Sandy. U jsme mìly na kahánku, kdy se v poslední chvíli stal zázrak. }
 {166}{}{Eh... páni.}
 {167}{}{Já rád ty a malá v poøádek.}
 {168}{}{Já padat odsud. Ahoj.}
@@ -78,4 +78,4 @@
 {177}{}{Èau.}
 {178}{}{.}
 {179}{}{. Ano, jsem tu teprve chvíli.}
-{180}{}{Drela jsem Sandy za zády, aby byla co nejdál od toho monstra, co zastøelilo Randa. Stál hned vedle jeho mrtvoly a zaèal se smát, kdy mi namíøil svoji zbraò na hlavu. Náhle se ze tmy vynoøil obrovskı paøát, chytil ho zezadu a... no, díky bohu, e Sandy nevidìla, co se stalo potom. Kadopádnì, nájezdníci byli vyhlazeni skupinou tìchto páraèù. Ten, co zachránil mì i Sandy, stál vedle mì a mluvil se mnou. Neustále mì ujišoval, e jsem v bezpeèí a e je mu líto, e nemohli pøijít døív, aby nám pomohli. Potom nás vzali sem.}
+{180}{ariel13}{Drela jsem Sandy za zády, aby byla co nejdál od toho monstra, co zastøelilo Randa. Stál hned vedle jeho mrtvoly a zaèal se smát, kdy mi namíøil svoji zbraò na hlavu. Náhle se ze tmy vynoøil obrovskı paøát, chytil ho zezadu a... no, díky bohu, e Sandy nevidìla, co se stalo potom. Kadopádnì, nájezdníci byli vyhlazeni skupinou tìchto páraèù. Ten, co zachránil mì i Sandy, stál vedle mì a mluvil se mnou. Neustále mì ujišoval, e jsem v bezpeèí a e je mu líto, e nemohli pøijít døív, aby nám pomohli. Potom nás vzali sem.}

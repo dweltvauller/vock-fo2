@@ -6,16 +6,16 @@
  unberechenbar zu sein scheint.}
 {104}{}{Sie hat weiche Gesichtszüge und ihre Augen sehen hinreißend aus.}
 {150}{}{Es ist nicht nett, mich so anzustarren.}
-{200}{}{Vor dir befindet sich ein Behälter, gefüllt mit eiskaltem Wasser, das
+{200}{kit1}{Vor dir befindet sich ein Behälter, gefüllt mit eiskaltem Wasser, das
  langsam durch ein gewundenes Rohr abfließt. Du erkennst, dass sich eine Frau darin
  befindet. Völlig nackt liegt sie da und keucht vor sich hin. Nach kurzem Umsehen
  entdeckst du ein paar Klamotten in einem, in der Nähe befindlichen Spind, die du
  ihr überwirfst um sie etwas zu wärmen.}
 {201}{}{Oha. Das muss ja ein krasser Trip gewesen sein, geht's dir gut?}
-{202}{}{J-Ja, das Le-le-lebenserhaltungssystem hat meine K-Körper-te-temperatur
+{202}{kit2}{J-Ja, das Le-le-lebenserhaltungssystem hat meine K-Körper-te-temperatur
  wiederhergestellt.}
 {203}{}{Na ja, noch nicht völlig, wie mir scheint.}
-{204}{}{(Du lässt ihr ein wenig Zeit, bis ihre Zähne aufgehört haben zu klappern.
+{204}{kit3}{(Du lässt ihr ein wenig Zeit, bis ihre Zähne aufgehört haben zu klappern.
  Sie erholt sich viel schneller, als du erwartet hast und blickt mit einer
  unerwarteten Ernsthaftigkeit zu dir auf.) Ist... es vorbei?}
 {205}{}{Ist was vorbei?}
@@ -26,14 +26,14 @@
  angefangen hatte.}
 {210}{kit6}{(Sie wischt sich ein paar nasse Haare aus dem Gesicht. Du bemerkst dass ein Auge braun wie Sandstein ist, während das andere grün wie ein Smaragd leuchtet.) Wer hat gewonnen?}
 {211}{}{Keiner.}
-{212}{}{(Sie blickt dich ausdruckslos an. Du bemerkst, dass sie sehr gut aussieht,
+{212}{kit7}{(Sie blickt dich ausdruckslos an. Du bemerkst, dass sie sehr gut aussieht,
  für jemand der gerade aus einem Eisblock aufgetaut wurde.)}
 {213}{}{Ich denke, wenn 90% der Welt knusprig braun gebrannt wurde, gibt es keinen
  klaren Sieger. Ich mein, da war nicht mehr viel übrig, das es wert war zu gewinnen.}
-{214}{}{Was... Was für ein Datum ist heute? Welches Jahr? Befinden wir uns immer
+{214}{kit8}{Was... Was für ein Datum ist heute? Welches Jahr? Befinden wir uns immer
  noch im Jahr 2077?}
 {215}{}{Nein, verdammt. (Du zeigst ihr das Datum auf dem Kalender deines PIPBoy.)}
-{216}{}{(Sie starrt auf den flimmernden Bildschirm und wirkt dabei wie eingefroren,
+{216}{kit9}{(Sie starrt auf den flimmernden Bildschirm und wirkt dabei wie eingefroren,
  so als ob sie den Tank nie verlassen hätte.)}
 {217}{}{Alles okay?}
 {218}{kit10}{Mein Gott. Ich glaube es einfach nicht. Ich war über ein Jahrhundert lang in diesem Ding?}
@@ -48,13 +48,13 @@
  begegnet. Eins führte dann zum anderen.}
 {225}{kit13}{Du meinst, du arbeitest nicht einmal hier?}
 {226}{}{So ist es.}
-{227}{}{Dann wäre ich also noch viel länger in diesem Ding gefangen gewesen, wenn
+{227}{kit14}{Dann wäre ich also noch viel länger in diesem Ding gefangen gewesen, wenn
  du nicht vorbei gekommen wärst, vielleicht für immer. (Sie zieht sich eines der
  T-Shirts über, mit der du sie eingewickelt hattest.) Wie sieht die Welt da draußen
  jetzt aus? Du sagtest 90% davon sind zerstört?}
 {228}{}{Es ist nur noch Ödland. Ehrlich gesagt könnte es Jahrhunderte dauern bevor
  sich die Natur auch nur annähernd beginnt zu erholen.}
-{229}{}{Das habe ich mir fast gedacht, noch bevor du es aussprachst aber ich wollte
+{229}{kit15}{Das habe ich mir fast gedacht, noch bevor du es aussprachst aber ich wollte
  es... wollte es einfach von jemand anderem hören. Aber wahrscheinlich ist es nicht
  wirklich so schlimm, wie ich es mir vorstelle. (Sie klingt nicht gerade so, als
  wäre sie von ihren eigenen Worten überzeugt.)}
@@ -64,23 +64,23 @@
 {233}{}{. Wie lautet deiner?}
 {234}{kit17}{Du kannst mich Kitsune nennen.}
 {235}{}{Kitsune, warum hat man dich in diesem Behälter eingefroren?}
-{236}{}{Ich bin mir nicht ganz sicher. Sie wussten, dass der Krieg kommen würde also
+{236}{kit18}{Ich bin mir nicht ganz sicher. Sie wussten, dass der Krieg kommen würde also
  steckten sie mich in einen Preservator, wie all die anderen.}
 {237}{}{Hast du irgendeine Ahnung, was das hier für ein Ort ist?}
-{238}{}{Soweit ich weiß, ist dies eine Abteilung der amerikanischen
+{238}{kit19}{Soweit ich weiß, ist dies eine Abteilung der amerikanischen
  Umweltschutzbehörde. Ich befand mich in Arizona, als der Krieg ausbrach. Man
  brachte mich gleich darauf hierher.}
 {239}{}{Was hast du vor dem Krieg gemacht, Kitsune?}
 {240}{kit20}{Ich war Hausfrau und war mit einem Ratsangehörigen verheiratet. Davor habe ich Berichte für verschiedene Zeitungen geschrieben. Es war nicht gerade das, was man ein aufregendes Leben nennen könnte.}
 {241}{}{Was geschah mit deinem Ehemann?}
-{242}{}{Ich weiß nicht. Wahrscheinlich ist er einer der Millionen Opfer. Ich
+{242}{kit21}{Ich weiß nicht. Wahrscheinlich ist er einer der Millionen Opfer. Ich
  bezweifle, dass es irgendeiner meiner Angehörigen geschafft hat den Krieg zu
  überleben.}
 {245}{}{Also, wenn du mir die Wahl lässt, bei dem schönen Anblick... (ein Grinser kommt dir aus)}
 {246}{kit22}{(Sie starrt dich zornig an.)}
 {247}{}{Oh, Ich meine, natürlich helfe ich dir auf. (Du hilfst ihr auf die Beine.)}
 {250}{}{Was willst du jetzt machen?}
-{251}{}{Ich weiß es nicht. Was macht man, wenn man über ein Jahrhundert lang
+{251}{kit23}{Ich weiß es nicht. Was macht man, wenn man über ein Jahrhundert lang
  eingefroren war? Selbst Bären schlafen nicht so lange. Die Welt da draußen ist
  nicht die, die ich einmal kannte. Ich weiß nicht ob ich es ertragen könnte zu
  sehen, was daraus geworden ist.}
@@ -88,16 +88,16 @@
  leben. Du verschwendest es nur, wenn du hier bleibst. Komm mit mir und vielleicht
  können wir was draus machen.}
 {253}{}{Es sieht nicht so aus als hättest du eine große Wahl. Du kannst hier bleiben und verrotten, oder du kommst mit mir. Es liegt an dir.}
-{260}{}{Du hast recht. Ich könnte wieder in diesen Behälter steigen und noch mal
+{260}{kit24}{Du hast recht. Ich könnte wieder in diesen Behälter steigen und noch mal
  hundert Jahre schlafen, aber ich schätze, das wäre irgendwie feige. Ich will mit
  meinen eigenen Augen sehen, was aus dieser Welt geworden ist, und dabei helfen, sie
  wieder aufzubauen.}
 {261}{}{Na dann los. Lass uns erstmal ein schönes Brahminsteak suchen.}
 {262}{kit97}{Ich hoffe für dich, dass ich das nicht bereuen werde.}
-{270}{}{Vergiss es. Über hundert Jahre lang geht das nun schon so. Was veranlasst
+{270}{kit25}{Vergiss es. Über hundert Jahre lang geht das nun schon so. Was veranlasst
  dich zu glauben, dass wir daran jetzt etwas ändern können?}
 {271}{}{Ich werde zurück kommen. Vielleicht änderst du deine Meinung noch.}
-{272}{}{Vielleicht. Aber verlass dich nicht darauf. Ich sollte mich einfach wieder
+{272}{kit26}{Vielleicht. Aber verlass dich nicht darauf. Ich sollte mich einfach wieder
  einfrieren und noch mal hundert Jahre schlafen.}
 {280}{}{Was wenn diese Maschinen plötzlich versagen? Du würdest sterben und
  wüsstest nicht einmal, ob die Welt die sich einst in die Luft gejagt hat
@@ -109,14 +109,14 @@
  aus betrachtet sind wir alle organische Maschinen die denken, reden und fühlen,
  weil sie aus Fleisch und chemischen Komponenten bestehen. Was wenn es nach dem Tod
  nichts mehr gibt - wir fahren herunter wie Computer - und dies hier alles ist was du hast?}
-{283}{}{Ich werde lieber mein Glück in dieser Kryokammer versuchen als in
+{283}{kit28}{Ich werde lieber mein Glück in dieser Kryokammer versuchen als in
  diesem Ödland herum zu wandern.}
 {284}{}{Ach wirklich? Du scheinst dir da allerdings selber nicht mehr so sicher zu sein.}
-{285}{}{(Kitsune denkt eine Weile über deine Worte nach. Schließlich schaut sie dir
+{285}{kit29}{(Kitsune denkt eine Weile über deine Worte nach. Schließlich schaut sie dir
  direkt in die Augen.) Ich kann nicht abstreiten, dass das ein Argument ist.
  Vielleicht... vielleicht werde ich mein Glück mit dir versuchen.}
 {286}{}{Gut, dann lass uns hier abhauen. Es wird Zeit diesen Platz hinter uns zu lassen.}
-{287}{}{Ich denke wirklich, ich sollte es alleine probieren. Ich war schon immer
+{287}{kit30}{Ich denke wirklich, ich sollte es alleine probieren. Ich war schon immer
  eine unabhängige Frau. Es sollte mir also nicht allzu schwer fallen, mich zurecht
  zu finden. Vieles hat sich geändert, während ich weg war und das will ich mir
  lieber selbst ansehen. Danke dass du mich aufgetaut hast. Alles Gute!}
@@ -132,9 +132,9 @@
  gelegt wurdest.}
 {311}{kit37}{Warum kümmert dich das? Das ist Vergangenheit.}
 {312}{}{Wir reisen zusammen und ich möchte gerne mehr über dich erfahren.}
-{313}{}{[Seufzt] Na schön, wenn du's unbedingt wissen willst. Ich könnte damit
+{313}{kit38}{[Seufzt] Na schön, wenn du's unbedingt wissen willst. Ich könnte damit
  beginnen, dass ich praktisch als Spionin geboren wurde.}
-{314}{}{Mein Vater entstammte einer Familie der es niemals gefallen hat, wie unser
+{314}{kit39}{Mein Vater entstammte einer Familie der es niemals gefallen hat, wie unser
  Land regiert wurde. Natürlich regten sie sich viel darüber auf aber wirklich etwas
  dagegen unternehmen wollte keiner. Mein Vater war da anders. Er wurde in Beijing
  geboren. Die wichtigsten Aspekte seiner Ausbildung wurden ihm jedoch hier, in den
@@ -144,13 +144,13 @@
 {315}{}{Und die Chinesen bemerkten nichts davon?}
 {316}{kit40}{Er arbeitete 38 Jahre lang beim Ministerium für Landwirtschaft.}
 {317}{}{Also wo kommst du ins Spiel?}
-{318}{}{Eine Funktionärin, für die mein Vater arbeitete, erwischte ihn, wie er
+{318}{kit41}{Eine Funktionärin, für die mein Vater arbeitete, erwischte ihn, wie er
  gerade Kopien geheimer Dokumente machte.}
 {319}{}{Das kann nicht gut gewesen sein.}
-{320}{}{Es ging nicht allzu schlimm aus. In politischen Fragen dachten sie ähnlich
+{320}{kit42}{Es ging nicht allzu schlimm aus. In politischen Fragen dachten sie ähnlich
  und innerhalb der nächsten paar Monate waren sie verheiratet.}
 {321}{}{Manche Typen haben einfach nur Glück, oder nicht?}
-{322}{}{Sie bekamen mich ein Jahr später. Ich wurde hinter einer Fassade eines
+{322}{kit43}{Sie bekamen mich ein Jahr später. Ich wurde hinter einer Fassade eines
  Patrioten erzogen. In der Schule schrieb ich Aufsätze darüber, wie stark ein
  vereinigtes China wäre und wie wir damit fortfahren müssten die soziale
  Gleichgestelltheit voranzutreiben. Als ich älter wurde schrieb ich dann für
@@ -158,13 +158,13 @@
 {323}{}{Das ist ne Menge Information auf einmal aber mach weiter.}
 {324}{}{Deine Eltern müssen ganz schön was auf sich genommen haben um
  sicherzustellen, dass keiner dahinter kam, wem ihre wahre Loyalität galt.}
-{325}{}{Jede Kriegsführung beruht auf Täuschungen und Betrug. Meine Eltern liebten
+{325}{kit44}{Jede Kriegsführung beruht auf Täuschungen und Betrug. Meine Eltern liebten
  ihr Land. Sie hassten einfach nur die Leute, die es regierten und dachten es wäre
  besser dran, wenn es demokratisch geführt werden würde. So wie sie es sahen
  betrogen sie nicht China selbst - sie arbeiteten gegen eine Regierung, die wie
  sie meinten nicht gut für das Land sei.}
 {326}{}{Ja?}
-{327}{}{Ich heiratete einen Beamten, der für das Verteidigungsministerium arbeitete. Ich nahm ihn, da er, im Gegensatz zu vielen anderen, bereitwillig
+{327}{kit45}{Ich heiratete einen Beamten, der für das Verteidigungsministerium arbeitete. Ich nahm ihn, da er, im Gegensatz zu vielen anderen, bereitwillig
  über seine Arbeit sprach. So konnte ich die pflichtbewusste Hausfrau spielen, während ich hinter seinem Rücken geheime Informationen an meinem amerikanischen Kontaktmann weitergab. Aber dann wurde es etwas kompliziert.}
 {328}{}{Warum?}
 {329}{kit46}{Dr. Raynard Muldrake, ein alter Arbeitskollege von meinem Vater aus den Staaten, bat meinem Vater um ein privates Treffen. Aber mein Vater war Gesundheitlich nicht in der Verfassung um nach Amerika zu reisen, daher sollte ich mich mit Dr. Muldrake treffen.}
@@ -192,17 +192,17 @@
  gegenseitig in die Luft gejagt. Es war nur eine Frage der Zeit.}
 {353}{kit57}{Menschen sind das schlimmste was es gibt.}
 {354}{}{Also ich persönlich halte mich nicht gerade für sehr schlecht.}
-{355}{}{Die Natur versucht schon seit Jahrtausenden uns auszuradieren. All diese
+{355}{kit58}{Die Natur versucht schon seit Jahrtausenden uns auszuradieren. All diese
  neuen Krankheiten und Naturkatastrophen. Wir sind so eine Art evolutionäres
  Missgeschick. Vielleicht entstanden wir zu früh oder waren eigentlich überhaupt
  nicht dafür vorgesehen zu entstehen. Wir haben diesem Planeten mehr Schaden
  zugefügt als irgendetwas anderes.}
 {356}{}{Aber wir können es wieder gut machen. Das ist das besondere an uns.}
-{357}{}{Du hast eine bemerkenswerte Art, jemanden zu beruhigen. Danke, dass du mir
+{357}{kit59}{Du hast eine bemerkenswerte Art, jemanden zu beruhigen. Danke, dass du mir
  zugehört hast. Ich fühle mich fast schon so als könnte ich weitermachen.}
 {360}{}{Sag mal, da du ja eine Spionin warst hat man dich doch bestimmt in der
  Diebeskunst ausgebildet. Kannst du mir irgendetwas davon beibringen?}
-{361}{}{Ja, ich hab Erfahrungen im Schleichen, Schlösser öffnen und Stehlen. Hier,
+{361}{kit60}{Ja, ich hab Erfahrungen im Schleichen, Schlösser öffnen und Stehlen. Hier,
  ich zeig dir ein paar Dinge, die in den Büchern nicht gelehrt werden.}
 {362}{kit61}{Jetzt kannst du's. Vergiss nicht, Übung macht den Meister.}
 {363}{}{Hey, danke. Ich denke, wir können jetzt gehn.}
@@ -211,16 +211,16 @@
 {372}{}{Sie haben unterschiedliche Farben.}
 {373}{}{Wie heißt das noch mal... Heterochromie? Ist es das was du hast? Wie diese
  Katzen, die unterschiedlich farbige Augen haben?}
-{374}{}{Bei mir hat es keine natürliche Ursache. Das linke Auge gehörte
+{374}{kit63}{Bei mir hat es keine natürliche Ursache. Das linke Auge gehörte
  ursprünglich nicht mir. Ich verlor mein altes bei einem Unfall und ich habe das bis
  jetzt nicht wirklich zu würdigen gewusst.}
 {375}{}{Was meinst du damit?}
-{376}{}{Seit der Transplantation hatte ich immer das Gefühl dass ich die Vergangenheit
+{376}{kit64}{Seit der Transplantation hatte ich immer das Gefühl dass ich die Vergangenheit
  in einem Auge, und die Gegenwart im anderen sehe. Jetzt mehr denn je zuvor.
  Und das gibt mir die Kraft weiterzumachen und nicht aufzugeben.}
 {377}{}{Wir alle haben unsere eigene Art mit den Dingen fertig zu werden.}
 {410}{kit65}{Was willst du wissen?}
-{411}{}{Ich habe einen schwarzen Gürtel in San Shou. Ich kann jemanden zu Tode
+{411}{kit66}{Ich habe einen schwarzen Gürtel in San Shou. Ich kann jemanden zu Tode
  stechen, wenn es die Situation erfordert. Mit Pistolen, Gewehren und so was kann
  ich ganz gut umgehen.}
 {420}{}{Wir müssen unseren Abstand zueinander ändern.}
@@ -235,22 +235,22 @@
 {431}{kit72}{Ich werd einfach etwas Solitär oder so was spielen bis du zurück bist.}
 {432}{kit73}{Sicherlich ich finde etwas, um mir die Zeit zu vertreiben, während du weg bist.}
 {440}{kit74}{Wann immer du mich brauchst.}
-{441}{}{Schön, dass du wieder da bist. Ich habe schon Vorsprechen organisiert aber
+{441}{kit75}{Schön, dass du wieder da bist. Ich habe schon Vorsprechen organisiert aber
  konnte einfach keine geeignete Gruppe finden.}
 {442}{kit76}{Vermisst du meine Gesellschaft?}
 {443}{kit77}{Na? Plagt dich dein Gewissen, weil du ohne mich weiter gezogen bist?}
 {444}{kit78}{Ich dachte schon du würdest nie zurückkommen.}
-{445}{}{Wird auch langsam Zeit. Im alten China hätte dich deine Säumigkeit das
+{445}{kit79}{Wird auch langsam Zeit. Im alten China hätte dich deine Säumigkeit das
  Leben gekostet und man hätte dich gehängt, ausgenommen und gevierteilt.}
 {446}{kit80}{Hey, ich habe gerade an dich gedacht.}
-{450}{}{Du hast deine Zeit bestimmt gut genutzt um das zu machen, was auch immer du
+{450}{kit81}{Du hast deine Zeit bestimmt gut genutzt um das zu machen, was auch immer du
  ohne mich gemacht hast.}
 {451}{kit82}{Schön wieder unterwegs zu sein.}
 {452}{kit83}{Wohin gehts?}
 {453}{kit84}{Also, wo geht’s hin?}
 {454}{kit85}{Zeig mir den Weg, Skipper.}
 {460}{kit86}{Du hast schon genügend Leute. Du brauchst keine weitere Begleitung.}
-{461}{}{Vielleicht wenn du ein wenig Platz in deiner Gruppe gemacht hast. Ich mag
+{461}{kit87}{Vielleicht wenn du ein wenig Platz in deiner Gruppe gemacht hast. Ich mag
  keine Menschenaufläufe.}
 {462}{kit88}{Bist du bereit mich mitzunehmen?}
 {463}{}{Lass uns gehen.}
@@ -260,31 +260,31 @@
 {490}{kit91}{Hab mich niemals besser gefühlt. Lass uns weitergehn.}
 {491}{kit92}{Ich wurde schon schlimmer zugerichtet. Es sind nur ein paar Kratzer.}
 {492}{kit93}{Mir geht’s gar nicht so schlecht. Nur ein paar Fleischwunden.}
-{493}{}{Ich fühle mich nicht gerade besonders gut. Es fließt mehr Blut aus mir
+{493}{kit94}{Ich fühle mich nicht gerade besonders gut. Es fließt mehr Blut aus mir
  heraus als ich dachte zu besitzen.}
-{494}{}{Ich brauche einen Arzt oder ich werde dich bald nicht mehr unterstützen
+{494}{kit98}{Ich brauche einen Arzt oder ich werde dich bald nicht mehr unterstützen
  können.}
-{495}{}{Kann nicht mehr weitergehen... lass mich zurück oder bring mich zu einem
+{495}{kit99}{Kann nicht mehr weitergehen... lass mich zurück oder bring mich zu einem
  Arzt. Schnell.}
 {500}{kit95}{Wenn du darauf bestehst. Ich kann noch immer den Kopf eines Mannes mit meinen bloßen Händen abreißen.}
-{1000}{}{Ich kann kaum glauben, dass ich über ein Jahrhundert an diesem Ort hier
+{1000}{kit100}{Ich kann kaum glauben, dass ich über ein Jahrhundert an diesem Ort hier
  verbracht habe.}
-{1010}{}{Nimms mir nicht übel, aber das ist nicht gerade der Ort an dem ich geboren
+{1010}{kit101}{Nimms mir nicht übel, aber das ist nicht gerade der Ort an dem ich geboren
  sein möchte.}
 {1020}{kit102}{Das sieht aus wie eine königliche Grabkammer aus dem 15. Jahrhundert.}
 {1030}{kit103}{An diesem Ort riecht es überall nach Kuhdung.}
-{1040}{}{Ich glaube nicht, dass es besonders ratsam wäre hier ohne geeignetes
+{1040}{kit104}{Ich glaube nicht, dass es besonders ratsam wäre hier ohne geeignetes
  Schuhwerk herumzulaufen.}
-{1050}{}{Nicht, dass ich diesen Ort besonders mögen würde, aber ich hab schon
+{1050}{kit105}{Nicht, dass ich diesen Ort besonders mögen würde, aber ich hab schon
  schlimmere Plätze gesehen.}
 {1060}{kit106}{Rustikal. Das gefällt mir.}
 {1070}{kit107}{Dieser Ort könnte direkt aus einem Snuff Film stammen.}
 {1080}{kit108}{Ich kann die Radioaktivität in der Luft förmlich riechen.}
 {1090}{kit109}{Was soll das alles hier darstellen, ein Arbeitslager?}
-{1100}{}{Den Menschen hier drin geht es viel besser als denen da draußen. Die Welt
+{1100}{kit110}{Den Menschen hier drin geht es viel besser als denen da draußen. Die Welt
  hat sich wirklich nicht allzu sehr verändert.}
 {1110}{kit111}{Als welche Art von Bergarbeiterstadt würdest du dies hier bezeichnen?}
-{1120}{}{Nimms mir nicht übel, aber das ist nicht gerade der Ort an dem ich geboren
+{1120}{kit101}{Nimms mir nicht übel, aber das ist nicht gerade der Ort an dem ich geboren
  sein möchte.}
 {1130}{kit113}{Ein guter Ort zum untertauchen, wenn dir das Gesetz auf den Fersen ist.}
 {1140}{kit114}{Ich frage mich, ob es noch andere Bunker wie diesen hier gibt.}
@@ -292,9 +292,9 @@
 {1160}{kit116}{Die halten hier bestimmt nicht nur Kühe...}
 {1170}{kit117}{Überall nur Tod...}
 {1171}{kit118}{Hier würde ich nicht gern vergraben werden.}
-{1180}{}{Wir machen einfach einen Sprung nach vorn und entwickeln uns weiter, ist
+{1180}{kit119}{Wir machen einfach einen Sprung nach vorn und entwickeln uns weiter, ist
  es nicht so?}
-{1190}{}{Solche großen Gebäude habe ich nicht mehr gesehen seit die Route 101
+{1190}{kit120}{Solche großen Gebäude habe ich nicht mehr gesehen seit die Route 101
  geebnet wurde.}
 {1200}{kit121}{Diesen Ort haben sie gut gesichert.}
 {1210}{kit122}{Ich habe von diesen Orten gehört...}
@@ -304,19 +304,19 @@
 {1250}{kit126}{Es ist heiß hier draußen.}
 {1251}{kit127}{Ich schwitze wie ein Schwein.}
 {1252}{kit128}{Ich bin völlig ausgetrocknet.}
-{1253}{}{Ich mag Sand nicht. Er ist rau und hart und irritierend. Ich kann nicht
+{1253}{kit129}{Ich mag Sand nicht. Er ist rau und hart und irritierend. Ich kann nicht
  glauben, dass ich das gerade gesagt habe.}
 {1254}{kit130}{Sulik, kennst du dich mit Regentänzen aus?}
 {1260}{kit131}{Das hier ist so weit von der Zivilisation entfernt wie es nur geht.}
-{1270}{}{Ich bezweifle, dass dieses Wasser drinkbar ist, selbst wenn man das ganze
+{1270}{kit132}{Ich bezweifle, dass dieses Wasser drinkbar ist, selbst wenn man das ganze
  Salz herausfiltern würde.}
 {1271}{kit133}{Jeder Fisch den man in diesen Gewässern findet ist irgendwie mutiert.}
 {1272}{kit134}{Es ist kühl hier draußen.}
 {1273}{kit135}{Hundert Kröten für denjenigen der hier nackt baden geht.}
 {1280}{kit136}{Ich kann hier drinnen nichts sehen.}
-{1281}{}{Dieser Ort riecht schlimm und wenn ich etwas mehr sehen könnte würde er
+{1281}{kit137}{Dieser Ort riecht schlimm und wenn ich etwas mehr sehen könnte würde er
  wahrscheinlich noch schlimmer aussehen.}
-{1282}{}{Vorsicht! Wahrscheinlich versteckt sich da drin irgendetwas ekelhaftes und
+{1282}{kit138}{Vorsicht! Wahrscheinlich versteckt sich da drin irgendetwas ekelhaftes und
  abstoßendes.}
 {1283}{kit139}{Sind das Fledermäuse die ich da höre?}
 {1284}{kit140}{Was machen wir jetzt, du Höhlenforscher?}
@@ -325,18 +325,18 @@
 {1291}{kit143}{Staub zu Staub...}
 {1292}{kit144}{Ich habe an einem Ort wie diesem hier gelebt.}
 {2001}{kit145}{Stören dich meine Augen wirklich so sehr?}
-{2002}{}{Ich könnte jetzt ein Bad in einer dieser heißen Quellen vertragen. Ich
+{2002}{kit146}{Ich könnte jetzt ein Bad in einer dieser heißen Quellen vertragen. Ich
  frage mich ob es noch irgendwo welche gibt.}
 {2003}{kit147}{Ich würde dafür töten jemanden zu finden, mit dem ich Mahjong spielen kann.}
-{2004}{}{Jeder isst und trinkt aber nur ein paar wenige schätzen den Geschmack
+{2004}{kit148}{Jeder isst und trinkt aber nur ein paar wenige schätzen den Geschmack
  überhaupt noch.}
 {2005}{kit149}{Diese Welt ist die Hölle. Und zwar alle dreizehn Stufen davon.}
 {2006}{kit150}{Ich glaube an Gott UND an den Teufel aber ich halte beide auf Abstand.}
 {2007}{kit151}{Leben wir in einem Traum oder sind wir der Traum eines andren?}
 {2008}{kit152}{Ich hasse es, was wir uns selbst angetan haben.}
-{2009}{}{Ich frage mich, wie lange es dauern wird, bis wir uns vollständig von
+{2009}{kit153}{Ich frage mich, wie lange es dauern wird, bis wir uns vollständig von
  diesem Krieg erholt haben.}
-{2010}{}{Wenn uns der Himmel erschaffen hat, dann wird die Erde irgendeine
+{2010}{kit154}{Wenn uns der Himmel erschaffen hat, dann wird die Erde irgendeine
  Verwendung für uns finden.}
 {2011}{kit155}{Bist du durstig? Ich jedenfalls ja.}
 {2012}{kit156}{*Gäähhn*}
@@ -346,11 +346,11 @@
 {2040}{kit160}{Deine Frau redet ein bisschen zu viel über sich selber.}
 {2041}{kit161}{Sag deiner Frau, dass sie mich nicht ständig belästigen soll.}
 {2050}{kit162}{Ich wüsste nicht was meine Brüste mit deinen Augen zu tun haben, Myron.}
-{2051}{}{Wie wäre es, wenn du mal für zwei Minuten die Klappe halten könntest,
+{2051}{kit163}{Wie wäre es, wenn du mal für zwei Minuten die Klappe halten könntest,
  Myron? Würde dich das umbringen?}
-{2052}{}{Nein Myron. Ich würde nicht mal mit dir schlafen, wenn du mir eine
+{2052}{kit164}{Nein Myron. Ich würde nicht mal mit dir schlafen, wenn du mir eine
  Zeitmaschine bauen würdest.}
-{2053}{}{Hör mir genau zu Myron. Wenn ich deine Hand noch mal an meiner Schulter
+{2053}{kit165}{Hör mir genau zu Myron. Wenn ich deine Hand noch mal an meiner Schulter
  erwische mach ich dich zum Eunuchen.}
 {2060}{kit166}{Hey Marcus. Kleines Armdrücken gefällig?}
 {2070}{kit167}{Wir haben schon genug Hunde, die uns begleiten. Wir brauchen keine weiteren.}
@@ -377,11 +377,11 @@
 {3013}{kit187}{Hast du noch etwas anderes zu trinken?}
 {3014}{kit188}{Bei dieser Geschwindigkeit wirst du mich noch sturzbetrunken machen.}
 {3015}{kit189}{Da gehen sie hin, meine Vorsätze heute sauber zu bleiben.}
-{3020}{}{Jesus... Hoffentlich begegnen wir niemals einer ganzen Bande die dieses
+{3020}{kit190}{Jesus... Hoffentlich begegnen wir niemals einer ganzen Bande die dieses
  Zeug intus hat.}
-{3030}{}{Sei lieber sparsam damit. Dieses Zeug beeinflusst deinen
+{3030}{kit191}{Sei lieber sparsam damit. Dieses Zeug beeinflusst deinen
  Testosteronspiegel.}
-{3040}{}{Hoffentlich verwandelt mich das nicht in einen Idioten, wenn die Wirkung
+{3040}{kit192}{Hoffentlich verwandelt mich das nicht in einen Idioten, wenn die Wirkung
  nachlässt.}
 {3050}{kit193}{Die Sucht ist erst die Spinne und dann das Netz}
 {3051}{kit194}{Das Schwert ist mächtiger als der Himmel.}

@@ -23,7 +23,7 @@
 {122}{}{Itaa? (felé nyújtod a tárcádat)}
 {123}{}{Szoba?}
 {124}{}{Nincs itaa. Pá pá.}
-{125}{}{You want a room, huh? Well I might have some room somewhere for you. It'll cost you $50 for a
+{125}{lou15}{You want a room, huh? Well I might have some room somewhere for you. It'll cost you $50 for a
  cozy spot.}
 {126}{}{Szoba. (felé nyújtod tárcádat)}
 {127}{}{Itaa?}
@@ -47,7 +47,7 @@
 {145}{lou23}{Csak egy nagytestû kutya.}
 {146}{}{Á, már értem. Izé, hadd kérdezzek még valamit!}
 {147}{}{Természetesen. Ez minden, amit tudni akartam. Köszi, viszlát!}
-{148}{}{San Francisco is quite a ways south of here. You're a long ways from there. South and jist a
+{148}{lou24}{San Francisco is quite a ways south of here. You're a long ways from there. South and jist a
  tich to the west. It's right next to the ocean, don'tcha know. Here, I'll mark it on your map. Don't
  know why any sane person'd want to go there for, though.}
 {149}{}{Miért? Veszélyes?}
@@ -75,7 +75,7 @@
 {171}{}{Egy Morningstar-bányás fizetési jegy? Az mi?}
 {172}{}{Hadd kérdezzek valami mást!}
 {173}{}{Majd én elrendezem. Számíthat rám. Viszlát!}
-{174}{}{Well, there was some screaming and carrying on and so I went to the room. When I got there, the
+{174}{lou30}{Well, there was some screaming and carrying on and so I went to the room. When I got there, the
  bastard who did it was already gone and my girl was in a bad way. So I called the doc and then the
  Sheriff. You know the rest.}
 {175}{}{Tudja, hogy ki tette?}
@@ -114,7 +114,7 @@
 {208}{lou41}{Itt csak lányok dolgoznak, szivi. Ha így is jó, egy dolcsi az egy dolcsi. Megpróbálhatja Fannie Mae-vel. Valahol hátul kell lennie. A részleteket megbeszélheti vele.}
 {209}{}{Jó ötletnek hangzik, ezt fogom tenni. Viszlát!}
 {210}{}{De én nem... na mindegy. Viszlát!}
-{211}{}{I can't believe that you were dumb enough to give Fannie enough money all at once to overdose
+{211}{lou42}{I can't believe that you were dumb enough to give Fannie enough money all at once to overdose
  herself. You're just an idjit, ain't ya?}
 {212}{}{Nem tudtam! Tényleg nem! Ugyan, Lou.. kérdeznem kell még valamit!}
 {213}{}{Az õ dolga, hogy mit csinált az életével. Viszlát!}
@@ -142,14 +142,14 @@
 {300}{}{You helped cure Fannie's addiction.}
 {301}{}{Viszlát!}
 {310}{}{I may have something that can help Fannie. [Give Lou the Jet antidote]}
-{1103}{}{Hello there. I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran.
+{1103}{lou2}{Hello there. I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran.
  I just want you to know that I'm thankful for what you did. How can I help you?}
-{1104}{}{I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran.
+{1104}{lou4}{I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran.
  Jail's too good for what that bastard done.}
-{1105}{}{I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran. I cain't rightly believe
+{1105}{lou6}{I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran. I cain't rightly believe
  that you let the bastard that cut my gal go free. You've got some nerve coming back in here. What the hell
  do you want?}
-{1106}{}{You're still a damn idiot. But life goes on, for the rest of us. I'm Lou. Owner of the Malamute
+{1106}{lou8}{You're still a damn idiot. But life goes on, for the rest of us. I'm Lou. Owner of the Malamute
  Saloon, finest house north of San Fran. Now just what the hell do you want?}
-{1107}{}{I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran. Just remember,
+{1107}{lou10}{I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran. Just remember,
  too much money ain't good for that gal. Now whattya need?}

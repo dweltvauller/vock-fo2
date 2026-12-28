@@ -162,3 +162,5 @@
 {261}{}{Žádné jehly, ani omylem. Já už si nìjak poradím.}
 {262}{curl47}{Nikdy se ke svým lidem nedostanete, pokud nebudete naoèkován. Co je to s vámi? Snad se nebojíte malého píchnutí?}
 {263}{}{Samozøejmì, že ne... pokud se na to nebudu dívat. Jauvajs! No a co se vlastnì stane po vypuštìní FEV toxinu?}
+
+{2246}{curl44}{Když paprsky hvìzd zemi ozáøily, a jejich slzy nebe zaplavily, usmál se, když spatøil dílo své? Stvoøil krom Beránka božího i tìlo tvé?}

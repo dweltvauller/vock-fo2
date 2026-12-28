@@ -85,11 +85,11 @@
 {201}{}{Než pùjdu, mám ještì nìjaké informace, které by tì mohly zajímat.}
 {202}{elise33}{Dobøe, poslouchám.}
 {203}{}{Náhodou mám souøadnice jednoho z nejvìtších Metzgerových otrokáøských táborù. Je severovýchodnì odsud, pár dní cesty z Denu.}
-{204}{}{Dìláš si srandu? Rangeøi na severu se už hroznì dlouho snaží Metzgerovy tábory vystopovat. To jsou skvìlé zprávy, teï jenom musíme to odporné místo znièit. Nevíš, jak dobøe je ten tábor hlídaný?}
+{204}{elise34}{Dìláš si srandu? Rangeøi na severu se už hroznì dlouho snaží Metzgerovy tábory vystopovat. To jsou skvìlé zprávy, teï jenom musíme to odporné místo znièit. Nevíš, jak dobøe je ten tábor hlídaný?}
 {205}{}{Jediné, co ten tábor hlídá, jsou mrtvoly. Celý tábor je totiž vyhlazený.}
 {206}{}{Je tam asi tak tucet stráží.}
 {207}{}{Tak to ti neøeknu, ještì jsem tam nebyl.}
-{208}{}{Opravdu? To je úžasné! Budu muset informovat ostatní Rangery. Teï, když si lížou rány, je pravý èas na to, abychom povstali a zaútoèili. Nevím, jak ti mám podìkovat. Jsme tvými velkými dlužníky.}
+{208}{elise35}{Opravdu? To je úžasné! Budu muset informovat ostatní Rangery. Teï, když si lížou rány, je pravý èas na to, abychom povstali a zaútoèili. Nevím, jak ti mám podìkovat. Jsme tvými velkými dlužníky.}
 {209}{}{Tvoje díky mi staèí. Mìj se.}
 {210}{}{Když tì to tak potìšilo, co takhle nìjaká malá finanèní odmìna?}
 {211}{elise36}{Musíme je okamžitì napadnout. Chceš pro nás ty parchanty sejmout?}

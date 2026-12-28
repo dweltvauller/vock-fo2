@@ -47,33 +47,33 @@
 {210}{veger17}{Una vez completado el nuevo sistema de irrigación, nuestra producción de comida excede nuestras necesidades. Nos gustaría comerciar con los de la superficie e intercambiar los excedentes por medicinas que necesitamos.}
 {213}{veger18}{Por favor, ilumínanos con tu sabiduría.}
 {216}{veger19}{Sabía que lo entenderías. Aquí hay un mensaje relativo a nuestra petición. Por favor, llévalo a Modoc y dáselo a la persona al cargo. Vuelve cuando hayas completado tu tarea. Le diré a los Protectores que esperen tu regreso. Te agradecemos que nos hagas este servicio.}
-{217}{}{Típico de los de la superficie. Nunca hacen nada por nadie a menos que haya algún tipo de
+{217}{veger20}{Típico de los de la superficie. Nunca hacen nada por nadie a menos que haya algún tipo de
  beneficio personal involucrado. Obviamente, no podemos confiar en alguien como tú. Buscaremos a
  otra persona que pueda mandar el mensaje. No somos un pueblo violento pero no intentes salir de las
  cuevas o lo lamentarás.}
-{218}{}{Entiendo... Una decisión así no puede tomarse a la ligera. Por favor, mantenme informado sobre
+{218}{veger21}{Entiendo... Una decisión así no puede tomarse a la ligera. Por favor, mantenme informado sobre
  tu progreso.}
 {219}{veger22}{Entonces no me molestes más.}
 {220}{veger23}{¿Sobre qué?}
 {221}{}{No confían en vosotros. Creen que mataron a los transeúntes y que empalaron sus cuerpos en la entrada de la granja.}
 {222}{}{Quieren saber qué le ocurrió al granjero que vivía aquí.}
-{223}{}{Somos gente pacífica y no hemos matado a nadie. Esos cuerpos son simplemente señuelos que
+{223}{veger24}{Somos gente pacífica y no hemos matado a nadie. Esos cuerpos son simplemente señuelos que
  fabricamos para ahuyentar a quienes intentan robarnos. Si examinas los cuerpos de cerca, notarás
  que no son más que tripas de brahmin y maniquíes.}
 {224}{}{¿Y qué hay del pobre Karl? Ya sabes, el granjero que vivía en tu granja.}
-{225}{}{¿Ese era su nombre, Karl? Le asustamos para que se fuera, nada más. Suponía que habría vuelto a
+{225}{veger25}{¿Ese era su nombre, Karl? Le asustamos para que se fuera, nada más. Suponía que habría vuelto a
  casa cuando descubrió que la granja estaba maldita. Los Protectores informaron de que se dirigía
  hacia el oeste. Podrías intentar buscarlo por esa dirección.}
 {226}{}{Te mantendré informado de mi progreso.}
-{227}{}{Lo asustamos para que se fuera. Se suponía que tendría que volver a casa en cuanto descubriera que
+{227}{veger26}{Lo asustamos para que se fuera. Se suponía que tendría que volver a casa en cuanto descubriera que
  la granja estaba maldita. Los Protectores informarón de que se dirigía hacia el oeste. Puedes intentar
  buscarlo ahí.}
-{231}{}{Ya veo que has conocido a Jonny. Lo encontramos vagando en la oscuridad de uno de nuestros túneles más profundos. 
+{231}{veger27}{Ya veo que has conocido a Jonny. Lo encontramos vagando en la oscuridad de uno de nuestros túneles más profundos. 
  Dijo que había caído en un pozo cerca de su casa y luego quedó atrapado en un túnel por un derrumbe.
  Lo hemos tratado como a uno de los nuestros y es querido por todos, así que entenderás que estoy
  reacio a confiarlo a un extraño que aún no ha demostrado ser digno de confianza. Devolveré a Jonny
  cuando esté seguro de que llegará a casa con seguridad.}
-{232}{}{Has demostrado ser digno de confianza, aquí abajo echaremos de menos al pequeño Jonny. 
+{232}{veger28}{Has demostrado ser digno de confianza, aquí abajo echaremos de menos al pequeño Jonny. 
  Para asegurar su regreso, les hemos asignado una escolta para que regresen a Modoc ahora mismo.}
 {233}{veger29}{¡Oh, chico! No me extraña que no te asustaran nuestros truquillos. Eres demasiado estúpido para asustarte. Odio depender de un discapacitado intelectual como tú, pero necesito tus servicios. Lleva este mensaje a Modoc. Dáselo al líder de Modoc y procura no perderte.}
 {300}{}{Ya me voy.}

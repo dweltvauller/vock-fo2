@@ -4,7 +4,7 @@
 {110}{lenny1}{Witaj, nazywam siê Lenny. W czym m-mogê ci p-pomóc?}
 {111}{lenny2}{Witaj z-znowu. W czym m-mogê ci pomóc?}
 {112}{lenny3}{Podobno jesteœ p-potomkiem Przybysza z Krypty. Wiesz, kiedyœ o-osobiœcie spotka³em Przybysza z Krypty.}
-{113}{}{Witaj. A¿ t-trudno uwie¿yæ, j-jak bardzo przypominasz P-przybysza z Krypty. C-co mogê d-dla ciebie zrobiæ?}
+{113}{lenny4}{Witaj. A¿ t-trudno uwie¿yæ, j-jak bardzo przypominasz P-przybysza z Krypty. C-co mogê d-dla ciebie zrobiæ?}
 {114}{}{Lemmy? Halo.}
 {115}{}{Czym siê tutaj zajmujesz?}
 {116}{}{Jestem ranny. Mo¿esz mi pomóc?}
@@ -21,7 +21,7 @@
 {140}{lenny65}{W-wracaj lepiej d-do domu.}
 {141}{lenny66}{N-nie mam teraz d-dla ciebie czasu.}
 {142}{lenny67}{Œ-sio. IdŸ sobie!}
-{150}{}{G-generator Ekos-systemu C-cudownej Krainy? Podobno w Kryptopolis mieli kiedyœ takie urz¹dzenie. O innym niestety nie s³ysza³em.}
+{150}{lenny7}{G-generator Ekos-systemu C-cudownej Krainy? Podobno w Kryptopolis mieli kiedyœ takie urz¹dzenie. O innym niestety nie s³ysza³em.}
 {151}{}{Jestem ranny. Mo¿esz mi pomóc?}
 {152}{}{Jeden z moich przyjació³ jest ranny. Mo¿esz nam pomóc?}
 {153}{}{Có¿, mój przodek - Przybysz z Krypty, powiedzia³, ¿e nale¿y siê nam jeden z Krypty 13. W³aœnie próbujê j¹ znaleŸæ.}
@@ -45,7 +45,7 @@
 {183}{}{Dziêki, Lenny. Chcê ciê o coœ zapytaæ.}
 {184}{}{Dziêki, Lenny. Do widzenia.}
 {185}{lenny13}{Leczenie ko-osztuje $30. Potrzebujê pieniêdzy n-na lekarstwa.}
-{186}{}{W co wyœcie siê wp-pakowali? Wygl¹da na to, ¿e bez p-pomocy lekarza siê nie obêdzie. Leczenie wszystkich bêdzie was k-kosztowa³o $60.}
+{186}{lenny14}{W co wyœcie siê wp-pakowali? Wygl¹da na to, ¿e bez p-pomocy lekarza siê nie obêdzie. Leczenie wszystkich bêdzie was k-kosztowa³o $60.}
 {187}{lenny15}{Jak na mój gust, to nic mu nie jest.}
 {190}{lenny16}{Nie spotka³em Przybysza z Krypty o-osobiœcie, ale g-go w-widzia³em.}
 {191}{}{Widzia³eœ Przybysza z Krypty? Gdzie?}
@@ -53,7 +53,7 @@
 {200}{lenny17}{Có¿, p-przed Wojn¹ rzeczywiœcie by³em lekarzem.}
 {201}{}{Przed wojn¹? Ale to by³o jakieœ 160 lat temu!}
 {202}{}{No tak, to wszystko jasne. Dziêki. Trzymaj siê.}
-{210}{}{To p-prawda. Ale dziêki n-napromieniowaniu ghule zdaj¹ siê ¿yæ trochê d³u¿ej od ludzi. Oczywiœcie t-trochê te¿ straciliœmy, he, he...}
+{210}{lenny18}{To p-prawda. Ale dziêki n-napromieniowaniu ghule zdaj¹ siê ¿yæ trochê d³u¿ej od ludzi. Oczywiœcie t-trochê te¿ straciliœmy, he, he...}
 {211}{}{Straciliœcie?}
 {212}{}{Na tym œwiecie nie ma nic za darmo. Do widzenia.}
 {220}{lenny19}{No t-tak! Wygl¹damy jak jakieœ okropne p-potwory. Nie mamy nawet skrawka s-skóry, na litoœæ bo-bosk¹!}
@@ -62,33 +62,33 @@
 {230}{lenny20}{Mo¿na tak p-powiedzieæ. Odda³bym wszystkie te lata, ¿eby tylko by-byæ znowu... cz³o-owiekiem.}
 {231}{}{Na to chyba raczej nie mo¿esz liczyæ.}
 {232}{}{Nie w¹tpiê. Do widzenia.}
-{240}{}{Gdyby ci g³upcy z Kh-kryptopolis udostêpnili nam swoje wypo-osa¿enie medyczne, na pewno da³o by siê chocia¿ czêœciowo odwróciæ p-proces.}
+{240}{lenny21}{Gdyby ci g³upcy z Kh-kryptopolis udostêpnili nam swoje wypo-osa¿enie medyczne, na pewno da³o by siê chocia¿ czêœciowo odwróciæ p-proces.}
 {241}{}{Kryptopolis nie chce wam pomóc?}
 {242}{}{Przykro mi, nie tym razem. Do zobaczenia.}
-{250}{}{¯artujesz sobie z-ze mnie? W³odarze Kh-kryptopolis nie raczylib-by na nas splun¹æ, a co dopiero nam p-pomóc.}
+{250}{lenny22}{¯artujesz sobie z-ze mnie? W³odarze Kh-kryptopolis nie raczylib-by na nas splun¹æ, a co dopiero nam p-pomóc.}
 {251}{}{Przykro to s³yszeæ, choæ masz oczywiœcie racjê. Mogê ciê jeszcze o coœ zapytaæ?}
 {252}{}{Przykro mi to s³yszeæ. Do widzenia.}
-{260}{}{Nie, ¿ycie jest zbyt k-krótkie - he, he - có¿, dla w-wiêkszoœci ludzi, ¿eby zawracaæ sobie g³owê d-drobiazgami. A wiesz co - to jest w³aœnie t-taki drobiazg. Nie musisz mi p³aciæ. }
+{260}{lenny23}{Nie, ¿ycie jest zbyt k-krótkie - he, he - có¿, dla w-wiêkszoœci ludzi, ¿eby zawracaæ sobie g³owê d-drobiazgami. A wiesz co - to jest w³aœnie t-taki drobiazg. Nie musisz mi p³aciæ. }
 {261}{}{Dziêki Lenny.}
-{270}{}{To by³o bardzo dawno temu, w miejscu z-zwanym Nekropolis. Mieszka³o t-tam wiele ghuli. Pewnego dnia zobaczy³em cz³owieka biegn¹cego przez miasto.}
+{270}{lenny24}{To by³o bardzo dawno temu, w miejscu z-zwanym Nekropolis. Mieszka³o t-tam wiele ghuli. Pewnego dnia zobaczy³em cz³owieka biegn¹cego przez miasto.}
 {271}{}{Biegn¹cego?}
 {272}{}{Mo¿e starczy ju¿ tych zamierzch³ych wspomnieñ. Do widzenia.}
-{280}{}{Tak, b-biegn¹cego. Widzisz, my ghule nie p-potrafimy ju¿ biegaæ, wiêc wiedzia³em, ¿e to ktoœ o-obcy. By³ tak b-blisko, ¿e prawie mog³em go do-otkn¹æ. ¯a³ujê, ¿e nie do³¹czy³em wtedy do P-przybysza z Krypty....}
+{280}{lenny25}{Tak, b-biegn¹cego. Widzisz, my ghule nie p-potrafimy ju¿ biegaæ, wiêc wiedzia³em, ¿e to ktoœ o-obcy. By³ tak b-blisko, ¿e prawie mog³em go do-otkn¹æ. ¯a³ujê, ¿e nie do³¹czy³em wtedy do P-przybysza z Krypty....}
 {281}{}{Chcia³eœ do³¹czyæ do mojego przodka?}
 {282}{}{Jaaasne... Myœlisz, ¿e mój przodek chcia³by siê wszêdzie pokazywaæ z pozbawionym skóry wybrykiem natury? Chyba œnisz! Do widzenia.}
 {283}{}{Ech... chêtnie wys³ucham tej pasjonuj¹cej opowieœci do koñca... ale mo¿e innym razem. ¯egnaj.}
 {290}{lenny26}{Tak. M-mia³em szansê na najwiêksz¹ przygodê mojego ¿ycia, i wszystko s-skno-oci³em.}
 {291}{}{Co to znaczy?}
 {292}{}{Tak to ju¿ bywa. Do widzenia.}
-{300}{}{PóŸniej d-dowiedzia³em siê, ¿e P-przybysz z Krypty naprawi³ nasz system zaopatrzenia w wo-odê. Ocali³ n-nam ¿ycie. Rozumiesz? Nie interesowa³o go, ¿e jesteœmy g-ghulami. Dla niego byliœmy po prostu istotami, którym trzeba by³o p-pomóc. Którym WARTO by³o p-pomóc.}
+{300}{lenny27}{PóŸniej d-dowiedzia³em siê, ¿e P-przybysz z Krypty naprawi³ nasz system zaopatrzenia w wo-odê. Ocali³ n-nam ¿ycie. Rozumiesz? Nie interesowa³o go, ¿e jesteœmy g-ghulami. Dla niego byliœmy po prostu istotami, którym trzeba by³o p-pomóc. Którym WARTO by³o p-pomóc.}
 {301}{}{Moja wioska zosta³a za³o¿ona przez Przybysza z Krypty, on sam zaœ jest bohaterem mojego ludu.}
 {302}{}{Có¿, mnie interesuje jedynie dobro mojego plemienia. Reszta œwiata musi chwilowo radziæ sobie sama. Do widzenia.}
-{310}{}{Dowiedzia³em siê, ¿e p-póŸniej Przybysz z Krypty rozbi³ armiê mutantów. Ocali³ nas wszystkich - ludzi, g-ghule... Mog³em w tym uczestniczyæ, ale zabrak³o mi o-odwagi. Nigdy sobie t-tego nie wybaczy³em.}
+{310}{lenny28}{Dowiedzia³em siê, ¿e p-póŸniej Przybysz z Krypty rozbi³ armiê mutantów. Ocali³ nas wszystkich - ludzi, g-ghule... Mog³em w tym uczestniczyæ, ale zabrak³o mi o-odwagi. Nigdy sobie t-tego nie wybaczy³em.}
 {311}{}{Chcê iœæ w œlady mojego wielkiego przodka. Mo¿e zechcesz spróbowaæ szczêœcia ze mn¹? Przy³¹cz siê do mnie.}
 {312}{}{Nie mo¿esz niedoceniaæ swojej pracy tutaj. Na pewno odda³eœ spo³eczeñstwu Gecko nieocenione us³ugi. Mi³o by³o us³yszeæ ciep³e s³owa o moim przodku. Chcê ciê jeszcze o coœ zapytaæ.}
 {313}{}{Wielu ludzi w g³êbi serca jest tchórzami. Nie ma siê zbytnio czego wstydziæ. Nie ka¿dy nadaje siê na bohatera. Do widzenia.}
 {314}{}{Czasem trudno od razu podj¹æ w³aœciw¹ decyzjê. Ka¿dy ma jak¹œ misjê, jakiœ cel do spe³nienia na tym œwiecie. Dziêkujê za opowieœæ o moim przodku. ¯egnaj.}
-{320}{}{Jestem b-bardziej szczêœliwy ni¿ byk braminy na pastwisku pe³nym krów! Chêtnie do ciebie do-o³¹czê. Mo¿e nie jestem ju¿ najm³odszy i nie poruszam siê zbyt szybko, ale za to potrafiê po³ataæ ciê, jeœli zajdzie taka potrzeba.}
+{320}{lenny29}{Jestem b-bardziej szczêœliwy ni¿ byk braminy na pastwisku pe³nym krów! Chêtnie do ciebie do-o³¹czê. Mo¿e nie jestem ju¿ najm³odszy i nie poruszam siê zbyt szybko, ale za to potrafiê po³ataæ ciê, jeœli zajdzie taka potrzeba.}
 {321}{}{Cieszê siê, ¿e bêdê ciê mieæ przy sobie. Twoje zdolnoœci medyczne na pewno nie raz oka¿¹ siê przydatne.}
 {322}{}{Hmm, nie wiem, czy to wyprawa odpowiednia dla kogoœ w twoim wieku. Mo¿e bêdzie lepiej, jeœli tu zostaniesz. Przykro mi. ¯egnaj.}
 {330}{lenny30}{Mam tu wiele p-pracy. Nie mogê do ciebie do³¹czyæ.}
@@ -99,12 +99,12 @@
 {340}{lenny31}{Pomagam Haroldowi zarz¹dzaæ m-miastem. Zawsze znajdzie siê dla mnie jakaœ pa-apierkowa robota.}
 {341}{}{Mówi³eœ, ¿e czym jeszcze siê zajmujesz?}
 {342}{}{To ju¿ chyba wszystko co chcê wiedzieæ. ¯egnaj.}
-{350}{}{Nie masz doœæ p-pieniêdzy... ale i tak ci pomog³em. Nie potrafiê przejœæ obojêtnie obok ludzkiego cie-erpienia.}
+{350}{lenny32}{Nie masz doœæ p-pieniêdzy... ale i tak ci pomog³em. Nie potrafiê przejœæ obojêtnie obok ludzkiego cie-erpienia.}
 {351}{}{Nie wiem, jak ci dziêkowaæ, Lenny. Mogê ciê jeszcze o coœ zapytaæ?}
 {352}{}{Dziêki, Lenny. Masz u mnie d³ug wdziêcznoœci. Do widzenia.}
 {360}{lenny33}{Jest tu tak wielu ludzi. Nie potrzebujesz ju¿ m-mojej po-omocy. Powodzenia.}
-{370}{}{Nie myœla³em, ¿e do¿yjê kiedyœ dnia, w którym p-powstydzê siê mojego udzia³u w tym, co robisz. Przynosisz ujmê dobremu imieniu Przybysza z Krypty. ¯egnaj.}
-{371}{}{Wiesz co, myœla³em, ¿e fajnie bêdzie p-podró¿owaæ z tob¹ po œwiecie, ale zachowujesz siê jak wœciek³a b-bramina z kaktusem w ty³ku. I pachniesz n-niewiele lepiej. ¯egnaj.}
+{370}{lenny46}{Nie myœla³em, ¿e do¿yjê kiedyœ dnia, w którym p-powstydzê siê mojego udzia³u w tym, co robisz. Przynosisz ujmê dobremu imieniu Przybysza z Krypty. ¯egnaj.}
+{371}{lenny34}{Wiesz co, myœla³em, ¿e fajnie bêdzie p-podró¿owaæ z tob¹ po œwiecie, ale zachowujesz siê jak wœciek³a b-bramina z kaktusem w ty³ku. I pachniesz n-niewiele lepiej. ¯egnaj.}
 {372}{}{Przykro mi, ¿e odchodzisz, Lenny.}
 {373}{}{Masz ju¿ doœæ, co? No to zabieraj st¹d swoje nadgni³e zw³oki, zanim dojdê do wniosku, ¿e nie szkoda na ciebie kuli.}
 {374}{}{*Bekniêcie* Tak, jasne. Za³o¿ê siê, ¿e masz wiele ciekawszych rzeczy do zrobienia... na przyk³ad: przypominanie sobie jak to jest mieæ skórê i nie œwieciæ w ciemnoœci. Wynoœ siê st¹d, pieprzone dziwad³o.}
@@ -187,13 +187,13 @@
 {1200}{lenny37}{Mam parê zadrapañ, ale to nic p-powa¿nego.}
 {1300}{lenny38}{To œwietny pomys³. Zastanawia³em siê w³aœnie k-kiedy zrobimy sobie postój. Wszystko mnie ju¿ b-boli.}
 {1400}{lenny39}{Potrzebujê leczenia, albo bêdzie p-po mnie.}
-{1500}{}{W porz¹dku. Zaczekam t-tu na twój powrót. Nareszcie trochê odpocznê po t-tym ca³ym ³a¿eniu.}
+{1500}{lenny40}{W porz¹dku. Zaczekam t-tu na twój powrót. Nareszcie trochê odpocznê po t-tym ca³ym ³a¿eniu.}
 {1600}{lenny41}{W porz¹dku.}
 {1700}{lenny42}{Bêdê siê trzyma³ blisko ciebie.}
 {1800}{lenny43}{Nie chcemy chyba, ¿eby strzelali do nas jak do ka-aczek, nie?}
 {1900}{lenny44}{Dobra, bêdê siê trzyma³ trochê d-dalej. Wrogowie i t-tak najczêœciej celuj¹ w ciebie.}
 {2000}{lenny33}{Jest tu tak wielu ludzi. Nie potrzebujesz ju¿ m-mojej pomocy. P-powodzenia.}
-{2100}{}{Nie myœla³em, ¿e do¿yjê kiedyœ dnia, w którym p-powstydzê siê mojego udzia³u w tym, co robisz. Przynosisz ujmê dobremu imieniu Przybysza z Krypty. ¯egnaj.}
+{2100}{lenny46}{Nie myœla³em, ¿e do¿yjê kiedyœ dnia, w którym p-powstydzê siê mojego udzia³u w tym, co robisz. Przynosisz ujmê dobremu imieniu Przybysza z Krypty. ¯egnaj.}
 {2200}{lenny47}{Ju¿ siê b-ba³em, ¿e nigdy nie wrócisz.}
 {2300}{}{Sk¹d ten wieczny poœpiech?}
 {2301}{}{Oj, p-przepraszam. Postaram siê nie w³aziæ ci w drogê.}

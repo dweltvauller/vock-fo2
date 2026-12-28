@@ -23,7 +23,7 @@
 {122}{}{Elnézést, de szerintem te azt hiszed, hogy én vagyok a Menedéklakó. Õ alapította a falunkat.}
 {123}{ianoj10}{Nos, így kicsit másképp fest a dolgot. Jó hallani, hogy a barátom jól élt. Fogadj el egy jótanácsot az öreg Ian-tól! Légy óvatos odakinn! Már nem olyan békés a hely, mint amilyennek tûnik!}
 {124}{}{Mi folyik itt?}
-{125}{}{Well, the Vault Citizens think very highly of their bloodline and don't care much for
+{125}{ianoj11}{Well, the Vault Citizens think very highly of their bloodline and don't care much for
  people like me and you. You take this. It'll protect you if things get a little out of control.
  You probably shouldn't be seen talking with this crazy old man. Best get on your way.}
 {126}{}{Thanks for your help. Bye.}

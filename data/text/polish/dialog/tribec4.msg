@@ -52,8 +52,8 @@
 {410}{SHAM4}{Aaaaa! Cholera! Wynoœ siê st¹d! Precz!}
 {411}{}{He he, frajer.}
 {420}{}{Mówi³em ci ju¿ wczeœniej, proste, idŸ i zostaw mnie samego.}
-{500}{}{Nie wiem jak mam Ci dziêkowaæ za twoj¹ pomoc.}
-{501}{}{Zawszê bêdê twoim d³u¿nikiem.}
+{500}{sham25}{Nie wiem jak mam Ci dziêkowaæ za twoj¹ pomoc.}
+{501}{sham26}{Zawszê bêdê twoim d³u¿nikiem.}
 {600}{SHAM16}{Dziêkujê ci za uratowanie Serina. Da³em mu trochê zió³, aby pomog³y mu odpocz¹æ i ul¿y³y w bólu. Za parê dni bêdzie na nogach.}
 {601}{}{Mi³o mi to s³yszeæ. Czy mogê jeszcze jakoœ pomóc?}
 {602}{}{Cieszê siê, ¿e Serin z tego wyjdzie. Uwa¿aj na siebie.}
@@ -62,7 +62,7 @@
 {612}{}{Wygl¹da, ¿e to twój szczêœliwy dzieñ. Mam ze sob¹ to czego szukasz. WeŸ je, s¹ twoje.}
 {613}{}{Wybacz, ale nie mam czasu na spacer po lesie, a tym bardziej na zbieranie zió³ dla ciebie.}
 {614}{}{Dlaczego dok³adnie tyle?}
-{620}{}{Poniewa¿, jestem... szczegó³owy w tych rzeczach. Tu chodzi o równowagê, konkretne liczby... [Zmarszczy³ siê.] S³uchaj, 
+{620}{SHAM18}{Poniewa¿, jestem... szczegó³owy w tych rzeczach. Tu chodzi o równowagê, konkretne liczby... [Zmarszczy³ siê.] S³uchaj, 
  nie spodziewam siê, ¿e to zrozumiesz, ale taki w³aœnie jestem. Potrzebujê piêciu korzeni Xandrowych i trzy kwiaty Broca, nie wiêcej,
  nie mniej. Pomo¿esz mi?}
 {630}{SHAM19}{Masz potrzebne mi rzeczy?}
@@ -72,5 +72,5 @@
 {641}{}{Dziêkujê. Bywaj.}
 {1000}{}{Wybawiasz Szamana z jego problemów.}
 {2000}{}{Dostarczasz zio³a Szamanowi.}
-{3000}{}{Zawsze wiedzia³em, ¿e dokonasz wielkich rzeczy... duchy mi to powiedzia³y.}
-{3001}{}{Cieszê siê, ¿e moje proszki lecznicze chroni³y ciê przed Enklaw¹.}
+{3000}{sham27}{Zawsze wiedzia³em, ¿e dokonasz wielkich rzeczy... duchy mi to powiedzia³y.}
+{3001}{sham28}{Cieszê siê, ¿e moje proszki lecznicze chroni³y ciê przed Enklaw¹.}

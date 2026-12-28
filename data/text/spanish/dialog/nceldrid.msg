@@ -5,7 +5,7 @@
 {201}{eld44}{::Dispara su arma al aire, y comienza a menearse y a gritar:: ¡El Enclave está MUERTO! ¡MUERTO! ¡MUERTO! Yeeee-haw!}
 {202}{eld45}{::Ding-dong, el Enclave está muerto, el Enclave está muerto... ::}
 {203}{eld46}{El Enclave es una buena razón para que todo ciudadano tenga el derecho a portar armas.}
-{204}{}{La próxima vez, no vayas al Enclave sin pasar por aquí primero... me aseguraré que tengas toda la potencia de fuego
+{204}{eld47}{La próxima vez, no vayas al Enclave sin pasar por aquí primero... me aseguraré que tengas toda la potencia de fuego
  que NECESITAS.}
 {210}{eld48}{Saaaanta madre de Dios. ¡Una servoarmadura!}
 {211}{eld49}{Jeeeeesus. ::Se frota los ojos:: ¡¿Eso es una servoarmadura?!}
@@ -27,7 +27,7 @@
 {232}{eld65}{Voy a tener que despejar las estanterías pronto...}
 {233}{eld66}{No puedo esperar a ir a la caza de bandidos la próxima semana...}
 {234}{eld67}{Tengo fusiles ametralladores, pistolas, dinamita, granadas... y aún así la gente viene buscando espadas y ballestas.}
-{240}{}{¡Bienvenido, héroe! Hiciste un maldito buen trabajo con el Enclave... salvaste nuestros pellejos, eso hiciste, y te lo agradezco. Eldridge es mi nombre. ¿Estás en el mercado en busca de algo de hierro con el que llenar tu cartuchera?}
+{240}{eld1}{¡Bienvenido, héroe! Hiciste un maldito buen trabajo con el Enclave... salvaste nuestros pellejos, eso hiciste, y te lo agradezco. Eldridge es mi nombre. ¿Estás en el mercado en busca de algo de hierro con el que llenar tu cartuchera?}
 {241}{eld2}{Bienvenido, caballero... Eldridge es mi nombre. ¿Estás en el mercado en busca de algo de hierro con el que llenar tu cartuchera?}
 {242}{eld3}{Bienvenido, viajero... Eldridge es mi nombre. ¿Estás en el mercado en busca de algo de hierro con el que llenar tu cartuchera?}
 {243}{}{Ernnnnh? ¿Cartu-c-chera?}
@@ -63,7 +63,7 @@
 {310}{}{Jules te envió a mí, ¿eh? }
 {311}{}{Ya era hora de que el perezoso bastardo hiciera su trabajo... entonces, ¿qué puedo hacer por ti, caballero?}
 {312}{}{Ya era hora de que el perezoso bastardo hiciera su trabajo... disculpa mi lenguaje. entonces, ¿qué puedo hacer por ti, señorita?}
-{330}{}{No, no... solíamos estar en ese negocio, pero...(parece dolido)... bueno, hubo un
+{330}{eld13}{No, no... solíamos estar en ese negocio, pero...(parece dolido)... bueno, hubo un
  acidente... y simplemente ya no seguimos en ello. ¿Puedo hacer alguna otra cosa por ti?}
 {331}{}{Muy bien, entonces. Me interesa otra cosa...}
 {340}{eld14}{Vaya que si puedo. ¿Qué necesitas mejorar?}
@@ -89,18 +89,18 @@
 {371}{}{Instala la mira de visión nocturna en el FN FAL.}
 {385}{eld21}{¿Quieres darle vidilla a esa picana? Puedo SUPERCARGARLA por }
 {386}{}{Claro.}
-{395}{}{(Eldridge toma el objeto y lo examina atentamente). Muy bien... espera un momentito, y veré lo que puedo hacer.
+{395}{eld22}{(Eldridge toma el objeto y lo examina atentamente). Muy bien... espera un momentito, y veré lo que puedo hacer.
  (Desaparece en la trastienda).}
 {396}{}{Vale.}
 {400}{eld23}{(Esperas...)}
 {401}{}{Esperas...}
 {405}{eld24}{(Esperas más tiempo...)}
 {406}{}{Dum de dum de dum...}
-{410}{}{(Estás a punto de quedarte dormido, cuando de repente Eldridge regresa). Perdón por la espera... aquí está. Eso debería darte ventaja sobre cualquier hijo de puta que intente interponerse en tu camino.}
+{410}{eld25}{(Estás a punto de quedarte dormido, cuando de repente Eldridge regresa). Perdón por la espera... aquí está. Eso debería darte ventaja sobre cualquier hijo de puta que intente interponerse en tu camino.}
 {411}{}{Gracias. ¿Puedes mejorar alguna de mis otras armas?}
 {412}{}{Gracias. Quería otra cosa...}
 {413}{}{Gracias. Iré a probarlo.}
-{420}{}{Oh... tenemos un cliente exigente, ¿eh? Bueno, a veces, llega hasta aquí algún premio gordo... mira
+{420}{eld26}{Oh... tenemos un cliente exigente, ¿eh? Bueno, a veces, llega hasta aquí algún premio gordo... mira
  esto, por ejemplo. (Toma algo... extraño). Genuina tecnología de antes de la guerra. ¿Te parece algo especial?}
 {423}{}{Eh... es "algo", cierto. ¿Puedo echarle un vistazo?}
 {424}{}{Seguro que lo es. Pero estaba interesado en alguna otra cosa...}
@@ -134,12 +134,12 @@
 {482}{}{¿Algo más?}
 {485}{}{Sí, estaba interesado en algo más...}
 {486}{}{Nada más hoy, gracias.}
-{495}{}{(Parpadea sorprendido, luego se ríe). ¡Ja! No, no... esas armas son otra cosa, ¿no es así? Desde luego, me ENCANTARÍA
+{495}{eld35}{(Parpadea sorprendido, luego se ríe). ¡Ja! No, no... esas armas son otra cosa, ¿no es así? Desde luego, me ENCANTARÍA
  poner las manos sobre una... piensa en el alcance, la potencia, la cadencia de fuego...(mira fijamente al infinito y suspira).}
 {496}{}{¿Qué pasa si me ofrezco a conseguirte una?}
 {497}{}{Estaría bien tener una, cierto. Oye, quería algo más...}
 {498}{}{Oh, bueno. Tenía que preguntarlo. Gracias, Eldridge.}
-{505}{}{(Te mira con los ojos entrecerrados, como decidiendo si puede confiar en ti). No diría que no... si lo hicieras sin hacer ruido. Te
+{505}{eld36}{(Te mira con los ojos entrecerrados, como decidiendo si puede confiar en ti). No diría que no... si lo hicieras sin hacer ruido. Te
  pagaría por las molestias...(frunce el ceño)... asumiendo que te causase ALGUNA.}
 {506}{}{No es ninguna molestia... tengo una conmigo. Aquí está.}
 {507}{}{Lo haré. Pero antes, quería algo más...}
@@ -151,7 +151,7 @@
 {522}{}{(Te da un puñado de dólares y toma la pistola). Maldición... una cosa realmente extraña, no ¿crees? (Examina el cañón). Hmmm...}
 {523}{}{Quería algo más...}
 {524}{}{Un placer hacer negocios contigo, Eldridge. Disfrútala.}
-{530}{}{(Eldridge te mira de arriba abajo, y su tono se vuelve más respetuoso). Claro, desde luego. Déjame que te muestre nuestra
+{530}{eld39}{(Eldridge te mira de arriba abajo, y su tono se vuelve más respetuoso). Claro, desde luego. Déjame que te muestre nuestra
  mercancía especial... con un descuento, por supuesto.}
 {532}{}{En realidad, estaba interesado en otra cosa...}
 {533}{}{No importa. Volveré.}
@@ -179,9 +179,19 @@
 {800}{}{Has entregado una pistola láser a Eldridge.}
 {801}{eld40}{Oye, ¿te parezco un mago? Vas a necesitar la arma si quieres mejorarlo. Ahora vete de aquí y ve a encontrar una que puedo mejorar. ¡Cielos!}
 {802}{eld41}{Vuelve cuando tengas dinero.}
-{1340}{}{Vaya que si puedo. (Mira tu equipamiento). Pero no parece que tengas nada con lo que pueda jugar.
+{1340}{eld42}{Vaya que si puedo. (Mira tu equipamiento). Pero no parece que tengas nada con lo que pueda jugar.
  Tráeme una virgen… eh, una pistola o rifle "normales", y podría ayudarte.}
 {1345}{}{De acuerdo. Me interesa otra cosa...}
 {1346}{}{Lo haré. Adiós.}
 {5256}{}{...me dijo que me pasara por aquí, y que tú podrías "actualizarme".}
 {5500}{}{.}
+
+{245}{eld4}{¡Bienvenido, héroe! Hiciste un maldito buen trabajo con el Enclave... salvaste nuestros pellejos, eso hiciste, y te lo agradezco. Si ves algo que te gusta, házmelo saber, y se te hará un descuento *especial*, ¿vale?}
+{313}{eld11}{Jules te envió a mí, ¿eh? Ya era hora de que el perezoso bastardo hiciera su trabajo... entonces, ¿qué puedo hacer por ti, caballero?}
+{314}{eld12}{Jules te envió a mí, ¿eh? Ya era hora de que el perezoso bastardo hiciera su trabajo... disculpa mi lenguaje. entonces, ¿qué puedo hacer por ti, señorita?}
+{483}{eld33}{(Sonríe, se frota las manos mientras pones el dinero sobre la mesa). Muy bien, aquí lo tienes. ¿Algo más?}
+{484}{eld34}{(Piensa en ello un momento, te estudia, y luego asiente). De acuerdo entonces... voy a dejar que lo consigas casi regalado, pero aquí lo tienes. (Te entrega el módulo y se guarda tu dinero). ¿Algo más?}
+{525}{eld37}{¡Que me aspen hasta dejarme tonto del todo! (Te da un puñado de dólares y toma la pistola). Maldición... una cosa realmente extraña, no ¿crees? (Examina el cañón). Hmmm...}
+{526}{eld38}{¡Bueno, qué demonios! Siendo fiel a mi palabra, aquí hay algo por las molestias... (Te da un puñado de dólares y toma la pistola). Maldición... una cosa realmente extraña, no ¿crees? (Examina el cañón). Hmmm...}
+{602}{eld83}{Muchacho, está cerrado... Así que te sugiero que salgas de aquí de una puta vez antes de que te pegue un tiro.}
+{603}{eld84}{Señorita, está cerrado... Así que te sugiero que salgas de aquí de una puta vez antes de que te pegue un tiro.}

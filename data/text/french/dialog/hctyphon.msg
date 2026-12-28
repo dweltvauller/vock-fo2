@@ -10,7 +10,7 @@
 {109}{TYPHN2}{Encore un enfant du désert, hein ? Hé, tu veux qu j'te dise un secret ?}
 {110}{}{Ouaip !}
 {111}{}{Naan.}
-{112}{}{Dans le temps où je courais, j'ai gagné quelques courses, et m'suis fait pas mal d'argent. Il y a longtemps, j'ai planqué tous mes gains pas trop loin d'ici. Si quelqu'un devait me rendre un ou deux services, j'pourrais lui dire où il est l'trésor.}
+{112}{TYPHN3}{Dans le temps où je courais, j'ai gagné quelques courses, et m'suis fait pas mal d'argent. Il y a longtemps, j'ai planqué tous mes gains pas trop loin d'ici. Si quelqu'un devait me rendre un ou deux services, j'pourrais lui dire où il est l'trésor.}
 {113}{}{Raconte !}
 {114}{}{J'm'en tape.}
 {115}{}{Quel type de trésor ?}
@@ -113,7 +113,7 @@
 {212}{}{Ha ha. Très drôle. J'avais des questions.}
 {213}{}{Laisse tomber.}
 {214}{}{Pouh ! Salut.}
-{215}{}{Quoi, ils n'utilisent plus les capsules comme monnaie ? Tu veux dire que toute cette histoire de gagner et cacher et s'inquiéter que quelqu'un trouve ma planque c'était pour rien ?! Bon Dieu !! Désolé de t'avoir fait courir comme ça. Si j'avais su...}
+{215}{TYPHN28}{Quoi, ils n'utilisent plus les capsules comme monnaie ? Tu veux dire que toute cette histoire de gagner et cacher et s'inquiéter que quelqu'un trouve ma planque c'était pour rien ?! Bon Dieu !! Désolé de t'avoir fait courir comme ça. Si j'avais su...}
 {216}{}{C'est pas grave. Salut !}
 {217}{}{Ouais, c'était ta dernière erreur, vieille Goule. C'est l'heure de mourir.}
 {218}{}{Je suppose que ça pourrait arriver à n'importe qui. J'avais quelques questions.}
@@ -121,7 +121,7 @@
 {220}{}{C'était pas ta faute. Salut.}
 {221}{}{Ben. Où ahgent ?}
 {222}{}{Pfui, Typhon. T'es tellement sérieux. Bon, où est le pognon ?}
-{223}{}{D'accord. Je me souviens avoir planqué le pognon quelque part dans le centre-ville. Mais ça fait tellement de printemps et les immeubles ont été construits et reconstruits, que je suis plus sûr où que c'est qu'il est. Mais j'peux t'aider, j'me souviens l'avoir laissé quelque part dans un endroit qui ne serait pas détruit ou labouré. Quelque chose d'indispensable... Bonne chance à toi.}
+{223}{TYPHN24}{D'accord. Je me souviens avoir planqué le pognon quelque part dans le centre-ville. Mais ça fait tellement de printemps et les immeubles ont été construits et reconstruits, que je suis plus sûr où que c'est qu'il est. Mais j'peux t'aider, j'me souviens l'avoir laissé quelque part dans un endroit qui ne serait pas détruit ou labouré. Quelque chose d'indispensable... Bonne chance à toi.}
 {224}{}{Tu as enfin réussi à faire cracher à Typhon l'endroit de son trésor caché.}
 {300}{plant28}{Mais la dialectique d'Hegel ne justifie pas...}
 {301}{typhn29}{Hegel, Hegel, Hegel !! Avec toi, c'est toujours Hegel !}

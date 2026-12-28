@@ -11,7 +11,7 @@
 {110}{}{Einverstanden. Ich nehm ihn.}
 {111}{}{Hmmm, achthundert? Bin gleich wieder da. Ich hole nur das Geld.}
 {112}{}{Vergiss es. Sollen die Smiths doch verhungern.}
-{113}{}{Er gehört dir. [Steckt das Geld ein.] Nimmst du ihn gleich mit, oder soll er
+{113}{hhary3}{Er gehört dir. [Steckt das Geld ein.] Nimmst du ihn gleich mit, oder soll er
  irgendwohin geliefert werden?}
 {114}{}{Liefer den doch bitte bei den Smiths ab.}
 {115}{hhary4}{Tut mir leid, aber dafür musst du schon achthundert hinblättern.}
@@ -20,7 +20,7 @@
 {121}{hhary6}{Kein Problem. Ich möchte, dass er sofort geliefert wird.}
 {122}{hhary17}{Hast wohl gedacht, du könntest dich hier selbst bedienen, was? Verdammter Dieb... Wachen! Wachen!}
 {123}{}{Dave hat mich geschickt. Wir versuchen, eine kaputte Wasserpumpe zu reparieren und er meint, dass du einen Ersatz-Motor auf Lager hast.}
-{124}{}{Du arbeitest also mit Dave, ja? Ja Mann, ich kenn den Typen. Wie ich sehe, hat er immer noch ein Talent dafür, andere dazu zu bewegen, für ihn die Laufarbeit zu machen ––fauler Bastard. 
+{124}{hhary7}{Du arbeitest also mit Dave, ja? Ja Mann, ich kenn den Typen. Wie ich sehe, hat er immer noch ein Talent dafür, andere dazu zu bewegen, für ihn die Laufarbeit zu machen ––fauler Bastard. 
 [Er kichert.] Also, ich denke, ich hab was du suchst, aber lass mich kurz nach hinten gehen und nachsehen. [Harry geht ins Nebenzimmer und du hörst wie er Kisten hin- und herschiebt. Nach einigen Minuten kommt er zurück.] Jup, haben ihn hier. Für $500 isses deiner.}
 {125}{}{Sicher. Hier ist das Geld.}
 {126}{}{$500? Verdammt. Ich hoffe ich kriege das erstattet. Na gut, hier ist das Geld.}

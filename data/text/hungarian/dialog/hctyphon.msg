@@ -10,7 +10,7 @@
 {109}{TYPHN2}{Még egy fejreejtett, he? Hé, kölyök, akarsz tudni egy nagy titkot?}
 {110}{}{Ige!}
 {111}{}{Ne-ehm.}
-{112}{}{Még fiatal koromban sok versenyt megnyertem. Jó sok pénzt kaszáltam vele. Még régebben elrejtettem mindet a közelben. Ha megtennél egy-két szívességet nekem, talán elmondanám, hol van a "kincs".}
+{112}{TYPHN3}{Még fiatal koromban sok versenyt megnyertem. Jó sok pénzt kaszáltam vele. Még régebben elrejtettem mindet a közelben. Ha megtennél egy-két szívességet nekem, talán elmondanám, hol van a "kincs".}
 {113}{}{Mondja el!}
 {114}{}{Nem érdekel.}
 {115}{}{Milyen kincs?}
@@ -113,7 +113,7 @@
 {212}{}{Ha ha. Nagyon vicces. Lenne pár kérdésem.}
 {213}{}{Rövid úton felejtsd el!}
 {214}{}{Beee! Pá!}
-{215}{}{Mi? Már nem kupakokat használnak pénzként? Azt mondod, hogy minden, amit gyûjtögettem, rejtegettem és aggódtam miatta hiába volt? Az isten VERJE MEG! Sajnálom, hogy ennyit dolgoztattalak emiatt, kölyök. Ha tudtam volna...}
+{215}{TYPHN28}{Mi? Már nem kupakokat használnak pénzként? Azt mondod, hogy minden, amit gyûjtögettem, rejtegettem és aggódtam miatta hiába volt? Az isten VERJE MEG! Sajnálom, hogy ennyit dolgoztattalak emiatt, kölyök. Ha tudtam volna...}
 {216}{}{Rendbe' van. Pá!}
 {217}{}{Aha. De sebaj, ez volt az utolsó tévedése, vén ghoul. Ideje meghalni!}
 {218}{}{Mással is megtörténhetett volna. Lenne pár kérdésem.}
@@ -121,7 +121,7 @@
 {220}{}{Gondolom, tényleg nem tehet róla. Viszlát!}
 {221}{}{Jó. Hol pénz?}
 {222}{}{Huu, Typhon. Olyan figyelmes vagy! Szóval, hol a pénz?}
-{223}{}{All right. I remember stashing the cash somewhere downtown. It's been so many years, though, and the buildings have been
+{223}{TYPHN24}{All right. I remember stashing the cash somewhere downtown. It's been so many years, though, and the buildings have been
  built and rebuilt over and over, that I'm not sure exactly where it is. If it helps any, I remember thinkin' I should put it
  somewhere that wasn't likely to be torn down or plowed over. Somewhere indispensable, ya' know? Good luck to you.}
 {224}{}{Végre rávetted Typhont, hogy beszéljen a kincs rejtekhelyérõl.}

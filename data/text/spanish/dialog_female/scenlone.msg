@@ -73,7 +73,7 @@
 {172}{}{Olvídalo. Sin resentimientos. Eso es todo.}
 {173}{eo25}{Eso es impresionante. Aunque creo que estamos hablando de dos cosas diferentes, todavía suena como usted se merece un bonus de experiencia.}
 {174}{}{Sí!!}
-{175}{}{Se hace. Sólo recuerde, sin embargo, hay más en la vida que ganar suficientes puntos de experiencia para alcanzar el siguiente nivel. Hay todo un mundo "real" por ahí.
+{175}{eo26}{Se hace. Sólo recuerde, sin embargo, hay más en la vida que ganar suficientes puntos de experiencia para alcanzar el siguiente nivel. Hay todo un mundo "real" por ahí.
  Ahora que tenemos que salir del camino, vamos a intentarlo de nuevo?}
 {176}{eo27}{La trascendencia? Honestamente, ¿cómo me esperan para difundir la palabra aquí cuando ni siquiera me mantienen al día sobre las últimas doctrina!?}
 {177}{}{(Continuar)}

@@ -32,19 +32,19 @@
 {261}{}{¿Eh? ¿Jet? ¿En el cielo? ¿Dónde?}
 {263}{}{Jet, ¿eh? Tenía unas pregunt--}
 {264}{}{Mira, yo no -}
-{270}{}{Y mi amigo piloto, cuando se trata de Jet, Jeta Jimmy J es tu HOMBRE. Tengo la mejor mierda de Nuevo Reno, puro
+{270}{jimmy4}{Y mi amigo piloto, cuando se trata de Jet, Jeta Jimmy J es tu HOMBRE. Tengo la mejor mierda de Nuevo Reno, puro
  Jet, Jet sin cortar, el Jet más SEGURO.}
 {271}{}{¿Dónde Jet? no veo en el cielo.}
 {272}{}{Tengo que IRME ah--}
 {273}{}{Jeta Jimmy J, ¿eh? Oye, tenía ciertas preg--}
 {274}{}{Mira, no estoy interes--}
-{280}{}{OTROS vendedores no se preocupan por la calidad, pero yo, yo CUIDO de mi base de clientes y les hago FELICES, ¿sabes lo que
+{280}{jimmy5}{OTROS vendedores no se preocupan por la calidad, pero yo, yo CUIDO de mi base de clientes y les hago FELICES, ¿sabes lo que
  digo? Es mi estilo… el estilo de Jimmy J.}
 {281}{}{No veo Jet tú le dices mentira a }
 {282}{}{MARCHO DEJA MAR--}
 {283}{}{Oye, el, eh, "estilo de Jimmy J" suena genial y todo eso, y es por eso que tenía unas preg--}
 {284}{}{No, no creo que -}
-{290}{}{¡Sabía que volverías, lo sabía! ¿No dijo Jeta Jimmy J que sería así? Mantenlos felices y nunca te decepcionarán.
+{290}{jimmy6}{¡Sabía que volverías, lo sabía! ¿No dijo Jeta Jimmy J que sería así? Mantenlos felices y nunca te decepcionarán.
 Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {291}{jimmy7}{Vaya, vaya, si es mi "amigo" piloto… ¿vuelves porque NECESITAS algo de Jeta Jimmy?}
 {292}{}{Um... olvidado lo que quería decir. Marcho.}
@@ -76,7 +76,7 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {342}{}{No, no lo creo, Jimmy. ¿Hacemos negocios o qué?}
 {343}{}{No, no lo creo. Oye, quería preguntarte algo…}
 {344}{}{No, tengo que irme. Te veré más tarde, Jimmy.}
-{360}{}{¡Eso es! ¡SABÍA que te había visto antes en alguna parte! Maldición, ¿por qué no pusiste desde el principio a Jimmy en su lugar…?!
+{360}{jimmy13}{¡Eso es! ¡SABÍA que te había visto antes en alguna parte! Maldición, ¿por qué no pusiste desde el principio a Jimmy en su lugar…?!
  Diablos, ¿qué puedo hacer por ti?}
 {361}{}{Um... olvido yo. Marcho.}
 {363}{}{Bueno, buscaba algo de Jet…}
@@ -91,18 +91,18 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {388}{}{Esa es una historia GENIAL. Oye, Jimmy, tenía algunas otras preguntas…}
 {389}{}{Buena historia. Y como tienes algo de Jet, y yo tengo algunas fichas… ¿negociamos?}
 {390}{}{Buena historia. Pero me tengo que ir, Jimmy.}
-{400}{}{(Apunta a su cicatriz). Conseguí esto al detener a un gran y FEO hijo de puta que estaba golpeando a una chica a la que no le gustaba
+{400}{jimmy15}{(Apunta a su cicatriz). Conseguí esto al detener a un gran y FEO hijo de puta que estaba golpeando a una chica a la que no le gustaba
  cómo él la tocaba, ¿vale?}
 {401}{}{¿En serio? ¿Qué sucedió?}
 {402}{}{¿En serio? Amigo, los tipos que golpean a las mujeres merecen que se los carguen.}
-{415}{}{(Se pone en posición de combate). ¡Así que intervengo, y él le saca un CUCHILLO al viejo JJ! Yo no tenía nada más que mis manos desnudas, ¿vale? Así que consiguió
+{415}{jimmy16}{(Se pone en posición de combate). ¡Así que intervengo, y él le saca un CUCHILLO al viejo JJ! Yo no tenía nada más que mis manos desnudas, ¿vale? Así que consiguió
  un corte afortunado antes de que yo… *¡BAM!* ¡cancelase su culo!}
 {416}{}{Oh, ¿en serio? Jules dice que tú estabas 'volando' por el Jet y te hiciste rodajas la cara intentando afeitarte con tu cuchillo de combate.}
 {417}{}{¿No jodas? No creo que yo hubiera tenido las pelotas de intervenir así. Demonios, ese hombre podría haberte MATADO.}
 {418}{}{Una historia GENIAL. Oye, tenía algunas preguntas más…}
 {419}{}{Sí... mira, tengo algunas fichas… ¿negociamos?}
 {420}{}{Una buena historia... lástima que me tenga que ir.}
-{430}{}{¿Qu...? Bien, Jules puede besar mi negro culo al natural, y sería el único culo que AÚN no ha besado. No sabe una MIERDA. Ni siquiera
+{430}{jimmy17}{¿Qu...? Bien, Jules puede besar mi negro culo al natural, y sería el único culo que AÚN no ha besado. No sabe una MIERDA. Ni siquiera
  tiene las pelotas de decir esas mierdas delante de mí. TÚ decides quién te está contando la verdad.}
 {431}{}{Sí, sí… Mira, tú tienes Jet, yo tengo fichas… ¿negociamos?}
 {432}{}{Sí, sí… oye, Jimmy, tenía otras preguntas…}
@@ -113,7 +113,7 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {446}{}{Sólo hiciste lo que te pareció correcto, ¿verdad?}
 {447}{}{Oh, oh. Mira, tenía algunas preguntas más…}
 {448}{}{Tengo que irme. Nos vemos más tarde, Jimmy.}
-{455}{}{Sí… sí… simplemente vi algo que estaba mal, y tenía que hacer ALGO, ¿verdad? De ninguna manera podía permitir que algo como eso sucediera
+{455}{jimmy19}{Sí… sí… simplemente vi algo que estaba mal, y tenía que hacer ALGO, ¿verdad? De ninguna manera podía permitir que algo como eso sucediera
  mientras yo estaba delante, ¿sabes?}
 {456}{}{Tienes PELOTAS para hacer lo que hiciste, Jimmy. La mayoría de la gente simplemente habría mirado para otro lado y se habría largado.}
 {457}{}{Entiendo. Oye, tenía algunas preguntas más…}
@@ -122,47 +122,47 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {467}{}{Tienes razón sobre eso. Oye, tenía algunas preguntas más…}
 {475}{jimmy21}{Demonios, mi amiga piloto, me gustas, así que no actives esa pantalla de comercio con sus fusibles y cables y todo eso.}
 {476}{}{Eh… vale… ¿entonces cómo hacemos un trato…?}
-{480}{}{Mira, esto es un mal negocio y todo eso, o sea que no se lo cuentes a nadie, pero déjame que te dé un poco de Jet
+{480}{jimmy22}{Mira, esto es un mal negocio y todo eso, o sea que no se lo cuentes a nadie, pero déjame que te dé un poco de Jet
  así entre amigos. La próxima vez, claro, lo pagarás, pero ésta corre a cuenta de Jeta Jimmy J, ¿vale?}
 {481}{}{Gracias, Jimmy. Oye, puedo ver qué más tienes para vender?}
 {482}{}{Vaya, gracias. Oye, tenía algunas preguntas más…}
 {483}{}{De acuerdo entonces. Gracias, Jimmy.}
-{490}{}{Me alegra que lo preguntes, mi amigo piloto, me alegra que lo preguntes. Verás, todos los DEMÁS vendedores, vale, consiguen de segunda mano su mierda,
+{490}{jimmy23}{Me alegra que lo preguntes, mi amigo piloto, me alegra que lo preguntes. Verás, todos los DEMÁS vendedores, vale, consiguen de segunda mano su mierda,
  diluída, adulterada con toda clase de porquería.}
 {491}{}{Pero tu Jet, por otro lado…}
 {492}{}{En realidad, olvida que lo he preguntado. Tenía algunas otras preguntas…}
-{500}{}{Solía conseguirla del mismísimo Dios, Myron, ya sabes, pero se largó... o le largaron. Ahora lo que vendo procede en su mayor parte de la
+{500}{jimmy24}{Solía conseguirla del mismísimo Dios, Myron, ya sabes, pero se largó... o le largaron. Ahora lo que vendo procede en su mayor parte de la
  Familia Mordino.}
-{501}{}{Bien, solía obtenerla del amigo Myron, antes de que se volviera demasiado engreído y dejase el negocio… ¿no es cierto, Myron? ¡Ja!
+{501}{jimmy25}{Bien, solía obtenerla del amigo Myron, antes de que se volviera demasiado engreído y dejase el negocio… ¿no es cierto, Myron? ¡Ja!
  Ahora paso en su mayor parte mierda de Mordino.}
 {502}{}{Interesante. Tenía algunas preguntas más...}
-{510}{}{YO tengo contactos con el CREADOR, mi amigo piloto. Consigo mi Jet directamente del cerebrito, el dios viviente de los compuestos 
+{510}{jimmy26}{YO tengo contactos con el CREADOR, mi amigo piloto. Consigo mi Jet directamente del cerebrito, el dios viviente de los compuestos 
  químicos, MYRON.}
 {511}{}{¿Myron?}
 {512}{}{Interesante. Decir, que yo tenía algunas otras preguntas...}
 {513}{}{Myron, ¿eh? ¿Dónde puede encontrar a este… dios viviente?}
 {514}{}{¿En serio? Bueno, me aseguraré de volver y comprar algo más tarde. Gracias, Jimmy.}
-{520}{}{Es el niño mimado de la Familia Mordino. Él INVENTÓ el Jet. Comprar a Jeta Jimmy es como comprar al propio Myron, ¿entiendes? Es por eso
+{520}{jimmy27}{Es el niño mimado de la Familia Mordino. Él INVENTÓ el Jet. Comprar a Jeta Jimmy es como comprar al propio Myron, ¿entiendes? Es por eso
  que J-J tiene el Jet más puro. El MEJOR Jet.}
 {521}{}{Suena bien. Hagamos un trato.}
 {523}{}{¿Crees que podría reunirme con ese Myron?}
-{530}{}{¡Diablos, no! Los Mordino tienen a ese chico más encerrado y vigilado que una virgen en Nuevo Reno. De ninguna manera van a permitir que nadie toque
+{530}{jimmy28}{¡Diablos, no! Los Mordino tienen a ese chico más encerrado y vigilado que una virgen en Nuevo Reno. De ninguna manera van a permitir que nadie toque
  su medio de vida, ¿sabes lo que digo?}
 {531}{}{Entiendo. Entonces, ¿cuánta seguridad mantienen sobre ese tipo?}
 {532}{}{Excepto que he oído que Myron tiene un montón de amigas… prostitutas. ¿Cómo es posible si lo vigilan tan de cerca?}
 {533}{}{Entendido. Verás, tenía algunas otras preguntas…}
 {534}{}{Interesante. Gracias por la información, Jimmy.}
-{540}{}{Guardias, guardias, y más guardias. Además, la más avanzada seguridad electrónica en Nuevo Reno. Tendrías suerte si llegases siquiera a OÍR
+{540}{jimmy29}{Guardias, guardias, y más guardias. Además, la más avanzada seguridad electrónica en Nuevo Reno. Tendrías suerte si llegases siquiera a OÍR
  de alguien que ha visto a Myron, mira si está bien protegido.}
 {541}{}{Bien protegido, ¿eh? ¿Dónde, exactamente?}
 {543}{}{Lo que yo veo. Decir, que yo tenía algunas otras preguntas...}
-{550}{}{Lo tienen metido en ese sitio llamado "Establo", al norte, fuera de los límites de la ciudad. Sólo estuve una vez
+{550}{jimmy30}{Lo tienen metido en ese sitio llamado "Establo", al norte, fuera de los límites de la ciudad. Sólo estuve una vez
  allí... y no me dejaron pasar de la puerta, ¡y eso que TRABAJO para la Familia.}
 {551}{}{Venga, debe haber algún modo en que pueda verle.}
 {554}{}{El Establo, ¿eh? A las afueras de la ciudad, al norte… (lo grabaré en el PipBoy lo antes posible)… gracias por el
  chivatazo, Jimmy.}
-{560}{}{A mí ni me preguntes, amigo. Yo VENDO para el chico, y apenas he conseguido verlo una o dos veces desde cien yardas de
- distancia. Gran Jesús Mordino no permite que nadie se acerque a él si no es alguien de gran confianza de la Familia.}
+{560}{jimmy31}{A mí ni me preguntes, amigo. Yo VENDO para el chico, y casi no lo he visto más que una o dos veces a cien metros de
+distancia. El Gran Jesus Mordino no permite que nadie se acerque a él si no es alguien de gran confianza de la familia.}
 {561}{}{De acuerdo entonces, negociemos.}
 {564}{}{De acuerdo entonces. Gracias, Jimmy. Tengo que irme.}
 {570}{jimmy32}{Bueno, es una historia… muy… diferente, mi amigo piloto. Oh sí.}
@@ -173,17 +173,17 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {581}{}{Y con eso, ¿te refieres a…?}
 {582}{}{Te refieres a prostitutas, ¿verdad? Por curiosidad, dónde consiguen los Mordino a esas prostitutas y cómo las eligen?}
 {584}{}{Ya veo. Gracias, Jimmy. He de irme.}
-{590}{}{Los Mordino llevan a las putas al Establo personalmente, y las escoltan fuera de nuevo. Je je. Myron apenas tiene diecinueve años, y
+{590}{jimmy34}{Los Mordino llevan a las putas al Establo personalmente, y las escoltan fuera de nuevo. Je je. Myron apenas tiene diecinueve años, y
  tiene las hormonas de veinte… veinte HOMBRES, en realidad.}
 {592}{}{Interesante… oye, por CURIOSIDAD, dónde consiguen los Mordino a esas prostitutas y cómo las seleccionan?}
-{600}{}{(Se encoge de hombros). Uno de los muchachos de Mordino va a La Garra de la Gata, calle abajo, eso he oído, y elige una para Myron de entre el grupo de
+{600}{jimmy35}{(Se encoge de hombros). Uno de los muchachos de Mordino va a La Garra de la Gata, calle abajo, eso he oído, y elige una para Myron de entre el grupo de
  Miss Kitty… (Jimmy deja de hablar de repente. Te mira fijamente y frunce el ceño). Espera un momento...}
 {601}{}{¿Qué sucede?}
 {602}{}{Uh... no importa. Decir, que yo tenía algunas otras preguntas...}
 {603}{}{Eh, bien, gracias por la información, Jimmy.}
-{610}{}{¿Por qué quieres saber una gilipollez así? Tengo Jet, eso es todo lo que NECESITAS saber. No necesitas saber nada sobre Myron,
+{610}{jimmy36}{¿Por qué quieres saber una gilipollez así? Tengo Jet, eso es todo lo que NECESITAS saber. No necesitas saber nada sobre Myron,
  lo que tuvo para cenar, o lo que hace antes de irse a dormir.}
-{611}{}{¿Por qué quieres saber una gilipollez así…? (hace una pausa, y te mira de arriba abajo). Auch, ahora lo pillo.
+{611}{jimmy37}{¿Por qué quieres saber una gilipollez así…? (hace una pausa, y te mira de arriba abajo). Auch, ahora lo pillo.
  Quieres ir directa a la fuente del Jet, ¿verdad, hermana?}
 {612}{}{No ahora mismo. Veamos lo que tienes, Jimmy.}
 {613}{}{Olvídalo, entonces. Negociemos.}
@@ -191,7 +191,7 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {615}{}{Quizá. Oye, tenía algunas otras preguntas…}
 {616}{}{No, sólo era curiosidad. Gracias, Jimmy. Tengo que irme.}
 {617}{}{De acuerdo entonces. Nos vemos, Jimmy. He de irme.}
-{625}{}{Diablos, todo lo que ESTOY diciendo es que a Jimmy le gustan sus compradores felices y VIVOS. Saca tus propias conclusiones, mi amigo piloto.
+{625}{jimmy38}{Diablos, todo lo que ESTOY diciendo es que a Jimmy le gustan sus compradores felices y VIVOS. Saca tus propias conclusiones, mi amigo piloto.
  ¿Es mas importante para ti seguir respirando o ahorrarte unas fichas en tu próxima compra?}
 {626}{}{Entendido. ¿Vamos a negociar?}
 {627}{}{¿Sabes algo sobre esta botellita vacía de Jet?}
@@ -202,11 +202,11 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {637}{}{Está bien, eso no importa. ¿Negociamos?}
 {638}{}{Oye, tenía algunas preguntas más --}
 {639}{}{Gracias por el consejo, Jimmy. Debería marcharme --}
-{645}{}{¡Que te JODAN! ¡Yo vendo mierda LIMPIA! ¡Si quieres saber quién envenenó al hijo de Wright, deberías ir a preguntarle a ese viejo loco de Renesco, o a la
+{645}{jimmy40}{¡Que te JODAN! ¡Yo vendo mierda LIMPIA! ¡Si quieres saber quién envenenó al hijo de Wright, deberías ir a preguntarle a ese viejo loco de Renesco, o a la
  comadreja de Jules, y verías lo que te dirían!}
 {646}{}{Vale, vale. Calmat--}
 {648}{}{Está bien, Está bien. Oye, tenía algunas otras pregun--}
-{655}{}{Escúchame, y escúchame BIEN. Si oigo que vas soltando mierda por ahí acerca de que tengo algo que ver con la muerte del hijo de
+{655}{jimmy41}{Escúchame, y escúchame BIEN. Si oigo que vas soltando mierda por ahí acerca de que tengo algo que ver con la muerte del hijo de
  Wright, me aseguraré de que consigas una tumba en el Gólgota, justo a su lado.}
 {656}{}{Renesco dijo que vendes Jet cortado con arsénico.}
 {659}{}{No hay problema. Verás, tenía algunas otras preguntas…}
@@ -215,14 +215,14 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
  creerás ser Lázaro.}
 {662}{}{Tranquilito, Jimmy. Nadie va a decir nada.}
 {663}{}{No voy a decir nada, Jimmy. Me marcho, ¿ves? Me marcho.}
-{675}{}{(Coge la botella y la estudia). Qué va, yo... (la olfatea, y frunce el ceño). Jo-der. Este Jet tiene veneno de escorpión rad.
+{675}{jimmy42}{(Coge la botella y la estudia). Qué va, yo... (la olfatea, y frunce el ceño). Jo-der. Este Jet tiene veneno de escorpión rad.
  Quienquiera que se tomase esto ya no pertenece a este mundo... (te devuelve la botella).}
 {676}{}{¿Está envenenado?}
 {677}{}{Hmmm. Tenía algunas preguntas más...}
 {678}{}{Ya veo. Gracias.}
 {685}{jimmy43}{¡Demonios, sí! Ten cuidado en esta ciudad con toda la mierda que pasa a su alrededor... eso es lo que Jimmy dice siempre...}
 {686}{}{¿Alguna idea de dónde podría haber salido?}
-{695}{}{No, ni idea... mira, ahora no vayas diciendo por aquí que eso es mío... si yo fuera tú, le preguntaría a Jules y a Renesco
+{695}{jimmy44}{No, ni idea... mira, ahora no vayas diciendo por aquí que eso es mío... si yo fuera tú, le preguntaría a Jules y a Renesco
  sobre ello... pero esto no me lo has oído decir a mí, ¿de acuerdo?}
 {696}{}{De acuerdo entonces. Tenía algunas otras preguntas...}
 {697}{}{Renesco y Jules, ¿eh? Les preguntaré sobre ello. Gracias por el consejo.}
@@ -232,7 +232,7 @@ Así que mi amigo piloto... ¿qué puede hacer Jeta Jimmy J por ti hoy?}
 {708}{}{No importa, entonces.}
 {715}{jimmy46}{Claro, él DIRÍA eso, porque el lo sabe TODO sobre ese particular.}
 {716}{}{¿Qué quieres decir?}
-{725}{}{¿A qué me refiero? Me refiero a que a Jimmy le gustan sus compradores felices y VIVOS. Pero a Renesco ambas condiciones no le
+{725}{jimmy47}{¿A qué me refiero? Me refiero a que a Jimmy le gustan sus compradores felices y VIVOS. Pero a Renesco ambas condiciones no le
  importan... así que SACA tus propias conclusiones, mi amigo piloto.}
 {727}{}{Gracias por el consejo, Jimmy. Sería mejor que me fuese ahora.}
 {800}{}{Has descubierto que Richard Wright fue envenenado.}

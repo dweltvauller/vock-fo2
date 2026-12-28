@@ -28,7 +28,7 @@
 {233}{}{[La suivre]}
 {234}{}{Nous aller endroit sympa ?}
 {235}{}{Toi partir. Moi rester.}
-{236}{}{Dégage !}
+{236}{}{[S'en aller en traînant les pieds]}
 {240}{lbshp10}{[Elle a un léger sourire.] Oui. Un endroit *très* sympa. Suis-moi.}
 {245}{lbshp11}{[Elle fronce les sourcils et rougit de colère.] Va-t'en, ou je te fais abattre.}
 {246}{}{M'excuse... M'en vais}
@@ -153,7 +153,7 @@
 {473}{}{Merci du conseil. J'ai d'autres questions, moins épineuses...}
 {474}{}{Entendu. Au revoir.}
 {475}{}{Merci pour tout... et notamment du conseil, Mme Bishop.}
-{480}{lbshp116}{::Soupir::}
+{480}{lbshp116}{*Soupir*}
 {481}{lbshp117}{*Encore* un beau jour à Reno. Le démon doit danser la gigue.}
 {482}{lbshp118}{A voir l'affluence au casino, on dirait bien qu'il y a de nouveaux déchets humains à Reno...}
 {483}{lbshp119}{Reno... « la plus grande petite fosse d'aisance du monde ». <Pfff>}
@@ -286,7 +286,7 @@
 {735}{lbshp101}{[Elle prend un air atterré, puis se retourne et tu ne vois plus son visage.] Ne parle plus jamais de cet endroit.}
 {736}{}{Que s'est-il passé ?}
 {740}{lbshp102}{JOHN est arrivé. J'y vivais, il est venu en visite, j'ai été charmée, parce qu'il était si... viril, j'imagine. Différent des citoyens de l'Abri. [Elle soupire.] Bien sûr, il m'a aussi initiée à cette petite chose qu'on appelle le « Jet »...}
-{741}{}{Ah...}
+{741}{}{Et?}
 {745}{lbshp103}{Là-bas, ils avaient ces disques d'apprentissage accéléré pour les Pip Boys. Avec des dictionnaires et des encyclopédies. J'en ai emporté plusieurs à mon départ, j'ignore pourquoi.}
 {746}{}{Où sont ces disques ?}
 {750}{lbshp104}{[Elle baille et se roule en boule.] Dans mon coffre. Ils ne servent à rien sans Pip-Boy, ceci dit. Je ne sais pas pourquoi je les garde.}
@@ -305,7 +305,7 @@
 {800}{lbshp109}{Le Jet est illégal à la Cité de l'Abri. Les autres citoyens ont découvert que j'en prenais et ils ont révoqué ma citoyenneté. Je n'avais plus que John vers qui me tourner, et il le savait, il avait tout prévu.}
 {801}{}{Tu as été éduquée à la Cité de l'Abri ? C'est pour ça que tu ne parles pas de la même façon que les gens d'ici.}
 {810}{lbshp110}{Pour utiliser le patch, colle-le sur ta tempe au-dessus de l'oreille gauche, et connecte l'autre bout... Hmm... [Elle roule sur elle-même.] Au Pip-Boy. Tu vas ressentir une vague nausée, puis tes idées vont... s'éclaircir}
-{815}{}{Hmmm ? Je ne sais pas. John est peut-être dans sa chambre... Il aime tenir à jour ses archives. Il s'en sert lorsqu'il veut faire chanter quelqu'un.}
+{815}{lbshp111}{Hmmm ? Je ne sais pas. John est peut-être dans sa chambre... Il aime tenir à jour ses archives. Il s'en sert lorsqu'il veut faire chanter quelqu'un.}
 {820}{lbshp112}{[Seul le silence te répond. Mme Bishop dort, un large sourire aux lèvres. Elle étreint l'oreiller en marmonnant ton nom.]}
 {821}{lbshp113}{[Seul le silence te répond. Mme Bishop dort. Tu ne peux que te demander si elle serait restée éveillée plus longtemps si tu en avais fait... plus, mais tu te hâtes de penser à autre chose pour ne pas froisser ton ego.]}
 {822}{}{[Tu sors du lit en silence]}
@@ -322,3 +322,22 @@
 {1760}{}{. Les disques sont dans un compartiment au bas du coffre... Pour les trouver, il faudrait vraiment savoir ce qu'on cherche.}
 {2315}{}{' ... que puis-je faire pour toi, à ton avis ?}
 {2511}{}{<Hmmm...>}
+
+{2250}{lbshp12}{[Elle hausse un sourcil.] Je crois que c'est *moi* qui devrais poser cette question. [Elle croise les bras.] Je m'appelle Leslie Anne Bishop. Mon mari est le chef de la famille Bishop à New Reno. Je peux savoir qui tu es ?}
+{2251}{lbshp13}{[Elle hausse un sourcil.] Je crois que c'est *moi* qui devrais poser cette question. [Elle croise les bras.] Je m'appelle Leslie Anne Bishop. Mon défunt mari était le chef de la famille Bishop à New Reno. Je peux savoir qui tu es ?}
+{2295}{lbshp19}{[Elle jette un coup d'oeil amusé sur ton conjoint.] Le vôtre l'est ? [Elle fronce encore les sourcils.] Non, mon défunt mari s'occupait d'accumuler du pouvoir. Cela ne laisse guère de place au... reste. En plus de ça, ma chère fille a vite appris ce qu'implique le fait d'être une femme à New Reno.}
+{2296}{lbshp20}{[Elle jette un coup d'oeil amusé sur ton conjoint.] Le vôtre l'est ? [Elle fronce encore les sourcils.] Non, mon mari s'occupe d'accumuler du pouvoir. Cela ne laisse guère de place au... reste. En plus de ça, ma chère fille a vite appris ce qu'implique le fait d'être une femme à New Reno.}
+{2297}{lbshp21}{[Elle jette un coup d'oeil amusé sur ton conjoint.] Le vôtre l'est ? [Elle fronce encore les sourcils.] Non, mon défunt mari s'occupait d'accumuler du pouvoir. Cela ne laisse guère de place au... reste.}
+{2298}{lbshp22}{[Elle jette un coup d'oeil amusé sur ton conjoint.] Le vôtre l'est ? [Elle fronce encore les sourcils.] Non, mon mari s'occupe d'accumuler du pouvoir. Cela ne laisse guère de place au... reste.}
+{2299}{lbshp23}{Non, mon défunt mari s'occupait d'accumuler du pouvoir. Cela ne laisse guère de place au... reste. En plus de ça, ma chère fille a vite appris ce qu'implique le fait d'être une femme à New Reno.}
+{2300}{lbshp24}{Non, mon mari s'occupe d'accumuler du pouvoir. Cela ne laisse guère de place au... reste. En plus de ça, ma chère fille a vite appris ce qu'implique le fait d'être une femme à New Reno.}
+{2370}{lbshp38}{Cher petit... Les habitants de Reno ont déjà assez de mal à se rappeler à leur réveil dans quelle pute ils ont laissé leur engin, alors pour ce qui est de savoir où trouver ce que tu viens de décrire...}
+{2371}{lbshp39}{Chère petite... Les habitants de Reno ont déjà assez de mal à se rappeler à leur réveil dans quelle pute ils ont laissé leur engin, alors pour ce qui est de savoir où trouver ce que tu viens de décrire...}
+{2400}{lbshp43}{[Elle rit.] Tu te surestimes. Il ne s'agira que d'un verre. Et s'il devait se passer quoi que ce soit, je t'assure que mon mari est BEL ET BIEN mort.}
+{2401}{lbshp44}{[Elle rit.] Tu te surestimes. Il ne s'agira que d'un verre. Et s'il devait se passer quoi que ce soit, je t'assure que mon mari n'est PAS jaloux..}
+{2470}{lbshp55}{[Elle fronce les sourcils.] Non. Je devrais ? [Elle t'examine attentivement, puis sourit.] Tu poses des questions qui pourraient t'attirer des ennuis. Je ferais *très* attention à ta place.}
+{2471}{lbshp55}{[Elle fronce les sourcils.] Non. Je devrais ? [Elle t'examine attentivement, puis sourit de nouveau.] Tu poses des questions qui pourraient t'attirer des ennuis. Je ferais *très* attention à ta place.}
+{2670}{lbshp85}{[Elle se renfrogne.] Qu'est-ce qu'*elle* vient faire dans la conversation ? Tu comptes me raconter votre séance de fornication ? Je ne tiens pas *du tout* à en entendre parler. Et j'espère que tu as mis un préservatif. Cette petite traînée dort avec le premier indigène qui lui montre son calumet de la paix...}
+{2671}{lbshp86}{[Elle se renfrogne.] Qu'est-ce qu'*elle* vient faire dans la conversation ? Cette petite traînée dort avec le premier indigène qui lui montre son calumet de la paix...}
+{2680}{lbshp88}{Et le vôtre ? Hum. Non, mon *mariage* n'a pas été très heureux. Mon défunt mari s'occupait d'accumuler du pouvoir. Cela ne laisse guère de place au... reste.}
+{2681}{lbshp89}{Et le vôtre ? Hum. Non, mon *mariage* n'est pas très heureux. Mon mari s'occupe d'accumuler du pouvoir. Cela ne laisse guère de place au... reste.}

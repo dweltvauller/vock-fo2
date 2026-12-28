@@ -23,7 +23,7 @@
 {121}{quin5}{Die passen nur in den Hangar oder draußen hin. Dort findest du die schon, OK?}
 {122}{}{Oh...OK.}
 {123}{}{Oh, klar. Kapiert.}
-{124}{}{Naja... Ich habe ein Exemplar der Pläne, aber ich kann die nicht jedem geben, der danach
+{124}{quin6}{Naja... Ich habe ein Exemplar der Pläne, aber ich kann die nicht jedem geben, der danach
  fragt. Wozu willst du die?}
 {125}{}{Ich Freunde Süden, wollen Pläne.}
 {126}{}{Äh...also...}
@@ -32,10 +32,10 @@
 {129}{quin7}{Im Süden... Heiliger Strohsack! Ein Spion! Wache! Alarm!}
 {130}{}{Uups.}
 {131}{}{Huch. Jetzt hab ich's richtig vermasselt.}
-{132}{}{Bist nicht besonders helle, was? Naja, 's hat schon 'nen Grund, warum ihr Rekruten als
+{132}{quin8}{Bist nicht besonders helle, was? Naja, 's hat schon 'nen Grund, warum ihr Rekruten als
  Trottel geltet. Hör zu, Einstein, ich kann dir die Pläne nicht ohne Vollmacht geben, OK? Also,
  geh wieder zurück, von wo du herkommst und hol dir die richtigen Papiere.}
-{133}{}{Hör zu, Einstein, ich kann dir die Pläne nicht ohne Vollmacht geben, OK? Also, geh wieder
+{133}{quin9}{Hör zu, Einstein, ich kann dir die Pläne nicht ohne Vollmacht geben, OK? Also, geh wieder
  zurück, von wo du herkommst und hol dir die richtigen Papiere.}
 {134}{}{OK, ich gehen.}
 {135}{}{Nein, ich dich eins: schießen, zwei: finden Pläne, dann...was nach zwei?}
@@ -46,7 +46,7 @@
 {140}{}{Äh, nein.}
 {141}{}{Klar, der war's.}
 {142}{}{Nein, ich glaube, es war nicht Raul.}
-{143}{}{Verdammt! Dieser Raul würde sogar seinen Kopf verlieren, wenn der nicht angewachsen wäre!
+{143}{quin11}{Verdammt! Dieser Raul würde sogar seinen Kopf verlieren, wenn der nicht angewachsen wäre!
  Das ist das dritte Mal in den letzten drei Monaten, dass er die Pläne verliert! Und jetzt ist er
  nicht mal Manns genug, mich darum zu bitten? In Ordnung, sie sind in der Schublade da drüben.
  Oh, und wenn du sie ihm gibst, sag dem Rindvieh, dass ich ihn sehen will.}

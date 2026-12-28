@@ -19,19 +19,19 @@
 {117}{}{Du verstehst mich nicht. Ich bin wegen 'nem Job hergekommen.}
 {118}{}{Der Sheriff meinte, ich sollt mich an dich selber wenden.}
 {119}{}{Sehr gut. Geht in Ordnung so.}
-{120}{}{Das hätte ich mir gleich denken können. Was hat er dir versprochen: Geld, Jet, Verkehr?
+{120}{WEST5}{Das hätte ich mir gleich denken können. Was hat er dir versprochen: Geld, Jet, Verkehr?
  Egal. Du gehst sowieso leer aus.}
 {121}{}{Was meinst du damit?}
 {122}{}{Halt's Maul.}
-{123}{}{Oh - ein einfaches Gemüt, was? Traurige Sache. Muss ein schweres Los sein. Hör zu - du
+{123}{WEST6}{Oh - ein einfaches Gemüt, was? Traurige Sache. Muss ein schweres Los sein. Hör zu - du
  gehen zu Fee-lix. Felix dir geben Job. Kapiert?}
 {124}{}{A-ha.}
-{125}{}{Was glaubst du denn? Du weißt zuviel. Was wäre, wenn du wieder in die NCR kommst und ihn
+{125}{WEST7}{Was glaubst du denn? Du weißt zuviel. Was wäre, wenn du wieder in die NCR kommst und ihn
  verpfeifst - oder damit drohst? Du bist schon so gut wie tot. Ich hätte dagegen ein besseres
  Angebot.}
 {126}{}{Und das wäre?}
 {127}{}{Das glaub ich nicht.}
-{128}{}{Leg statt dessen Bishop um. Ich zahle bar, dasselbe wie er und schlag noch mal 50 Prozent
+{128}{WEST8}{Leg statt dessen Bishop um. Ich zahle bar, dasselbe wie er und schlag noch mal 50 Prozent
  drauf. Wieviel hat er dir geboten?}
 {129}{}{(brauche Info von Chris)}
 {130}{}{(soll heißen, Avellone)}
@@ -39,21 +39,21 @@
 {132}{}{Deal.}
 {133}{}{Pech für dich, Alter.}
 {134}{WEST10}{Ich freue mich drauf, von dir zu hören. Geh jetzt wieder raus, wie du gekommen bist.}
-{135}{}{Ausgezeichnet. Ich wusste doch, dass du der Richtige bist. Ich hab dir das Geld
+{135}{WEST11}{Ausgezeichnet. Ich wusste doch, dass du der Richtige bist. Ich hab dir das Geld
  versprochen und ich halte mich an meine Zusagen. Hier hast du's.}
 {136}{}{Kann ich sonst noch was für dich tun?}
 {137}{}{Danke. Vielleicht kannst du mir weiterhelfen. Ich bin auf der Suche nach Vault 13.}
 {138}{}{Wiedersehn.}
-{139}{}{Dumont hat dich empfohlen? Das genügt mir. Ich hab Probleme mit ein paar Typen oder Biestern, die
+{139}{WEST12}{Dumont hat dich empfohlen? Das genügt mir. Ich hab Probleme mit ein paar Typen oder Biestern, die
  nachts mein Vieh überfallen. Ich muss wissen, was da los ist. Kannst du das für mich rausfinden? Ich würd dich auch bezahlen.}
 {140}{}{Klingt nach leichter Arbeit. Ich erledige das.}
 {141}{}{Ich hab mich dagegen entschieden.}
-{142}{}{Ich hab Probleme mit ein paar Typen oder Biestern, die nachts mein Vieh überfallen. Ich
+{142}{WEST14}{Ich hab Probleme mit ein paar Typen oder Biestern, die nachts mein Vieh überfallen. Ich
  muss wissen, was da los ist. Kannst du das für mich rausfinden? Ich würd dich auch bezahlen.}
 {143}{}{Klingt gut. Ich erledige das.}
 {144}{}{Nein, danke. Auf dem Feld rumsitzen und warten, bis da irgendwelches Rattengesocks
  anmarschiert kommt - klingt sterbenslangweilig.}
-{145}{}{Ausgezeichnet. Felix schickt jemanden, der dich hinführt. Jetzt muss ich mich
+{145}{WEST15}{Ausgezeichnet. Felix schickt jemanden, der dich hinführt. Jetzt muss ich mich
  entschuldigen.}
 {146}{WEST16}{Vielleicht. Ich habe allerhand über Tandi und den Vaultbewohner gehört. Anscheinend hat er ihr das Leben gerettet, lange bevor die NCR gegründet wurde. Also, die Legende besagt, dass er einen Vault östlich von hier gesucht hat. Wenn das nicht Vault 13 ist, findest du dort vielleicht einen Hinweis, wie du dahin kommst.}
 {147}{}{Uuuuh. Guht.}
@@ -66,11 +66,11 @@
 {153}{WEST19}{Ich weiß nicht, ob ich dir das glaube, aber hier ist dein Geld. Wenn du gelogen hast, finden meine Jungs dich. Ich wollte dir auch noch 'ne Auskunft geben, also: Ich habe allerhand über Tandi und den Vaultbewohner gehört. Anscheinend hat er ihr das Leben gerettet, lange bevor die NCR gegründet wurde. Also, die Legende besagt, dass er einen Vault östlich von hier gesucht hat. Wenn das nicht Vault 13 ist, findest du dort vielleicht einen Hinweis, wie du dahin kommst.}
 {154}{}{Ich tanke!}
 {155}{}{Danke.}
-{156}{}{Die Erstbürgerin? Hervorragend, genau darauf hab ich gewartet. Bist du Bürger von
+{156}{WEST20}{Die Erstbürgerin? Hervorragend, genau darauf hab ich gewartet. Bist du Bürger von
  Vault City?}
 {157}{}{Ja.}
 {158}{}{Nein.}
-{159}{}{Bestimmt bist du ein guter Bürger, da bin ich mir sicher. Ich möchte dich bitten, diese
+{159}{WEST21}{Bestimmt bist du ein guter Bürger, da bin ich mir sicher. Ich möchte dich bitten, diese
  Holo-Disk zur Erstbürgerin zurückzubringen. Es ist wichtig. Die Holo-Disk enthält die Daten, die
  sie braucht, um den NCR-New-Reno-Plan aufzudecken.}
 {160}{}{Ich hab noch ein paar Fragen.}

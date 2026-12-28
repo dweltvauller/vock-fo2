@@ -50,7 +50,7 @@
 {149}{}{To je úžasné. Jsi nejspíš velmi vzdìlaný. Mùžu se ještì na nìco zeptat?}
 {150}{}{Hmm... dobøe.}
 {151}{goris13}{::vzdech:: Byli zajati Enklávou. Gruthar a jeho smeèka byli donuceni pomáhat pøi jejich zajetí. Nemìli na vybranou, protože tou dobou byli zotroèeni. Od té doby tíží osud tìchto lidí Grutharovo svìdomí. Nikdy si neodpustil, že se úèastnil této události. Lidé byli zajati živí, ale kdo ví, co se s nimi od té doby stalo?}
-{152}{}{(Vzdech) Byli zajati skupinou zvanou 'Enkláva.' Gruthar a jeho smeèka byli donucení pomáhat pøi jejich
+{152}{goris14}{(Vzdech) Byli zajati skupinou zvanou 'Enkláva.' Gruthar a jeho smeèka byli donucení pomáhat pøi jejich
  zajetí. Nemìli na vybranou, protože tou dobou byli zotroèeni. Od té doby tíží osud tìchto lidí
  Grutharovo svìdomí. Nikdy si neodpustil, že se na tom podílel.
  Lidé byli zajati živí, ale kdo ví co se jim pak stalo.}
@@ -170,3 +170,7 @@
 {2000}{goris50}{Myslím, že jsem si nìco zlomil. Potøebuji lékaøskou péèi.}
 {2001}{goris51}{Myslím, že mám nemoc z ozáøení. Mùžeš mì nìjak vyléèit?}
 {2002}{goris52}{Myslím, že jsem otrávený. Mùžeš mì nìjak vyléèit?}
+
+{2112}{goris3}{Takže znáš Gruthara. Má o mnì trochu zkreslenou pøedstavu. Ve skuteènosti nevím ani polovinu z toho, co si myslí, že vím. Každopádnì... Takže ty pocházíš zvenèí! Už jsem vidìl nìkolik takových jako ty. Nìkteøí jsou tady ve Vaultu, ale ty vypadáš jinak. Jsi trochu víc 'vyzrálejší', jestli mi rozumíš. Vsadím se, že už máš nìco procestováno. Nemám pravdu?}
+{2120}{goris5}{Platí! Rád si poslechnu vše, co mi øekneš. Co potøebujete vìdìt?}
+{2121}{goris6}{A navíc, nemùžu pøeci odmítnout Grutharova pøítele. Co potøebujete vìdìt?}

@@ -61,7 +61,7 @@
 {382}{}{Mmm, szívesen megmutatom neked, milyen jól tudok mozogni.}
 {383}{}{Kösz, de csak feltennék pár kérdést.}
 {384}{}{Egy kereskedõt keresek, aki békebeli árukkal foglalkozott.}
-{390}{}{Vault-Tec? He might have had something like that. I'm not sure. I know he did have a lot of
+{390}{jenny20}{Vault-Tec? He might have had something like that. I'm not sure. I know he did have a lot of
  really old stuff.}
 {391}{}{Kösz, Jenny. Kérdeznék még valamit.}
 {392}{}{Egyelõre ennyi kérdés elég is volt.}

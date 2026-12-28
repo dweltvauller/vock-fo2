@@ -32,12 +32,12 @@
 {261}{}{Heh? Jet? Niebo? Co, gdzie?}
 {263}{}{Jet, tak? Mam tylko kilka pyt...}
 {264}{}{S³uchaj, nie jestem...}
-{270}{}{I mój drogi pilocie, jeœli chodzi o Jet, to Szramiasty Jimmy J jest DO US£UG. Mam najlepsze gówno w Nowym Reno, czysty Jet, zwyk³y Jet, BEZPIECZNY Jet.}
+{270}{jimmy4}{I mój drogi pilocie, jeœli chodzi o Jet, to Szramiasty Jimmy J jest DO US£UG. Mam najlepsze gówno w Nowym Reno, czysty Jet, zwyk³y Jet, BEZPIECZNY Jet.}
 {271}{}{Gdziejezd Jet? Ja nie widzieæ ¿aden Jet w niebo}
 {272}{}{Ja musieæ IŒÆ...}
 {273}{}{Szramiasty Jimmy J, co? Wiesz, mam kilka pyt...}
 {274}{}{S³uchaj, nie jestem zainter...}
-{280}{}{INNI dealerzy - nic ich nie obchodzi jakoœæ, ale ja - ja lubiê STA£YCH klientów i lubiê, gdy s¹ SZCZÊŒLIWI, kumasz. To jest po prostu mój sposób... droga Jimmmy'ego J.}
+{280}{jimmy5}{INNI dealerzy - nic ich nie obchodzi jakoœæ, ale ja - ja lubiê STA£YCH klientów i lubiê, gdy s¹ SZCZÊŒLIWI, kumasz. To jest po prostu mój sposób... droga Jimmmy'ego J.}
 {281}{}{Ja nie widzi ten Jet ty ok³amaæ }
 {282}{}{JA IŒÆ DAJ MI IŒÆ...}
 {283}{}{Hej, ho, no, ta, no, "droga Jimmy'ego J" brzmi œwietnie i w ogóle, i w³aœnie dlatego mam kilka pyt...}
@@ -71,7 +71,7 @@
 {342}{}{Nie, nie s¹dzê Jimmy. No to robimy ten interes, czy jak?}
 {343}{}{Nie, nie s¹dzê. S³uchaj, chcê ciê o coœ zapytaæ...}
 {344}{}{Nie, muszê ju¿ iœæ. PóŸniej siê zobaczymy.}
-{360}{}{Ju¿ wiem! WIEDZIA£EM, ¿e gdzieœ ciê ju¿ widzia³em! Kurde, trzeba by³o tak mówiæ od razu, postawiæ Jimmy'ego, gdzie jego miejsce...!}
+{360}{jimmy13}{Ju¿ wiem! WIEDZIA£EM, ¿e gdzieœ ciê ju¿ widzia³em! Kurde, trzeba by³o tak mówiæ od razu, postawiæ Jimmy'ego, gdzie jego miejsce...!}
 {361}{}{Um... ja zapomnieæ. Ja iœæ.}
 {363}{}{Chcê trochê Jetu...}
 {364}{}{Hej, Interesuje mnie coœ jeszcze...}
@@ -85,16 +85,16 @@
 {388}{}{To ŒWIETNA historia. S³uchaj Jimmy, mam jeszcze kilka pytañ...}
 {389}{}{Niez³a historia. A teraz ty masz Jet, ja mam kasê... ubijemy interes?}
 {390}{}{Niez³a historia. Niestety Jimmy, muszê lecieæ.}
-{400}{}{(Wskazuje na bliznê) Dosta³em j¹, gdy powstrzymywa³em pewnego wielkiego, OBRZYDLIWEGO skurwysyna, który chcia³ uderzyæ swoj¹ laskê za to, ¿e nie podoba³ siê jej sposób, w jaki j¹ maca³, no nie?}
+{400}{jimmy15}{(Wskazuje na bliznê) Dosta³em j¹, gdy powstrzymywa³em pewnego wielkiego, OBRZYDLIWEGO skurwysyna, który chcia³ uderzyæ swoj¹ laskê za to, ¿e nie podoba³ siê jej sposób, w jaki j¹ maca³, no nie?}
 {401}{}{Naprawdê? Co siê sta³o?}
 {402}{}{Serio? Kurna, ci faceci, co bij¹ kobiety, zas³uguj¹ na to, ¿eby im nieŸle przy³o¿yæ.}
-{415}{}{(Przybiera bojow¹ pozê) Wiêc ja siê wtr¹cam, no nie, a on wyskakuje na starego JJ z NO¯EM! Nie mia³em nic do obrony oprócz go³ych r¹k, no nie? Wiêc on zadaje jeden fartowny cios zanim ja... *BAM!* Skopa³em mu ty³ek!}
+{415}{jimmy16}{(Przybiera bojow¹ pozê) Wiêc ja siê wtr¹cam, no nie, a on wyskakuje na starego JJ z NO¯EM! Nie mia³em nic do obrony oprócz go³ych r¹k, no nie? Wiêc on zadaje jeden fartowny cios zanim ja... *BAM!* Skopa³em mu ty³ek!}
 {416}{}{Och, serio? Jules mówi, ¿e "lata³eœ" sobie po Jecie i zaci¹³eœ siê podczas próby ogolenia siê bojowym no¿em.}
 {417}{}{Bez jaj? Nie s¹dzê, ¿ebyœ móg³ mieæ tupet, ¿eby tak siê stawiaæ. Do diab³a, ten facet móg³ ciê ZABIÆ.}
 {418}{}{ŒWIETNA historia. Hej, mam jeszcze kilka pytañ...}
 {419}{}{Jasne... s³uchaj, mam trochê kasy... ubijemy interes?}
 {420}{}{Niez³a historia... tak dobra, ¿e muszê ju¿ iœæ.}
-{430}{}{Co...? No, Jules mo¿e poca³owaæ mój od urodzenia czarny ty³ek, a by³by to ostatni ty³ek w mieœcie, którego jeszcze NIE ca³owa³. On gówno wie. On nawet nie ma odwagi powiedzieæ mi to prosto w twarz. TY zadecyduj, kto mówi prawdê.}
+{430}{jimmy17}{Co...? No, Jules mo¿e poca³owaæ mój od urodzenia czarny ty³ek, a by³by to ostatni ty³ek w mieœcie, którego jeszcze NIE ca³owa³. On gówno wie. On nawet nie ma odwagi powiedzieæ mi to prosto w twarz. TY zadecyduj, kto mówi prawdê.}
 {431}{}{Jasne, jasne... S³uchaj, ty masz Jet, ja mam kasê... ubijemy interes?}
 {432}{}{Jasne, jasne... S³uchaj Jimmy, mam kilka innych pytañ...}
 {433}{}{S³uchaj Panie Gadka Szmatka, zrobimy interes, czy bêdziemy tak siedzieæ tu ca³y dzieñ i s³uchaæ twojej paplaniny?}
@@ -104,7 +104,7 @@
 {446}{}{Zrobi³eœ to, co masz w sobie od urodzenia, tak?}
 {447}{}{Uch, och. Wiesz, mam jeszcze kilka innych pytañ...}
 {448}{}{Muszê ju¿ iœæ. PóŸniej siê zobaczymy Jimmy.}
-{455}{}{Tak... tak... zobaczy³em coœ, co nie by³o w porz¹dku i musia³em COŒ z tym zrobiæ, no nie? W ¿adnym razie nie mog³em pozwoliæ na coœ takiego, kiedy by³em w pobli¿u, no nie?}
+{455}{jimmy19}{Tak... tak... zobaczy³em coœ, co nie by³o w porz¹dku i musia³em COŒ z tym zrobiæ, no nie? W ¿adnym razie nie mog³em pozwoliæ na coœ takiego, kiedy by³em w pobli¿u, no nie?}
 {456}{}{Jesteœ RÓWNY ch³op, ¿e zrobi³eœ to, co zrobi³eœ Jimmy. Wiêkszoœæ ludzi po prostu spuœci³oby g³owê i odesz³o.}
 {457}{}{Rozumiem. Wiesz, mam jeszcze kilka pytañ...}
 {465}{jimmy20}{LUBIÊ ludzi i NIE lubiê jak ktoœ wyskakuje do kogoœ innego tylko dlatego, ¿e mo¿e. Takie gówno jest po prostu Z£E.}
@@ -112,36 +112,36 @@
 {467}{}{Masz racjê. S³uchaj, mam jeszcze kilka innych pytañ...}
 {475}{jimmy21}{Do diab³a, mój pilocie, lubiê ciê, wiêc mi nie wyskakuj tutaj z tym ekranem wymiany i tymi jego kablami i drucikami, i w ogóle.}
 {476}{}{Uch... dobrze... no ale jak w takim razie ubijemy interes?}
-{480}{}{Wiesz, to kiepski interes i w ogóle, wiêc nie mów o tym nikomu, ale pozwól mi daæ ci trochê Jetu, tak miêdzy nami przyjació³mi. Nastêpnym razem, ocz'wiœcie, trzeba bêdzie zap³aciæ, ale ten jeden raz niech bêdzie na koszt Szramiastego Jimmy'ego J, dobra?}
+{480}{jimmy22}{Wiesz, to kiepski interes i w ogóle, wiêc nie mów o tym nikomu, ale pozwól mi daæ ci trochê Jetu, tak miêdzy nami przyjació³mi. Nastêpnym razem, ocz'wiœcie, trzeba bêdzie zap³aciæ, ale ten jeden raz niech bêdzie na koszt Szramiastego Jimmy'ego J, dobra?}
 {481}{}{Dziêki Jimmy. S³uchaj, mogê zobaczyæ, co jeszcze masz na sk³adzie?}
 {482}{}{Hej, dziêki. S³uchaj, mam jeszcze kilka pytañ...}
 {483}{}{W porz¹dku. Dziêki Jimmy..}
-{490}{}{Mi³o, ¿e pytasz, mój pilocie, mi³o, ¿e pytasz. Widzisz, wszyscy INNI dealerzy, no nie, oni maj¹ to swoje gówno z drugiej rêki, rozwodnione, rozcieñczone przeró¿nym innym œwiñstwem.}
+{490}{jimmy23}{Mi³o, ¿e pytasz, mój pilocie, mi³o, ¿e pytasz. Widzisz, wszyscy INNI dealerzy, no nie, oni maj¹ to swoje gówno z drugiej rêki, rozwodnione, rozcieñczone przeró¿nym innym œwiñstwem.}
 {491}{}{Ale twój Jet, z kolei...}
 {492}{}{W³aœciwie to zapomnij o tym pytaniu. Mam za to kilka innych...}
-{500}{}{Zwykle bra³em swój towar od samego boga, Myrona, tylko widzisz, on wzi¹³ i odszed³... albo dosta³ w czapê. Teraz najczêœciej roznoszê towar, który dostajê prosto od Rodziny Mordino. }
-{501}{}{Wiesz, KIEDYŒ bra³em towar od starego Myrona, zanim zacz¹³ zadzieraæ nosa i odszed³ z bran¿y... no nie Myron? Ha! Teraz g³ównie roznoszê to gówno od Mordino.}
+{500}{jimmy24}{Zwykle bra³em swój towar od samego boga, Myrona, tylko widzisz, on wzi¹³ i odszed³... albo dosta³ w czapê. Teraz najczêœciej roznoszê towar, który dostajê prosto od Rodziny Mordino. }
+{501}{jimmy25}{Wiesz, KIEDYŒ bra³em towar od starego Myrona, zanim zacz¹³ zadzieraæ nosa i odszed³ z bran¿y... no nie Myron? Ha! Teraz g³ównie roznoszê to gówno od Mordino.}
 {502}{}{Ciekawe. Mam jeszcze kilka pytañ...}
-{510}{}{Ja, ja mam powi¹zania z TWÓRC¥, mój pilocie. Dostajê Jet prosto od mózga, od wcielonego boga twórców prochów, MYRONA.}
+{510}{jimmy26}{Ja, ja mam powi¹zania z TWÓRC¥, mój pilocie. Dostajê Jet prosto od mózga, od wcielonego boga twórców prochów, MYRONA.}
 {511}{}{Myrona?}
 {512}{}{Ciekawe. Mam jeszcze kilka pytañ...}
 {513}{}{Myrona, tak? Czy mo¿na spotkaæ siê z tym... wcielonym bogiem?}
 {514}{}{Naprawdê? No, na pewno jeszcze wrócê, ¿eby kupiæ trochê tego póŸniej. Dziêki Jimmy.}
-{520}{}{To z³oty ch³opiec Rodziny Mordino. On WYMYŒLI£ Jet. Kupowanie od Szramiastego Jimmy'ego J jest jak kupowanie od samego Myrona, s³yszysz? To dlatego J-J ma czysty Jet. NAJLEPSZY Jet.}
+{520}{jimmy27}{To z³oty ch³opiec Rodziny Mordino. On WYMYŒLI£ Jet. Kupowanie od Szramiastego Jimmy'ego J jest jak kupowanie od samego Myrona, s³yszysz? To dlatego J-J ma czysty Jet. NAJLEPSZY Jet.}
 {521}{}{Brzmi nieŸle. Zróbmy interes.}
 {523}{}{Myœlisz, ¿e da³oby siê jakoœ spotkaæ tego Myrona?}
-{530}{}{Do diab³a, nie! Mordino strzeg¹ tego ch³opaka pilniej, ni¿ siê strze¿e Dziewicê Noworeñsk¹. Nie da rady, ¿eby pozwolili komuœ choæby dotkn¹æ ich Ÿród³a utrzymania, czaisz co mam na myœli?}
+{530}{jimmy28}{Do diab³a, nie! Mordino strzeg¹ tego ch³opaka pilniej, ni¿ siê strze¿e Dziewicê Noworeñsk¹. Nie da rady, ¿eby pozwolili komuœ choæby dotkn¹æ ich Ÿród³a utrzymania, czaisz co mam na myœli?}
 {531}{}{Czajê. Wiêc jak du¿o œrodków bezpieczeñstwa poœwiêcono temu facetowi?}
 {532}{}{Z tym ¿e podobno Myron ma du¿o... przyjació³ek wœród prostytutek. Jak to siê dzieje, skoro strze¿ony jest tak pilnie?}
 {533}{}{Rozumiem. Wiesz, mam kilka innych pytañ...}
 {534}{}{Ciekawe. Dziêki za informacjê.}
-{540}{}{Stra¿e, stra¿e i jeszcze wiêcej stra¿y. Plus, najmocniejsze zabezpieczenia elektroniczne w Nowym Reno. Bêdziesz mieæ szczêœcie, jeœli kiedykolwiek US£YSZYSZ o kimœ, kto widzia³ Myrona, tak dobrze go strzeg¹.}
+{540}{jimmy29}{Stra¿e, stra¿e i jeszcze wiêcej stra¿y. Plus, najmocniejsze zabezpieczenia elektroniczne w Nowym Reno. Bêdziesz mieæ szczêœcie, jeœli kiedykolwiek US£YSZYSZ o kimœ, kto widzia³ Myrona, tak dobrze go strzeg¹.}
 {541}{}{Dobrze strzeg¹, tak? A gdzie dok³adnie?}
 {543}{}{Rozumiem. Powiedzmy, ¿e mam jeszcze kilka pytañ...}
-{550}{}{Trzymaj¹ go w tym miejscu, co siê nazywa "Stajnie", na pó³noc st¹d, poza granicami miasta. By³em tam tylko raz - nigdy nie pozwolili mi wejœæ za bramê, a przecie¿ PRACUJÊ dla Rodziny.}
+{550}{jimmy30}{Trzymaj¹ go w tym miejscu, co siê nazywa "Stajnie", na pó³noc st¹d, poza granicami miasta. By³em tam tylko raz - nigdy nie pozwolili mi wejœæ za bramê, a przecie¿ PRACUJÊ dla Rodziny.}
 {551}{}{No co ty, musi byæ jakiœ sposób, ¿eby móc go zobaczyæ.}
 {554}{}{Stajnie, tak? Poza miastem, na pó³noc st¹d... (tylko szybciutko zapiszê to sobie w Pip-Boy'u) ...dziêki za poufn¹ informacjê Jimmy.}
-{560}{}{Niech mnie kule bij¹. SPRZEDAWA£EM temu ch³opakowi Jet, a i tak prawie nigdy go nie widzia³em, poza jednym, dwoma razami, a i to z odleg³oœci stu jardów. Du¿y Jesus Mordino nie pozwala podejœæ nikomu, kto nie jest mocno zwi¹zany z rodzin¹.}
+{560}{jimmy31}{Niech mnie kule bij¹. SPRZEDAWA£EM temu ch³opakowi Jet, a i tak prawie nigdy go nie widzia³em, poza jednym, dwoma razami, a i to z odleg³oœci stu jardów. Du¿y Jesus Mordino nie pozwala podejœæ nikomu, kto nie jest mocno zwi¹zany z rodzin¹.}
 {561}{}{No dobrze. Mo¿e wiêc pohandlujmy.}
 {564}{}{No dobrze. Dziêki Jimmy, muszê ju¿ iœæ.}
 {570}{jimmy32}{A to z kolei ju¿... ca³uskiem... inna historia, mój pilocie. O tak, zupe³nie inna.}
@@ -152,21 +152,21 @@
 {581}{}{A mówi¹c to masz na myœli...?}
 {582}{}{Mówisz o prostytutkach, czy tak? Tak z czystej ciekawoœci, sk¹d Mordino bior¹ te prostytutki i jak je dobieraj¹?}
 {584}{}{Rozumiem. Dziêki Jimmy, muszê ju¿ lecieæ.}
-{590}{}{Mordino osobiœcie dostarczaj¹ kurwy do Stajni, a potem odprowadzaj¹ je z powrotem. H³e, h³e. Myron ledwo skoñczy³ dziewiêtnaœcie lat, a hormony ma jak dwudziestka... dwudziestka FACETÓW, oczywiœcie.}
+{590}{jimmy34}{Mordino osobiœcie dostarczaj¹ kurwy do Stajni, a potem odprowadzaj¹ je z powrotem. H³e, h³e. Myron ledwo skoñczy³ dziewiêtnaœcie lat, a hormony ma jak dwudziestka... dwudziestka FACETÓW, oczywiœcie.}
 {592}{}{Ciekawe.... a tak w ogóle, z CZYSTEJ ciekawoœci, sk¹d Mordino bior¹ te prostytutki i jak je dobieraj¹?}
-{600}{}{(Wzrusza ramionami) Jeden z ch³opaków Mordino idzie do Kociego Pazura, tak s³ysza³em, bierze od Panny Kitty jedn¹ tak¹, co siê mo¿e Myronowi spodobaæ... (Jimmy nagle przestaje mówiæ. Patrzy na ciebie spode ³ba i marszczy brwi) Momencik...}
+{600}{jimmy35}{(Wzrusza ramionami) Jeden z ch³opaków Mordino idzie do Kociego Pazura, tak s³ysza³em, bierze od Panny Kitty jedn¹ tak¹, co siê mo¿e Myronowi spodobaæ... (Jimmy nagle przestaje mówiæ. Patrzy na ciebie spode ³ba i marszczy brwi) Momencik...}
 {601}{}{Co siê sta³o?}
 {602}{}{Uch... niewa¿ne. Powiedzmy, ¿e mam jeszcze kilka pytañ...}
 {603}{}{Uch, no có¿, dziêki za informacje Jimmy.}
-{610}{}{Po co chcesz wiedzieæ takie rzeczy? Mam dla ciebie Jet i to wszystko, co TY musisz wiedzieæ. Nie musisz nic wiedzieæ o Myronie, ani o tym, co je na obiad, ani o tym, kogo obrabia, nim pójdzie spaæ.}
-{611}{}{Po co chcesz wiedzieæ takie rzeczy... (Zatrzymuje siê, po czym uœmiecha i ogl¹da ciê od góry do do³u) Aj, teraz kumam. Zamiarujesz iœæ prosto do Ÿróde³ka twojego Jetu, no nie siostro?}
+{610}{jimmy36}{Po co chcesz wiedzieæ takie rzeczy? Mam dla ciebie Jet i to wszystko, co TY musisz wiedzieæ. Nie musisz nic wiedzieæ o Myronie, ani o tym, co je na obiad, ani o tym, kogo obrabia, nim pójdzie spaæ.}
+{611}{jimmy37}{Po co chcesz wiedzieæ takie rzeczy... (Zatrzymuje siê, po czym uœmiecha i ogl¹da ciê od góry do do³u) Aj, teraz kumam. Zamiarujesz iœæ prosto do Ÿróde³ka twojego Jetu, no nie siostro?}
 {612}{}{Nie w tej chwili. Zobaczmy Jimmy, co tam masz.}
 {613}{}{Zapomnij o tym. Pohandlujmy.}
 {614}{}{No to trudno. Mam jeszcze kilka pytañ...}
 {615}{}{Mo¿e. Wiesz, mam jeszcze kilka innych pytañ...}
 {616}{}{Nie, to tylko ciekawoœæ. Dziêki Jimmy. Muszê ju¿ iœæ.}
 {617}{}{No dobrze. PóŸniej Jimmy. Muszê ju¿ iœæ.}
-{625}{}{Kurde, wszystko co JA mam do powiedzenia, to to, ¿e Jimmy lubi utrzymywaæ swoich klientów w szczêœciu i PRZY ¯YCIU. Wnioski wyci¹gnij samodzielnie, mój pilocie. Czy oddychanie jest dla ciebie wa¿niejsze, ni¿ urwanie tych kilku dolców przy nastêpnym zakupie?}
+{625}{jimmy38}{Kurde, wszystko co JA mam do powiedzenia, to to, ¿e Jimmy lubi utrzymywaæ swoich klientów w szczêœciu i PRZY ¯YCIU. Wnioski wyci¹gnij samodzielnie, mój pilocie. Czy oddychanie jest dla ciebie wa¿niejsze, ni¿ urwanie tych kilku dolców przy nastêpnym zakupie?}
 {626}{}{Zrozumiano. No to jak, robimy interesik?}
 {627}{}{Co mo¿esz powiedzieæ o tym pustym pojemniku na Jet?}
 {628}{}{Nie s¹dzê, ¿eby ch³opak OSZCZÊDZA£ na Jecie. Myœlê, ¿e zosta³ otruty.}
@@ -176,23 +176,23 @@
 {637}{}{Dobra, dobra, niewa¿ne. No jak, zrobimy interes?}
 {638}{}{S³uchaj, mam kilka innych pyt...}
 {639}{}{Dziêki za radê Jimmy. No dobra, lepiej ju¿ pój...}
-{645}{}{ODWAL siê! Sprzedajê CZYSTE gówno! Chcesz wiedzieæ, kto otru³ dzieciaka Wrightów, to idŸ zapytaj tego starego durnia Renesco, albo tê gnidê Julesa i zobacz, co ci powiedz¹!}
+{645}{jimmy40}{ODWAL siê! Sprzedajê CZYSTE gówno! Chcesz wiedzieæ, kto otru³ dzieciaka Wrightów, to idŸ zapytaj tego starego durnia Renesco, albo tê gnidê Julesa i zobacz, co ci powiedz¹!}
 {646}{}{Dobrze ju¿, dobrze. Uspokój siê...}
 {648}{}{No dobrze, dobrze. S³uchaj, mam jeszcze kilka innych pyt...}
-{655}{}{Pos³uchaj mnie, pos³uchaj mnie UWA¯NIE. Jeœli us³yszê, ¿e opowiadasz o mnie jakieœ pierdo³y, ¿e niby mia³em coœ wspólnego ze œmierci¹ dzieciaka Wrightów, to dopilnujê, ¿eby wykopali ci grób na Golgocie tu¿ obok jego.}
+{655}{jimmy41}{Pos³uchaj mnie, pos³uchaj mnie UWA¯NIE. Jeœli us³yszê, ¿e opowiadasz o mnie jakieœ pierdo³y, ¿e niby mia³em coœ wspólnego ze œmierci¹ dzieciaka Wrightów, to dopilnujê, ¿eby wykopali ci grób na Golgocie tu¿ obok jego.}
 {656}{}{Renesco powiedzia³, ¿e sprzedajesz Jet zakrapiany arszenikiem.}
 {659}{}{Nie ma sprawy. Wiesz, mam kilka innych pytañ...}
 {660}{}{¯e niby mnie zabij¹, co? Jak Richarda?}
 {661}{}{Tylko MNIE nie strasz, ty ma³y popaprañcu. Tylko ze mn¹ zadrzyj, a zabijê ciê tyle razy, ¿e bêdziesz siê czu³ jak £azarz.}
 {662}{}{Spokojnie Jimmy. Nikt nie bêdzie nic mówiæ.}
 {663}{}{Nikomu nic nie powiem Jimmy. Ju¿ sobie idê, widzisz? Idê sobie.}
-{675}{}{(Bierze pojemnik i ogl¹da go) Nie, ja... (w¹cha rozpylacz, marszczy siê) Góóóóó-wno. W tym Jecie jest jad radskorpa.}
+{675}{jimmy42}{(Bierze pojemnik i ogl¹da go) Nie, ja... (w¹cha rozpylacz, marszczy siê) Góóóóó-wno. W tym Jecie jest jad radskorpa.}
 {676}{}{Jest zatruty?}
 {677}{}{Hmmm. Mam kilka innych pytañ...}
 {678}{}{Rozumiem. Dziêki.}
 {685}{jimmy43}{Do licha, tak! Jeœli ktoœ rozpuszcza po mieœcie coœ takiego, to musisz uwa¿aæ... w³aœnie dlatego Jimmy zawsze powtarza...}
 {686}{}{Masz pomys³, sk¹d toto mo¿e pochodziæ?}
-{695}{}{Niee, ja nie... s³uchaj, tylko nie rozpuszczaj po mieœcie plotek, ¿e to moje... na twoim miejscu zapyta³bym o to Julesa albo Renesco... ale nie s³ysza³eœ tego ode mnie, dobra?}
+{695}{jimmy44}{Niee, ja nie... s³uchaj, tylko nie rozpuszczaj po mieœcie plotek, ¿e to moje... na twoim miejscu zapyta³bym o to Julesa albo Renesco... ale nie s³ysza³eœ tego ode mnie, dobra?}
 {696}{}{W porz¹dku. Mam parê innych pytañ...}
 {697}{}{Renesco i Julesa, tak? Pójdê ich o to zapytaæ. Dziêki za radê.}
 {705}{jimmy45}{Nie dziwi mnie to ani trochê.}
@@ -201,7 +201,7 @@
 {708}{}{A wiêc niewa¿ne.}
 {715}{jimmy46}{Taak, móg³ to POWIEDZIEÆ, bo siê na tym DOSKONALE zna.}
 {716}{}{Co to znaczy?}
-{725}{}{Co mam na myœli? Mam na myœli, ¿e Jimmy lubi utrzymywaæ swoich klientów w szczêœciu i PRZY ¯YCIU. A Renesco nie odró¿nia tych dwóch rzeczy... wiêc wyci¹gnij sobie z tego wnioski dla SIEBIE, mój pilocie.}
+{725}{jimmy47}{Co mam na myœli? Mam na myœli, ¿e Jimmy lubi utrzymywaæ swoich klientów w szczêœciu i PRZY ¯YCIU. A Renesco nie odró¿nia tych dwóch rzeczy... wiêc wyci¹gnij sobie z tego wnioski dla SIEBIE, mój pilocie.}
 {727}{}{Dziêki za radê Jimmy. Lepiej ju¿ pójdê.}
 {800}{}{Uda³o ci siê odkryæ, ¿e Richard Wright zosta³ otruty.}
 {5200}{}{! ChodŸ i weŸ trochê darmowego Jetu od J-J...}
@@ -211,3 +211,6 @@
 {5340}{}{?}
 {5341}{}{ .}
 {6281}{}{ w temacie Jetu?}
+
+{2200}{jimmy62}{Hej! ChodŸ i weŸ trochê darmowego Jetu od J-J...}
+{2201}{jimmy63}{Hej! Jeœli myœlisz o ma³ej zabawie z Jetem, chodŸ pogadaj z Jimmym J...}

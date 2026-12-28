@@ -11,12 +11,12 @@
 {158}{}{Lass uns handeln.}
 {159}{}{Kann ich dich was fragen?}
 {160}{}{Im Moment nichts. Tschüss.}
-{161}{}{Hallo, mein Herr, willkommen bei Tubby's. Ich bin der Besitzer. Was kann ich für dich
+{161}{tubby3}{Hallo, mein Herr, willkommen bei Tubby's. Ich bin der Besitzer. Was kann ich für dich
  tun?}
 {162}{}{Ja, lass uns handeln.}
 {163}{}{Ich brauche einige Informationen.}
 {164}{}{Wiedersehn.}
-{165}{}{Hallo, meine Dame. Meine Freunde nennen mich Tubby und ich heiße dich in meinem Laden
+{165}{tubby4}{Hallo, meine Dame. Meine Freunde nennen mich Tubby und ich heiße dich in meinem Laden
  willkommen. Wie kann ich dir helfen?}
 {166}{}{Ich möchte einige Sachen kaufen.}
 {167}{}{Ich brauche einige Informationen.}
@@ -29,18 +29,18 @@
 {174}{}{Weißt du, wo die Vault steht?}
 {175}{}{Eigentlich würde ich doch gerne tauschen.}
 {176}{}{Na, ist ja egal. Tschüss.}
-{177}{}{Oh Gott. Ich kann dir sagen, wir werden ein Verständigungsproblem haben.
+{177}{tubby7}{Oh Gott. Ich kann dir sagen, wir werden ein Verständigungsproblem haben.
  Nick bitte, wenn du Waren eintauschen willst.}
 {178}{}{[Nicken]}
 {179}{}{Tschüss.}
-{180}{}{Niemand, fürchte ich. Den ist eine anarchistische Stadt, in der eine Art darwinistischer
+{180}{tubby8}{Niemand, fürchte ich. Den ist eine anarchistische Stadt, in der eine Art darwinistischer
  Kampf tobt. Nur der Stärkste, Schnellste oder Schlauste überlebt hier. Ich bin überzeugt, du
  wirst deine Nische finden.}
 {181}{}{Hm, danke.}
-{182}{}{OK. Jet sind die Basis des Wirtschaftssystems dieser Stadt, so wie es in einer anderen
+{182}{tubby9}{OK. Jet sind die Basis des Wirtschaftssystems dieser Stadt, so wie es in einer anderen
  Stadt Getreide oder Gold ist.}
 {183}{}{Danke.}
-{184}{}{Ich habe von einem Ort namens Vault City gehört. Aber leider kann ich dir nicht mit
+{184}{tubby10}{Ich habe von einem Ort namens Vault City gehört. Aber leider kann ich dir nicht mit
  Richtungsangaben dienen. Nur wenige von unseren Städten können einen annehmbaren Tausch für die
  dortige ärztliche Versorgung bieten, deswegen waren die meisten von uns noch nie da.}
 {185}{}{OK. Danke.}

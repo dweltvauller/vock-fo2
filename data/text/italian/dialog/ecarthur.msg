@@ -1,9 +1,9 @@
 {100}{}{Un uomo che indossa una Power-Armor.}
 {101}{}{Artu', figlio di Uther Pendragon.}
 {102}{}{Ha la patta aperta.}
-{103}{arth1}{Salute a voi, viandante. Il mio e' Artu', figlio di Uther Pendragon, della Confraternita d'Acciaio. Stiamo cercando la Sacra Granata di Antiochia. L'avete voi, per caso, vista?}
+{103}{arth1}{Salute a voi, viandanti. Il mio nome e' Artu', figlio di Uther Pendragon, della Confraternita d'Acciaio. Stiamo cercando la Sacra Granata di Antiochia. L'avete voi, per caso, vista?}
 {104}{}{Sacra che?}
-{105}{}{Player Response}
+{105}{}{Risposta del giocatore}
 {106}{}{Unga.}
 {107}{arth13}{Non abbiamo tempo per parlare. Siamo in missione.}
 {108}{arth14}{Cerchiamo la Sacra Granata di Antiochia.}
@@ -20,7 +20,7 @@
 {119}{}{Perche'?}
 {120}{arth5}{Umm... perche' e' davvero l'unica cosa virtuosa da fare.}
 {121}{}{Perche'?}
-{122}{arth6}{Cos...uhm...Senti bello, noi qui saremmo davvero occupati. Hai intenzione di aiutarci o no? L'hai vista 'sta Sacra Granata d'Antiochia o no?}
+{122}{arth6}{Cos... uhm... Senti, bello, noi qui saremmo davvero occupati. Hai intenzione di aiutarci o no? L'hai vista 'sta Sacra Granata d'Antiochia o no?}
 {123}{}{Si'.}
 {124}{}{No.}
 {125}{arth7}{E perche' non l'avete detto subito? Se gentilmente ci poteste dire dove l'avete vista, noi c'incammineremo e voi potrete tornare ad occuparvi degli affari vostri.}
@@ -33,7 +33,7 @@
 {132}{}{[FINE]}
 {133}{arth11}{GECK, avete detto? Beh si', ne abbiamo gia' due. Non ce ne serve un altro. Grazie lo stesso.}
 {134}{}{Dal momento che ne avete due, magari potreste darne uno a me.}
-{135}{arth12}{No. No. Non ci e' permesso farlo. Non sarebbe giusto farvi concludere la vostra missione cosi' facilmente. Andate a prendervelo da solo. [Indica la stessa direzione che avevi indicato tu quando gli hai detto dove si trovava la Sacra Granata di Antiochia.]}
+{135}{arth12}{No. No. Non ci e' permesso farlo. Non sarebbe giusto farvi concludere la vostra missione cosi' facilmente. Ce ne sono altri da quella parte. Andate a prendervelo da solo. [Indica la stessa direzione che avevi indicato tu quando gli hai detto dove si trovava la Sacra Granata di Antiochia.]}
 {136}{}{[FINE]}
 {200}{arth20}{Parlate voi la lingua del re?}
 {201}{arth21}{Ehilaaaa'.}
@@ -43,5 +43,5 @@
 {205}{arth25}{Eddai! Non ignorarmi.}
 {206}{arth26}{Ti preeeeeeego! Devo chiederti una cosa importante.}
 {207}{arth27}{Adesso dobbiamo continuare la nostra missione alla ricerca della Sacra Granata di Antiochia. Vieni, Patsy.}
-{300}{}{Our quest has been fulfilled!}
-{301}{}{Arthur, at your service.}
+{300}{}{La nostra missione e' stata compiuta!}
+{301}{}{Artu', al vostro servizio.}

@@ -73,7 +73,7 @@
 {172}{}{Schwamm drüber. Nichts für ungut. Das wär's.}
 {173}{eo25}{Das ist beeindruckend. Obwohl ich glaube, dass wir über zwei verschiedene Dinge sprechen, klingt es immer noch so, als ob du einen Erfahrungsbonus verdienst.}
 {174}{}{Ja!}
-{175}{}{Es ist erledigt. Vergiss jedoch nicht, dass es mehr im Leben gibt, als immer weiter Erfahrungspunkten nachzujagen, um den nächsten Level zu erreichen. Da draußen gibt es eine riesige "echte" Welt. Also, da wir das hinter uns gebracht haben, sollen wir es nochmals versuchen?}
+{175}{eo26}{Es ist erledigt. Vergiss jedoch nicht, dass es mehr im Leben gibt, als immer weiter Erfahrungspunkten nachzujagen, um den nächsten Level zu erreichen. Da draußen gibt es eine riesige "echte" Welt. Also, da wir das hinter uns gebracht haben, sollen wir es nochmals versuchen?}
 {176}{eo27}{Transzendenz? Wie soll ich denn das Wort verbreiten, wenn man mich nicht mal über deren aktuellen Stand auf dem laufenden hält?}
 {177}{}{(Weiter)}
 {178}{eo28}{Hast du während der Unterweisung geschlafen? Hmpf - du bist keiner von den Erleuchteten!}

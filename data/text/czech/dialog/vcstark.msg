@@ -232,7 +232,7 @@
 {331}{}{Skvìle... nemáte pro mì ještì nìjakou práci?}
 {332}{}{Skvìlé. Chci se ještì na nìco zeptat...}
 {333}{}{Díky. S tebou je radost obchodovat.}
-{334}{}{Jo, vlastnì... potøebuju nìkoho poslat do NCR. Poslední dobou dostávám hlášení, e moná zvyšují svoje vojenské stavy. A u je to pravda nebo ne, potøebuju nìkoho, kdo se vydá do NCR a pak mi podá hlášení.}
+{334}{STARK81}{Jo, vlastnì... potøebuju nìkoho poslat do NCR. Poslední dobou dostávám hlášení, e moná zvyšují svoje vojenské stavy. A u je to pravda nebo ne, potøebuju nìkoho, kdo se vydá do NCR a pak mi podá hlášení.}
 {335}{}{ádnı problém. U je to hotové.}
 {336}{}{Jen cesta do NCR a pak se vrátit zpìt?}
 {337}{}{Zapomeòte na to. Chci se ještì na nìco zeptat...}
@@ -332,3 +332,9 @@
 {1224}{STARK50}{Opravdu? Take u nás nebudou ohroovat?}
 {1251}{}{Ve skuteènosti se mi je podaøilo u zastavit. Podaøilo se mi pøesvìdèit jejich prùvodce, aby je u nevedl. Bez nìj nikdy nenajdou cestu skrz hory.}
 {1422}{}{Souhlasím, takhle jim bude lépe. Sbohem.}
+
+{7700}{STARK75}{Pokud budou nadále zneèisovat naši podzemní vodu, budeme moná muset zahájit vojenskou operaci. Tak chcete tu práci nebo ne?}
+{7701}{STARK76}{Chci zjistit rozsah škod zpùsobenıch roztavením elektrárny. Tak chcete tu práci nebo ne?}
+{7702}{STARK77}{Moná budeme nuceni proti nim zahájit vojenskou operaci, obzvláš pokud zaènou opìt zneèišovat naši podzemní vodu. Tak chcete tu práci nebo ne?}
+{7703}{STARK78}{Opravdu? Hehe. No... tak dobøe. Dobrá práce. Nahrajte informace do mého Pip-Boye a já je nahraju do policejního poèítaèe.}
+{7704}{STARK83}{Opravdu? Hehe. Vıbornì. Nahrajte informace do mého Pip-Boye a já je nahraju do policejního poèítaèe.}

@@ -305,7 +305,7 @@
 {800}{lbshp109}{Drogy jsou ve Vault City pochopitelnì nelegální. Ostatní Obèané na to pøišli a zrušili mé Obèanství. John byl jedinı, na koho jsem se mohla obrátit... a on to samozøejmì vìdìl. Celé si to naplánoval.}
 {801}{}{Take jste získala vzdìlání ve Vault City? A proto mluvíte jinak ne ostatní lidé v Renu?}
 {810}{lbshp110}{Staèí si na hlavu nasadit helmu, dát si optickı senzor pøed pravé oko a poté pøipojit druhı konec... hmpphh... (Otoèí se.) ...k Pip-Boyi. Ucítíte drobnı tlak v hlavì, trochu se vám zvedne aludek a poté se vám hlava... proèistí.}
-{815}{}{Mmmmmnnn...? Nevím. Moná je nìco v sejfu v jeho pokoji... má tam dùleité záznamy, kdyby chtìl nìkoho vydírat.}
+{815}{lbshp111}{Mmmmmnnn...? Nevím. Moná je nìco v sejfu v jeho pokoji... má tam dùleité záznamy, kdyby chtìl nìkoho vydírat.}
 {820}{lbshp112}{(Tvoje otázka se nedoèkala odpovìdi... Leslie Bishopová usnula. Má širokı úsmìv na tváøi, pevnì svírá polštáø a mumlá si tvoje jméno.)}
 {821}{lbshp113}{(Tvoje otázka se nedoèkala odpovìdi... Leslie Bishopová usnula. Nemùeš si pomoct, ale napadá tì, jestli by nezùstala vzhùru déle, kdybys byl trochu... zkušenìjší, ale na tuhle myšlenku rychle zapomeneš, protoe zraòuje tvoje ego.)}
 {822}{}{[Potichu vyklouznout z postele]}
@@ -322,3 +322,22 @@
 {1760}{}{. Modul je ve skryté schránce na dnì... zlodìj by ho nenašel, pokud by nevìdìl, kde hledat.}
 {2315}{}{' ...co pro vás mùu udìlat?}
 {2511}{}{...mmm}
+
+{2250}{lbshp12}{(Pozdvihne oboèí.) Myslím, e na tuhle otázku bych se mìla spíše ptát *já*. (Zaloí ruce.) Jsem Leslie Anne Bishopová. Mùj manel je hlava rodiny Bishopù v New Renu. A VY jste...?}
+{2251}{lbshp13}{(Pozdvihne oboèí.) Myslím, e na tuhle otázku bych se mìla spíše ptát *já*. (Zaloí ruce.) Jsem Leslie Anne Bishopová. Mùj nebotík manel byl hlava rodiny Bishopù v New Renu. A VY jste...?}
+{2295}{lbshp19}{(Pobavenì se podívá na tvou cho.) A jak jste na tom vy? (Opìt se zamraèí.) To ne... mùj nebotík manel se zajímal jenom o moc. To nenechávalo prostor... pro cokoliv jiného. Navíc se má drahá dcera rychle nauèila, co to znamená bıt enou v New Renu.}
+{2296}{lbshp20}{(Pobavenì se podívá na tvou cho.) A jak jste na tom vy? (Opìt se zamraèí.) To ne... mého manela zajímá jenom moc. To nenechává prostor... pro cokoliv jiného. Navíc se má drahá dcera rychle nauèila, co to znamená bıt enou v New Renu.}
+{2297}{lbshp21}{(Pobavenì se podívá na tvou cho.) A jak jste na tom vy? (Opìt se zamraèí.) To ne... mùj nebotík manel se zajímal jenom o moc. To nenechávalo prostor... pro cokoliv jiného.}
+{2298}{lbshp22}{(Pobavenì se podívá na tvou cho.) A jak jste na tom vy? (Opìt se zamraèí.) To ne... mého manela zajímá jenom moc. To nenechává prostor... pro cokoliv jiného.}
+{2299}{lbshp23}{To ne... mùj nebotík manel se zajímal jenom o moc. To nenechávalo prostor... pro cokoliv jiného. Navíc se má drahá dcera rychle nauèila, co to znamená bıt enou v New Renu.}
+{2300}{lbshp24}{To ne... mého manela zajímá jenom moc. To nenechává prostor... pro cokoliv jiného. Navíc se má drahá dcera rychle nauèila, co to znamená bıt enou v New Renu.}
+{2370}{lbshp38}{Drahı chlapèe... lidé v Renu mají u takhle docela problém si pamatovat se kterou kurvou spali minulou noc, nato aby vìdìli, kde najít nìco takového, co popisujete.}
+{2371}{lbshp39}{Drahé dìvèe... lidé v Renu mají u takhle docela problém si pamatovat se kterou kurvou spali minulou noc, nato aby vìdìli, kde najít nìco takového, co popisujete.}
+{2400}{lbshp43}{(Usmìje se.) Vy si vìøíte. Jde jenom o drink. A i KDYBY se nìco mìlo stát, ujišuji vás, e mùj manel je docela MRTVİ.}
+{2401}{lbshp44}{(Usmìje se.) Vy si vìøíte. Jde jenom o drink. A i KDYBY se nìco mìlo stát, ujišuji vás, e mùj manel NENÍ árlivı typ.}
+{2470}{lbshp55}{(Zamraèí se.) Ne. Mìla bych? (Dùkladnì si tì prohlédne a poté se zaène culit.) Ptáte se na spoustu nebezpeènıch otázek o manelovì byznysu. Na vašem místì bych byla *velmi* opatrná.}
+{2471}{lbshp55}{(Zamraèí se.) Ne. Mìla bych? (Dùkladnì si tì prohlédne a poté se zaène opìt culit.) Ptáte se na spoustu nebezpeènıch otázek o manelovì byznysu. Na vašem místì bych byla *velmi* opatrná.}
+{2670}{lbshp85}{(Zamraèí se.) Co s ní? Jestli mi tu budete vykládat, jak jste spolu smilnili, tak si to nechte pro sebe. A doufám, e jste pouili kondom. Ta dìvka se vychrápe s kadım divochem, kterı na ni zamává svım náøadím...}
+{2671}{lbshp86}{(Zamraèí se.) Co s ní? Ta dìvka se vychrápe s kadım divochem, kterı na ni zamává svım náøadím...}
+{2680}{lbshp88}{A co vaše manelství? Hmmmph. Ne, moje 'manelství' nebylo šastné. Mùj nebotík manel se zajímal jenom o moc. To nenechávalo prostor... pro cokoliv jiného.}
+{2681}{lbshp89}{A co vaše manelství? Hmmmph. Ne, moje 'manelství' není šastné. Mého manela zajímá jenom moc. To nenechává prostor... pro cokoliv jiného.}

@@ -4,13 +4,13 @@
 {103}{}{You see a slender, dark-haired woman who looks difficult to predict.}
 {104}{}{She has a soft face and entrancing eyes.}
 {150}{}{It's not nice to stare.}
-{200}{}{Before you lies an open tank with icy cold water slowly being drained through a long, serpentine pipe. Inside, a
+{200}{kit1}{Before you lies an open tank with icy cold water slowly being drained through a long, serpentine pipe. Inside, a
  woman, naked from head to toe, lies gasping and shivering. Looking around quickly, you snatch a bundle of loose clothing
  from a nearby locker and drape them over her for warmth.}
 {201}{}{Whoa. That had to be some trip. Are you alright?}
 {202}{kit2}{Y-yes, the p-p-preservator r-restored my b-body t-t-temperature.}
 {203}{}{Not all of it, it looks like. }
-{204}{}{[You give it some time for her teeth to stop chattering. She recovers much quicker than you expect her to
+{204}{kit3}{[You give it some time for her teeth to stop chattering. She recovers much quicker than you expect her to
  and looks up at you with sudden gravity.] Is... it over?}
 {205}{}{Is what over? }
 {206}{}{You mean the War?}
@@ -36,7 +36,7 @@
 {224}{}{I have this terrible habit of touching everything I encounter. One thing led to another.}
 {225}{kit13}{You say you don't even work in this place?}
 {226}{}{That's what I said.}
-{227}{}{Then if you hadn't come along, I would've been stuck in that thing even longer. Maybe forever.
+{227}{kit14}{Then if you hadn't come along, I would've been stuck in that thing even longer. Maybe forever.
  (She pulls one of the shirts you wrapped her in over her head.) What's it like now, the world out there?
  You said 90% of it was destroyed?}
 {228}{}{My world is a wasteland where every day is a struggle for survival. Most people have taken shelter in the ruined remains of the old ones.
@@ -50,7 +50,7 @@
 {235}{}{Kitsune, what were you doing cryoed away in that tank?}
 {236}{kit18}{I don't know for sure. They knew the War was about to happen, so they put me in a preservator like the others.}
 {237}{}{Do you have any clue what this place is?}
-{238}{}{From what I know, it's a branch of the United States Environmental Protection Agency. I was in Arizona when the
+{238}{kit19}{From what I know, it's a branch of the United States Environmental Protection Agency. I was in Arizona when the
  War happened. I was taken here immediately.}
 {239}{}{You must have been pretty important for them to want to preserve you. Were you a Chosen One, like me?}
 {240}{kit20}{Uh, not exactly. I was a homemaker, married to a councilman. Before that I wrote for several different news publications. It wasn't what you'd call a terribly exciting life.}
@@ -60,12 +60,12 @@
 {246}{kit22}{[She glares at you wordlessly.]}
 {247}{}{Oh, I mean, of course I'll help you up. [You help her to her feet.]}
 {250}{}{What are you going to do now?}
-{251}{}{I don't know. What do you do when you've been hibernating for over a century? Even bears don't sleep that long.
+{251}{kit23}{I don't know. What do you do when you've been hibernating for over a century? Even bears don't sleep that long.
  The world out there isn't the world I knew. I don't know if I could stand to see what it's turned into.}
 {252}{}{I know it's a wasteland out there, but you've still got a whole life to live. You're wasting it down here.
  Come with me and maybe we can make something of it.}
 {253}{}{It doesn't look like you've got much of a choice. You can either sit down here and rot, or you could come with me. It's up to you.}
-{260}{}{You know, you're right. I could go back to being frozen and sleep it off for another hundred years, but that
+{260}{kit24}{You know, you're right. I could go back to being frozen and sleep it off for another hundred years, but that
  would be the cheap way out. I need to see for myself what the world's become, and play a part in putting it back together.}
 {261}{}{Come on then. Let's go grab a brahmin steak first thing.}
 {262}{kit97}{Don't make me regret this.}
@@ -104,7 +104,7 @@
 {319}{}{That couldn't have been good...}
 {320}{kit42}{Actually, it didn't turn out so bad. You see, she thought along the same lines as my father, and within a couple of months, they were married.}
 {321}{}{Some guys have all the luck, huh?}
-{322}{}{They had me a year later. I was raised in China under the facade of a patriot. In school I'd write about how China was strongest when unified, and how we had to continue to strive toward social equality. 
+{322}{kit43}{They had me a year later. I was raised in China under the facade of a patriot. In school I'd write about how China was strongest when unified, and how we had to continue to strive toward social equality. 
  When I was older I wrote for nationalist newspapers and participated in debates supporting the ruling party.}
 {323}{}{Wow, most of that went way over my head. But if I understand correctly, you're saying you and your parents deceived the Chinese into thinking you were loyal.}
 {324}{}{Your parents took great pains to make sure your family's true loyalties stayed secret.}
@@ -136,13 +136,13 @@
  up sooner or later. It was only a matter of time.}
 {353}{kit57}{Humans are the worst things.}
 {354}{}{I don't consider myself that bad.}
-{355}{}{Nature's been trying to wipe us out for millennia. All these new diseases, natural disasters. We were some kind
+{355}{kit58}{Nature's been trying to wipe us out for millennia. All these new diseases, natural disasters. We were some kind
  of evolutionary mistake. Maybe we came about too early or weren't suppose to come about at all. We've done more damage
  to this planet than any thing living or dead.}
 {356}{}{But we can atone for it. That's the special thing about us.}
 {357}{kit59}{You've got an awfully nice way of putting it. Thanks for hearing me out. I almost feel like I can move on.}
 {360}{}{Say, since you were a spy, I'm sure you're pretty skilled at stealth and all that. Anything you can teach me?}
-{361}{}{Yes, I've had a quite a bit of practice with sneaking, lockpicking, and stealing. Here, let me show you a few things
+{361}{kit60}{Yes, I've had a quite a bit of practice with sneaking, lockpicking, and stealing. Here, let me show you a few things
  they don't teach you in the books.}
 {362}{kit61}{You've got it now. Remember, practice makes perfect.}
 {363}{}{Hey, thanks. I think it's about time we headed out.}
@@ -150,10 +150,10 @@
 {371}{kit62}{What about them?}
 {372}{}{They're different colors.}
 {373}{}{What's the term for it... heterochromia? Is that what you have?}
-{374}{}{Mine isn't a natural condition. The one on the left didn't belong to me. I lost the old one in an accident.
+{374}{kit63}{Mine isn't a natural condition. The one on the left didn't belong to me. I lost the old one in an accident.
  And I've never learned to appreciate that until now.}
 {375}{}{Ezt hogy érted?}
-{376}{}{Ever since the transplant I always felt like I was seeing the past in one eye and the present in the other.
+{376}{kit64}{Ever since the transplant I always felt like I was seeing the past in one eye and the present in the other.
  More so than ever now. And that helps me carry on.}
 {377}{}{We all have our ways of coping.}
 {410}{kit65}{Mit akarsz tudni?}

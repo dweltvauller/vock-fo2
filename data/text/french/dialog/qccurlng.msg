@@ -162,3 +162,5 @@
 {261}{}{Pas de piqûre, jamais de la vie ! Je vais risquer le tout pour le tout.}
 {262}{curl47}{Tu ne parviendras jamais à libérer ton peuple sans inoculation. Qu'y a-t-il ? Tu as peur d'une petite piqûre ?}
 {263}{}{Bon, tu as sans doute raison. Je ne regarde pas. Ouille ! Alors, que va-t-il se passer lorsque tu libéreras le FEV ?}
+
+{2246}{curl44}{O Terre, Terre, reviens ! Hors de l'herbe humide, lève-toi ! La nuit s'épuise, Et le matin surgit De la masse ensommeillée.}

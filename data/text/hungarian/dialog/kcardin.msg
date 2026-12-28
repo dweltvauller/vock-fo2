@@ -6,16 +6,16 @@
 {112}{}{Örülök, hogy segíthettem és örülök, hogy elengedik Sulikot.}
 {113}{}{Szerintem jobban örül magának, mint a gekkóknak. Lenne pár kérdésem magához.}
 {114}{}{Ne haragudjon rá nagyon! Õ sem igazán élvezte a helyzetét. Viszlát!}
-{120}{}{Hallom, hogy ártottál a fiamnak, Torrnak. Nem tudom pontosan, mi történt, de nem akarlak a közelemben látni! Takarodj innen!}
+{120}{ardin1}{Hallom, hogy ártottál a fiamnak, Torrnak. Nem tudom pontosan, mi történt, de nem akarlak a közelemben látni! Takarodj innen!}
 {130}{ardin54}{Üdvözlet! A nevem Ardin Buckner, ez pedig a Buckner ház.}
 {131}{}{Hümmpf.}
 {132}{}{Szép, szép ház.}
-{140}{}{A fiamra, Torr-ra emlékeztetsz. Ti ketten biztos jól kijönnétek egymással. Miért nem mész és beszélsz vele? Viszlát!}
-{150}{}{Üdvözlet! A nevem Ardin Buckner és ez az én házam. Mondd csak, nem láttál egy Smiley nevû prémvadászt a városon kívül? (Félig magának mondja) Túl rég óta ment el. Nem kellett volna elengednem arra a hülye küldetésére.}
+{140}{ardin2}{A fiamra, Torr-ra emlékeztetsz. Ti ketten biztos jól kijönnétek egymással. Miért nem mész és beszélsz vele? Viszlát!}
+{150}{ardin3}{Üdvözlet! A nevem Ardin Buckner és ez az én házam. Mondd csak, nem láttál egy Smiley nevû prémvadászt a városon kívül? (Félig magának mondja) Túl rég óta ment el. Nem kellett volna elengednem arra a hülye küldetésére.}
 {151}{}{Smiley? Nem, nem találkoztam ilyen nevû prémvadásszal. Meséljen nekem róla!}
 {152}{}{Valami másra lenne szükségem.}
 {153}{}{Most mennem kell. Viszlát!}
-{160}{}{Arról a lányommal, Maidával kell beszélned. Az utóbbi idõben nem követtem nyomon az eseményeket. Az is elég nekem, hogy az üzletre figyeljek.}
+{160}{ardin4}{Arról a lányommal, Maidával kell beszélned. Az utóbbi idõben nem követtem nyomon az eseményeket. Az is elég nekem, hogy az üzletre figyeljek.}
 {161}{}{Oké, azt fogom tenni. Most viszont szükségem van némi információra valami másról.}
 {162}{}{Hát, akkor errõl megkérdezem õt is. Viszlát!}
 {170}{ardin5}{Jobban teszed, ha itt nem csinálsz bajt. Mit akarsz?}
@@ -26,7 +26,7 @@
 {175}{}{Kivennénk egy szobát.}
 {176}{}{Vennék valamit.}
 {177}{}{Nincs már semmi másra szükségem ebben a pillanatban. A viszontlátásra!}
-{180}{}{Nos, Smiley és én kezdtünk egyenesbe jönni. Már azt gondoltam, hogy sikerült meggyõznöm arról, hogy itt telepedjen le és segítsen vezetni ezt az üzletet. De azt mondta, hogy van még egy utolsó küldetése.}
+{180}{ardin7}{Nos, Smiley és én kezdtünk egyenesbe jönni. Már azt gondoltam, hogy sikerült meggyõznöm arról, hogy itt telepedjen le és segítsen vezetni ezt az üzletet. De azt mondta, hogy van még egy utolsó küldetése.}
 {181}{}{Küldetése?}
 {190}{ardin8}{Én csak a szobákkal foglalkozom. Ha venni, vagy cserélni akarsz, beszélj Maidával, a lányommal!}
 {191}{}{Ó, értem. Akkor beszéljen nekem valami másról!}
@@ -51,62 +51,62 @@
 {234}{}{Hát, pénzzel szépen ki lehet fejezni a hálát.}
 {235}{}{Ha el tudná engedni Sulik tartozását, az elég lenne jutalomnak.}
 {236}{}{. Sulik barát?}
-{240}{}{Beszélek Maidával és õ majd minden Sulikkal kapcsolatos ügyet elrendez. Jobb lesz, ha errõl vele is beszélsz.}
+{240}{ardin12}{Beszélek Maidával és õ majd minden Sulikkal kapcsolatos ügyet elrendez. Jobb lesz, ha errõl vele is beszélsz.}
 {241}{}{Maida szabadít Sulik. Maida }
 {242}{}{Köszönöm szépen. Biztos vagyok benne, hogy Sulik hálás lesz, amiért elengedik a tartozását. Megyek és beszélek Maidával. Viszlát,}
 {243}{}{Örülök, hogy Sulikra nincs már szükségük. Lenne még valami, amirõl megkérdezném.}
 {244}{}{ barát.}
-{250}{}{Nincs sok pénzem, de itt van 100 dollár. Bárcsak több lenne, de sok Brahminunk eltûnt és csak ennyit engedhetünk meg magunknak. Sajnálom.}
+{250}{ardin13}{Nincs sok pénzem, de itt van 100 dollár. Bárcsak több lenne, de sok Brahminunk eltûnt és csak ennyit engedhetünk meg magunknak. Sajnálom.}
 {251}{}{Köszönöm, Ms. Buckner. Viszlát!}
 {252}{}{Talán valami más jutalmat kéne választanom.}
-{260}{}{Hát, biztos van valami módja, hogy megmutassam, milyen hálás is vagyok. Hmm, szemet hunyok Sulik tartozása felett. Most már szabadon távozhat. Talán mégsem olyan bajkeverõk ezek a törzsbéliek.}
+{260}{ardin14}{Hát, biztos van valami módja, hogy megmutassam, milyen hálás is vagyok. Hmm, szemet hunyok Sulik tartozása felett. Most már szabadon távozhat. Talán mégsem olyan bajkeverõk ezek a törzsbéliek.}
 {261}{}{Jól hangzik. Viszlát!}
 {262}{}{Hmm, talán egy másik jutalom jobb lenne.}
-{270}{}{Nem is tudom, mit gondoljak. A fiam, Torr, eltûnt. Örülnék, ha lenne valaki, aki segítene nekem megtalálni õt. Még soha nem tûnt el ennyi idõre.}
+{270}{ardin15}{Nem is tudom, mit gondoljak. A fiam, Torr, eltûnt. Örülnék, ha lenne valaki, aki segítene nekem megtalálni õt. Még soha nem tûnt el ennyi idõre.}
 {271}{}{Torr?}
 {272}{}{Mi történt?}
 {273}{}{Ez szép és jó, de szükség lenne valamire.}
 {274}{}{Látom elfoglalt. Majd késõbb visszajövök.}
-{280}{}{Múlt éjjel elment. Mérges lettem rá, miután azt a pár brahmint is elvesztettük. Nem engedhetjük meg, hogy még többet elveszítsünk, de õ csak a bogáremberekrõl tudott beszélni, amik elvitték õket. Az a bolond kölyök...}
+{280}{ardin16}{Múlt éjjel elment. Mérges lettem rá, miután azt a pár brahmint is elvesztettük. Nem engedhetjük meg, hogy még többet elveszítsünk, de õ csak a bogáremberekrõl tudott beszélni, amik elvitték õket. Az a bolond kölyök...}
 {281}{}{Torr megy?}
 {282}{}{Szerintem a Duntonoknak közük van az eltûnt brahminokhoz. Nem szabadna mérgesnek lennie Torr-ra. Mégis hova mehetett?}
 {283}{}{Maga szerint hova mehetett?}
-{290}{}{Hát, mindig azt mondogatta, hogy megy és elkapja a bogárembereket ott, ahol élnek. Keletre van egy kanyon. Mostanában fura zajok jöttek abból az irányból.}
+{290}{ardin17}{Hát, mindig azt mondogatta, hogy megy és elkapja a bogárembereket ott, ahol élnek. Keletre van egy kanyon. Mostanában fura zajok jöttek abból az irányból.}
 {291}{}{Zajok?}
-{300}{}{Köszönöm, hogy elvállaltad a fiam megkeresését. Remélem, megtalálod. Nagyon aggódom érte. Kérlek, siess!}
+{300}{ardin18}{Köszönöm, hogy elvállaltad a fiam megkeresését. Remélem, megtalálod. Nagyon aggódom érte. Kérlek, siess!}
 {301}{}{Oké.}
 {310}{}{Megtaláltad már a fiamat? Nem tudom, meddig bírhatja egyedül. Kérlek, találd meg õt nekem!}
 {311}{}{Torr?}
 {312}{}{Még nem adtam fel, de elõbb szükségem lenne pár dologra.}
 {313}{}{Csak meg akartam nézni, hogy visszajött-e már. Megyek és folytatom a keresést. Viszlát!}
-{320}{}{Torr biztos volt benne, hogy a bogáremberek, amik elviszik a brahminokat, onnan jönnek. Azt is mondta, hogy bebizonyítja nekünk. Remélem, valaki visszahozza nekem az én fiamat.}
+{320}{ardin19}{Torr biztos volt benne, hogy a bogáremberek, amik elviszik a brahminokat, onnan jönnek. Azt is mondta, hogy bebizonyítja nekünk. Remélem, valaki visszahozza nekem az én fiamat.}
 {321}{}{Torr kanyon.}
 {322}{}{Nem megy Torr.}
 {323}{}{Úgy tûnik, a kanyonban kéne kezdeni a keresést. Megyek és megkeresem a fiát, Mrs. Buckner.}
 {324}{}{Szívesen segítenék, ha nem lenne még annyi más dolgom. Biztos vagyok benne, hogy Torr egyedül is boldogulni fog. Viszlát!}
 {325}{}{ megy Torr.}
-{330}{}{Õ küldetésnek nevezte. Azt mondta, sejti, honnan jönnek az aranygekkók és ki akarta deríteni, hogy igaza van-e. Úgy gondolta, valami bûvös forrásból, vagy egy eldugott barlangból, vagy valamiféle bunkerbõl jönnek.}
+{330}{ardin20}{Õ küldetésnek nevezte. Azt mondta, sejti, honnan jönnek az aranygekkók és ki akarta deríteni, hogy igaza van-e. Úgy gondolta, valami bûvös forrásból, vagy egy eldugott barlangból, vagy valamiféle bunkerbõl jönnek.}
 {331}{}{Hmm.}
-{340}{}{Hát, nem tudom, pontosan mit is mondott, de nagyon izgatottnak látszott. Nem kellett volna elengednem. Két héttel ezelõttre jelezte az érkezését és már aggódom kissé.}
+{340}{ardin21}{Hát, nem tudom, pontosan mit is mondott, de nagyon izgatottnak látszott. Nem kellett volna elengednem. Két héttel ezelõttre jelezte az érkezését és már aggódom kissé.}
 {341}{}{Szívesen segítenék. Megkereshetem a kedvéért.}
 {342}{}{Sajnálattal hallom. Kérdeznék inkább valami mást.}
 {343}{}{That's too bad, Mrs. Buckner. Maybe he just ran out on you. I think I know why he would, too.
  Goodbye.}
-{350}{}{Ó, köszönöm. Hadd jelöljem be a térképeden a helyet, amirõl beszélt. Nagyon remélem, hogy megtalálod. Nem egy világsztár, de még mindig szeretem, és jobban hiányzik, mint valaha is gondoltam, hogy fog. Kérlek, találd meg õt nekem.}
+{350}{ardin22}{Ó, köszönöm. Hadd jelöljem be a térképeden a helyet, amirõl beszélt. Nagyon remélem, hogy megtalálod. Nem egy világsztár, de még mindig szeretem, és jobban hiányzik, mint valaha is gondoltam, hogy fog. Kérlek, találd meg õt nekem.}
 {351}{}{Megteszem, amit csak tudok. Elõbb viszont kérdeznék még valamit.}
 {352}{}{I'll do my best, Mrs. Buckner. Goodbye.}
 {353}{}{Azt hiszem, mégsem tudok magának segíteni. Viszlát}
 {360}{ardin38}{Megtaláltad már Smileyt?}
 {361}{}{Sajnálom, Mrs. Buckner. Még mindig keresem. Lenne még pár kérdésem viszont.}
 {362}{}{Nem, még csak most fogom elkezdeni a keresését. Viszlát}
-{370}{}{Biztos valami borzalmas dolog történt a fiammal, Torr-ral. Számítottam rád (zokog), hogy még idõben megtalálod. Az a szegény, együgyû fiú. El sem hiszem, hogy rád számítottam.}
+{370}{ardin23}{Biztos valami borzalmas dolog történt a fiammal, Torr-ral. Számítottam rád (zokog), hogy még idõben megtalálod. Az a szegény, együgyû fiú. El sem hiszem, hogy rád számítottam.}
 {371}{}{Bárcsak tudtál volna segíteni a fiam keresésében. Olyan gyengéd lélek volt és most már biztosan halott. Nagyon fog hiányozni.}
 {372}{}{Sajnálom, Mrs. Buckner. Mindent megtettem, hogy megtaláljam. Ömm, lenne valami, amire szükségem van.}
 {373}{}{Talán visszahozhatom, ami megmaradt belõle. Viszlát!}
 {374}{}{Torr? Ki Torr? (vonogatod a vállad) Viszlát!}
 {375}{}{Sajnálom, segíteni akartam, de nem tudtam. Ööö, utálom ilyenkor megemlíteni, de szükségem lenne valamire.}
 {376}{}{Talán kicsit késõbb kéne visszajönnöm. Viszlát!}
-{380}{}{Hát, ez egyáltalán nem lep meg. Te jó ég, kiabáltam szegény fiammal, amikor nem is az õ hibája volt. (zokog) Elkapom azokat a Duntonokat. Most túl messzire mentek.}
+{380}{ardin24}{Hát, ez egyáltalán nem lep meg. Te jó ég, kiabáltam szegény fiammal, amikor nem is az õ hibája volt. (zokog) Elkapom azokat a Duntonokat. Most túl messzire mentek.}
 {381}{}{Sajnálom. Maga szerint hova mehetett Torr?}
 {390}{}{Oké.}
 {400}{ardin25}{You found Smiley? Where is he?}
@@ -128,7 +128,7 @@
 {421}{ardin30}{I thought they were up to their usual tricks! My poor little Torr, what bullies those boys were. Well, that explains what's been spooking Torr, but I wish there was more proof that it was the Duntons. I'm afraid word of mouth just isn't good enough. And now that the Duntons are dead, I'm not sure if we'll ever get to the bottom of this. But if you come up with anything else, please let me know.}
 {422}{}{Alright, I'll go see if I can scrounge up some more evidence.}
 {423}{}{Actually, I checked the brands on the brahmin over at the Duntons. If you look closely, you can see they simply slapped their brand over top of a previous one--which I assume was yours.}
-{424}{}{That settles it then. With the bug parts and the double branding, we got enough to turn those no good boys in. I'll
+{424}{ardin31}{That settles it then. With the bug parts and the double branding, we got enough to turn those no good boys in. I'll
  take it from here. Those ruffians won't be causing trouble anymore. Thanks for your help.}
 {425}{ardin32}{That settles it then. With the bug parts and the double branding, we got enough to pin the crime on them. Too bad they're dead, or I would've shown them a thing or two. I guess they got what they deserve. Thanks for your help.}
 {426}{}{Örülök, hogy segíthettem. Lenne pár kérdésem.}
@@ -137,7 +137,7 @@
 {429}{ardin33}{You did? Well, go on then, what did you find?}
 {430}{}{I checked the brands on the brahmin over at the Duntons. If you look closely, you can see they simply slapped their brand over top of a previous one--which I assume was yours.}
 {500}{}{About your missing brahmin...}
-{510}{}{Nem láttál a városon kívül egy prémvadászt, akit Smileynak hívnak? (félig magának) Túl régóta ment el. Nem kellett volna elengednem arra a hülye küldetésére.}
+{510}{ardin34}{Nem láttál a városon kívül egy prémvadászt, akit Smileynak hívnak? (félig magának) Túl régóta ment el. Nem kellett volna elengednem arra a hülye küldetésére.}
 {520}{}{Nagyon segítõkész volt. Köszönöm.}
 {530}{}{Arra lennék kíváncsi, mi egyéb történik még a városban.}
 {540}{}{I found more proof in the Dunton case.}
@@ -189,7 +189,7 @@
 {2002}{}{Ummm}
 {2003}{}{I help.}
 {2004}{}{Me no like story. BYE!}
-{2005}{}{Oh, thank you. Let me mark on your map where he talked about looking. I sure hope you can
+{2005}{ardin43}{Oh, thank you. Let me mark on your map where he talked about looking. I sure hope you can
  find him. He isn't much, but I still love him and I miss him more than I thought I could. Please find
  him for me. You sure you can handle this... mentally?}
 {2006}{}{Me strong. Me believe in me self.}

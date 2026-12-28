@@ -118,3 +118,12 @@
 {1221}{}{?}
 {1222}{}{. Jak to jde?}
 {1246}{}{? Všichni se k tobì chovaj dobøe? Nepotøebuješ nìco?}
+
+{1301}{cw2}{Jen tak dál! Jseš nejlepší!}
+{1302}{cw3}{Skvìlý!}
+{1303}{cw8}{Zdárec. Na co se chystáš?}
+{1304}{cw9}{Je hrozný vedro, co?}
+{1305}{cw10}{Zdárec. Jak to jde?}
+{1306}{cw16}{Hej! Jak to jde? Všichni se k tobì chovaj dobøe? Nepotøebuješ nìco?}
+{1307}{cw17}{Hej, jsem ti vdìènej, že se ti podaøilo zjistit, kdo zabil Richarda. Jsem tvùj velkej dlužník a Wrightova rodina vždycky svoje dluhy splatí. Co pro tebe mùžu udìlat?}
+{1308}{cw24}{(Mladík se k tobì otoèí a prohlédne si tì od hlavy k patì.) Ale ale. (Odfrkne si a poté ti plivne na nohu.) Slízni to, ty psí sraèko.}

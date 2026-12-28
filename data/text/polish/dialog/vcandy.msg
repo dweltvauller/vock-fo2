@@ -251,3 +251,18 @@
 {350}{}{Tracisz -4 do maksymalnej liczby PW.}
 {351}{}{Cio? Ja ci¹gle czuæ siê nie dobrze. Ja iœæ teraz spaæ.}
 {352}{}{Uh...dbra. Czeeee.}
+
+{1103}{andr1}{Widzê, ¿e trochê ci siê oberwa³o. Jesteœ tu, ¿ebym ciê pozszywa³, tak?}
+{1104}{andr2}{Jej... widzê, ¿e nieŸle ci siê oberwa³o. Jesteœ tu, ¿ebym ciê pozszywa³, tak?}
+{1105}{andr3}{Jej... widzê, ¿e bardzo ci siê oberwa³o. Jesteœ tu, ¿ebym ciê pozszywa³, tak?}
+{1106}{andr4}{Œwiêta...! Jak to mo¿liwe, ¿e jesteœ jeszcze w stanie chodziæ! Jesteœ tu, ¿ebym ciê pozszywa³, tak?}
+{1135}{andr56}{Có¿... w porz¹dku. Brzmi uczciwie. W takim razie bierzmy siê do roboty. Pod³¹czê ciê tylko do doktorka... wsuñ rêce w te szczeliny. Ja zacisnê opaski i zamknê klamry...}
+{1180}{andr57}{Có¿... w porz¹dku. Brzmi uczciwie. W takim razie bierzmy siê do roboty. Pod³¹czê ciê tylko do doktorka... wsuñ rêce w te szczeliny. Ja zacisnê opaski i zamknê klamry...}
+{1190}{andr19}{Aha, to nasz "Auto-doktor" na zapleczu. Wypo¿yczamy go z Kryptopolis. Czasami jest trochê kapryœny, ale z regu³y dzia³a jak nale¿y. Z regu³y.}
+{1191}{andr20}{Aha, to nasz "Auto-doktor" na zapleczu. Wypo¿yczamy go z Kryptopolis. Na szczêœcie ostatnio dzia³a ca³kiem sprawnie. Dziêki temu coraz mniej mamy reklamacji.}
+{1241}{andr32}{Có¿, z technicznego punktu widzenia jest to Standardowe Wspomaganie Antyuderzeniowe z dodatkowymi p³ytami wszczepianymi pod skórê. Dobra, najpierw potrzebne bêd¹ standardowe wszczepy.}
+{1256}{andr35}{Jeœli siê nie mylê, wszystkie twoje kr¹g³oœci zamieni¹ siê w k¹ty proste. Wciœniêcie takiej kupy ¿elastwa pod twoj¹ skórê odbije siê negatywnie na twojej charyzmie. Chcesz mimo to zaryzykowaæ?}
+{1257}{andr36}{Po wszczepieniu implantów bêdziesz wygl¹daæ jak szafa na nogach. Wciœniêcie takiej kupy ¿elastwa pod twoj¹ skórê odbije siê negatywnie na twojej charyzmie. Chcesz mimo to zaryzykowaæ?}
+{1275}{andr39}{Có¿, z technicznego punktu widzenia s¹ to standardowe implanty typu Feniks z dodatkowymi poch³aniaczami ciep³a. A wiêc najpierw musisz mieæ zwyk³e implanty typu Feniks.}
+{1294}{andr59}{Có¿... to chyba uczciwy uk³ad. W porz¹dku, pod³¹czê ciê teraz do starego doktorka... mam tylko nadziejê, ¿e uk³ad anestetyczny znowu nie wysi¹dzie... na wszelki wypadek zaciœnij zêby na tym kawa³ku skóry.}
+{1316}{andr58}{Có¿... w porz¹dku. Brzmi uczciwie. W takim razie bierzmy siê do roboty. Pod³¹czê ciê tylko do doktorka... wsuñ rêce w te szczeliny. Ja zacisnê opaski i zamknê klamry...}

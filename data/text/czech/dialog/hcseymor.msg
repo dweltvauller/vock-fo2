@@ -31,11 +31,11 @@
 {130}{plant9}{Úasné! Jsem velmi, ale opravdu velmi potìšena. Nejdøív najdi lopatu a poté se sem vra. A to udìláš, povím ti moná tajemství. Mùj pøíteli, doufám, e budeš i nadále vzkvétat.}
 {131}{}{Eh, jasnì. Mìj se.}
 {132}{}{Rozmyslel jsem si to.}
-{133}{}{Ó ano, profesor. Vypìstoval mì a ivil mì u od malého semínka... jene u v ranném vìku jsem si uvìdomila, e pokud se budu chovat stejnì tak chytøe, jaká ve skuteènosti jsem, tak mì rozseká na kousíèky, aby mì mohl zkoumat. A tak jsem radìji hrála hloupou a skonèila jsem tady. Je tu pìknì... ale chtìla bych se trochu víc rozrùst. Moná, kdybych byla nìkde jinde...}
+{133}{plant10}{Ó ano, profesor. Vypìstoval mì a ivil mì u od malého semínka... jene u v ranném vìku jsem si uvìdomila, e pokud se budu chovat stejnì tak chytøe, jaká ve skuteènosti jsem, tak mì rozseká na kousíèky, aby mì mohl zkoumat. A tak jsem radìji hrála hloupou a skonèila jsem tady. Je tu pìknì... ale chtìla bych se trochu víc rozrùst. Moná, kdybych byla nìkde jinde...}
 {134}{}{"Rozrùst." Jasnì.}
 {135}{}{Aha. A co by sis pøála?}
 {136}{}{Eh... coe? U musím jít. Nashle.}
-{137}{}{Poøád má toho radškorpiona? Ta vìc je v šachách nepøemoitelná... i kdy to tak vùbec nevypadá, jestli mi rozumíš... ale vím, jak ho porazit. Kdy mi prokáeš laskavost, øeknu ti jak.}
+{137}{plant11}{Poøád má toho radškorpiona? Ta vìc je v šachách nepøemoitelná... i kdy to tak vùbec nevypadá, jestli mi rozumíš... ale vím, jak ho porazit. Kdy mi prokáeš laskavost, øeknu ti jak.}
 {138}{}{Vánì? Jak?}
 {139}{}{To je úasné. Kytka, co hraje šachy. To je asi nìjakı sen. Sbohem.}
 {140}{plant12}{Mùj milı pøíteli, kdy mì zasadíš poblí támhletoho domu s ghoulama, mileráda ti na oplátku svìøím svou nejtajnìjší šachovou taktiku.}
@@ -45,7 +45,7 @@
 {144}{}{Šachy?}
 {145}{}{Co jsi to øíkala o šachách?}
 {146}{}{Èau.}
-{147}{}{No, mluvila jsem o tom, jak porazit profesorova radškorpiona v šachách. Mùj pøíteli, je to jednoduché jako facka. Ten degenerovanı poíraè broukù vdycky skoèí na Útok letících jater. Pøímo do nìj napochoduje a poté u se z nìj nedostane. Garantuju ti 100% úspìch.}
+{147}{plant14}{No, mluvila jsem o tom, jak porazit profesorova radškorpiona v šachách. Mùj pøíteli, je to jednoduché jako facka. Ten degenerovanı poíraè broukù vdycky skoèí na Útok letících jater. Pøímo do nìj napochoduje a poté u se z nìj nedostane. Garantuju ti 100% úspìch.}
 {148}{}{Dík moc! Pápá!}
 {149}{}{Díky moc! Nashle!}
 {150}{plant15}{Mùj pøíteli, svítí dnes na tebe slunce? Vzkvétá dnes tvé já? Jsi pøipraven na pøesunutí? Já rozhodnì ano!}
@@ -55,13 +55,13 @@
 {154}{}{Zmìnil jsem názor. U ti nechci pomoct.}
 {155}{plant16}{Jsem tak vzrušená, e bych klidnì mohla vypustit celı mrak semen! Pojïme na to!}
 {156}{}{[KONEC]}
-{157}{}{To je škoda, opravdu škoda. Doufám, e èasem zmìníš svùj názor. Snad se jednou pyl tvé nerozhodnosti zmìní v mùj prospìch. Hezkı den.}
+{157}{plant17}{To je škoda, opravdu škoda. Doufám, e èasem zmìníš svùj názor. Snad se jednou pyl tvé nerozhodnosti zmìní v mùj prospìch. Hezkı den.}
 {158}{}{Eh.}
 {159}{}{Hezkı den.}
-{160}{}{Ó... pùda tady je taková... jiná. Èistší, nebo nìco takového. Moná proto, e jsem tu úplnì sama. Áááá. Ách! Ano! Jestli se nìkdy utkáš s profesorovım radškorpionem, zapamatuj si tenhle šachovı manévr: Jmenuje se Útok letících jater a on proti nìmu neobstojí.}
+{160}{plant18}{Ó... pùda tady je taková... jiná. Èistší, nebo nìco takového. Moná proto, e jsem tu úplnì sama. Áááá. Ách! Ano! Jestli se nìkdy utkáš s profesorovım radškorpionem, zapamatuj si tenhle šachovı manévr: Jmenuje se Útok letících jater a on proti nìmu neobstojí.}
 {161}{}{Dík!}
 {162}{}{Díky, vyzkouším ho. Nashle!}
-{163}{}{Taky bych ti ráda øekla, e náhodou vím, e Typhon uvnitø téhle budovy ví o nìjakém pokladu. Moná by se ti to mohlo nìkdy hodit.}
+{163}{plant19}{Taky bych ti ráda øekla, e náhodou vím, e Typhon uvnitø téhle budovy ví o nìjakém pokladu. Moná by se ti to mohlo nìkdy hodit.}
 {164}{}{Dík! Nashle!}
 {165}{plant20}{Pøemıšlel jsi o tom? Pomùeš mi?}
 {166}{}{Jo!}

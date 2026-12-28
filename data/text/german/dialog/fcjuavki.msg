@@ -130,3 +130,5 @@
 {229}{vaj49}{1. Lektion: Hier haben wir die Ewigkeit, das Große Rad. [Zeigt auf etwas] Und hier sind wir. [Zeigt auf etwas] Jetzt müssen wir nur noch sehr, sehr weit laufen und unsere Sternenbrüder treffen.}
 {230}{}{Mensch, da werden wir eine Menge Schuhe brauchen.}
 {231}{vaj29}{Er: Geh und rede mit AHS-7 und wir werden Hub-Genossen sein! Sie: Ich bin ganz aufgeregt! Er: Wenn ich neue Mitglieder werbe, werde ich immer ganz scharf. Sie: Oh, Süßer... Er: Oh, Baby......}
+
+{1121}{vaj7}{Sie: Na, wir sind im Showgeschäft in New Reno. Wir haben Hunderte von Filmen gemacht, viele davon sind Klassiker, wie zum Beispiel "Top Fun," "Pimper-Business," und "Tage des Kommens". Dadurch sind wir berühmt geworden. Er: Aber als einer aus dem Geschäft wirst du das sicher schon gewusst haben.}

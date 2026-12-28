@@ -79,3 +79,5 @@
 {178}{brige16}{Ich hab gehört, damit wird heutzutage das große Geld gemacht. }
 {200}{brige17}{AAAAAAAHHHHHHHHhhhhhh!}
 {1171}{}{Hm, oh. Ich sollte das Spiel in einem neuen Slot speichern.}
+
+{2200}{}{AAAAAAAHHHHHHHHhhhhhh!}

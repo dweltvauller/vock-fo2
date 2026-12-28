@@ -72,7 +72,7 @@
 {204}{wong20}{Correcto. Tampoco nadie pregunte usted a recuperar el tema. Lo hizo y se la trajo aquí por su propia voluntad. Ahora que el robo ha sido devuelta a sus legítimos dueños, y le damos las gracias por ello.}
 {205}{}{Que bueno, pero lo he encontrado, así que si lo quieren de vuelta, entonces va a costar.}
 {206}{wong21}{No tengo tiempo para esto... Guardias!}
-{207}{}{[El hombre parece que está a punto de gritar, luego se calma.] Bien. De aquí es de $500. Más que suficiente para algo
+{207}{wong22}{[El hombre parece que está a punto de gritar, luego se calma.] Bien. De aquí es de $500. Más que suficiente para algo
  que siempre nos perteneció. Ahora, yo soy un hombre ocupado.}
 {208}{}{Placer hacer negocios con usted. Bye.}
 {209}{}{¡Oh, mierda!}
@@ -165,3 +165,6 @@
 {600}{}{Eliminar el Dr. Sheng para el Shi.}
 {601}{}{Entregar la muestra de la planta para el Dr. Wong.}
 {602}{}{Usted asesinar al Dr. Wong.}
+
+{1151}{wong13}{¿Es un bazo humano? ¡Lao Chou no me dijo nada de eso! Sin embargo, debido a la rudeza del mensajero, creo que me quedaré con todas las partes del trato. Así que me limitaré a experimentar con él.}
+{1152}{wong14}{¿Es un bazo humano? ¡Lao Chou no me dijo nada de eso! Dile a tu amigo que se pase por aquí en los próximos días, y con gusto se lo devolveré. Tan solo espero que puedas encontrar una forma de recolocarlo en su cuerpo a tiempo.}

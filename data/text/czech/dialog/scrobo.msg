@@ -37,11 +37,11 @@
 {1200}{dogr2}{Vrraf? <klap> Òaf?}
 {1300}{dogr3}{<cvak> kòuèí.}
 {1400}{dogr8}{Ha-ùùùù! <click-click> Ha-ùùùù!}
-{1500}{}{Eé-béé-déé-béé-éé-béé-déé-béé!}
-{1600}{}{Jistì, dám to pryè.}
-{1700}{}{Haf-haf vzdálenost nastavena blízká.}
-{1800}{}{Haf-haf vzdálenost nastavena støední.}
-{1900}{}{Haf-haf vzdálenost nastavena velká.}
+{1500}{dogr9}{Eé-béé-déé-béé-éé-béé-déé-béé!}
+{1600}{dogr10}{Jistì, dám to pryè.}
+{1700}{dogr11}{Haf-haf vzdálenost nastavena blízká.}
+{1800}{dogr12}{Haf-haf vzdálenost nastavena støední.}
+{1900}{dogr13}{Haf-haf vzdálenost nastavena velká.}
 {2000}{dogr14}{.bzíík... Já nejsem pejsánek.}
 {2100}{dogr32}{VRRR-HAF!}
 {2200}{dogr4}{Haf! Ha-ha-ha-<klap>haaf?}

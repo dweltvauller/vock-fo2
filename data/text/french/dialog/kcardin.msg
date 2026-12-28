@@ -6,16 +6,16 @@
 {112}{}{Ca m'a fait plaisir de vous aider. C'est une bonne chose que Sulik puisse partir.}
 {113}{}{Je crois qu'il vous préfère quand même aux geckos. Dites-moi encore une chose.}
 {114}{}{Bon, ne soyez pas trop sévère avec lui. Vous savez, ça n'a pas vraiment été une partie de plaisir pour lui. Au revoir.}
-{120}{}{Il paraît que vous avez fait du mal à mon fils Torr. Je ne sais pas ce qu'il s'est passé exactement, mais je ne veux plus vous voir dans les parages. Maintenant, dehors !}
+{120}{ardin1}{Il paraît que vous avez fait du mal à mon fils Torr. Je ne sais pas ce qu'il s'est passé exactement, mais je ne veux plus vous voir dans les parages. Maintenant, dehors !}
 {130}{ardin54}{Bonjour. Je m'appelle Ardin Buckner et voici mon magasin.}
 {131}{}{Arghhh. Gloop.}
 {132}{}{Jolie, jolie maison.}
-{140}{}{Vous me rappelez mon fils, Torr. Je suis sûr que vous vous entendriez bien. Pourquoi n'allez-vous donc pas lui parler ? Au revoir.}
-{150}{}{Bonjour. Je m'appelle Ardin Buckner et ça, c'est chez moi. Dites-moi, vous n'auriez pas rencontré un trappeur nommé Souriant à l'extérieur de la ville ? [A elle-même :] Il est parti depuis trop longtemps. Je n'aurais jamais dû le laisser s'en aller vers sa quête.}
+{140}{ardin2}{Vous me rappelez mon fils, Torr. Je suis sûr que vous vous entendriez bien. Pourquoi n'allez-vous donc pas lui parler ? Au revoir.}
+{150}{ardin3}{Bonjour. Je m'appelle Ardin Buckner et ça, c'est chez moi. Dites-moi, vous n'auriez pas rencontré un trappeur nommé Souriant à l'extérieur de la ville ? [A elle-même :] Il est parti depuis trop longtemps. Je n'aurais jamais dû le laisser s'en aller vers sa quête.}
 {151}{}{Souriant ? Non, je n'ai pas rencontré de trappeur qui porte ce nom. Parlez-moi de lui.}
 {152}{}{J'ai besoin d'autre chose pour le moment.}
 {153}{}{Bonjour Ardin. Je crois que je vais continuer. Au revoir.}
-{160}{}{Vous devriez en parler à ma fille Maida. Je ne suis pas au courant de ce qui se passe en ce moment. J'ai déjà assez de travail avec mes affaires.}
+{160}{ardin4}{Vous devriez en parler à ma fille Maida. Je ne suis pas au courant de ce qui se passe en ce moment. J'ai déjà assez de travail avec mes affaires.}
 {161}{}{Bon, d'accord, c'est ce que je vais faire. Mais pour l'instant, j'ai besoin de renseignements sur autre chose.}
 {162}{}{Bon, alors je lui en parlerai. Au revoir.}
 {170}{ardin5}{N'essayez surtout pas de préparer un mauvais coup. Que voulez-vous ?}
@@ -26,7 +26,7 @@
 {175}{}{Nous voudrions une chambre, s'il vous plaît.}
 {176}{}{Je voudrais acheter quelque chose.}
 {177}{}{Je n'ai besoin de rien pour le moment. Au revoir.}
-{180}{}{Eh bien, entre Souriant et moi, c'était devenu très sérieux. Je pensais l'avoir enfin convaincu de s'installer ici et de m'aider à faire tourner cette affaire. Mais il a dit qu'il devait partir vers une toute dernière quête.}
+{180}{ardin7}{Eh bien, entre Souriant et moi, c'était devenu très sérieux. Je pensais l'avoir enfin convaincu de s'installer ici et de m'aider à faire tourner cette affaire. Mais il a dit qu'il devait partir vers une toute dernière quête.}
 {181}{}{Une quête ?}
 {190}{ardin8}{Je m'occupe des chambres ici, c'est tout. Si vous voulez acheter ou vendre quelque chose, adressez-vous à ma fille Maida.}
 {191}{}{Oh, je vois. Parlez-moi d'autre chose.}
@@ -50,61 +50,61 @@
 {234}{}{Eh bien, l'argent est toujours une très belle façon de dire merci.}
 {235}{}{Disons que les dettes de Sulik sont remboursées et nous serons quittes.}
 {236}{}{. Sulik ami ?}
-{240}{}{J'en parlerai à Maida et elle réglera ça avec Sulik. Vous pourriez peut-être aller lui parler vous aussi...}
+{240}{ardin12}{J'en parlerai à Maida et elle réglera ça avec Sulik. Vous pourriez peut-être aller lui parler vous aussi...}
 {241}{}{Maida libérer Sulik. Maida }
 {242}{}{Merci. Sulik vous sera sûrement reconnaissant d'oublier les dettes qu'il a envers vous. Je vais de ce pas parler à Maida. Au revoir.}
 {243}{}{C'est une bonne chose que vous n'ayez plus besoin de Sulik. J'aimerais vous poser une question.}
 {244}{}{ ami.}
-{250}{}{Je n'ai pas grand-chose, mais voici $100. Je regrette, j'aimerais vous offrir plus, mais avec toutes les Brahmines que nous avons perdues, c'est tout ce qu'on peut se permettre.}
+{250}{ardin13}{Je n'ai pas grand-chose, mais voici $100. Je regrette, j'aimerais vous offrir plus, mais avec toutes les Brahmines que nous avons perdues, c'est tout ce qu'on peut se permettre.}
 {251}{}{Merci Mme Buckner. Au revoir.}
 {252}{}{Je devrais peut-être accepter une récompense un peu différente.}
-{260}{}{Eh bien, il y a certainement quelque chose que je peux faire pour vous prouver ma gratitude. Hum ! Je libère Sulik de ses dettes. Il est libre de partir. Tous les tribals ne sont pas des fauteurs de trouble après tout.}
+{260}{ardin14}{Eh bien, il y a certainement quelque chose que je peux faire pour vous prouver ma gratitude. Hum ! Je libère Sulik de ses dettes. Il est libre de partir. Tous les tribals ne sont pas des fauteurs de trouble après tout.}
 {261}{}{Cela me semble honnête. Au revoir.}
 {262}{}{Hum ! Je devrais peut-être accepter une récompense un peu différente.}
-{270}{}{Je ne sais quoi penser. Mon fils Torr a disparu. J'aimerais bien que quelqu'un m'aide à le retrouver. C'est la première fois qu'il part de la maison aussi longtemps.}
+{270}{ardin15}{Je ne sais quoi penser. Mon fils Torr a disparu. J'aimerais bien que quelqu'un m'aide à le retrouver. C'est la première fois qu'il part de la maison aussi longtemps.}
 {271}{}{Torr ?}
 {272}{}{Que s'est-il passé ?}
 {273}{}{C'est bien gentil tout ça, ma p'tite dame, mais il faut que vous me donniez quelque chose.}
 {274}{}{Eh bien, je vois que vous êtes occupée. Je reviendrai plus tard. Au revoir.}
-{280}{}{Il est parti hier soir. On s'est fâchés à cause des dernières Brahmines qu'on a perdues. On ne peut pas se permettre d'en perdre d'autres. Et lui qui n'arrêtait pas de parler des Hommeinsectes qui les emportaient... Quelle andouille !}
+{280}{ardin16}{Il est parti hier soir. On s'est fâchés à cause des dernières Brahmines qu'on a perdues. On ne peut pas se permettre d'en perdre d'autres. Et lui qui n'arrêtait pas de parler des Hommeinsectes qui les emportaient... Quelle andouille !}
 {281}{}{Torr partir ?}
 {282}{}{A mon avis, les Dunton ont sûrement quelque chose à voir avec les Brahmines disparues. Ne soyez pas trop sévère avec Torr. Où aurait-il pu aller ?}
 {283}{}{Où pensez-vous qu'il soit allé ?}
-{290}{}{Eh bien, il n'arrêtait pas de dire qu'il irait chercher les Hommeinsectes là où ils vivent. Il y a un canyon à l'Est du champ où nous faisons paître les Brahmines. Dernièrement, on a entendu des bruits étranges qui venaient de par là-bas.}
+{290}{ardin17}{Eh bien, il n'arrêtait pas de dire qu'il irait chercher les Hommeinsectes là où ils vivent. Il y a un canyon à l'Est du champ où nous faisons paître les Brahmines. Dernièrement, on a entendu des bruits étranges qui venaient de par là-bas.}
 {291}{}{Des bruits ?}
-{300}{}{Merci de m'avoir promis de m'aider à retrouver mon fils. J'espère que vous le trouverez. Je suis tellement inquiète à son sujet. Faites vite, je vous en prie.}
+{300}{ardin18}{Merci de m'avoir promis de m'aider à retrouver mon fils. J'espère que vous le trouverez. Je suis tellement inquiète à son sujet. Faites vite, je vous en prie.}
 {301}{}{Ok.}
 {310}{}{Avez-vous trouvé mon fils ? Je ne sais pas combien de temps il peut survivre tout seul. Trouvez-le, je vous en prie.}
 {311}{}{Torr ?}
 {312}{}{Je n'ai pas encore baissé les bras. Mais avant, il me faut quelque chose.}
 {313}{}{Je voulais simplement savoir s'il était revenu entre temps. Je continue à chercher. Au revoir.}
-{320}{}{Torr était persuadé que les Hommeinsectes qui, selon lui volaient nos Brahmines, venaient de cet endroit. Il voulait nous prouver quelque chose. Moi tout ce que je souhaite c'est qu'on me ramène mon fils.}
+{320}{ardin19}{Torr était persuadé que les Hommeinsectes qui, selon lui volaient nos Brahmines, venaient de cet endroit. Il voulait nous prouver quelque chose. Moi tout ce que je souhaite c'est qu'on me ramène mon fils.}
 {321}{}{Torr canyon.}
 {322}{}{Torr pas aller.}
 {323}{}{Il semblerait que le canyon soit un bon endroit pour commencer à chercher. Je trouverai votre fils, Mme Buckner.}
 {324}{}{J'aimerais vraiment vous aider, si seulement je n'avais pas tant de choses à faire. Torr s'en sortira très bien tout seul, ne vous inquiétez pas. Au revoir.}
 {325}{}{ aller Torr.}
-{330}{}{Eh bien, il appelait ça sa *quête*. Il m'a dit qu'il pensait avoir trouvé d'où les geckos dorés venaient, et il voulait en avoir le coeur net. Il pensait que cela pouvait être une sorte de source magique, ou bien un abri ou une caverne souterraine.}
+{330}{ardin20}{Eh bien, il appelait ça sa *quête*. Il m'a dit qu'il pensait avoir trouvé d'où les geckos dorés venaient, et il voulait en avoir le coeur net. Il pensait que cela pouvait être une sorte de source magique, ou bien un abri ou une caverne souterraine.}
 {331}{}{Hum !}
-{340}{}{Eh bien, je ne sais plus trop tout ce qu'il a dit, mais il avait l'air très enthousiaste. Je n'aurais jamais dû le laisser partir. Il a deux semaines de retard par rapport à ses prévisions et moi pendant ce temps-là je me fais beaucoup de soucis pour lui.}
+{340}{ardin21}{Eh bien, je ne sais plus trop tout ce qu'il a dit, mais il avait l'air très enthousiaste. Je n'aurais jamais dû le laisser partir. Il a deux semaines de retard par rapport à ses prévisions et moi pendant ce temps-là je me fais beaucoup de soucis pour lui.}
 {341}{}{J'aimerais vous aider. Laissez-moi le chercher pour vous.}
 {342}{}{C'est triste d'entendre ça... J'ai une autre question à vous poser.}
 {343}{}{C'est bien triste pour vous, Mme Buckner. Peut-être voulait-il vous fuir ? Et je le comprends. Au revoir.}
-{350}{}{Oh, merci. Je vais faire une marque sur votre carte pour indiquer l'endroit où il avait dit qu'il irait. J'espère que vous le retrouverez. Il ne vaut pas grand-chose, mais je l'aime quand même et il me manque plus que je ne l'aurais cru. Trouvez-le pour moi, je vous en prie.}
+{350}{ardin22}{Oh, merci. Je vais faire une marque sur votre carte pour indiquer l'endroit où il avait dit qu'il irait. J'espère que vous le retrouverez. Il ne vaut pas grand-chose, mais je l'aime quand même et il me manque plus que je ne l'aurais cru. Trouvez-le pour moi, je vous en prie.}
 {351}{}{Je ferai de mon mieux. Mais avant, j'aimerais vous poser une question.}
 {352}{}{Je ferai de mon mieux, Mme Buckner. Au revoir.}
 {353}{}{Vous savez, je ne pense pas pouvoir vous aider en ce moment. Au revoir.}
 {360}{ardin38}{Vous avez trouvé mon Souriant ?}
 {361}{}{Je regrette, Mme Buckner. Je continue à le chercher. Mais, laissez-moi vous poser une autre question.}
 {362}{}{Non, j'allais justement partir à sa recherche. Au revoir.}
-{370}{}{Je crois que quelque chose d'horrible est arrivé à mon pauvre Torr. [Sanglots...] Je comptais sur vous pour le trouver avant qu'il ne soit trop tard... Mon pauvre petit garçon. Et moi qui comptais sur vous...}
+{370}{ardin23}{Je crois que quelque chose d'horrible est arrivé à mon pauvre Torr. [Sanglots...] Je comptais sur vous pour le trouver avant qu'il ne soit trop tard... Mon pauvre petit garçon. Et moi qui comptais sur vous...}
 {371}{}{J'aurais aimé que vous m'aidiez à retrouver mon pauvre Torr. Il était tellement gentil et à l'heure qu'il est, il est certainement mort. Il me manque tellement.}
 {372}{}{Milles excuses Mme Buckner. J'ai fait de mon mieux pour le trouver. Oh, mais encore une chose...}
 {373}{}{Je peux peut-être vous aider à retrouver les restes de son cadavre. Au revoir.}
 {374}{}{Torr ? Qui Torr ? [Tu hausses les épaules.] Au revoir.}
 {375}{}{Excusez-moi, je voulais vous aider mais je n'ai pas réussi. Je sais bien que ce n'est pas vraiment le bon moment, mais j'ai besoin de quelque chose.}
 {376}{}{Je crois qu'il vaut mieux que je revienne plus tard. Au revoir.}
-{380}{}{D'une certaine manière, cela ne me surprend pas trop. Et moi, j'ai accusé mon pauvre garçon alors que ce n'était même pas sa faute. [Sanglots...] Je les aurai ces Dunton ! Cette fois, ils sont allés trop loin.}
+{380}{ardin24}{D'une certaine manière, cela ne me surprend pas trop. Et moi, j'ai accusé mon pauvre garçon alors que ce n'était même pas sa faute. [Sanglots...] Je les aurai ces Dunton ! Cette fois, ils sont allés trop loin.}
 {381}{}{C'est bien triste. Où pensez-vous que Torr soit allé ?}
 {390}{}{Ok.}
 {400}{ardin25}{Vous avez trouvé mon Souriant ?}
@@ -126,7 +126,7 @@
 {421}{ardin30}{Moi qui croyais qu'ils utiliseraient un de leurs tours habituels ! Mon pauvre petit Torr, ces garçons sont vraiment de beaux petits salauds. Cela explique ce dont parlait Torr, mais nous avons aussi besoin de prouver que les Dunton ont volé le bétail. La parole d'un homme ne suffit pas, tu sais. En plus, avec les Dunton morts, ce ne sera pas facile. J'espère que tu trouveras quelque chose.}
 {422}{}{D'accord, je reviendrai avec plus de preuves.}
 {423}{}{En fait, j'ai remarqué quelque chose de particulier au sujet du marquage des Brahmines des Dunton. On dirait qu'ils ont ajouté leur marque par dessus celle de quelqu'un d'autre.}
-{424}{}{C'est parfait. Avec les pinces géantes et le double marquage, nous avons assez pour traîner ces salopards en justice. Je m'en occupe maintenant. Ces deux ordures ne feront plus de mal à personne. Merci pour ton aide.}
+{424}{ardin31}{C'est parfait. Avec les pinces géantes et le double marquage, nous avons assez pour traîner ces salopards en justice. Je m'en occupe maintenant. Ces deux ordures ne feront plus de mal à personne. Merci pour ton aide.}
 {425}{ardin32}{C'est parfait. Avec les pinces géantes et le double marquage, nous avons assez pour traîner ces salopards en justice. C'est dommage qu'ils soient morts, sinon je leur aurais montré une chose ou deux. Je suppose qu'ils ont eu ce qu'ils méritaient. Merci pour ton aide.}
 {426}{}{Ca me fait plaisir de rendre service, madame. Je peux vous demander quelque chose ?}
 {427}{}{Ces Dunton, je peux pas les blairer. Tant mieux si vous leur réglez leur compte. Au revoir.}
@@ -134,7 +134,7 @@
 {429}{ardin33}{C'est vrai ? Dis-moi alors, qu'as-tu découvert ?}
 {430}{}{J'ai remarqué quelque chose de particulier au sujet du marquage des Brahmines des Dunton. On dirait qu'ils ont ajouté leur marque à la place d'une autre qui était pourtant bien là avant.}
 {500}{}{A propos des Brahmines manquantes...}
-{510}{}{Vous n'auriez pas vu un chasseur du nom de Souriant en dehors de la ville ? [Se parlant à elle-même :] Ca fait trop longtemps qu'il est parti. J'aurais jamais dû le laisser s'en aller pour cette soi-disant quête.}
+{510}{ardin34}{Vous n'auriez pas vu un chasseur du nom de Souriant en dehors de la ville ? [Se parlant à elle-même :] Ca fait trop longtemps qu'il est parti. J'aurais jamais dû le laisser s'en aller pour cette soi-disant quête.}
 {520}{}{Merci d'avoir rendu tous ces services dans le coin. Merci infiniment.}
 {530}{}{Je me demandais... Se passe-t-il autre chose dans le coin ?}
 {540}{}{J'ai trouvé une autre preuve à ajouter au casier Dunton.}
@@ -186,5 +186,5 @@
 {2002}{}{Ummm.}
 {2003}{}{Moi aider.}
 {2004}{}{Moi pas aimer histoire. CIAO !}
-{2005}{}{Oh, merci. Laissez-moi indiquer sur votre carte ou il avait prévu de se rendre, je suis sûre que vous le trouverez. Je tiens beaucoup à lui, je l'aime encore et il me manque encore plus. S'il vous plaît, trouvez le pour moi, vous êtes sûr que vous pourrez gérer ça... intellectuellement parlant ?}
+{2005}{ardin43}{Oh, merci. Laissez-moi indiquer sur votre carte ou il avait prévu de se rendre, je suis sûre que vous le trouverez. Je tiens beaucoup à lui, je l'aime encore et il me manque encore plus. S'il vous plaît, trouvez le pour moi, vous êtes sûr que vous pourrez gérer ça... intellectuellement parlant ?}
 {2006}{}{Moi Fort. Moi confiance en moi.}

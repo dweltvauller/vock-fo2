@@ -170,3 +170,8 @@
 {573}{}{Ca ne me surprendrait pas.}
 {580}{rbcca84}{Alors, tu te débines ? Ca m'étonne pas.}
 {581}{}{...}
+{1230}{rbcca92}{Eloigne-toi de là tout de suite !}
+{1231}{rbcca93}{N'y r'touche plus !}
+{1232}{rbcca94}{Bas les pattes !}
+{1233}{rbcca95}{Laisse ça tranquille !}
+{1234}{rbcca96}{Non mais tu t'crois où ?}

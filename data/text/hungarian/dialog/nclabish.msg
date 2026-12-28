@@ -247,7 +247,7 @@
 {650}{lbshp81}{Mmmmm... ó... szóval... (Hátára fordul.) John megígérte az ÚKK-nak, hogy Menedékvárost átjátssza nekik. Ezért küldte oda néhány emberét, és meghagyta nekik, hogy Menedékváros bevételéig tettessék magukat fosztogatóknak.}
 {651}{}{Tudja, hol vannak ezek a fosztogatók?}
 {652}{}{Öö... van erre bármiféle bizonyíték?}
-{655}{}{No... John probably has a map of their location somewhere around here...
+{655}{lbshp82}{No... John probably has a map of their location somewhere around here...
  (Sniffs slightly, rubs nose.) Mmmmm....}
 {657}{}{Beszéljünk inkább valami másról...}
 {660}{}{, gondolom... valami ilyesmi...}
@@ -306,7 +306,7 @@
 {800}{lbshp109}{Drugs are illegal in Vault City, of course. The other Citizens found out and revoked my Citizenship. John was the only one I could turn to... he knew that, of course. He'd planned the whole thing.}
 {801}{}{Szóval ön Menedékvárosban tanult? Ezek szerint ezért különbözik annyira a többi New Reno-i lakostól?}
 {810}{lbshp110}{Vedd fel a fejpántot, helyezd az optikai érzékelõt a jobb szemed elé, aztán csatlakoztasd a másik végét... hmmmm... (Arrébbgurul.) ...a PipBoyhoz. Kisebb problémákat fog okozni, rosszul leszel, aztán úgy fogod érezni, mintha... kitisztult volna a fejed.}
-{815}{}{Mmmmmmnnn...? Nem tudom. Talán John széfjében van... oda szokta rejteni a gondosan vezetett zsarolási naplóját is.}
+{815}{lbshp111}{Mmmmmmnnn...? Nem tudom. Talán John széfjében van... oda szokta rejteni a gondosan vezetett zsarolási naplóját is.}
 {820}{lbshp112}{(Kérdésedet síri csend fogadja... Mrs. Bishop elaludt. Miközben magához szorítja a párnáját, arcán széles mosoly ül, és a nevedet ismételgeti.)}
 {821}{lbshp113}{(Kérdésedet síri csend fogadja... Mrs. Bishop elaludt. Képtelen vagy elhessegetni a gondolatot, hogy esetleg ébren maradt volna, ha tapasztaltabb vagy a szex terén. Ezért aztán gyorsan lerázod magadról a feltételezést, nehogy még megártson az egódnak.)}
 {822}{}{(Csendesen kicsusszansz az ágyból.)}
@@ -323,3 +323,22 @@
 {1760}{}{. A bõvítõ a széf aljában lévõ rekeszben van... tolvaj sosem találná meg, hacsak nem tudja, mit kell keresnie.}
 {2315}{}{' ...az isten szerelmére, mondd már el, szerinted miben segíthetnék neked?}
 {2511}{}{... mmm}
+
+{2250}{lbshp12}{(Felvonja a szemöldökét.) Szerintem ezt a kérdést *nekem* kéne feltennem. (Keresztbe fonja a karját.) Én Leslie Anne Bishop vagyok. A férjem a Bishop családfõ New Renóban. Benned kit tisztelhetünk?}
+{2251}{lbshp13}{(Felvonja a szemöldökét.) Szerintem ezt a kérdést *nekem* kéne feltennem. (Keresztbe fonja a karját.) Én Leslie Anne Bishop vagyok. A megboldogult férjem a Bishop családfõ volt New Renóban. Benned kit tisztelhetünk?}
+{2295}{lbshp19}{(Derült pillantást vet a házastársadra.) És a tied talán rózsás? (Újra összevonja a szemöldökét.) Valóban nem az... megboldogult férjem a hatalom építgetésén fáradozott, és ez ritkán enged teret... bármi egyébnek. Ráadásul a drága kislányom gyorsan megtanulta, mit jelent nõnek lenni New Renóban.}
+{2296}{lbshp20}{(Derült pillantást vet a házastársadra.) És a tied talán rózsás? (Újra összevonja a szemöldökét.) Valóban nem az... a férjem a hatalom építgetésén fáradozik, és ez ritkán enged teret... bármi egyébnek. Ráadásul a drága kislányom gyorsan megtanulta, mit jelent nõnek lenni New Renóban.}
+{2297}{lbshp21}{(Derült pillantást vet a házastársadra.) És a tied talán rózsás? (Újra összevonja a szemöldökét.) Valóban nem az... megboldogult férjem a hatalom építgetésén fáradozott, és ez ritkán enged teret... bármi egyébnek.}
+{2298}{lbshp22}{(Derült pillantást vet a házastársadra.) És a tied talán rózsás? (Újra összevonja a szemöldökét.) Valóban nem az... a férjem a hatalom építgetésén fáradozik, és ez ritkán enged teret... bármi egyébnek.}
+{2299}{lbshp23}{Valóban nem az... megboldogult férjem a hatalom építgetésén fáradozott, és ez ritkán enged teret... bármi egyébnek. Ráadásul a drága kislányom gyorsan megtanulta, mit jelent nõnek lenni New Renóban.}
+{2300}{lbshp24}{Valóban nem az... a férjem a hatalom építgetésén fáradozik, és ez ritkán enged teret... bármi egyébnek. Ráadásul a drága kislányom gyorsan megtanulta, mit jelent nõnek lenni New Renóban.}
+{2370}{lbshp38}{Drága egyetlen fiam... amikor reggel felkelnek, a renói lakosok már arra is alig emlékeznek, melyik kurvát kefélték tegnap, nemhogy még azt tudják, hol lehet olyan izét találni, amirõl te beszélsz itt nekem.}
+{2371}{lbshp39}{Drága egyetlen leányom... amikor reggel felkelnek, a renói lakosok már arra is alig emlékeznek, melyik kurvát kefélték tegnap, nemhogy még azt tudják, hol lehet olyan izét találni, amirõl te beszélsz itt nekem.}
+{2400}{lbshp43}{(Felkacag.) Ne butáskodj! Ez csak egy ital. És ha netán BÁRMI is történne, biztosíthatlak róla, hogy a férjem ELÉGGÉ meghalt.}
+{2401}{lbshp44}{(Felkacag.) Ne butáskodj! Ez csak egy ital. És ha netán BÁRMI is történne, biztosíthatlak róla, hogy a férjem nem egy féltékeny típus.}
+{2470}{lbshp55}{(Felhúzza a szemöldökét.) Nem. Miért, kéne? (Gondosan végigmér, aztán elmosolyodik.) Te aztán egy csomó veszélyes kérdést tesztel fel a férjem üzleteivel kapcsolatban. A helyedben én *nagyon* elõvigyázatos lennék.}
+{2471}{lbshp55}{(Felhúzza a szemöldökét.) Nem. Miért, kéne? (Gondosan végigmér, aztán újra elmosolyodik.) Te aztán egy csomó veszélyes kérdést tesztel fel a férjem üzleteivel kapcsolatban. A helyedben én *nagyon* elõvigyázatos lennék.}
+{2670}{lbshp85}{(A homlokát ráncolja.) Mi van *vele*? Ha a kettõtök paráználkodásáról akarsz beszélni, nem érdekel a téma. A saját érdekedben reméld, hogy használtatok óvszert! A kis cafka bármelyik törzsbélivel lefekszik, aki megrázza neki a békepipáját...}
+{2671}{lbshp86}{(A homlokát ráncolja.) Mi van *vele*? A kis cafka bármelyik törzsbélivel lefekszik, aki megrázza neki a békepipáját...}
+{2680}{lbshp88}{És a tied? Ami azt illeti... Valóban, az én "házasságom" nem volt felhõtlen. Megboldogult férjem a hatalom építgetésén fáradozott, és ez ritkán enged teret... bármi egyébnek.}
+{2681}{lbshp89}{És a tied? Ami azt illeti... Valóban, az én "házasságom" nem felhõtlen. A férjem a hatalom építgetésén fáradozik, és ez ritkán enged teret... bármi egyébnek.}

@@ -251,3 +251,18 @@
 {350}{}{Tu as perdu -4 PI maximum.}
 {351}{}{Ouahh ? Moi pas sentir bien encore. Moi aller dormir.}
 {352}{}{Ugh... Ok. Salut}
+
+{1103}{andr1}{On dirait que tu as fait de mauvaises rencontres, hein ? T'es là pour te faire rafistoler ?}
+{1104}{andr2}{Ouaoh... On dirait que ça a été chaud, hein ? T'es là pour te faire rafistoler ?}
+{1105}{andr3}{Ouaoh... On dirait que tu as tâté de la grosse bagarre, hein ? T'es là pour te faire rafistoler ?}
+{1106}{andr4}{Nom de... ! Tu pisses le sang ! T'es là pour te faire rafistoler ?}
+{1135}{andr56}{Bon... D'accord. Ca paraît honnête. Alors, on y va. Je vais juste raccorder le vieux Doc, là... Glisse tes bras dans les encoches, là, et je vais serrer les attaches et veiller à ce qu'elles soient bien fermées...}
+{1180}{andr57}{Bon... D'accord. Ca paraît honnête. Allons-y, alors. Je vais raccorder le vieux Doc, là... Fais-les allonger, et je vais serrer les attaches et veiller à ce qu'elles soient bien fixées...}
+{1190}{andr19}{Ouais, l'« Auto-Docteur », dans l'arrière-salle, là. C'est un prêt de la cité. Il est parfois un peu tête de mule mais, dans l'ensemble, il fait son boulot. La plupart du temps.}
+{1191}{andr20}{Ouais, l'« Auto-Docteur », dans l'arrière-salle, là. C'est un prêt de la cité. Il est moins capricieux ces temps-ci, heureusement. Ca limite les visites à répétition.}
+{1241}{andr32}{Bon, techniquement parlant, *impact élevé*, c'est l'armure dermique anti-impact standard avec en plus des plaques d'impact logées sous la peau, pour protéger des attaques. Bon, alors il te faut d'abord la greffe dermique de base.}
+{1256}{andr35}{Ben, toutes les courbes que tu as, là, ça va devenir des angles droits, c'est à peu près tout ce que je peux dire. Quand j'aurai logé toutes ces plaques dans ton corps, ton charisme va en prendre un sacré coup. Ca marche quand même ?}
+{1257}{andr36}{Tu auras l'air d'un bloc quand j'aurai fini. Quand j'aurai logé toutes ces plaques dans ton corps, ton charisme va en prendre un sacré coup. Ca marche quand même ?}
+{1275}{andr39}{Eh bien, techniquement parlant, *dissipation thermique élevée*, c'est l'Armure Phoenix standard avec quelques dissipateurs thermiques disposés en couches sur les membranes. Bon, alors, il va d'abord falloir faire l'implant Phoenix de base.}
+{1294}{andr59}{Bon... ça semble honnête. Très bien, alors je vais te verrouiller dans le vieux Doc, là... J'espère que le réservoir d'anesthésiant va pas encore se boucher... Tu ferais peut-être mieux de mordre ce bout de cuir de Brahmine... à tout hasard.}
+{1316}{andr58}{Bon... D'accord. Ca paraît honnête. Bon, alors on y va. Je vais raccorder le vieux Doc, là... Je vais serrer les attaches et veiller à ce qu'elles soient bien fixées...}

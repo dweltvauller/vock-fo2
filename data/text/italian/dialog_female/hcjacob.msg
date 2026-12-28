@@ -1,0 +1,150 @@
+{100}{}{Vedi un uomo dall'aspetto non molto curato, che indossa un camice da laboratorio.}
+{101}{}{Vedi Jacob il Farmacista.}
+{102}{}{Vedi un uomo dall'aspetto non molto curato, che indossa un camice da laboratorio tutto macchiato. Le sue mani sono scolorite dalle sostanze chimiche.}
+{103}{JACOB1}{Salve. Io sono Jacob, il Farmacista della Farmacia dei Farmaci. Cosa posso fare per te?}
+{104}{JACOB2}{Cosa vuoi?}
+{105}{JACOB3}{Rieccoti! Cosa posso fare per te, oggi?}
+{106}{JACOB4}{Bentornata. Cosa posso fare per te?}
+{107}{}{Da yagga! Eep oop op!}
+{108}{}{Parma? Cisti?}
+{109}{}{Ho qui dell'uranio che vorrei far raffinare, ma non vorrei pagare la tariffa della raffineria.}
+{110}{}{Cosa puoi dirmi a proposito di Broken Hills?}
+{111}{}{Vorrei che tu miscelassi per me delle sostanze chimiche.}
+{112}{}{Mi e' stato detto di parlare con te a proposito di una certa questione riguardante i mutanti.}
+{113}{}{Ciao.}
+{114}{JACOB5}{::Un'espressione disgustata gli deforma il volto:: Fuori di qui. Non ho tempo da perdere con te.}
+{115}{}{[FATTO]}
+{116}{JACOB7}{Farmacia. E' una farmacia. Senti, vuoi qualcosa o no?}
+{117}{JACOB6}{Ancora tu? Vuoi qualcosa?}
+{118}{}{Gi'!}
+{119}{}{Unh uh.}
+{120}{JACOB8}{Bene. Vediamo un po' cosa vuoi.}
+{121}{}{[AVANTI]}
+{122}{JACOB10}{Allora vattene.}
+{123}{}{[FATTO]}
+{124}{JACOB11}{Ecco. Abbiamo finito. Grazie per la mancia. Adesso sei pregata di andartene.}
+{125}{}{D'accordo!}
+{148}{JACOB12}{Perche' prima non mi dici cosa ne pensi tu, dei mutanti?}
+{149}{}{Li odio.}
+{150}{}{Non mi fanno ne' caldo ne' freddo.}
+{151}{}{Mi piacciono!}
+{152}{}{In questo caso, ti raccontero' la vera storia di Broken Hills.}
+{153}{JACOB14}{Un umano di nome Jacob - sono stato chiamato cosi' in suo onore - fondo' questa citta'. Qualche tempo dopo comparve questo Marcus, il mutante, che ci impose la sua legge. }
+{154}{}{Basta cosi'. Tu sei pazzo. Arrivederci.}
+{155}{}{Continua.}
+{156}{JACOB15}{Forse, se ti raccontassi la vera storia, cambieresti idea.}
+{157}{}{Okay. Racconta.}
+{158}{}{No, non mi interessa.}
+{159}{JACOB16}{In questo caso, qui ti troverai benissimo. Questa citta' ha tutto quello che puoi desiderare: uno sceriffo mutante, una miniera d'uranio, un ospedale, un emporio... puoi trovare di tutto, qui. Ti serve qualcos'altro?}
+{160}{}{Si'.}
+{161}{}{No.}
+{162}{JACOB17}{Ottimo. Ciao.}
+{163}{}{Ciao.}
+{164}{JACOB18}{Governa la citta' sin da quando il Master e' stato distrutto. Reprime chiunque non sia d'accordo con lui... o, piu' semplicemente, queste persone "scompaiono". All'apparenza questo posto sembra essere civilizzato, ma la verita' e' che si tratta di un terreno di caccia per mutanti assetati di sangue. C'e' un amico di un mio amico il cui amico e' scomparso subito dopo aver parlato troppo.}
+{165}{}{Continua.}
+{166}{}{Basta cosi'. Tu sei pazzo. Arrivederci.}
+{167}{JACOB19}{Tutti facciamo finta che questa sia una comunita' civile, dove si vive tutti d'amore e d'accordo... ma in realta' viviamo nel terrore che un giorno la rabbia mutante possa esplodere. Di giorno in giorno ci sono sempre meno umani.}
+{168}{}{Tutti i mutanti che ho visto mi sono sembrati vecchi e decrepiti.}
+{169}{}{Perche' non vi ribellate?}
+{170}{JACOB20}{Questo perche' stanno cercando di ingannarti, amica mia. Stanno cercando d'ingannarti.}
+{171}{}{Perche' non vi ribellate, allora?}
+{172}{}{Ingannarmi? Capisco. Beh, devo andare. E' stato bello parlare con te.}
+{173}{JACOB21}{In realta' lo stiamo proprio per fare. Io e alcuni amici stiamo progettando di sferrare un colpo che liberera' questa citta' dai mutanti, ma prima dobbiamo far uscire di prigione degli amici. Sei con noi?}
+{174}{}{No.}
+{175}{}{No. E ti denuncero'. Tu sei pazzo.}
+{176}{}{Certo! }
+{177}{JACOB22}{Sei sicura? Questa e' un'opportunita' per garantire la liberta' del genere umano contro quei malvagi mutanti bastardi.}
+{178}{}{Preferisco ugualmente non immischiarmi in questa faccenda.}
+{179}{}{Oh, d'accordo. Mi hai convinta. }
+{180}{JACOB23}{E' una tua scelta. Ti lascio andare. E' un peccato, pero'. Sembravi una tipa in gamba.}
+{181}{}{Certo. Ciao.}
+{182}{JACOB24}{Davvero? Io invece non lo credo, traditrice.}
+{183}{}{Cosa?}
+{184}{JACOB25}{Ho un lavoretto per te. I nostri amici, Manson e Franc, si trovano in prigione. Voglio che tu li faccia uscire da li'. Cerca di non far scoppiare un putiferio, se possibile. Non voglio che l'intera citta' ti dia la caccia.}
+{185}{}{E se mi capitasse di uccidere qualcuno?}
+{186}{}{Ho capito. Ho delle altre domande.}
+{187}{}{Scordatelo. Io mi chiamo fuori.}
+{188}{}{Ho capito. Ci si vede.}
+{189}{JACOB26}{Nessun problema. Tanto sono tutti mutanti. Ma non fare troppo rumore, per l'amor del cielo.}
+{190}{}{Ho capito. Ho delle altre domande.}
+{191}{}{Ho capito. Ci si vede.}
+{192}{JACOB27}{Altre domande?}
+{193}{}{Ho qui dell'uranio che vorrei far raffinare, ma non vorrei pagare la tariffa della raffineria.}
+{194}{}{Cosa puoi dirmi a proposito di Broken Hills?}
+{195}{}{Vorrei che tu miscelassi per me delle sostanze chimiche.}
+{196}{}{Nulla. Ciao.}
+{222}{}{Davvero brava... tradire cosi' la tua razza... amante dei mutanti che non sei altro! Come hai potuto fare una cosa del genere a Chad? Non mi interessa quel che hai fatto per noi. Sei una vergogna per l'umanita'.}
+{223}{}{Ciao.}
+{224}{JACOB28}{Hai fatto un ottimo lavoro, giu' alla prigione! }
+{225}{JACOB9}{Grazie.}
+{226}{JACOB29}{Dovevi proprio uccidere tutti? Adesso si saranno sicuramente allarmati. Beh, non importa.}
+{227}{}{Scusa.}
+{228}{JACOB30}{Li hai fatti uscire. E' questa la cosa importante. Certo, adesso tutta la citta' sa che hai dei legami con Manson e Franc. Beh, pazienza.}
+{229}{}{Scusa.}
+{230}{JACOB31}{Credo di potermi fidare di te per una questione importante. Che ne diresti di fare un altro lavoretto?}
+{231}{JACOB32}{Cos'altro posso fare per te, amica mia?}
+{232}{}{Un altro lavoro? Ovvero?}
+{233}{}{Vorrei che tu mi raffinassi dell'uranio.}
+{234}{}{Non adesso. Ho bisogno di prodotti chimici.}
+{235}{}{Non adesso, grazie. Ciao.}
+{258}{JACOB33}{Ecco come stanno le cose. Noi odiamo i mutanti. E vogliamo farli fuori. La cosa migliore da fare per liberarci di loro e' far esplodere la miniera mentre si trovano all'interno. Vogliamo che sia tu a piazzare l'esplosivo.}
+{259}{}{Lo faro'!}
+{260}{}{Non posso farlo.}
+{261}{}{Magnifico, amica mia! Prendi questo interruttore dell'esplosivo. Collegalo al purificatore dell'aria ed esci velocemente dalla miniera. Abbiamo organizzato le cose in modo tale che tutti i mutanti si trovino nella miniera quando avra' luogo la detonazione.}
+{262}{JACOB34}{Fammi sapere quando sei pronta.}
+{263}{}{Lo faro'.}
+{264}{}{Non posso farlo.}
+{265}{JACOB36}{Perche' no? Hai forse paura? Sei sicura di non volerlo fare?}
+{266}{}{Si'.}
+{267}{}{No, credo che lo faro'.}
+{268}{JACOB37}{Credo di poter capire. Spero che tu sia altrettanto comprensiva quando ti diro' di non farti piu' vedere qua dentro. Traditrice.}
+{269}{}{[FATTO]}
+{270}{JACOB38}{Sei pronta per la prossima fase del piano?}
+{272}{}{Si'. Possiamo cominciare.}
+{273}{}{Ho cambiato idea. Non voglio farlo.}
+{274}{JACOB39}{Bene. Ho aspettato a lungo questo giorno. Basta collegare l'interruttore dell'esplosivo al purificatore d'aria che c'e' nella miniera e poi correre fuori il piu' velocemente possibile. Ci sara' un'enorme esplosione. Ci vediamo dopo!}
+{275}{}{A presto! A morte i mutanti!}
+{276}{}{Ho cambiato idea. Non voglio farlo.}
+{277}{jacob51}{Sei una vera traditrice.}
+{278}{jacob52}{Avevi fatto un buon lavoro... una volta. E' un peccato che tu ci abbia tradito.}
+{279}{JACOB40}{Siamo finalmente liberi dall'impuro flagello mutante. Grazie mille per il tuo aiuto. C'e' un piccolo magazzino di armi nella cantina sotto l'Emporio di Liz. Come ricompensa per la tua lealta', puoi prendere tutto quello che vuoi.}
+{280}{}{Stiamo per lasciare la citta'. Anche tu dovresti farlo.}
+{281}{}{Vieni a trovarmi quando sono al negozio e allora potremo parlare.}
+{282}{}{Il tuo uranio e' pronto. Ecco qua.}
+{283}{}{Grazie!}
+{284}{}{Non ho ancora finito di raffinare l'uranio. Dammi ancora un po' di tempo.}
+{285}{}{Avrei delle altre domande.}
+{286}{}{Okay. Ciao.}
+{287}{}{Sei pronto per quel diversivo?}
+{288}{}{Sei pronto a ritentare di creare quel diversivo?}
+{289}{}{Vedo che hai capito. Vorresti aiutarmi a creare un diversivo?}
+{290}{}{Vorrei comprare delle... uh... medicine.}
+{291}{JACOB41}{Altro?}
+{292}{}{Si'.}
+{293}{}{No, grazie. Ciao.}
+{294}{jacob53}{Adesso ti sarai resa conto di quanto siano infidi i mutanti. Se solo tu te ne fossi accorta prima...}
+{295}{jacob54}{Se tu non hai intenzione di aiutarci, noi non aiuteremo te.}
+{296}{JACOB42}{Beh, che cosa fai li' impalato? Abbiamo dei patrioti da liberare!}
+{297}{}{Oh.. giusto.}
+{298}{JACOB43}{Ti avevo detto di farli evadere di prigione, non farli ammazzare! Che cosa diavolo ti e' saltato in mente?}
+{299}{}{Mi dispiace... e' solo che...}
+{300}{JACOB44}{"Solo che" un corno! Che tu l'abbia fatto apposta o meno, hai mandato al diavolo i nostri progetti per questa citta'. Adesso la pagherai.}
+{301}{JACOB45}{Mi dispiace, amica, ma... ho perso da poco i miei due migliori amici. Quei mutanti bastardi li hanno uccisi in prigione.}
+{302}{}{Urrggg. Che peccatooo. Ciao.}
+{303}{}{Uh... Ehm. Mi dispiace molto. Ti faccio le mie condoglianze. Ciao.}
+{304}{}{Oops.}
+{305}{JACOB46}{Oops? Hai per caso detto "Oops"? Tu non hai niente a che fare con questa storia, vero?}
+{306}{}{E' stato un incidente, lo giuro!}
+{307}{}{Diavolo, no. Certo che no! Dannati mutanti!}
+{308}{JACOB47}{Incidente un cazzo! Me la pagherai, brutta stronza amica dei mutanti!}
+{309}{JACOB48}{Gia'. Beh... la loro ora sta per giungere.}
+{310}{JACOB49}{Ti ho gia' detto tutto quello che ti serviva sapere a proposito di questo posto. Cosa vuoi, allora?}
+{311}{}{Ho delle altre domande.}
+{312}{}{Niente. Non importa.}
+{313}{JACOB9}{Grazie.}
+{314}{}{[CONTINUA]}
+{315}{JACOB50}{Ehi, amica. Apprezzo molto l'aiuto che ci hai dato nel tirar fuori dai guai i nostri amici. Per me sei una persona a posto.}
+{316}{JACOB9}{Grazie.}
+
+{7700}{JACOB13}{In questo caso, ti raccontero' la vera storia di Broken Hills. Un umano di nome Jacob - sono stato chiamato cosi' in suo onore - fondo' questa citta'. Qualche tempo dopo comparve questo Marcus, il mutante, che ci impose la sua legge.}
+{7701}{JACOB35}{Magnifico, amica mia! Prendi questo interruttore dell'esplosivo. Collegalo al purificatore dell'aria ed esci velocemente dalla miniera. Abbiamo organizzato le cose in modo tale che tutti i mutanti si trovino nella miniera quando avra' luogo la detonazione. Fammi sapere quando sei pronta.}

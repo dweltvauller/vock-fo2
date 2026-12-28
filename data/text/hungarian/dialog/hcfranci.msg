@@ -34,7 +34,7 @@
 {133}{}{Azért, mert erõs vagy, nem jelenti azt, hogy okos is, haver. Emlékezz erre!}
 {134}{franc10}{Haver, ha nem elég jó neked idebent, vár rád az egész világ.}
 {135}{franc11}{Nem probléma. Ha bármi kellene, nyugodtan kérdezd Philt, a csapost, vagy bárki mást!}
-{136}{}{Buddy, do you want to arm-wrestle or not? I haven't got the time to waste with snotty remarks
+{136}{franc12}{Buddy, do you want to arm-wrestle or not? I haven't got the time to waste with snotty remarks
  and cowards.}
 {137}{}{Oké, rendben. Szkanderozzunk!}
 {138}{}{Nagy eséllyel.}
@@ -113,3 +113,16 @@
 {701}{}{Szembesítetted Francist Zaius levelével.}
 {800}{}{(Looking at the massive mutant, you realize you wouldn't have
  stood a chance. Time to walk away while you've still got your dignity.)}
+
+{1400}{}{Örrggghh!}
+{1401}{}{Arrrrr!}
+{1402}{}{Aiiigggggg.}
+{1403}{}{Rnnrnrnrnnrrr.}
+{1404}{}{Hagggahhhaaaggga.}
+{1405}{}{Hominahominahomina.}
+{1406}{}{Íííííhhhhh.}
+{1407}{}{Böff!}
+{1408}{}{Nyöszörgés!}
+{1409}{}{Au!}
+{1410}{}{Jaj! A kezem!}
+{1411}{}{Ha-ha! Megvagy!}

@@ -49,10 +49,10 @@
 {148}{}{Lo siento, colega.}
 {149}{danbh17}{¡Te odio! ¡Todos te odian! ¡Muere! ::sollozo::}
 {150}{}{Encontré una carta en el cadáver de tu mujer. Indica que podría haber formado parte de una conspiración para matar a los mutantes de Broken Hills.}
-{151}{}{¡Oh Dios mio! Yo... no puedo creerlo... No... [suspira profundamente]. Supongo que puede ser cierto. Parecía
+{151}{danbh15}{¡Oh Dios mio! Yo... no puedo creerlo... No... [suspira profundamente]. Supongo que puede ser cierto. Parecía
  odiar a cada mutante y a cada necrófago con el que se cruzaba. Nunca supe por qué.}
 {152}{}{Sea como fuere, quizá consideres que los asesinatos no terminan sólo con tu mujer. Si ella estuvo implicada, tú también puedes estarlo.}
-{153}{}{¿No querrás decir que mi vida también está en peligro? Oh, vaya. Quizá tengas razón. He estado escuchando ruidos fuera
+{153}{danbh16}{¿No querrás decir que mi vida también está en peligro? Oh, vaya. Quizá tengas razón. He estado escuchando ruidos fuera
  de la casa por la noche. Susurros y pasos.}
 {154}{}{Podría ser una buena idea abandonar este lugar. Vigila tus espaldas. Buena suerte.}
 {155}{danbh18}{Muchas gracias por tu ayuda. No seguiré aquí por más tiempo.}

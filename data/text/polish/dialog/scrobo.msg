@@ -37,11 +37,11 @@
 {1200}{dogr2}{Ruf? <skacze> Pan?}
 {1300}{dogr3}{<klick> [skamle]}
 {1400}{dogr8}{Ha³-a³uuuu! <klik-klikk> Auuuuuu!}
-{1500}{}{Ee-bee-dee-bee-ee-bee-dee-bee!}
-{1600}{}{Oczywiœcie, ju¿ odk³adam.}
-{1700}{}{Arf-arf odleg³oœæ ustawiona na blisk¹.}
-{1800}{}{Arf-arf odleg³oœæ ustawiona na œredni¹.}
-{1900}{}{Arf-arf odleg³oœæ ustawiona na dalek¹}
+{1500}{dogr9}{Ee-bee-dee-bee-ee-bee-dee-bee!}
+{1600}{dogr10}{Oczywiœcie, ju¿ odk³adam.}
+{1700}{dogr11}{Arf-arf odleg³oœæ ustawiona na blisk¹.}
+{1800}{dogr12}{Arf-arf odleg³oœæ ustawiona na œredni¹.}
+{1900}{dogr13}{Arf-arf odleg³oœæ ustawiona na dalek¹}
 {2000}{dogr14}{Wrrrrr... Nie jestem Szarik.}
 {2100}{dogr32}{GRRR-ROF!}
 {2200}{dogr4}{Hau! Ha-ha-ha-<klikk>hau?}

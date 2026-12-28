@@ -173,3 +173,6 @@
 {272}{}{points d'expérience pour avoir récupéré les papiers du Dr Henry.}
 {300}{merk86}{Où penses-tu aller ?! Essaie ça encore et je te botte le cul.}
 {301}{merk87}{Je t'avais prévenu !}
+
+{2200}{merk59}{Ouais. On s'ennuie par ici. C'est le moment pour un petit tête à tête au sous-sol. Allez Lenny, je veux te regarder tuer ce type. ce type.}
+{2201}{merk60}{Ouais. On s'ennuie par ici. C'est le moment pour un petit tête à tête au sous-sol. Allez Lenny, je veux te regarder tuer ce type. cette nana.}

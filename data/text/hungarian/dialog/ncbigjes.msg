@@ -233,3 +233,6 @@
 {1291}{}{Remek. Érdekli egy-két rabszolga?}
 {1621}{}{Aha... rendben, megyek és kinyírom.}
 {5268}{}{?!! AKKKOR MOST KAP EGY KICSIT MUTATÓBA, MAGA DAGADT FAROKRÁ...}
+
+{1335}{bgjes19}{(Megtanulmányoz kicsit...) Én... nem ismerlek téged, de azért meghallgatlak... (Letörli az izzadságot a homlokáról.) Szóval eladó rabszolgáid vannak?}
+{1680}{bgjes68}{Nekem is tudomásomra jutott. (Elismerõen biccent.) Jól dolgoztál... Nem hiába vetettem beléd a bizalmam. Itt van a fizetséged. Ötszáz... dollár. Ezenkívül némi védõfelszerelés meg fegyver is megillet téged...}

@@ -2,7 +2,7 @@
 {101}{}{Ves a una histérica señora Bishop.}
 {150}{}{Ves una mujer atractiva de mediana edad. Parece aburrida.}
 {151}{}{Ves a la señora Bishop. Parece distraida y tiene la mirada perdida en la distancia.}
-{200}{}{(La mujer se vuelve hacia ti. Es bastante atractiva, lleva un vestido de piel de Gecko Dorado
+{200}{lbshp1}{(La mujer se vuelve hacia ti. Es bastante atractiva, lleva un vestido de piel de Gecko Dorado
  que deja los hombros al aire. Te estudia por un momento, luego frunce el ceño). Sí, ¿qué pasa?}
 {201}{lbshp2}{(Frunce el ceño disgustada). ¿Sí? ¿Qué pasa ahora?}
 {203}{}{Toc-toc}
@@ -25,7 +25,7 @@
 {227}{}{Yo no est-túpido incest…*snfff* … yo graciooooso…MAMA dijo a mí… *snfff*…}
 {230}{lbshp7}{(Sigue tu mirada hacia sus pechos. Se ruboriza enfadada, abre la boca... y hace una pausa). No eres demasiado espabilado… (estudia tu cuerpo). Sin embargo, eres bastante… fuerte. Ven conmigo un momento.}
 {231}{lbshp8}{(Sigue tu mirada hacia sus pechos. Se ruboriza enfadada, abre la boca... y hace una pausa). No eres demasiado espabilada… (estudia tu rostro). Sin embargo tienes cierto… encanto. Ven conmigo un momento.}
-{232}{}{(Sigue tu mirada hacia la curva de sus pechos. Su tono se vuelve glacial). La sutileza no
+{232}{lbshp9}{(Sigue tu mirada hacia la curva de sus pechos. Su tono se vuelve glacial). La sutileza no
  es tu mayor virtud, ¿verdad? (Te mira con asco). Lárgate antes de que te pegue un tiro.}
 {233}{}{(La sigues).}
 {234}{}{¿Vamos a un sitio bueno?}
@@ -49,9 +49,9 @@
 {263}{}{¿Alguna vez ha oído hablar de un lugar llamado Refugio 13?}
 {264}{}{¿Sabe dónde puedo encontrar algo llamado 'Kit de Creación del Jardín del Edén'?}
 {265}{}{Olvídelo. Mejor me voy.}
-{270}{}{¿Mi marido? Eso es simple. Está muerto. MENUDA tragedia. Aún me estoy recuperando de todo el
+{270}{lbshp15}{¿Mi marido? Eso es simple. Está muerto. MENUDA tragedia. Aún me estoy recuperando de todo el
  champán que bebí cuando me enteré.}
-{271}{}{¿Mi marido? Es el patriarca de la Familia Bishop. En asuntos de diplomacia, negocios, y actividades
+{271}{lbshp16}{¿Mi marido? Es el patriarca de la Familia Bishop. En asuntos de diplomacia, negocios, y actividades
  criminales, tiene una astucia animal que uno no puede más que admirar, sin embargo, hace despreciables
  sus otras cualidades.}
 {272}{}{Sí, su táctica de contratar a esos 'saqueadores' para presionar a Ciudad Refugio parece ser bastante efectiva.}
@@ -71,16 +71,16 @@
 {299}{}{¿Tu hija?}
 {300}{}{¿Su hija Angela?}
 {301}{}{Tenía algunas preguntas más...}
-{305}{}{Sí, la Angela con la que tú *dormiste*. Seguro que te acuerdas. (Te mira con desprecio). *Espero* que
+{305}{lbshp27}{Sí, la Angela con la que tú *dormiste*. Seguro que te acuerdas. (Te mira con desprecio). *Espero* que
  usases un preservativo. Sus hormonas están tan descontroladas que con sólo usar la palabra esperma se podría quedar
  embarazada.}
-{306}{}{Sí, mi hija, Angela. Se ha adaptado bien, la pequeña zorra. (Sonríe tristemente). La hija,
+{306}{lbshp28}{Sí, mi hija, Angela. Se ha adaptado bien, la pequeña zorra. (Sonríe tristemente). La hija,
 igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {308}{}{Eh, ¿pre... preserv-lo-qué...? Eh, bueno, creo que usamos un... lo que sea. ¿Sabes qué? Creo que
  voy a ir a comprobarlo ahora mismo.}
 {309}{}{Eh, ¿preservativo? Por supuesto. Eso creo. Quiero decir, estoy bastante seguro. Quizá debería ir a comprobarlo ahora mismo.}
 {315}{}{'}
-{316}{}{(Frunce el ceño). Un simple viajero. Qué explícito y digno de confianza. ¿Y qué, por
+{316}{lbshp30}{(Frunce el ceño). Un simple viajero. Qué explícito y digno de confianza. ¿Y qué, por
  amor de Dios, crees que puedo hacer por ti, "simple viajero"?}
 {321}{}{Nada, gracias. Tengo que marcharme.}
 {325}{lbshp31}{Sé dónde puedes conseguir *un* Kit de Creación… pero no te servirá de nada. Ya se ha usado.}
@@ -113,7 +113,7 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {374}{}{De acuerdo... sólo preguntaba. Hasta luego, entonces.}
 {375}{}{Muy bien. Gracias por su tiempo.}
 {380}{lbshp40}{Espera un momento (Te estudia). Pareces… nuevo en la ciudad. ¿Te importaría venir a tomar una copa en mis aposentos? Podemos charlar sobre Nuevo Reno; es un lugar peligroso para quien no conozca sus caminos.}
-{381}{}{Un momento, antes de que te vayas (Te estudia de nuevo). ¿Tienes tiempo ahora para esa
+{381}{lbshp41}{Un momento, antes de que te vayas (Te estudia de nuevo). ¿Tienes tiempo ahora para esa
  copa? ¿O tienes que largarte corriendo de nuevo?}
 {382}{}{Sólo si la bebida no es más que el comienzo.}
 {383}{}{Claro. Agradecería una bebida.}
@@ -135,31 +135,31 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {412}{}{Pese a todo, tengo que seguir diciendo que no.}
 {413}{}{Vale. Venga, sólo una copa.}
 {414}{}{Mire, tengo que marcharme, señora Bishop.}
-{415}{}{(Frunce el ceño). Lárgate entonces. Si nos volvemos a encontrar, ten la seguridad de que
+{415}{lbshp47}{(Frunce el ceño). Lárgate entonces. Si nos volvemos a encontrar, ten la seguridad de que
  no tendré el más mínimo interés en hablar contigo.}
 {416}{}{De acuerdo, entonces... adiós.}
 {420}{lbshp48}{(Asiente con la cabeza y sonríe). Muy bien. Sígueme.}
 {425}{lbshp49}{Entonces volvemos al mismo sitio. La oferta sigue en pie.}
 {426}{}{Eh... de acuerdo. Adiós.}
 {430}{lbshp115}{No tenemos más que hablar. Vete antes de que llame a los guardias.}
-{435}{}{(La señora Bishop sonríe levemente cuando te ve). Vaya, hola de nuevo. ¿Hay algo más
+{435}{lbshp50}{(La señora Bishop sonríe levemente cuando te ve). Vaya, hola de nuevo. ¿Hay algo más
  que pueda hacer por ti?}
 {436}{}{Me gustaría ir con usted ahora a tomar esa copa, si tiene tiempo, señora Bishop.}
 {437}{}{Me gustaría ir con usted a tomar otra… copa, si tiene tiempo, señora Bishop.}
 {438}{}{Tenía algunas preguntas...}
 {439}{}{Nada de momento, gracias. Tengo que irme.}
-{440}{}{¿Y? Yo también. ¿Qué sugieres que esconde mi invitación? ¿Una especie de preludio
+{440}{lbshp51}{¿Y? Yo también. ¿Qué sugieres que esconde mi invitación? ¿Una especie de preludio
  al adulterio? Vamos, no seas ridículo. ¿Entonces vienes?}
 {441}{}{Vale. Pero sólo una copa.}
 {443}{}{Lo siento, pero no puedo, señora Bishop. Realmente tengo que irme.}
-{445}{}{Oh, sí... mi marido recapacitó bien el intento de forzar a los otros a aceptar su
+{445}{lbshp52}{Oh, sí... mi marido recapacitó bien el intento de forzar a los otros a aceptar su
  gesto de buena voluntad. Tenía la esperanza de que esos saqueadores hubieran sido incinerados por los cañones
  láser de Ciudad Refugio.}
 {446}{}{¿"Gesto de buena voluntad"?}
 {447}{}{Ya veo. Tenías algunas preguntas más...}
 {448}{}{Interesante... bueno, gracias por la información. Adiós.}
 {449}{}{Hmmm... interesante. Gracias por su tiempo, señora Bishop.}
-{450}{}{Sí. Su oferta inicial de una alianza fue rechazada, por lo que reiteró sus pacíficas
+{450}{lbshp53}{Sí. Su oferta inicial de una alianza fue rechazada, por lo que reiteró sus pacíficas
  intenciones usando la violencia para someter a Ciudad Refugio... a través de un intermediario,
  por supuesto.}
 {451}{}{Bueno, eso es lo que yo me preguntaba. ¿No acudiría Ciudad Refugio a algún otro en busca de ayuda
@@ -192,7 +192,7 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {515}{lbshp123}{¡Un intruso! ¡Ayuda!}
 {516}{lbshp124}{¡Al ladrón! ¡Al ladrón!}
 {517}{lbshp125}{¡Un intruso! ¡Guardias! ¡Guardias!}
-{520}{}{(Te lleva escaleras arriba hasta una extraña habitación perfumada. Una vez allí, empieza
+{520}{lbshp57}{(Te lleva escaleras arriba hasta una extraña habitación perfumada. Una vez allí, empieza
  a darte extrañas instrucciones que te hacen sentir al mismo tiempo feliz e incómodo) ¿No quieres
  tocarme?}
 {521}{}{A-já.}
@@ -200,12 +200,12 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {525}{lbshp58}{Hmmmm. Muy bien. Tan solo recuéstate en la cama y yo haré el resto.}
 {526}{}{No QUIERO y quiero ir a CASA a Arroyo-yo.}
 {527}{}{Haces lo que ella te dice.}
-{530}{}{(Toma una gran bocanada de aire, ¡y empieza a gritar tan fuerte que te daña los oídos!
+{530}{lbshp59}{(Toma una gran bocanada de aire, ¡y empieza a gritar tan fuerte que te daña los oídos!
  Algo sobre 'guadas' y 'ladón' que eres incapaz de entender por gritar tan fuerte).}
 {531}{}{Shhhh! ¡Si no estás en silencio, George no me dejará jugar con los conejos! Shhhh!}
 {532}{}{¿Qué pasa con tus ladones? ¿Para que necesitas guadas?}
 {533}{}{¡No gritar! ¡No gritar!}
-{535}{}{Sí, lo sé; los rumores circulan deprisa en Reno (Suspira). No pasa nada... Creo
+{535}{lbshp60}{Sí, lo sé; los rumores circulan deprisa en Reno (Suspira). No pasa nada... Creo
  que comprobarás que yo estoy más experimentada en las formas de dar placer a un hombre que ella.
  (Hace una pausa.) USASTE preservativo, ¿no?}
 {536}{}{¿Un pre... pre-ver... qué?}
@@ -213,13 +213,13 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {538}{}{Claro, lo usé de mi inventario. En un principio no sabía para que serviría,
  pero me lo terminé imaginando.}
 {539}{}{Um… REALMENTE tengo que irme, señora Bishop.}
-{540}{}{Sí, un *preservativo*. (Te mira fijamente). Genial. Simplemente genial. (Se encoge de hombros). Oh, bueno. Tal vez
+{540}{lbshp61}{Sí, un *preservativo*. (Te mira fijamente). Genial. Simplemente genial. (Se encoge de hombros). Oh, bueno. Tal vez
  tenga un nieto. Oh, en fin. Deja ya de hablar y ven aquí.}
-{541}{}{Claro, no es tan obvio como pudieras pensar. Humor de diseñador, imagino. (Se encoge de hombros). Oh,
+{541}{lbshp62}{Claro, no es tan obvio como pudieras pensar. Humor de diseñador, imagino. (Se encoge de hombros). Oh,
  bueno. Deja ya de hablar y ven aquí.}
 {542}{}{¿Más experimentada que Angela, dices? Eso TENGO que verlo.}
 {543}{}{Tengo que irme.}
-{545}{}{(Acompañas a la señora Bishop a tomar una copa en sus aposentos. Habláis durante un
+{545}{lbshp63}{(Acompañas a la señora Bishop a tomar una copa en sus aposentos. Habláis durante un
  rato, y después ella empieza a acariciarte).}
 {546}{}{[Vamos a ello.]}
 {547}{}{La abrazas…}
@@ -244,15 +244,15 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {575}{lbshp67}{¡Guardias! ¡Un intruso! ¡Ladrón! ¡Guardias! ¡Hay un intruso en el ático!}
 {576}{}{¿Dónde? ¿De qué está hablando, señora Bishop?}
 {577}{}{¡Joder! ¡Odio este juego!}
-{580}{}{Bien. Si no te acuestas conmigo ahora, quiero que sepas que puedes
+{580}{lbshp68}{Bien. Si no te acuestas conmigo ahora, quiero que sepas que puedes
  venir siempre que quieras, y podremos llegar a alguna clase de acuerdo. ¿Entiendes
  lo que digo?}
 {581}{}{Sí. Ahora deje que me marche.}
 {582}{}{Sí, lo comprendo.}
-{585}{}{(Abandonáis juntos la habitación, con la señora Bishop guiándote a la salida. Volvéis
+{585}{lbshp69}{(Abandonáis juntos la habitación, con la señora Bishop guiándote a la salida. Volvéis
  al segundo piso).}
 {586}{}{Buff.}
-{590}{}{(Hacéis el amor. No es lo mejor. No es maravilloso. Pero por unos instantes
+{590}{lbshp70}{(Hacéis el amor. No es lo mejor. No es maravilloso. Pero por unos instantes
  de vuestras turbulentas vidas, la señora Bishop y tú olvidáis las crueldades del
  mundo y sois el uno para el otro...) }
 {591}{}{(Comienza una apasionada sesión de sexo. Tras el maratón sexual, la señora
@@ -272,12 +272,12 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
  la mayoría de la gente de por aquí.}
 {605}{}{¿Es de Ciudad Refugio?}
 {606}{}{Será mejor que me vaya, señora Bishop.}
-{610}{}{(La señora Bishop frunce el ceño levemente y tira de las sabanas para apretarlas alrededor de su cuerpo).
+{610}{lbshp75}{(La señora Bishop frunce el ceño levemente y tira de las sabanas para apretarlas alrededor de su cuerpo).
  ¿DEBEMOS hablar de él? No arruinemos el momento.}
 {611}{}{Me gustaría saberlo. Hábleme de él.}
 {612}{}{De acuerdo entonces, ¿qué me dice de…}
 {615}{lbshp76}{(Se ríe). ¿A quién le importa? John está muerto. ¡Larga vida a John! El muy bastardo…}
-{616}{}{¡Ja! Te aseguro que John y yo no nos amamos. Lo poco que pudo haber
+{616}{lbshp77}{¡Ja! Te aseguro que John y yo no nos amamos. Lo poco que pudo haber
  degeneró en un saludable montón de rencor. Él tenía sus mujeres, y yo tengo
  mis... placeres.}
 {617}{}{Seguro que aún os amáis, aunque sólo sea un poco.}
@@ -285,14 +285,14 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {619}{}{¿Cual era el trato con esos 'saqueadores' de los que tanto he oído hablar?}
 {620}{}{¿Sabe cuál es la combinación de la caja fuerte de Bishop?}
 {621}{}{¿Qué tal si hablamos de otra cosa…?}
-{625}{}{(Frunce el ceño). Dejo eso a tu imaginación. ¿Puedes dejarlo, *por favor*?
+{625}{lbshp78}{(Frunce el ceño). Dejo eso a tu imaginación. ¿Puedes dejarlo, *por favor*?
  Hablemos de otra cosa.}
 {630}{}{¿Quiere que lo mate?}
 {635}{lbshp79}{Oh… eso. Bueno… *bostezo*… creo que John quiere estar a buenas con elloooos... (se despereza)... para que entonces le ayuden a destruir a las otras Familias.}
 {636}{}{¿Eso es todo lo que Bishop quiere de la RNC?}
 {637}{}{Bien, vale, hablemos de otra cosa…}
 {638}{}{Me gustaría saber de qué más cosas es capaz John…}
-{645}{}{(Se da la vuelta). John envió algunos mercenarios al este, cerca de Ciudad Refugio, para
+{645}{lbshp80}{(Se da la vuelta). John envió algunos mercenarios al este, cerca de Ciudad Refugio, para
  'armar alboroto' en la ciudad. Quiere meterles presión, hacer que supliquen ayuda a la RNC.}
 {646}{}{¿Suplicar ayuda a la *RNC*? ¿Por qué?}
 {650}{lbshp81}{Mmmmm… oh …bueno… (se vuelve hacia ti). John prometió a la RNC que les entregaría Ciudad Refugio. Así que envió a algunos de sus hombres, diciéndoles que actuaran como saqueadores hasta que Ciudad Refugio se venga abajo.}
@@ -316,18 +316,18 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {682}{lbshp91}{No, mi 'matrimonio' no tiene nada de saludable. Mi marido se dedica a acumular poder, y eso rara vez deja lugar para… nada más.}
 {683}{}{Pareces infeliz. Tienes que abandonar todo esto, vete a cualquier otro lugar.}
 {684}{}{Hmmm. Tenía algunas preguntas más...}
-{690}{}{¡Vaya, qué idea tan BRILLANTE! ¿Y a dónde iría? ¿Al Yermo para vivir
+{690}{lbshp92}{¡Vaya, qué idea tan BRILLANTE! ¿Y a dónde iría? ¿Al Yermo para vivir
  entre salvajes? ¿Al sur, a la RNC? ¿Al Noroeste, a Redding, para vender mi cuerpo a los mineros?}
 {691}{}{¿Por qué es imposible abandonar Reno? No eres una estúpida. Creía que
  podrías lograr cualquier cosa que te propusieras.}
 {692}{}{Olvídalo entonces. Mira, tengo más preguntas…}
-{700}{}{Si me voy, mi marido me traerá de vuelta. La Familia cuida de los
+{700}{lbshp93}{Si me voy, mi marido me traerá de vuelta. La Familia cuida de los
  suyos, no importa si éstos quieren ser cuidados o no.}
-{701}{}{Hmmm. Tal vez pueda… ahora que John ha sufrido su merecido accidente.
+{701}{lbshp94}{Hmmm. Tal vez pueda… ahora que John ha sufrido su merecido accidente.
  (Sonríe con tristeza.) Tal vez lo haga. Reno se ha vuelto… aburrido (Piensa).
  Tal vez sólo necesite una nueva dirección…}
 {702}{}{Eh, tenía algunas preguntas más...}
-{705}{}{No (Se gira, mascullando entre sueños). No seas idiota. En cuanto la gente
+{705}{lbshp95}{No (Se gira, mascullando entre sueños). No seas idiota. En cuanto la gente
  se enterase, tendrías que huir durante el resto de tu corta vida.}
 {706}{}{¿Pero qué pasaría si la gente no supiera que he sido yo?}
 {710}{lbshp96}{(Se remueve y parpadea) ¿De qué estás HABLANDO? No digas tonterías.}
@@ -335,7 +335,7 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {712}{}{Está bien. Verás, tengo algunas otras preguntas...}
 {715}{lbshp97}{(Sus ojos se abren de golpe). Su caja fuerte… tiene explosivos preparados por si se fuerza. Sólo es seguro si introduces cierta combinación. Por supuesto, si esa combinación fuera cambiada... "reparada"... sin su conocimiento…}
 {716}{}{Hmmmm. Quizá si "reparo" la cerradura de su caja... Es algo a tener en cuenta. Escucha, tengo más preguntas…}
-{720}{}{No, yo *no* hablo como la gente de por aquí. Se llama 'educación' (Se
+{720}{lbshp98}{No, yo *no* hablo como la gente de por aquí. Se llama 'educación' (Se
  da la vuelta). Duérmete.}
 {721}{}{¿Dónde puedo conseguir educación?}
 {725}{lbshp99}{*Bosteza*… Ya eres todo lo inteligente que quiero que seas… ahora duérmete. Si me estás intentando sonsacar información, estás perdiendo el tiempo.}
@@ -343,15 +343,15 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {730}{lbshp100}{(Entreabre un ojo) ¿A quién le has dicho eso?}
 {731}{}{Lo supuse después de oírte hablar de Ciudad Refugio. Se veía nostalgia
  en tus ojos.}
-{735}{}{(Su gesto se descompone por un momento, luego se gira para que no la puedas ver.)
+{735}{lbshp101}{(Su gesto se descompone por un momento, luego se gira para que no la puedas ver.)
  Ni menciones ese lugar.}
 {736}{}{¿Qué pasó?}
 {740}{lbshp102}{JOHN fue lo que pasó. Yo vivía allí. Pasó por allí una vez, y yo estaba encantada porque era tan… rudo, supongo. Diferente del resto de Ciudadanos de Ciudad Refugio. Por supuesto, me hizo probar algunas drogas y... (Suspira)}
 {741}{}{¿Y?}
-{745}{}{Allí tienen potenciadores de memoria para los PipBoys. Tienen diccionarios y
+{745}{lbshp103}{Allí tienen potenciadores de memoria para los PipBoys. Tienen diccionarios y
  enciclopedias almacenadas. Tomé uno de los potenciadores del lenguaje cuando me fui, aunque no sé por qué.}
 {746}{}{¿Dónde está el potenciador?}
-{750}{}{*Bostezo*... (se acurruca) Está en mi caja fuerte. Aunque no sirve de mucho sin un PipBoy.
+{750}{lbshp104}{*Bostezo*... (se acurruca) Está en mi caja fuerte. Aunque no sirve de mucho sin un PipBoy.
  No sé por qué lo sigo conservando.}
 {751}{}{¿Me lo puedo quedar?}
 {752}{}{Hmmmnn. Tenía algunas preguntas más...}
@@ -360,11 +360,11 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {762}{}{Gracias. Tenía algunas preguntas más...}
 {770}{lbshp106}{(La señora Bishop se da la vuelta y cierra los ojos. En segundos se queda dormida).}
 {771}{}{(Silenciosamente sales de la cama y te vistes).}
-{780}{}{El único 'amor' que hay entre nosotros consiste en entrar a la fuerza en mi
+{780}{lbshp107}{El único 'amor' que hay entre nosotros consiste en entrar a la fuerza en mi
  dormitorio y montarme como un brahmin borracho. Y esa es probablemente su cualidad
  menos despreciable, teniendo en cuenta sus otras aficiones.}
 {781}{}{¿Otras aficiones?}
-{790}{}{Probablemente también quiera imponer quién controla el comercio de drogas en la República de Nueva California…
+{790}{lbshp108}{Probablemente también quiera imponer quién controla el comercio de drogas en la República de Nueva California…
  El También está estudiando la posibilidad de amañar las elecciones en el suuuuur… *bostezo*}
 {791}{}{Así que en realidad planea que Reno se UNA a la República... hmmmm. De acuerdo entonces, hablemos de otra cosa…}
 {792}{}{Interesante. Me gustaría saber de qué otras cosas sería capaz John…}
@@ -372,15 +372,15 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
 {801}{}{¿Así que obtuvo su educación en Ciudad Refugio? ¿Por eso habla de forma distinta a
  todos los demás en Nuevo Reno?}
 {810}{lbshp110}{Simplemente tienes que acoplarlo a tu cabeza, colocar el sensor óptico sobre tu ojo derecho, y luego conectas la clavija... hmpphh… (se vuelve) ...al PipBoy. Sentirás una leve sacudida, tal vez náuseas. Entonces notarás que tu cabeza… se aclara.}
-{815}{}{Mmmmmnnn...? No lo sé. Tal vez en la caja fuerte de John, en su habitación... le gusta
+{815}{lbshp111}{Mmmmmnnn...? No lo sé. Tal vez en la caja fuerte de John, en su habitación... le gusta
  guardar grabaciones minuciosas para posibles sobornos.}
-{820}{}{(Tu pregunta no encuentra respuesta... la señora Bishop se ha quedado dormida. Tiene
+{820}{lbshp112}{(Tu pregunta no encuentra respuesta... la señora Bishop se ha quedado dormida. Tiene
  una amplia sonrisa en su rostro y sujeta la almohada con fuerza, susurrando tu nombre).}
-{821}{}{(Tu pregunta no encuentra respuesta... la señora Bishop se ha quedado dormida. Sólo puedes
+{821}{lbshp113}{(Tu pregunta no encuentra respuesta... la señora Bishop se ha quedado dormida. Sólo puedes
  preguntarte si habría permanecido más tiempo despierta de haber sido más... experimentado,
  pero rápidamente reprimes ese pensamiento, antes de que hiera tu orgullo).}
 {822}{}{(Sales cuidadosamente de la cama).}
-{825}{}{(Pocos minutos después de empezar a hacer el amor, la señora Bishop se queda dormida.
+{825}{lbshp114}{(Pocos minutos después de empezar a hacer el amor, la señora Bishop se queda dormida.
  Empiezas a escuchar suaves ronquidos).}
 {826}{}{(Terminas y te vas).}
 {900}{}{Has convencido a la señora Bishop de que puede cambiar su vida... para mejor.}
@@ -395,3 +395,22 @@ igual que la madre… (suspira irritada). Bien, ¿eso es *todo*?}
  nunca lo encontraría salvo que supiera qué es lo que busca.}
 {2315}{}{'…¿qué, por amor de Dios, crees que puedo hacer por ti?}
 {2511}{}{... mmm}
+
+{2250}{lbshp12}{(Arquea una ceja). Creo que *YO* debería hacer esa pregunta. (Cruza los brazos). Soy Leslie Anne Bishop. Mi marido es el patriarca de la Familia Bishop en Nuevo Reno. ¿Y TÚ eres ?}
+{2251}{lbshp13}{(Arquea una ceja). Creo que *YO* debería hacer esa pregunta. (Cruza los brazos). Soy Leslie Anne Bishop. Mi difunto marido era el patriarca de la Familia Bishop en Nuevo Reno. ¿Y TÚ eres ?}
+{2295}{lbshp19}{(Lanza una mirada divertida a tu mujer). ¿Y el tuyo lo es...? (Vuelve a fruncir el ceño). No... mi difunto marido se dedicaba a acumular poder. Eso rara vez deja lugar para nada más. Además, mi preciosa hija ha aprendido rápidamente lo que significa ser una mujer en Nuevo Reno.}
+{2296}{lbshp20}{(Lanza una mirada divertida a tu mujer). ¿Y el tuyo lo es...? (Vuelve a fruncir el ceño). No... mi marido se dedica a acumular poder. Eso rara vez deja lugar para nada más. Además, mi preciosa hija ha aprendido rápidamente lo que significa ser una mujer en Nuevo Reno.}
+{2297}{lbshp21}{(Lanza una mirada divertida a tu mujer). ¿Y el tuyo lo es...? (Vuelve a fruncir el ceño). No... mi difunto marido se dedicaba a acumular poder. Eso rara vez deja lugar para nada más.}
+{2298}{lbshp22}{(Lanza una mirada divertida a tu mujer). ¿Y el tuyo lo es...? (Vuelve a fruncir el ceño). No... mi marido se dedica a acumular poder. Eso rara vez deja lugar para nada más.}
+{2299}{lbshp23}{No... mi difunto marido se dedicaba a acumular poder. Eso rara vez deja lugar para nada más. Además, mi preciosa hija ha aprendido rápidamente lo que significa ser una mujer en Nuevo Reno.}
+{2300}{lbshp24}{No... mi marido se dedica a acumular poder. Eso rara vez deja lugar para nada más. Además, mi preciosa hija ha aprendido rápidamente lo que significa ser una mujer en Nuevo Reno.}
+{2370}{lbshp38}{Querido muchacho... La gente de Reno ya tiene bastantes dificultades en recordar en qué puta han metido la polla cuando se levantan por la mañana, así que mucho menos van a saber dónde encontrar lo que describes.}
+{2371}{lbshp39}{Querida muchacha... La gente de Reno ya tiene bastantes dificultades en recordar en qué puta han metido la polla cuando se levantan por la mañana, así que mucho menos van a saber dónde encontrar lo que describes.}
+{2400}{lbshp43}{(Se ríe) No te lo tengas tan creído. No es más que una copa. Y SI ocurriese algo más, te lo aseguro, mi marido está BASTANTE muerto.}
+{2401}{lbshp44}{(Se ríe) No te lo tengas tan creído. No es más que una copa. Y SI ocurriese algo más, te lo aseguro, mi marido NO es de los celosos.}
+{2470}{lbshp55}{(Frunce el ceño). No. ¿Debería? (Te estudia detenidamente y sonríe satisfecha). Realmente haces un montón de preguntas peligrosas sobre los negocios de mi marido. En tu lugar, yo sería *muy* cuidadoso.}
+{2471}{lbshp55}{(Frunce el ceño). No. ¿Debería? (Te estudia detenidamente y vuelve a sonreír satisfecha). Realmente haces un montón de preguntas peligrosas sobre los negocios de mi marido. En tu lugar, yo sería *muy* cuidadoso.}
+{2670}{lbshp85}{(Frunce el ceño). ¿Qué *pasa* con ella? Si vas a hablar sobre vosotros dos fornicando, *no* quiero oírlo. Por tu bien, espero que usáseis un preservativo. La pequeña zorra se acostaría con cualquier tribal que sacudiese su 'pipa de la paz' delante de ella}
+{2671}{lbshp86}{(Frunce el ceño). ¿Qué *pasa* con ella? La pequeña zorra se acostaría con cualquier tribal que sacudiese su 'pipa de la paz' delante de ella}
+{2680}{lbshp88}{¿Y el tuyo lo es? Hmmmph. No, mi 'matrimonio' no tenía nada de saludable. Mi difunto marido se dedicaba a acumular poder, y eso rara vez deja lugar para nada más.}
+{2681}{lbshp89}{¿Y el tuyo lo es? Hmmmph. No, mi 'matrimonio' no tiene nada de saludable. Mi marido se dedica a acumular poder, y eso rara vez deja lugar para nada más.}

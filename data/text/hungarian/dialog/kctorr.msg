@@ -24,7 +24,7 @@
 {151}{torr14}{Én õriz mú-múk bogáremberektõl.}
 {152}{}{Bogárember? (Bogáremberek? Ez jó megnevezésnek tûnik a leírásod alapján. Mesélj még róluk!)}
 {153}{}{Bogárember?}
-{160}{}{Bugmen take moo-moos at night. Torr scared! Hep Torr? (Well, as I said, they are nocturnal in
+{160}{torr15}{Bugmen take moo-moos at night. Torr scared! Hep Torr? (Well, as I said, they are nocturnal in
  their feeding habits. I sure could use some assistance in guarding the brahmin. Will you kill any
  bugmen that you see near the brahmin?)}
 {161}{torr16}{Bogárember visznek mú-múkat éjjel. Torr fél. Segít Torr?}

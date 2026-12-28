@@ -78,3 +78,5 @@
 {405}{}{Saaaaakkkmattt!}
 {406}{scorp2}{::klakatt:: A növény meghal! ::klikk-klakk-klikk::}
 {407}{}{Bebizonyítottad, hogy egy nálad intelligensebb radskorpiót is le tudsz gyõzni.}
+
+{1103}{prof12}{Már megint maga az? Mit akarsz? Ki vele! Nem érek rá!}

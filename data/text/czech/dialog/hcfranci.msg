@@ -111,3 +111,16 @@
 {700}{}{Podaøilo se ti porazit Francise v páce.}
 {701}{}{Konfrontoval jsi Francise ohlednì dopisu pro Zaiuse.}
 {800}{}{(Kdy se tak podíváš na obrovského mutanta, uvìdomíš si, e nemáš vùbec ádnou šanci. Je èas zmizet, dokud máš ještì svoji hrdost.)}
+
+{1400}{}{Uuuuuf!}
+{1401}{}{Áááááá!}
+{1402}{}{Ajííííí.}
+{1403}{}{Rnnrnrnrnnrrr.}
+{1404}{}{Hagggahhhaaaggga.}
+{1405}{}{Hominahominahomina.}
+{1406}{}{Eeeeeccchhhh.}
+{1407}{}{Chrocht!}
+{1408}{}{Do øiti!}
+{1409}{}{Jauvajs!}
+{1410}{}{Au! Moje ruka!}
+{1411}{}{Haha! Mám tì!}

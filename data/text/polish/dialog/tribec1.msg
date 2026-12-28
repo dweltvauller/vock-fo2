@@ -59,7 +59,7 @@
 {323}{}{Chcesz ¿ebym da³a dupy reszcie plemienia? Za jak¹ dziewczynê ty mnie uwa¿asz?}
 {330}{krom17}{[Krom wybucha gromkim œmiechem.] Na Bogów nie, dziewczyno! Chocia¿ to mog³oby zdzia³aæ cuda dla morale moich wojowników, to nie cierpiê siê dzieliæ taka s³odycz¹ jak Ty. Nie, mam dla ciebie znacznie bardziej przyziemne zadanie, jeœli chcesz oczywiœcie.}
 {331}{}{To zale¿y. Co chcesz ¿ebym zrobi³a?}
-{340}{}{[Przygl¹da ci siê przez chwilê, sprawiaj¹c wra¿anie, ¿e coœ rozwa¿a.] Wkrótce mam siê spotkaæ z jednym z tych cholernych 
+{340}{krom18}{[Przygl¹da ci siê przez chwilê, sprawiaj¹c wra¿anie, ¿e coœ rozwa¿a.] Wkrótce mam siê spotkaæ z jednym z tych cholernych 
 cywilizowanych handlarzy - niski, t³usty, jednooki, paskudny typ, któremu ufam niemal tak samo jak g³odnemu radskorpionowi. 
 Do tej pory nas nie oszuka³, ale mam pewne przeczucia co do nastêpnego spotkania.}
 {341}{}{Dlaczego?}

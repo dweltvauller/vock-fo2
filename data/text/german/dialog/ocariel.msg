@@ -26,31 +26,31 @@
 {125}{}{}
 {126}{ariel5}{Also gut.}
 {127}{ariel6}{Was willst du wissen?}
-{128}{}{Du Gefangener?}
+{128}{female_addressee}{Du Gefangene?}
 {129}{}{Todkrallen gut zu dir?}
 {130}{}{Wollen gehn?}
 {131}{}{Warum traurig?}
 {132}{}{Wie du kommen her?}
 {133}{}{Muss gehn.}
-{134}{}{Bist du ein Gefangener?}
+{134}{female_addressee}{Bist du eine Gefangene?}
 {135}{}{Wirst du von den Deathclaws gut behandelt?}
 {136}{}{Möchtest du die Vault verlassen?}
 {137}{}{Also, warum bist du so traurig, Ariel?}
 {138}{}{Wie bist du in die Vault gekommen?}
 {139}{}{Ich muss jetzt gehn.}
-{140}{}{Nein, ich kann jederzeit gehn. Die Deathclaws haben mir das ausdrücklich gesagt. Sie halten hier niemanden gegen seinen Willen fest, soweit ich weiß.}
+{140}{ariel7}{Nein, ich kann jederzeit gehn. Die Deathclaws haben mir das ausdrücklich gesagt. Sie halten hier niemanden gegen seinen Willen fest, soweit ich weiß.}
 {141}{}{Oh, ok.}
 {142}{}{Verstanden. Ich gehn.}
 {143}{}{Verstehe.}
 {144}{}{Ich glaub du lügst, du Ziege.}
 {145}{}{Verstehe. Wenn es dir nichts ausmacht, würd ich dir gern noch ein paar Fragen stellen.}
-{146}{}{Ja. Sie geben mir Nahrung, Wasser, Unterkunft und Schutz. Ich fühl mich hier sicher und das ist mehr, als ich verlangen kann.}
+{146}{ariel8}{Ja. Sie geben mir Nahrung, Wasser, Unterkunft und Schutz. Ich fühl mich hier sicher und das ist mehr, als ich verlangen kann.}
 {147}{}{OK. Muss jetzt gehn.}
 {148}{}{Gut. Fragen mehr.}
 {149}{}{OK. Ich möchte dich noch was fragen.}
 {150}{}{OK, wechseln wir das Thema.}
 {151}{}{Super. Ein Echsenfan.}
-{152}{}{Ich hab darüber nachgedacht. Aber ich lehn es ab. Ich fühl mich hier sicherer als irgendwo sonst. Ich fühl mich ein wenig einsam, weil keine anderen Menschen hier sind, aber das wird sich vielleicht in Zukunft ändern.}
+{152}{ariel9}{Ich hab darüber nachgedacht. Aber ich lehn es ab. Ich fühl mich hier sicherer als irgendwo sonst. Ich fühl mich ein wenig einsam, weil keine anderen Menschen hier sind, aber das wird sich vielleicht in Zukunft ändern.}
 {153}{}{Ich gehn. Tschüss.}
 {154}{}{Erzähl mehr.}
 {155}{}{Schön. Von mir aus kannst du hier verrotten.}
@@ -63,7 +63,7 @@
 {162}{}{Harte Umstellung. Man sieht sich.}
 {163}{}{Sowas passiert, Leute sterben nun mal. Meistens, wenn ich in der Nähe bin.}
 {164}{ariel11}{Ich hab dir bereits von dem Überfall erzählt. Da ist es passiert.}
-{165}{}{Mein Mann und ich waren mit der Karawane auf dem Weg in die New California Republic. Wir wollten mit unserer Tochter Sandy ein neues Leben beginnen. Eines Nachts wurde die Karawane jedoch von Raiders überfallen. Sie waren unglaublich brutal. Sie haben alles getötet, Männer, Frauen und Kinder. Rand, mein Mann, starb, als er mich und Sandy beschützen wollte. Wir wären auch gestorben, wäre nicht ein Wunder geschehen...}
+{165}{ariel12}{Mein Mann und ich waren mit der Karawane auf dem Weg in die New California Republic. Wir wollten mit unserer Tochter Sandy ein neues Leben beginnen. Eines Nachts wurde die Karawane jedoch von Raiders überfallen. Sie waren unglaublich brutal. Sie haben alles getötet, Männer, Frauen und Kinder. Rand, mein Mann, starb, als er mich und Sandy beschützen wollte. Wir wären auch gestorben, wäre nicht ein Wunder geschehen...}
 {166}{}{Oh... wow.}
 {167}{}{Froh, du und Kleine OK.}
 {168}{}{Ich verschwinden. Tschüss.}
@@ -78,7 +78,7 @@
 {177}{}{Tschüss.}
 {178}{}{.}
 {179}{}{. Ja, ich bin neu hier.}
-{180}{}{Ich hab Sandy hinter mir versteckt, um sie vor dem Monster, das Rand erschossen hatte, 
+{180}{ariel13}{Ich hab Sandy hinter mir versteckt, um sie vor dem Monster, das Rand erschossen hatte, 
  zu schützen. Er stand neben der Leiche meines Mannes und lachte, als er die Waffe auf meinen
  Kopf richtete. Plötzlich kam diese riesige Kralle aus der Dunkelheit, griff ihn von hinten
  und... ja, Gott sei Dank hat Sandy nicht gesehen, was dann geschah. Jedenfalls wurden die

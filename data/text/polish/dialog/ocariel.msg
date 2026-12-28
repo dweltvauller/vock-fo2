@@ -26,31 +26,31 @@
 {125}{}{}
 {126}{ariel5}{Dobrze.}
 {127}{ariel6}{Co chcesz wiedzieæ?}
-{128}{}{Ty uwiêzieniec?}
+{128}{female_addressee}{Ty wiêŸniarka?}
 {129}{}{Sz'mierci dobre dla ty?}
 {130}{}{Chce wyjœæ?}
 {131}{}{Czemu ty smutna?}
 {132}{}{Jak ty tu przyjœæ?}
 {133}{}{Musi ju¿ iœæ.}
-{134}{}{Jesteœ wiêŸniem?}
+{134}{female_addressee}{Jesteœ tu wiêŸniark¹?}
 {135}{}{Czy szpony œmierci dobrze ciê traktuj¹?}
 {136}{}{Czy chcesz opuœciæ to miejsce?}
 {137}{}{Powiedz mi Ariel - czemu jesteœ smutna?}
 {138}{}{Jak to siê sta³o, ¿e znalaz³aœ siê w tej Krypcie?}
 {139}{}{Muszê ju¿ iœæ.}
-{140}{}{Nie, mogê odejœæ, kiedy tylko zechcê. Szpony œmierci wyrazi³y siê w tej kwestii bardzo jasno. Z tego, co wiem, nie przebywam tu wbrew ich woli.}
+{140}{ariel7}{Nie, mogê odejœæ, kiedy tylko zechcê. Szpony œmierci wyrazi³y siê w tej kwestii bardzo jasno. Z tego, co wiem, nie przebywam tu wbrew ich woli.}
 {141}{}{Uhm, w porz¹dku.}
 {142}{}{Kuma, Ja iœæ.}
 {143}{}{Rozumiem.}
 {144}{}{Myœlê suko, ¿e k³amiesz.}
 {145}{}{Rozumiem. Jeœli nie masz nic przeciwko, pragnê zadaæ ci jeszcze kilka pytañ.}
-{146}{}{Tak. Dostarczaj¹ mi ¿ywnoœæ, wodê, schronienie i ochronê. Czujê siê tu bardzo bezpieczna, a to wiêcej, ni¿ mog³abym oczekiwaæ.}
+{146}{ariel8}{Tak. Dostarczaj¹ mi ¿ywnoœæ, wodê, schronienie i ochronê. Czujê siê tu bardzo bezpieczna, a to wiêcej, ni¿ mog³abym oczekiwaæ.}
 {147}{}{Dobra. Teraz musi iœæ.}
 {148}{}{Dobra. Pytaæ dalej.}
 {149}{}{Rozumiem. Chcê zapytaæ ciê o coœ jeszcze.}
 {150}{}{Rozumiem. ZejdŸmy wiêc na inny temat.}
 {151}{}{Bomba. Mi³oœniczka jaszczurek.}
-{152}{}{Myœla³am nad tym, ale muszê powiedzieæ, ¿e nie. Czujê siê tu bezpieczniej ni¿ w jakimkolwiek innym miejscu, w którym ¿y³am do tej pory. Brakuje mi towarzystwa innych ludzi podobnych do mnie, ale byæ mo¿e oni kiedyœ te¿ tu trafi¹ i w ten sposób zaspokoj¹ tê potrzebê.}
+{152}{ariel9}{Myœla³am nad tym, ale muszê powiedzieæ, ¿e nie. Czujê siê tu bezpieczniej ni¿ w jakimkolwiek innym miejscu, w którym ¿y³am do tej pory. Brakuje mi towarzystwa innych ludzi podobnych do mnie, ale byæ mo¿e oni kiedyœ te¿ tu trafi¹ i w ten sposób zaspokoj¹ tê potrzebê.}
 {153}{}{Ja iœæ. Macha pa pa.}
 {154}{}{Powie wiêcej.}
 {155}{}{Œwietnie, mnie nie zale¿y, mo¿esz tu zgniæ.}
@@ -63,7 +63,7 @@
 {162}{}{Ciê¿ka sprawa. Do zobaczenia.}
 {163}{}{Nieszczêœcia chodz¹ po ludziach, ludzie umieraj¹. Zwykle wtedy, gdy jestem w pobli¿u.}
 {164}{ariel11}{Ju¿ ci opowiada³am o napadzie. To siê sta³o wtedy.}
-{165}{}{Podró¿owaliœmy z mê¿em w towarzystwie karawany w drodze do Republiki Nowej Kalifornii. Chcieliœmy razem z córk¹ Sandy rozpocz¹æ nowe ¿ycie. Niestety pewnej nocy karawana zosta³a zaatakowana przez bandytów. Byli strasznie brutalni. Zabili wszystkich: mê¿czyzn, kobiety i dzieci. Rand, mój m¹¿, zgin¹³, gdy próbowa³ broniæ mnie i Sandy. By³yœmy nastêpne w kolejce, gdy zdarzy³ siê cud.}
+{165}{ariel12}{Podró¿owaliœmy z mê¿em w towarzystwie karawany w drodze do Republiki Nowej Kalifornii. Chcieliœmy razem z córk¹ Sandy rozpocz¹æ nowe ¿ycie. Niestety pewnej nocy karawana zosta³a zaatakowana przez bandytów. Byli strasznie brutalni. Zabili wszystkich: mê¿czyzn, kobiety i dzieci. Rand, mój m¹¿, zgin¹³, gdy próbowa³ broniæ mnie i Sandy. By³yœmy nastêpne w kolejce, gdy zdarzy³ siê cud.}
 {166}{}{Uch... ³a³.}
 {167}{}{Fajnie ty, ma³a, obie ma siê dobrze.}
 {168}{}{Ja zmykaæ. Pa.}
@@ -78,4 +78,4 @@
 {177}{}{Bywaj.}
 {178}{}{.}
 {179}{}{. Tak, jestem tu od niedawna.}
-{180}{}{Trzyma³am Sandy za sob¹, usi³uj¹c chroniæ j¹ przed potworem, który zastrzeli³ Randa, a on sta³ tak nad cia³em mojego mê¿a i œmia³ siê, celuj¹c w moj¹ g³owê. Nagle wielka ³apa z pazurami wychynê³a z ciemnoœci, z³apa³a go od ty³u i... no, ca³e szczêœcie, ¿e Sandy nie widzia³a, co siê sta³o potem. W ka¿dym razie bandyci zostali wykoszeni przez tê grupê szponów œmierci. Ten, który uratowa³ Sandy i mnie, sta³ niedaleko i mówi³ do mnie. Ci¹gle zapewnia³ mnie, ¿e jestem bezpieczna, i ¿e przykro mu, i¿ nie mogli przybyæ wczeœniej, by nam pomóc. Potem szpony œmierci przyprowadzi³y nas tutaj.}
+{180}{ariel13}{Trzyma³am Sandy za sob¹, usi³uj¹c chroniæ j¹ przed potworem, który zastrzeli³ Randa, a on sta³ tak nad cia³em mojego mê¿a i œmia³ siê, celuj¹c w moj¹ g³owê. Nagle wielka ³apa z pazurami wychynê³a z ciemnoœci, z³apa³a go od ty³u i... no, ca³e szczêœcie, ¿e Sandy nie widzia³a, co siê sta³o potem. W ka¿dym razie bandyci zostali wykoszeni przez tê grupê szponów œmierci. Ten, który uratowa³ Sandy i mnie, sta³ niedaleko i mówi³ do mnie. Ci¹gle zapewnia³ mnie, ¿e jestem bezpieczna, i ¿e przykro mu, i¿ nie mogli przybyæ wczeœniej, by nam pomóc. Potem szpony œmierci przyprowadzi³y nas tutaj.}

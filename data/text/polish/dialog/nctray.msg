@@ -64,19 +64,19 @@
 {331}{}{A czaz p³ynie, p³ynie, p³ynie... ku przysz³oœci.}
 {333}{}{Jeœli dasz radê z³apaæ sobie jakiegoœ psa, to mo¿esz zrobiæ z nim, co tylko zechcesz. ¯egnam.}
 {334}{}{To, ¿e uprawiasz seks z psami, dziwnym trafem mnie nie zaskakuje. ¯egnam.}
-{340}{}{Masz na myœli tego Highwaymana za drzwiami? Masz RACJÊ, ¿e ci siê podoba jego wygl¹d. To cudowna maszyna, niedawny nab-bytek... w³aœnie chcemy trochê go przystroiæ, dodaæ kilka ulepszeñ, a potem opyliæ staremu Bishopowi.}
+{340}{tray10}{Masz na myœli tego Highwaymana za drzwiami? Masz RACJÊ, ¿e ci siê podoba jego wygl¹d. To cudowna maszyna, niedawny nab-bytek... w³aœnie chcemy trochê go przystroiæ, dodaæ kilka ulepszeñ, a potem opyliæ staremu Bishopowi.}
 {341}{}{"Ulepszenia"? Jakiego rodzaju ulepszenia?}
 {342}{}{Sprzedaæ BISHOPOWI? S³uchaj, idioto... Bishiop nie¿... eee, to znaczy, mogê daæ tyle samo co Bishop.}
 {343}{}{Sprzedaæ Bishopowi? Do diaska, mogê daæ tyle samo co Bishop, a nawet trochê wiêcej.}
 {344}{}{Có¿ za zbieg okolicznoœci. Jestem porucznikiem Bishopa, }
 {346}{}{Muszê ci powiedzieæ, ¿e nikomu tego samochodu nie sprzedasz. Nale¿y do mnie.}
 {347}{}{Brzmi nieŸle. Na razie.}
-{360}{}{Podkrêcenie silnika, wyczyszczenie wnêtrza, mosiê¿na obwódka wokó³ tablicy rejestracyjnej - no i trzeba jeszcze wyrzuciæ ze œrodka to ca³e gówno, zrobi siê trochê miejsca. Kiedy ju¿ skoñczymy, zgarniemy niez³¹ kaskê od pana Bishopa.}
+{360}{tray11}{Podkrêcenie silnika, wyczyszczenie wnêtrza, mosiê¿na obwódka wokó³ tablicy rejestracyjnej - no i trzeba jeszcze wyrzuciæ ze œrodka to ca³e gówno, zrobi siê trochê miejsca. Kiedy ju¿ skoñczymy, zgarniemy niez³¹ kaskê od pana Bishopa.}
 {361}{}{Sprzedacie go Bishopowi? Mogê daæ tyle co Bishop, a nawet trochê wiêcej.}
 {362}{}{Có¿ za zbieg okolicznoœci. Jestem jednym z poruczników Bishopa: }
 {365}{}{Brzmi nieŸle. No to na razie.}
-{375}{}{Chcesz daæ tyle co BISHOP? Cz³owieku, to mnóstwo kapuchy. KUPA dolców. No, a do tego on jest jedn¹ z najwiêkszych szych w Reno, co nie? Jak mu dam tê maszynê, to bêd¹ z tego... korzyœci w NATURZE.}
-{376}{}{Chcesz daæ tyle co BISHOP? Kobieto, to mnóstwo kapuchy. KUPA dolców. No, a do tego on jest jedn¹ z najwiêkszych szych w Reno, co nie? Jak mu dam tê maszynê, to bêd¹ z tego... korzyœci w NATURZE.}
+{375}{tray12}{Chcesz daæ tyle co BISHOP? Cz³owieku, to mnóstwo kapuchy. KUPA dolców. No, a do tego on jest jedn¹ z najwiêkszych szych w Reno, co nie? Jak mu dam tê maszynê, to bêd¹ z tego... korzyœci w NATURZE.}
+{376}{tray13}{Chcesz daæ tyle co BISHOP? Kobieto, to mnóstwo kapuchy. KUPA dolców. No, a do tego on jest jedn¹ z najwiêkszych szych w Reno, co nie? Jak mu dam tê maszynê, to bêd¹ z tego... korzyœci w NATURZE.}
 {377}{tray14}{Zamieniam siê w s³uch...}
 {378}{}{Czy 1000 dolców zmieni twoje zdanie?}
 {379}{}{Czy 750 dolców zmieni twoje zdanie?}
@@ -92,7 +92,7 @@
 {399}{}{S³uchaj, nie mogê z³o¿yæ ci teraz propozycji, ale jak tylko uzbieram parê dolców...}
 {401}{}{Nie, ale twoje ¿ycie jak najbardziej. Zostawiê ciê w jednym kawa³ku, jeœli natychmiast oddasz mi MÓJ samochód.}
 {402}{}{Nie mam na to teraz czasu. ¯egnam.}
-{420}{}{Niaa, ju¿ dokarmiam jednego psa, a nie chcê tu otwieraæ ca³ego schroniska. S¹dz¹c po twoim wygl¹dzie nie masz niczego, co by³oby warte mojego czasu.}
+{420}{tray17}{Niaa, ju¿ dokarmiam jednego psa, a nie chcê tu otwieraæ ca³ego schroniska. S¹dz¹c po twoim wygl¹dzie nie masz niczego, co by³oby warte mojego czasu.}
 {421}{}{Twoja strata. Poka¿ mi przynajmniej swoje towary.}
 {422}{}{Wiesz co? RZYGAÆ mi siê chce od s³uchania tych twoich bzdur. Zaraz potnê ciê na tyle kawa³ków, ¿e bêdziesz sobie móg³ otworzyæ w³asn¹ rzeŸniê.}
 {423}{}{No dobrze. Pójdê ju¿.}
@@ -105,7 +105,7 @@
 {457}{}{Chrzaniæ te ca³e negocjacje. Natychmiast oddaj mi MÓJ samochód. Bo jak nie.}
 {458}{}{Zmieni³am zdanie. Myœlê, ¿e zamiast tego ciê po prostu zabijê.}
 {459}{}{Niewa¿ne. Pójdê ju¿.}
-{470}{}{S³uchaj, po co ty w³aœciwie marnujesz mój czas? Jak nie masz pieniêdzy, to nie masz tu nic do za³atwienia. Mam lepsze rzeczy do robienia, ni¿ gadanie z takim tanim graczem jak ty.}
+{470}{tray20}{S³uchaj, po co ty w³aœciwie marnujesz mój czas? Jak nie masz pieniêdzy, to nie masz tu nic do za³atwienia. Mam lepsze rzeczy do robienia, ni¿ gadanie z takim tanim graczem jak ty.}
 {471}{}{Jedyne, co tu jest tanie, to twoje ¿ycie. Zostawiê ciê w jednym kawa³ku, jeœli natychmiast oddasz mi MÓJ samochód.}
 {472}{}{Wiesz co? To by³a twoja ostatnia szansa. Teraz ciê ZABIJÊ.}
 {485}{}{TWÓJ samochód? }
@@ -126,16 +126,16 @@
 {520}{tray25}{W³aœnie, tak MYŒLA£EM. Lepiej st¹d zmykaj, zanim mamusia zacznie siê o ciebie martwiæ.}
 {521}{}{O nie, to TWOJA mama siê martwi, kiedy nie ma mnie w pobli¿u, ¿eby jej zrobiæ dobrze.}
 {522}{}{Machnij rêk¹ i wyjdŸ bez ha³asu.}
-{530}{}{No dobra. Uk³ad stoi. (Po cichu przelicza pieni¹dze i wsadza je do kieszeni) Highwayman jest twój. Oczywiœcie nie ma bateryjek zasilaj¹cych ani ¿adnego z tych spec-cja³ów, które mia³em dodaæ...}
+{530}{tray26}{No dobra. Uk³ad stoi. (Po cichu przelicza pieni¹dze i wsadza je do kieszeni) Highwayman jest twój. Oczywiœcie nie ma bateryjek zasilaj¹cych ani ¿adnego z tych spec-cja³ów, które mia³em dodaæ...}
 {531}{}{O jakich specja³ach mowa?}
 {532}{}{Rzygaæ mi siê ju¿ chce od s³uchania tych twoich bzdur. ¯ryj o³ów, z³ota r¹siu...}
 {533}{}{Och, ale da³eœ mi ju¿ tak DU¯O. Spadam st¹d.}
-{540}{}{(T-Ray ociera pot z czo³a) Do licha, kobieto. No dobra, Highwayman jest twój. Nie ma ¿adnego z tych spec-cja³ów, które mia³em dodaæ...}
+{540}{tray27}{(T-Ray ociera pot z czo³a) Do licha, kobieto. No dobra, Highwayman jest twój. Nie ma ¿adnego z tych spec-cja³ów, które mia³em dodaæ...}
 {541}{}{*Uuff-uuff* O jakich specja³ach... *uuff-uuff* ...mówisz?}
 {542}{}{Dosyæ mam ju¿... *uuff-*uuff* ...tych twoich bzdur. ¯ryj... *fiuuu* ...o³ów, z³ota r¹siu...}
 {543}{}{Mam z powrotem... *uuff-uuff* ...mój samochód i.... *uuff-uuff* ...nie chcê, ¿ebyœ go wiêcej dotyka³. Spadam... st¹d.}
-{550}{}{Pewnie, ¿e mogê. Mogê podrasowaæ ³adowarkê baterii, podkrêciæ silnik, trochê wyczyœciæ wnêtrze, nadaæ mu trochê po³ysku, dodaæ mosiê¿n¹ obwódkê wokó³ tablicy rejestracyjnej - no i wyrzuciæ trochê tych œmieci z baga¿nika, ¿eby zrobiæ wiêcej miejsca. 500 dolców.}
-{551}{}{No wiesz, podrasowaæ ³adowarkê baterii, podkrêciæ silnik, trochê wyczyœciæ wnêtrze, nadaæ mu trochê po³ysku, dodaæ mosiê¿n¹ obwódkê wokó³ tablicy rejestracyjnej - no i wyrzuciæ trochê tych œmieci z baga¿nika, ¿eby zrobiæ wiêcej miejsca. Interesuje ciê to? 500 dolców.}
+{550}{tray28}{Pewnie, ¿e mogê. Mogê podrasowaæ ³adowarkê baterii, podkrêciæ silnik, trochê wyczyœciæ wnêtrze, nadaæ mu trochê po³ysku, dodaæ mosiê¿n¹ obwódkê wokó³ tablicy rejestracyjnej - no i wyrzuciæ trochê tych œmieci z baga¿nika, ¿eby zrobiæ wiêcej miejsca. 500 dolców.}
+{551}{tray29}{No wiesz, podrasowaæ ³adowarkê baterii, podkrêciæ silnik, trochê wyczyœciæ wnêtrze, nadaæ mu trochê po³ysku, dodaæ mosiê¿n¹ obwódkê wokó³ tablicy rejestracyjnej - no i wyrzuciæ trochê tych œmieci z baga¿nika, ¿eby zrobiæ wiêcej miejsca. Interesuje ciê to? 500 dolców.}
 {552}{}{Pewnie. Oto 500 dolców.}
 {553}{}{Co powiesz na 300?}
 {554}{}{Nie mam tyle przy sobie. Mogê tu wróciæ jak uzbieram pieni¹dze?}
@@ -151,17 +151,17 @@
 {616}{}{W³aœciwie to kilka baterii przyda³oby mi siê ju¿ teraz.}
 {617}{}{Przyda³oby siê kilka baterii, ale wiesz co? Jakoœ nie mam ochoty p³aciæ pieniêdzmi... masz mo¿e ochotê na coœ... INNEGO?}
 {619}{}{W porz¹dku. Na razie.}
-{630}{}{(Wzrusza ramionami) Przykro mi, nie mamy teraz ¿adnych baterii... przyjdŸ za tydzieñ albo za dwa, mo¿e coœ siê zmieni. Oczywiœcie... moglibyœmy przejœæ do rzeczy i BEZ TEGO...}
+{630}{tray33}{(Wzrusza ramionami) Przykro mi, nie mamy teraz ¿adnych baterii... przyjdŸ za tydzieñ albo za dwa, mo¿e coœ siê zmieni. Oczywiœcie... moglibyœmy przejœæ do rzeczy i BEZ TEGO...}
 {631}{}{Dobrze.}
 {632}{}{Przykro mi, tylko jeœli to JEST interes. PóŸniej T-Ray.}
 {640}{tray34}{Kurde, suko! Da³em ci ju¿ trochê czu³oœci piêæ minut temu! Chcesz mnie ZABIÆ?}
 {641}{tray35}{Poczekaj no...}
 {642}{}{No chodŸ, muszê siê na³adowaæ i tylko TWOJE czu³oœci mog¹ mi w tym pomóc.}
 {643}{}{No to bez ³aski. Bywaj.}
-{650}{}{Niaa, dokarmiam ju¿ jednego psa, a nie chcê otwieraæ ca³ego schroniska. S¹dz¹c po twoim wygl¹dzie, nie masz nic, co by³oby warte mojego czasu. Podkrêcenie Highwaymana bêdzie kosztowaæ 500 dolców.}
+{650}{tray36}{Niaa, dokarmiam ju¿ jednego psa, a nie chcê otwieraæ ca³ego schroniska. S¹dz¹c po twoim wygl¹dzie, nie masz nic, co by³oby warte mojego czasu. Podkrêcenie Highwaymana bêdzie kosztowaæ 500 dolców.}
 {651}{}{No dobra. Oto 500 dolców.}
 {653}{}{Wiesz co? RZYGAÆ mi siê chce od tych twoich bzdur. Zaraz ciê ukatrupiê.}
-{660}{}{(Zatrzymuje ciê, zanim zd¹¿ysz wyjœæ) Kobieto, zaczekaj momencik. Nie powiedzia³em, ¿e nie MAM dla ciebie ¿adnej czu³oœci. PrzejdŸmy do konkretów.}
+{660}{tray37}{(Zatrzymuje ciê, zanim zd¹¿ysz wyjœæ) Kobieto, zaczekaj momencik. Nie powiedzia³em, ¿e nie MAM dla ciebie ¿adnej czu³oœci. PrzejdŸmy do konkretów.}
 {661}{tray38}{(Ogl¹da ciê od góry do do³u) Mê¿czyzna musi robiæ, co do niego nale¿y. PrzejdŸmy do konkretów.}
 {662}{}{PrzejdŸcie do "konkretów".}
 {663}{}{Nie, ju¿ nie chcê tego robiæ. Na razie.}
@@ -174,12 +174,12 @@
 {691}{tray44}{Chcesz zrobiæ to JESZCZE RAZ? Kurde, kobieto! Czy ty NIGDY nie trzymasz jednej nogi przy drugiej?}
 {692}{tray45}{No wiêc...}
 {693}{}{No chodŸ, potrzebny mi ma³y remont i tylko TWOJE czu³oœci mog¹ mi w tym pomóc.}
-{710}{}{(Przygl¹da ci siê, marszczy brwi) Jassne, pewnie. Znam WSZYSTKICH poruczników Bishopa, a ty nie jesteœ ¿adnym z nich. (G³ow¹ pokazuje drzwi) Zmiataj st¹d zanim stracê cierpliwoœæ.}
+{710}{tray46}{(Przygl¹da ci siê, marszczy brwi) Jassne, pewnie. Znam WSZYSTKICH poruczników Bishopa, a ty nie jesteœ ¿adnym z nich. (G³ow¹ pokazuje drzwi) Zmiataj st¹d zanim stracê cierpliwoœæ.}
 {711}{}{JESTEM jednym z poruczników Bishopa. Wiêc jak, zrobimy ten interes, czy nie?}
 {712}{}{Ju¿ idê, idê...}
 {720}{tray47}{(Uœmiecha siê szyderczo) Jasne, ubijemy co siê da. Mam nadziejê, ¿e nie masz rodziny, która bêdzie za tob¹ têskniæ...}
 {721}{}{Ty siê lepiej módl, ¿ebyœ mia³ rodzinê, która da radê znaleŸæ wszystkie twoje kawa³ki.}
-{730}{}{(Przygl¹da ci siê) Ty jesteœ jednym z nowych poruczników Bishopa?! Niaa... ¿eby tak by³o, potrzeba by ci by³o wiêcej wzrostu, wiêcej... (chyba ma w¹tpliwoœci) ...wredziochostwa.}
+{730}{tray48}{(Przygl¹da ci siê) Ty jesteœ jednym z nowych poruczników Bishopa?! Niaa... ¿eby tak by³o, potrzeba by ci by³o wiêcej wzrostu, wiêcej... (chyba ma w¹tpliwoœci) ...wredziochostwa.}
 {731}{}{(Przygl¹da ci siê) Ty jesteœ }
 {732}{}{Jestem legit. Nie wierysz mi?}
 {733}{}{Jestem }
@@ -188,18 +188,18 @@
 {745}{tray50}{(Unosi rêce w poddañczym geœcie) Nienienie, tylko siê tak zgrywam.}
 {746}{}{Porozmawiajmy o samochodzie pana Bishopa.}
 {747}{}{Nastêpnym razem uwa¿aj, co mówisz. Spadam st¹d.}
-{755}{}{Juuu¿, juuu¿... oto umowa: mo¿emy dokonaæ wszystkich ulepszeñ, podrasowaæ go i pronto dostarczyæ Bishopowi. Cena... (wzrusza ramionami, uœmiecha siê) ...pytanie brzmi: czy jest W OGÓLE jakaœ cena za takiego Highwaymana?}
+{755}{tray51}{Juuu¿, juuu¿... oto umowa: mo¿emy dokonaæ wszystkich ulepszeñ, podrasowaæ go i pronto dostarczyæ Bishopowi. Cena... (wzrusza ramionami, uœmiecha siê) ...pytanie brzmi: czy jest W OGÓLE jakaœ cena za takiego Highwaymana?}
 {756}{}{Mów dalej.}
 {757}{}{Nie mam CZASU na te twoje brednie. Co sugerujesz?}
 {758}{}{Masz racjê. Nie ma. Zabieram samochód ze sob¹, a w zamian za to pan Bishop pozwoli ci kontynuowaæ twoj¹ dzia³alnoœæ w tym miejscu.}
 {759}{}{Nie mam na to czasu. Spadam st¹d.}
-{770}{}{Ja to widzê tak, ¿e ten Highwayman... zapewne jest ostatnim dzia³aj¹cym egzemplarzem... jest wart CONAJMNIEJ 3000 dolców... ale wiesz co? (Mruga okiem) Bior¹c pod uwagê jego stan, oddam tê wspania³¹ maszynê za 2700 dolców. Oczywiœcie, musimy porozmawiaæ o korzyœciach w NATURZE: przywilejach klubowych, wolnym wstêpie do lo-lokalu...}
+{770}{tray52}{Ja to widzê tak, ¿e ten Highwayman... zapewne jest ostatnim dzia³aj¹cym egzemplarzem... jest wart CONAJMNIEJ 3000 dolców... ale wiesz co? (Mruga okiem) Bior¹c pod uwagê jego stan, oddam tê wspania³¹ maszynê za 2700 dolców. Oczywiœcie, musimy porozmawiaæ o korzyœciach w NATURZE: przywilejach klubowych, wolnym wstêpie do lo-lokalu...}
 {771}{}{2700? Nie ma sprawy. Proszê.}
 {772}{}{Pan Bishop jest gotów zaoferowaæ 1500 dolców.}
 {773}{}{2700? Nie, nie... pan Bishop weŸmie go za 900 dolców.}
 {774}{}{Proponujê inny uk³ad. Wezmê samochód nieodp³atnie, a w zamian za to pan Bishop pozwoli ci kontynuowaæ twoj¹ dzia³alnoœæ w tym miejscu.}
 {775}{}{Powiem panu Bishopowi i wrócê z odpowiedzi¹.}
-{780}{}{(T-Ray mruga oczami, po czym powoli i szeroko wyszczerza siê, podczas gdy ty odliczasz pieni¹dze) O tak, lubiê takie szybkie i proste umowy. Mi³o siê z tob¹ za³atwia sprawy, mi³o siê za³atwia... a teraz jeœli chodzi o te korzyœci w naturze...?}
+{780}{tray53}{(T-Ray mruga oczami, po czym powoli i szeroko wyszczerza siê, podczas gdy ty odliczasz pieni¹dze) O tak, lubiê takie szybkie i proste umowy. Mi³o siê z tob¹ za³atwia sprawy, mi³o siê za³atwia... a teraz jeœli chodzi o te korzyœci w naturze...?}
 {781}{}{Bêdziesz musia³ porozmawiaæ o tym z panem Bishopem. Pan Bishop ma jeszcze jedno ¿yczenie: darmowe baterie z twojego sklepu. Osobiœcie mu je odniosê.}
 {782}{}{O innych korzyœciach bêdziesz musia³ porozmawiaæ osobiœcie z panem Bishopem. Pamiêtaj, ¿eby wybraæ siê do niego z broni¹, i ¿eby g³oœno domagaæ siê tego, czego jest ci winien. On szanuje takich ludzi.}
 {783}{}{O korzyœciach w naturze bêdziesz musia³ sam porozmawiaæ z panem Bishopem. ¯egnam.}
@@ -223,7 +223,7 @@
 {832}{}{ Co ja takiego zrobi³em panu Bishopowi, ¿eby na to zas³u¿yæ? Hê?}
 {834}{}{Zabiorê go do pana Bishopa. Och... pan Bishop ma jeszcze jedno ¿yczenie: chcia³by dostaæ od ciebie kilka darmowych baterii. Osobiœcie mu je dostarczê.}
 {835}{}{Na pewno coœ by siê znalaz³o. On ciê niezbyt lubi. Mi³o siê z tob¹ robi interesy.}
-{845}{}{O nienienie, nic z tych rzeczy...! Ja i pan Bishop, my zawsze mówimy sobie wszystko prosto w twarz i nie ma ¿adnych problemów. On mnie traktuje jak trzeba, a ty mu to przeka¿esz, dobraaa? Ale... uch... co z tymi korzyœciami w naturze, o których w spomnia³em?}
+{845}{tray60}{O nienienie, nic z tych rzeczy...! Ja i pan Bishop, my zawsze mówimy sobie wszystko prosto w twarz i nie ma ¿adnych problemów. On mnie traktuje jak trzeba, a ty mu to przeka¿esz, dobraaa? Ale... uch... co z tymi korzyœciami w naturze, o których w spomnia³em?}
 {846}{}{T¹ kwestiê bêdziesz musia³ osobiœcie przedyskutowaæ z panem Bishopem. Pan Bishop ma jeszcze jedno ¿yczenie: chcia³by otrzymaæ od ciebie kilka darmowych baterii. Osobiœcie mu je zaniosê.}
 {847}{}{O innych korzyœciach bêdziesz musia³ porozmawiaæ osobiœcie z panem Bishopem. Pamiêtaj, ¿eby wybraæ siê do niego z broni¹, i ¿eby g³oœno domagaæ siê tego, co jest ci winien. On szanuje takich ludzi.}
 {855}{tray61}{(Uœmiech T-Raya blednie) Jasne... pewnie, pewnie... nie ma sprawy.}
@@ -240,7 +240,7 @@
 {906}{}{Mogê zobaczyæ wasze towary?}
 {907}{}{Eee, bardzo by mi siê przyda³y, ale nie chcê za nie p³aciæ. Czy jest coœ... INNEGO, co chcia³byœ ode mnie za nie dostaæ?}
 {909}{}{Tylko sprawdzam. Na razie.}
-{915}{}{P³yty grawitacyjne! Te cudeñka sprawi¹, ¿e bêdziesz LATAÆ wzd³u¿ i wszerz pustkowi, a poza tym maj¹ chip recyklingowy, dziêki któremu prawie nie zu¿ywaj¹ paliwa. Co ty na to? Chcesz je?}
+{915}{tray66}{P³yty grawitacyjne! Te cudeñka sprawi¹, ¿e bêdziesz LATAÆ wzd³u¿ i wszerz pustkowi, a poza tym maj¹ chip recyklingowy, dziêki któremu prawie nie zu¿ywaj¹ paliwa. Co ty na to? Chcesz je?}
 {916}{}{Ja lubi ja braæ}
 {918}{}{Brzmi nieŸle. Wezmê je.}
 {919}{}{Nie w tej chwili. Przybywam, by zabraæ baterie dla pana Bishopa.}
@@ -264,3 +264,18 @@
 {5731}{}{?! S³ysza³em, ¿e }
 {5733}{}{. Nie wierzysz mi?}
 {6731}{}{ ma wiêcej wzrostu, wiêcej... (chyba ma w¹tpliwoœci) ...wredziochostwa.}
+
+{2020}{tray15}{Cz³owieku, tyle to mi nawet nie starczy na waciki do uszu, nie wspominaj¹c ju¿ o tym, ¿ebym mia³ zmieniæ zdanie. Pewnie ci siê wydaje, ¿e samochody s¹ tanie.}
+{2021}{tray16}{Kobieto, tyle to mi nawet nie starczy na waciki do uszu, nie wspominaj¹c ju¿ o tym, ¿ebym mia³ zmieniæ zdanie. Pewnie ci siê wydaje, ¿e samochody s¹ tanie.}
+{2022}{tray21}{TWÓJ samochód? Cz³owieku, nawet kurde nie wiesz, o czym mówisz. Ten Highwayman to by³ porzucony na poboczu wrak. I wiesz co? Teraz jest nasz. Oczywiœcie, jeœli masz jakieœ W¥TPLIWOŒCI, to mo¿emy to za³atwiæ na miejscu...}
+{2023}{tray22}{TWÓJ samochód? Kobieto, nawet kurde nie wiesz, o czym mówisz. Ten Highwayman to by³ porzucony na poboczu wrak. I wiesz co? Teraz jest nasz. Oczywiœcie, jeœli masz jakieœ W¥TPLIWOŒCI, to mo¿emy to za³atwiæ na miejscu...}
+{2024}{tray23}{Hejhejhej, poczekaj! *Kupa gówna? Œmierdzi gekonami?* Cz³owieku, bra³eœ jakiœ nowy Jet, czy co? To jest HIGHWAYMAN. Nie tylko dzia³a, ale w dodatku, po tym, jak go podrasujê, bêdzie mrucza³ jak ka¿da moja kobieta.}
+{2025}{tray24}{Hejhejhej, poczekaj! *Kupa gówna? Œmierdzi gekonami?* Kobieto, bra³aœ jakiœ nowy Jet, czy co? To jest HIGHWAYMAN. Nie tylko dzia³a, ale w dodatku, po tym, jak go podrasujê, bêdzie mrucza³ jak ka¿da moja kobieta.}
+{2026}{tray40}{Hej! Oto cz³owiek z zas³ugami wpada na œmieci T-Raya! Witamy, witamy... Wiesz co... mam coœ, co mog³oby przydaæ siê twojemu samochodowi... JEŒLI go ci¹gle jeszcze masz.}
+{2027}{tray42}{Hej, kochaniutka. Przychodzisz, ¿eby wypocz¹æ u boku T-Raya po skopaniu ty³ka ca³emu œwiatu? Wiesz co... mam coœ, co mog³oby przydaæ siê twojemu samochodowi... JEŒLI go ci¹gle jeszcze masz.}
+{2029}{tray54}{Cz³owieku, tyle to mi nawet nie starczy na waciki do uszu! Czy Bishopowi siê wydaje, ¿e samochody s¹ TANIE?!}
+{2030}{tray55}{Kobieto, tyle to mi nawet nie starczy na waciki do uszu! Czy Bishopowi siê wydaje, ¿e samochody s¹ TANIE?!}
+{2031}{tray56}{Dziewiêæs... cz³owieku, ¿artujesz czy co?! Nie rób sobie jaj! To jest HIGHWAYMAN. Nie robi¹ ju¿ takich, NIGDZIE, rozumiesz? INNE rodziny na pewno z chêci¹ zap³ac¹ wiêcej, jeœli ten tani drañ Bishop nie chce...}
+{2032}{tray57}{Dziewiêæs... kobieto, ¿artujesz czy co?! Nie rób sobie jaj! To jest HIGHWAYMAN. Nie robi¹ ju¿ takich, NIGDZIE, rozumiesz? INNE rodziny na pewno z chêci¹ zap³ac¹ wiêcej, jeœli ten tani drañ Bishop nie chce...}
+{2033}{tray58}{(T-Ray zamiera. Przez chwilê wydaje ci siê, ¿e ciê zaatakuje, ale po chwili siê uspokaja) Cz³owieku, to surowe warunki. Co ja takiego zrobi³em panu Bishopowi, ¿eby na to zas³u¿yæ? Hê?}
+{2034}{tray59}{(T-Ray zamiera. Przez chwilê wydaje ci siê, ¿e ciê zaatakuje, ale po chwili siê uspokaja) Kobieto, to surowe warunki. Co ja takiego zrobi³em panu Bishopowi, ¿eby na to zas³u¿yæ? Hê?}

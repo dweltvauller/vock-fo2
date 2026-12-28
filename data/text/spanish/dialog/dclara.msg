@@ -1,6 +1,6 @@
 {100}{}{Ves a Lara.}
 {150}{}{Ella es la líder de esta banda.}
-{200}{}{Mi nombre es Lara, yo mando en esta banda. Será mejor que no hayas venido a causar problemas o vas a pasarlo fatal.}
+{200}{larad1}{Mi nombre es Lara, yo mando en esta banda. Será mejor que no hayas venido a causar problemas o vas a pasarlo fatal.}
 {201}{larad2}{Hola otra vez. ¿Quieres algo?}
 {202}{}{¿Tienes trabajo?}
 {203}{}{Sólo estaba mirando.}
@@ -28,7 +28,7 @@
 {263}{}{Quizá más tarde.}
 {270}{larad12}{Si cambias de idea házmelo saber.}
 {271}{}{De acuerdo.}
-{280}{}{Bien, hay una iglesia al este de aquí. Metzger tiene a alguna gente vigilando lo que quiera que haya dentro. Averigua qué es y te pagaré 200 dólares.}
+{280}{larad13}{Bien, hay una iglesia al este de aquí. Metzger tiene a alguna gente vigilando lo que quiera que haya dentro. Averigua qué es y te pagaré 200 dólares.}
 {281}{}{Eso es fácil. Ya sé qué es.}
 {282}{}{Claro.}
 {283}{}{Sé lo que podemos hacer.}
@@ -76,7 +76,7 @@
 {422}{}{¿Qué es eso?}
 {430}{larad28}{Estoy segura de que podrás averiguar algo.}
 {431}{}{Vale, ¿de qué se trata?}
-{440}{}{No podemos hacerles frente en nuestro estado actual. Tienen fondos extra y nos superan en número ligeramente. Si pudieras encontrar algún punto débil que pudiéramos usar para mejorar nuestras posibilidades, o quizás alguna ventaja que pudiéramos explotar...}
+{440}{larad29}{No podemos hacerles frente en nuestro estado actual. Tienen fondos extra y nos superan en número ligeramente. Si pudieras encontrar algún punto débil que pudiéramos usar para mejorar nuestras posibilidades, o quizás alguna ventaja que pudiéramos explotar...}
 {441}{}{¿Eh? ¿Encontrar un punto flaco? ¿Cómo se supone que voy a hacer eso?}
 {442}{}{¿Cuánto?}
 {443}{}{Considéralo hecho.}
@@ -91,9 +91,9 @@
 {472}{}{Aún no. Te lo haré saber.}
 {473}{}{Gra.}
 {474}{}{Na.}
-{480}{}{¡Excelente! Dejarán a muy poca gente. Debería ser una buena ocasión. Nos ocuparemos de la gente de la fiesta después de atacar la iglesia.}
+{480}{larad33}{¡Excelente! Dejarán a muy poca gente. Debería ser una buena ocasión. Nos ocuparemos de la gente de la fiesta después de atacar la iglesia.}
 {481}{}{¿Y mi dinero?}
-{490}{}{Todavía no, Tendrás que venir con nosotros si quieres tu dinero. No tendrás que luchar, pero es para estar seguros de que no es una trampa. Te daremos 300 dólares en total.}
+{490}{larad34}{Todavía no, Tendrás que venir con nosotros si quieres tu dinero. No tendrás que luchar, pero es para estar seguros de que no es una trampa. Te daremos 300 dólares en total.}
 {491}{larad35}{¿Tas lista?}
 {492}{}{Vale, hagámoslo.}
 {493}{}{Dame un momento para prepararme.}
@@ -153,7 +153,7 @@
 {618}{larad76}{Será mejor que nos vayamos pronto por si acaso Metzger piensa que fuimos nosotros los que matamos a sus guardias.}
 {619}{larad77}{¿Has estado en Nuevo Reno? Quizás nos dirijamos allí... o al norte.}
 {650}{larad78}{¡De acuerdo! ¡Vamos! ¡Seguidme todos!}
-{700}{}{Muy bien, nos ocupamos de la pandilla esqueleto aquí en la iglesia, pero todavía Tyler y sus compinches están en el área residencial.
+{700}{larad46}{Muy bien, nos ocupamos de la pandilla esqueleto aquí en la iglesia, pero todavía Tyler y sus compinches están en el área residencial.
 Deberían estar bastante borrachos por ahora y podemos atraparlos desprevenidos fácilmente. ¿Estás listo para terminar esto?}
 {701}{}{Déjame sanar primero. Te avisaré cuando estoy listo.}
 {702}{}{Vamos.}

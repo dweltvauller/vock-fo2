@@ -24,9 +24,9 @@
 {229}{}{Widzisz, wszêdzie na pustyni wala³y siê te magazyny, "Kocia £apka" i nie mam pojêcia, co to w³aœciwie jest. Mam tu jeden egzemplarz.}
 {230}{}{Mam tu tê kolekcjê numerów Kociej £apki, o któr¹ prosi³aœ.}
 {231}{}{Dziêki, ale dziœ nie skorzystam.}
-{240}{}{(Piêkna pani dotyka palcem d³oni twojego czó³ka) Och, biedactwo... mo¿esz tu chwilkê zostaæ, ¿eby siê otrz¹sn¹æ z tego ca³ego ba³aganu, ale nie mo¿esz zostaæ tu zbyt d³ugo, dobrze? Obiecaj mi to.}
+{240}{KITTY17}{(Piêkna pani dotyka palcem d³oni twojego czó³ka) Och, biedactwo... mo¿esz tu chwilkê zostaæ, ¿eby siê otrz¹sn¹æ z tego ca³ego ba³aganu, ale nie mo¿esz zostaæ tu zbyt d³ugo, dobrze? Obiecaj mi to.}
 {241}{}{Dooobrzee, œliczna paaniii, dzieenkujee.}
-{245}{}{(Uœmiecha siê i mruga do ciebie) Ach tak? A wiêc jesteœ we w³aœciwym miejscu. Bez wzglêdu na to, jakie s¹ twoje chêci i marzenia, mo¿emy ci to dostarczyæ... i nie wstydŸ siê, ju¿ to wszystko s³yszeliœmy. A wiêc, na co masz ochotê?}
+{245}{KITTY18}{(Uœmiecha siê i mruga do ciebie) Ach tak? A wiêc jesteœ we w³aœciwym miejscu. Bez wzglêdu na to, jakie s¹ twoje chêci i marzenia, mo¿emy ci to dostarczyæ... i nie wstydŸ siê, ju¿ to wszystko s³yszeliœmy. A wiêc, na co masz ochotê?}
 {246}{}{Przepraszam za tak¹ œmia³oœæ, ale pragnê lepiej poznaæ CIEBIE. O której koñczysz? Uch, pracê, oczywiœcie.}
 {247}{}{To zale¿y... co jest w menu?}
 {248}{}{Chcê czegoœ specjalnego dla jednego z moich znajomych.}
@@ -39,10 +39,10 @@
 {258}{}{Hej, nie martw siê... nie mam na sobie zbroi wspomaganej, no nie?}
 {259}{}{W porz¹dku. Mam kilka pytañ...}
 {260}{}{Wybacz, nie chcê ciê do niczego zmuszaæ. Do widzenia.}
-{265}{}{(Rozgl¹da siê wokó³, a potem pochyla siê i szepcze) Wiesz co... wróæ tu, jak ju¿ zrobisz wszystko, co jest do zrobienia, ¿eby uratowaæ twoj¹ wioskê, a wtedy pogadamy, dobra?}
+{265}{KITTY20}{(Rozgl¹da siê wokó³, a potem pochyla siê i szepcze) Wiesz co... wróæ tu, jak ju¿ zrobisz wszystko, co jest do zrobienia, ¿eby uratowaæ twoj¹ wioskê, a wtedy pogadamy, dobra?}
 {266}{}{W porz¹dku. Mam parê innych pytañ...}
 {267}{}{A wiêc umowa stoi. Na razie.}
-{275}{}{Popatrzmy (odlicza na palcach) ...mamy romantyczne zaloty, dalekomorskie odwierty, wycie do ksiê¿yca i wiele innych egzotycznych mo¿liwoœci. (uœmiecha siê) Pytanie tylko, na co TY masz dziœ humor?}
+{275}{KITTY21}{Popatrzmy (odlicza na palcach) ...mamy romantyczne zaloty, dalekomorskie odwierty, wycie do ksiê¿yca i wiele innych egzotycznych mo¿liwoœci. (uœmiecha siê) Pytanie tylko, na co TY masz dziœ humor?}
 {276}{}{Poproszê trochê... æwiczeñ ustnych.}
 {277}{}{Myœlê, ¿e prosty, zwierzêcy, pod³y, wulgarny seks w zupe³noœci mi wystarczy.}
 {278}{}{Poproszê pe³n¹ obróbkê dolnych i górnych czêœci cia³a.}
@@ -106,13 +106,13 @@
 {426}{}{Mo¿e póŸniej... wiesz co, mam kilka pytañ.}
 {427}{}{Hmmm. Mo¿e jak bêdê mia³ wystarczaj¹co du¿o pieniêdzy.}
 {428}{}{W³aœciwie to ju¿ tego nie chcê. Do widzenia.}
-{440}{}{(Wygl¹da na zaskoczon¹) Zobaczmy. (Przegl¹da magazyny) No, no... wiesz, s³ysza³am takie pog³oski, ¿e jeszcze przed wojn¹ Kocia £apka by³a wydawnictwem... pornograficznym.}
+{440}{KITTY37}{(Wygl¹da na zaskoczon¹) Zobaczmy. (Przegl¹da magazyny) No, no... wiesz, s³ysza³am takie pog³oski, ¿e jeszcze przed wojn¹ Kocia £apka by³a wydawnictwem... pornograficznym.}
 {441}{}{Pornogru - porn-o-gra - pornu - uch, wydawnictwem, tak?}
 {442}{}{To miejsce by³o wydawnictwem?}
-{450}{}{Tak... tych pokoi u¿ywano do krêcenia filmów z modelami z ca³ego œwiata. (Wydaje siê zafascynowana magazynami) Masz tutaj spory kawa³ek hisorii.}
+{450}{KITTY38}{Tak... tych pokoi u¿ywano do krêcenia filmów z modelami z ca³ego œwiata. (Wydaje siê zafascynowana magazynami) Masz tutaj spory kawa³ek hisorii.}
 {451}{}{Wiesz, no, ja tylko czytam artyku³y.}
 {452}{}{Strasznie siê cieszê, ¿e w koñcu wiem, co to jest. To wkurzaj¹ce, jak siê ci¹gle to ogl¹da i ci¹gle dostaje ten sam komunikat. Pewnie DALEJ bêdzie siê pojawia³ ten sam, mimo ¿e teraz ju¿ wiem, co to jest.}
-{460}{}{Wiesz co... jeœli dasz radê przynieœæ mi pe³ny zestaw... powiedzmy, dziesiêæ wydañ, odkupiê je od ciebie. Bêd¹ w sam raz na wystawê, ¿eby przyci¹gaæ klientów. Co ty na to?}
+{460}{KITTY39}{Wiesz co... jeœli dasz radê przynieœæ mi pe³ny zestaw... powiedzmy, dziesiêæ wydañ, odkupiê je od ciebie. Bêd¹ w sam raz na wystawê, ¿eby przyci¹gaæ klientów. Co ty na to?}
 {461}{}{Jeœli dam radê ZNALEÆ ich a¿ tyle... wiesz co, mam jeszcze parê pytañ...}
 {462}{}{W³aœciwie to zupe³nie przypadkiem mam dziesiêæ sztuk przy sobie.}
 {463}{}{Pewnie. Jeœli znajdê ich tyle, to na pewno tu wpadnê.}
@@ -128,14 +128,14 @@
 {490}{KITTY42}{Proszê. (Przelicza pieni¹dze i wrêcza ci je) Jeszcze raz dziêki.}
 {491}{}{Wiesz co, mam kilka innych pytañ...}
 {492}{}{Nie ma sprawy. Do widzenia.}
-{500}{}{Naprawdê? (Ogl¹da nr 5, po czym przegl¹da resztê) Hmmmm. Wygl¹da na to, ¿e masz tu dwa jednakowe egzemplarze, wiêc ten jeden mo¿esz wzi¹æ z powrotem... ale pozwól, ¿e najpierw zetrê tê plamê.}
+{500}{KITTY43}{Naprawdê? (Ogl¹da nr 5, po czym przegl¹da resztê) Hmmmm. Wygl¹da na to, ¿e masz tu dwa jednakowe egzemplarze, wiêc ten jeden mo¿esz wzi¹æ z powrotem... ale pozwól, ¿e najpierw zetrê tê plamê.}
 {501}{}{Dobrze. Uch... a tak w ogóle, to ta plama nie jest moja. Nie mam pojêcia, sk¹d siê tam wziê³a.}
 {502}{}{Dobrze. Na pewno dasz radê zetrzeæ tê plamê? Wygl¹da na to, ¿e siê tam porz¹dnie przylepi³a.}
-{510}{}{To siê ci¹gle zdarza... (panna Kitty zaczyna czyœciæ pismo) ...g³ównie z rozk³adówkami. To powinno wystarczyæ... (unosi je) ...dobre wydanie - zdaje siê zawiera artyku³ o broniach energetycznych. Proszê.}
+{510}{KITTY44}{To siê ci¹gle zdarza... (panna Kitty zaczyna czyœciæ pismo) ...g³ównie z rozk³adówkami. To powinno wystarczyæ... (unosi je) ...dobre wydanie - zdaje siê zawiera artyku³ o broniach energetycznych. Proszê.}
 {511}{}{Mam kilka innych pytañ...}
 {512}{}{Artyku³ o broniach energetycznych? Dziêki. Mo¿e go póŸniej przeczytam.}
-{520}{}{(Kiedy mówisz, wstrz¹œniêta podnosi wzrok) Ty! Jesteœ z powrotem! Ja... myœla³am, ¿e ju¿ nie ¿yjesz. (Chyba jej ul¿y³o) Tak siê *martwi³am*. Ryzykowaæ ¿yciem, walczyæ z Enklaw¹... to najodwa¿niejsza rzecz, o jakiej kiedykolwiek s³ysza³am.}
-{521}{}{(Kiedy mówisz, wstrz¹œniêta podnosi wzrok) Ty! S³ysza³am o tobie. (Jej twarz rozjaœnia siê w zachwycie) Ryzykowaæ ¿yciem, walczyæ z Enklaw¹... to najodwa¿niejsza rzecz, o jakiej kiedykolwiek s³ysza³am.}
+{520}{KITTY46}{(Kiedy mówisz, wstrz¹œniêta podnosi wzrok) Ty! Jesteœ z powrotem! Ja... myœla³am, ¿e ju¿ nie ¿yjesz. (Chyba jej ul¿y³o) Tak siê *martwi³am*. Ryzykowaæ ¿yciem, walczyæ z Enklaw¹... to najodwa¿niejsza rzecz, o jakiej kiedykolwiek s³ysza³am.}
+{521}{KITTY47}{(Kiedy mówisz, wstrz¹œniêta podnosi wzrok) Ty! S³ysza³am o tobie. (Jej twarz rozjaœnia siê w zachwycie) Ryzykowaæ ¿yciem, walczyæ z Enklaw¹... to najodwa¿niejsza rzecz, o jakiej kiedykolwiek s³ysza³am.}
 {522}{}{! Cieszê siê, ¿e jesteœ z powrotem. Ju¿ samo przebywanie kogoœ takiego jak ty w pobli¿u nakrêca interes: ryzykowaæ ¿yciem, walczyæ z Enklaw¹... to najodwa¿niejsza rzecz, o jakiej kiedykolwiek s³ysza³am.}
 {523}{}{Kurcze, panno Kitty. To jezd nic czego nikt inny by nie zrobi³by by, gdyby by³by na moim miejscu by.}
 {524}{}{Doooook³adnie, z³otko. I to jest najodwa¿niejsza rzecz o jakiej kiedykolwiek us³yszysz, bo jestem NAJGORSZY z najgorszych.}
@@ -162,7 +162,7 @@
 {575}{}{Och, }
 {576}{}{, ty mia¿d¿¹ce Enklawê zwierzê...}
 {577}{}{::Buanbuan-buan-ba-buan oookuaka oookuaka::}
-{585}{}{(Kiwa g³ow¹) Tak, to prawda. Zwykle musimy je wszechstronnie trenowaæ, by st³umiæ ich naturaln¹ odrazê. To w tej chwili niemal¿e rytua³ inicjacyjny. Poza tym, jeœli dziewczyna potrafi przetrzymaæ Myrona, to znaczy, ¿e jest twarda...}
+{585}{KITTY52}{(Kiwa g³ow¹) Tak, to prawda. Zwykle musimy je wszechstronnie trenowaæ, by st³umiæ ich naturaln¹ odrazê. To w tej chwili niemal¿e rytua³ inicjacyjny. Poza tym, jeœli dziewczyna potrafi przetrzymaæ Myrona, to znaczy, ¿e jest twarda...}
 {586}{}{Chcê siê z nim spotkaæ. Czy mogê zg³osiæ siê na ochotniczkê jako jego nastêpny "wybór"?}
 {587}{}{Rozumiem. Mam kilka innych pytañ...}
 {588}{}{Hmmmm. Dziêki za informacjê.}
@@ -172,7 +172,7 @@
 {598}{}{Jasne.}
 {599}{}{Hmmm. Mam kilka innych pytañ...}
 {600}{}{Nie, ale mo¿e poproszê ciê o to póŸniej. Mam kilka innych pytañ...}
-{610}{}{(Kiwa g³ow¹) Doskonale. Nied³ugo powinien siê pojawiæ jeden z poruczników Mordina. Jeœli usi¹dziesz i poczekasz, przedstawiê ciê jako jedn¹ z... kandydatek.}
+{610}{KITTY55}{(Kiwa g³ow¹) Doskonale. Nied³ugo powinien siê pojawiæ jeden z poruczników Mordina. Jeœli usi¹dziesz i poczekasz, przedstawiê ciê jako jedn¹ z... kandydatek.}
 {611}{}{Dobrze... zaczekam na niego.}
 {612}{}{W³aœciwie to niewa¿ne. Mam kilka innych pytañ...}
 {613}{}{Niewa¿ne... zmieni³am zdanie. Mo¿e kiedy indziej.}
@@ -205,3 +205,80 @@
 {900}{}{Czujesz, ¿e twoje cia³o jest teraz bardziej dostrojone i skoordynowane z tob¹.}
 {1218}{}{ ciê tu przyœle (mrugniêcie okiem)...}
 {1336}{}{ dolarów tygodniowo.}
+
+{3000}{myron1}{Ojoj.}
+{3001}{myron2}{*gwizd*}
+{3002}{myron3}{*klap klap klap*}
+{3003}{myron4}{Ale jazda!}
+{3004}{myron5}{Juhuu.}
+{3011}{mrcus2}{*gwizd*}
+{3012}{mrcus3}{*klap klap klap*}
+{3013}{mrcus4}{Ale jazda!}
+{3014}{mrcus5}{Juhuu.}
+{3020}{casdy1}{Ojoj.}
+{3021}{casdy2}{*gwizd*}
+{3022}{casdy3}{*klap klap klap*}
+{3023}{casdy4}{Ale jazda!}
+{3024}{casdy5}{Juhuu.}
+{3030}{vic206}{Ojoj.}
+{3031}{vic207}{*gwizd*}
+{3032}{vic208}{*klap klap klap*}
+{3033}{vic209}{Ale jazda!}
+{3034}{vic210}{Juhuu.}
+{3040}{sulik1}{Ojoj.}
+{3041}{sulik2}{*gwizd*}
+{3042}{sulik3}{*klap klap klap*}
+{3043}{sulik4}{Ale jazda!}
+{3044}{sulik5}{Juhuu.}
+{3050}{lenny79}{Ojoj.}
+{3051}{lenny80}{*gwizd*}
+{3052}{lenny81}{*klap klap klap*}
+{3053}{lenny82}{Ale jazda!}
+{3054}{lenny83}{Juhuu.}
+{3060}{jones22}{Ojoj.}
+{3061}{jones23}{*gwizd*}
+{3062}{jones24}{*klap klap klap*}
+{3063}{jones25}{Ale jazda!}
+{3064}{jones26}{Juhuu.}
+{3070}{davin45}{Ojoj.}
+{3080}{miria40}{Ojoj.}
+{3085}{miria41}{*chlip chlip chlip*}
+{3086}{miria42}{Czujê siê jakby... mnie tak strasznie... oszukano...}
+{3090}{sky32}{Ojoj.}
+{3091}{}{*gwizd*}
+{3092}{}{*klap klap klap*}
+{3093}{}{Ale jazda!}
+{3094}{}{Juhuu.}
+{3101}{dex160}{*gwizd*}
+{3102}{dex161}{*klap klap klap*}
+{3103}{dex162}{Ale jazda!}
+{3104}{dex163}{Juhuu.}
+{3110}{cat45}{Ojoj.}
+{3111}{cat46}{*gwizd*}
+{3112}{cat47}{*klap klap klap*}
+{3113}{cat48}{Ale jazda!}
+{3114}{cat49}{Juhuu.}
+{3120}{kit203}{Ojoj.}
+{3121}{kit204}{*gwizd*}
+{3122}{kit205}{*klap klap klap*}
+{3123}{kit206}{Ale jazda!}
+{3124}{kit207}{Juhuu.}
+{7700}{KITTY1}{(Stoj¹ca przed tob¹ kobieta jest osza³amiaj¹co piêkna. Kiedy do niej podchodzisz, odrywa wzrok od swojej pracy i uœmiecha siê) Ach, nowa twarz! Jestem panna Kitty... witamy w Kociej £apce. Na co ma pan dziœ ochotê?}
+{7701}{KITTY2}{Witam ponownie! Na co ma pan dziœ ochotê?}
+{7702}{KITTY3}{Proszê, proszê, czy¿ to nie s³awa reñskiego ringu?! Na co ma pan dziœ ochotê?}
+{7707}{KITTY8}{O jejku jejku, czy¿ to nie gwiazda z³otego ekranu? Na co ma pan dziœ ochotê?}
+{7708}{KITTY9}{(Stoj¹ca przed tob¹ kobieta jest osza³amiaj¹co piêkna. Kiedy do niej podchodzisz, odrywa wzrok od swojej pracy i uœmiecha siê) Ach, nowa twarz! Jestem panna Kitty... witamy w Kociej £apce. Na co ma pani dziœ ochotê?}
+{7709}{KITTY10}{Witam ponownie! Na co ma pani dziœ ochotê?}
+{7710}{KITTY11}{Proszê, proszê, czy¿ to nie s³awa reñskiego ringu?! Na co ma pani dziœ ochotê?}
+{7715}{KITTY16}{O jejku jejku, czy¿ to nie gwiazda z³otego ekranu? Na co ma pani dziœ ochotê?}
+{7717}{KITTY23}{W porz¹dku. (Mrugniêcie okiem) To bêdzie nieodp³atnie.}
+{7719}{KITTY25}{Ale¿ oczywiœcie, ¿e mo¿na. Nazywamy to "specja³ Kestinga". (Mrugniêcie okiem) To bêdzie nieodp³atnie.}
+{7720}{KITTY26}{No có¿... plotka g³osi, ¿e by³ kiedyœ taki pracownik s³ynnej firmy komputerowej, który lubi³ rozmawiaæ z innymi (wzruszenie ramion). Przypadkiem zupe³nie nic nie zarabia³, wiêc staæ go by³o tylko na rozmowê.}
+{7723}{KITTY35}{To ten przyjaciel tutaj? (Ogl¹da wskazan¹ osobê ze wszystkich stron i kiwa g³ow¹) Myœlê, ¿e potrafimy ci dogodziæ... Nie martw siê o pieni¹dze. To bêdzie za darmo.}
+{7724}{KITTY36}{(Ogl¹da wskazan¹ osobê ze wszystkich stron i kiwa g³ow¹) Myœlê, ¿e potrafimy ci dogodziæ... Nie martw siê o pieni¹dze. To bêdzie za darmo.}
+{7726}{KITTY48}{Jaka skromnoœæ. KOCHAM to u ciebie. (Ogarnia rêk¹ ca³¹ Koci¹ £apkê) Zawsze bêdziemy ciê tu mi³o witaæ, bez op³aty.}
+{7727}{KITTY49}{Jaka si³a. Jaka... pewnoœæ siebie. KOCHAM to u ciebie. (Ogarnia rêk¹ ca³¹ Koci¹ £apkê) Zawsze bêdziemy ciê tu mi³o witaæ, bez op³aty.}
+{7730}{KITTY53}{(Przygl¹da ci siê, potem robi okrê¿ny ruch palcem) Obróæ siê. Hmmmm... Tak... tak, myœlê, ¿e siê doskonale nadasz. Interesuje ciê ta praca? Wszystkie moje dziewczêta ju¿ ni¹... rzygaj¹.}
+{7731}{KITTY54}{(Przygl¹da ci siê, potem robi okrê¿ny ruch palcem) Obróæ siê. Hmmmm... Nie, nie s¹dzê, ¿ebyœ siê nada³a. Mo¿e gdybyœ siê trochê umy³a, zadba³a o... prezencjê. Przykro mi.}
+{7734}{KITTY58}{(Ogl¹da ciê od góry do do³u, po czym kiwa g³ow¹) Myœlê, ¿e potrafimy ci dogodziæ... (Mruga okiem) To jest nieodp³atna us³uga, wiêc nie martw siê o pieni¹dze.}
+{7735}{KITTY59}{(Ogl¹da twoje towarzystwo od góry do do³u, po czym kiwa g³ow¹) Myœlê, ¿e potrafimy dogodziæ tej osobie... (Mruga okiem) To jest nieodp³atna us³uga, wiêc nie martw siê o pieni¹dze.}

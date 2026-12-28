@@ -10,7 +10,7 @@
 {109}{TYPHN2}{Otro bebé del Yermo, ¿eh? Oye, chico, ¿quieres saber un secreto?}
 {110}{}{¡S-sí!}
 {111}{}{Noh oh.}
-{112}{}{En mis días de correrías, gané unas cuantas carreras, hice un poco de dinero. Hace mucho tiempo, escondí todas mis ganancias no muy lejos de
+{112}{TYPHN3}{En mis días de correrías, gané unas cuantas carreras, hice un poco de dinero. Hace mucho tiempo, escondí todas mis ganancias no muy lejos de
  aquí. Si alguien me hace uno o dos favores, podría decirle dónde está ese "tesoro".}
 {113}{}{¡Dime a yo!}
 {114}{}{No hay cuidado.}
@@ -114,7 +114,7 @@
 {212}{}{Ja, ja. Muy divertido. Tenía otras preguntas.}
 {213}{}{Olvídalo.}
 {214}{}{¡Caca! Adiós.}
-{215}{}{¿Qué? ¿Ya no se usan chapas como moneda? ¿Estás diciendo que recoger, ocultar y preocuparme de que alguien me robase la
+{215}{TYPHN28}{¿Qué? ¿Ya no se usan chapas como moneda? ¿Estás diciendo que recoger, ocultar y preocuparme de que alguien me robase la
  pasta ha sido para nada? ¡Me cago en la PUTA! Lamento haberte hecho dar vueltas así, chico. Si lo hubiera sabido...}
 {216}{}{Da igual. ¡Adiós!}
 {217}{}{Sí, bueno, ha sido tu último error, viejo necrófago. Hora de morir.}
@@ -123,7 +123,7 @@
 {220}{}{Supongo que fue un error no intencionado. Adiós.}
 {221}{}{V-ale. ¿Dónde din-nero?}
 {222}{}{Caray, Typhon. Qué atento eres. Así que, ¿dónde está el dinero?}
-{223}{}{Está bien. Recuerdo haber escondido el dinero en algún lugar del centro de la ciudad. Pero fue hace muchos años, y los edificios se han construido y reconstruido una y otra vez, así que no sé exactamente dónde está. Si te ayuda de algo, recuerdo haber pensado en que debería ponerlo en algún lugar que no fuera probable que fuera derribado o enterrado. Un lugar indispensable, ¿entiendes? Buena suerte.}
+{223}{TYPHN24}{Está bien. Recuerdo haber escondido el dinero en algún lugar del centro de la ciudad. Pero fue hace muchos años, y los edificios se han construido y reconstruido una y otra vez, así que no sé exactamente dónde está. Si te ayuda de algo, recuerdo haber pensado en que debería ponerlo en algún lugar que no fuera probable que fuera derribado o enterrado. Un lugar indispensable, ¿entiendes? Buena suerte.}
 {224}{}{Finalmente has conseguido que Typhon suelte prenda sobre la localización del botín escondido.}
 {300}{plant28}{Pero la dialéctica de Hegel no cuenta para...}
 {301}{typhn29}{¡Hegel, Hegel, Hegel! ¡Siempre estás con lo de Hegel!}

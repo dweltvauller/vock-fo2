@@ -91,7 +91,7 @@
 {221}{}{Klingt nach genau dem, wonach ich suche. Tschüss.}
 {222}{}{I'll check 'em out. In the meantime, though, do you mind if I ask you a few things?}
 {223}{}{No, I think I came to the right place. I can see you're doing good work here. I thought I might offer a donation.}
-{230}{}{(The doctor blinks. He blinks again.) You should probably talk to somebody about that. Unfortunately,
+{230}{jub30}{(The doctor blinks. He blinks again.) You should probably talk to somebody about that. Unfortunately,
  I ain't the right kind of doctor. All's you need to know about that shelf is that if you mix up or taint any of those
  prescriptions, some poor fella's liable to end up in a world of hurt, if they're still in this world at all. Best keep
  your hands to yourself.}
@@ -145,7 +145,12 @@
 {321}{}{ Tag(e), }
 {322}{}{ Tag, }
 {323}{}{and I'm just too busy to mix up another batch in time.}
-{324}{}{(Mutters to himself.) Where the hell did I put those pills for Mr. Westin. His heart aint gonna last long without 'em. (He looks up.)
+{324}{jub46}{(Mutters to himself.) Where the hell did I put those pills for Mr. Westin. His heart aint gonna last long without 'em. (He looks up.)
  Oh, sorry. What can I do for you today?}
 {325}{}{I couldn't help overhearing what you said about heart pills. I was actually going to ask you about such medicine.}
 {330}{jub47}{(Mutters to himself.) I can't believe Mr. Westin's dead. Couldn't have been my fault, I measured out those pills precisely. (He looks up) Oh, sorry. What can I do for you today?}
+
+{2000}{jub5}{Kannst du nicht einfach ein paar Pillen rüberwerfen und mich mit diesem Gequatsche verschonen? Das kostet dich 50 Dollar.}
+{2001}{jub6}{Zum Teufel, das blutet ja kaum. Das kostet dich 50 Dollar.}
+{2006}{jub34}{Lassen Sie uns hier klar sein, Mister, Was genau meinst du mit "Spende"?}
+{2007}{jub35}{Lassen Sie uns hier klar sein, Mädel. Was genau meinst du mit "Spende"?}

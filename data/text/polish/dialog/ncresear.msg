@@ -65,7 +65,7 @@
 {335}{marj8}{Nie! Chcê zobaczyæ jak st¹d wychodzisz! Zmykaj, zanim wezwê stra¿e.}
 {336}{}{Dobrze.}
 {337}{}{Ju¿ idê... ::pod nosem::... ty ³ysa zdziro.}
-{345}{marj9}{Hmmmm. W porz¹dku. Pozwól, ¿e przedstawiê ci pokrótce obszar naszych badañ: testujemy tu efekty dzia³ania metaamfetaminy zwanej Jet i pracujemy nad jej udoskonaleniem.}
+{345}{marj9}{Hmmmm. W porz¹dku. Pozwól, ¿e przedstawiê ci pokrótce obszar naszych badañ: testujemy tu efekty dzia³ania metamfetaminy zwanej Jet i pracujemy nad jej udoskonaleniem.}
 {346}{}{Rozumiem. I jak postêpuj¹ badania?}
 {347}{}{Rozumiem. Jeœli pozwolisz, chêtnie siê tutaj rozejrzê.}
 {355}{marj10}{Nie najlepiej. Goni nas termin i musimy jak najszybciej udoskonaliæ proces produkcji Jetu.}
@@ -96,7 +96,7 @@
 {436}{}{Có¿, mo¿e w takim razie odbiorê ciê z pracy i pójdziemy na kolacjê? ¯adnych zobowi¹zañ. Wygl¹dasz na kogoœ, komu przyda siê przerwa w pracy... odrobina relaksu.}
 {437}{}{Có¿, warto by³o spróbowaæ. Do zobaczenia.}
 {445}{marj21}{Có¿, nie jestem a¿ tak zajêta... ha... prawdê mówi¹c, to jestem bardzo zajêta. To znaczy: zwykle wykonujê tylko rutynowe testy chemiczne. Tylko od czasu do czasu jakiœ niewolnik zeœwiruje...}
-{446}{}{Czy celowe podawanie eksperymentalnej metaamfetaminy nie k³óci siê z twoim sumieniem?}
+{446}{}{Czy celowe podawanie eksperymentalnej metamfetaminy nie k³óci siê z twoim sumieniem?}
 {447}{}{Ojej. To brzmi niebezpiecznie. Nie boisz siê, ¿e coœ ci siê stanie? Czy œmiertelnoœæ wœród pacjentów jest wysoka?}
 {448}{}{Testy chemiczne? Naprawdê? I jak posuwaj¹ siê badania?}
 {449}{}{Brzmi fascynuj¹co, ale muszê ju¿ iœæ.... wrócê... innym razem.}

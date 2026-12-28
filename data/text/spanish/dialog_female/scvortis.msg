@@ -76,9 +76,9 @@
 {175}{vort42}{¡Qué cojones? ¡Guardias! ¡Tenemos una intrusa!}
 {176}{vort43}{Entra ahí y te vuelo la puta cabeza. ¿Lo pillas?}
 {177}{vort44}{Es tarde y hemos cerrado. Vuelve por la mañana.}
-{200}{}{Buen trabajo. Una cosa más, aunque. Eres un esclavista, ¿verdad? ¿Cómo 'bout you echar una mano y limpie esas casas de seguridad para mí. Yo podría
+{200}{vort28}{Buen trabajo. Una cosa más, aunque. Eres un esclavista, ¿verdad? ¿Cómo 'bout you echar una mano y limpie esas casas de seguridad para mí. Yo podría
  usted paga por el trabajo - por ejemplo, de $1000.}
-{201}{vort29}{Buen trabajo. Una cosa más, aunque. Te ves como un medio sonuvabith. ¿Cómo 'bout you de borrar esas casas de seguridad para mí. Hay una recompensa por ello - por ejemplo, de $1000.}
+{201}{vort29}{Buen trabajo. Una cosa más. Pareces un hijo de puta de cuidado. ¿Qué tal si acabas con esos refugios por mí? Hay recompensa... digamos $1000.}
 {202}{}{Claro.}
 {203}{}{No estoy interesado.}
 {204}{vort30}{Excelente. Aquí, permítanme marca de estas coordenadas en el mapa cosita. Informe cuando haya terminado.}
@@ -96,7 +96,7 @@
 {221}{}{Yo nunca dije que no podía manejarlo. Yo sólo pensaba que sus hombres le gustaría unirse a la diversión. Pero lo que sea, me va a manejar en el mío propio, no hay problema. Voy a informar de cuando yo estoy hecho.}
 {222}{}{Bien, usted puede contar de mí, idiota. Yo no voy a ser tu perro. Bye.}
 {223}{}{Usted me llama pollo? Nadie me llama así y la vida!}
-{225}{}{Bien, bien. Creo que puede reunir a algunos niños para que te ayuden en esto. Ellos se encontrarán en el camino. Estás listo para empezar
+{225}{vort35}{Bien, bien. Creo que puede reunir a algunos niños para que te ayuden en esto. Ellos se encontrarán en el camino. Estás listo para empezar
  ahora?}
 {226}{}{Dame un poco de tiempo. Voy a estar de vuelta cuando estoy listo.}
 {227}{}{Nací listo. Vamos a arrasar.}

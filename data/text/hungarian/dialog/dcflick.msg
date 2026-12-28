@@ -54,10 +54,10 @@
 {402}{}{Kösz, mit tudsz a Mamáról?}
 {403}{}{Kösz. Most akkor visszatérnék a kérdéseimre.}
 {404}{}{Kösz, csak ennyit akartam tudni. Viszlát!}
-{410}{}{Well fuck me sideways, look who came by. The good samaritan who "saved the children" decided to grace me with his presence.
+{410}{flick16}{Well fuck me sideways, look who came by. The good samaritan who "saved the children" decided to grace me with his presence.
  You know, I'm a good Samurai-itan guy myself -- providin' fer them little paisanos and all. That is, until you came along and made that
  fuckin' orphanage idea a reality.}
-{411}{}{Well fuck me sideways, look who came by. The good samaritan who "saved the children" decided to grace me with her presence.
+{411}{flick17}{Well fuck me sideways, look who came by. The good samaritan who "saved the children" decided to grace me with her presence.
  You know, I'm a good Samurai-itan guy myself -- providin' fer them little paisanos and all. That is, until you came along and made that
  fuckin' orphanage idea a reality.}
 {412}{}{Hogy a kis pajzánok jól érezzék magukat?}
@@ -72,13 +72,13 @@
 {441}{}{And you have an arrangement with them?}
 {450}{flick8}{Ide hozzák cuccokat, amit talá'nak. Ici-pici dógokat. Ami má' senkinek se nem kõ. Cserébe gongyukat viselem nekijjük.}
 {451}{}{Remek egyezségnek látszik.}
-{460}{}{Yeah... business was good 'til you came along. See, yer little stunt's gonna cost me. My business is gonna suffer thanks to you.
+{460}{flick22}{Yeah... business was good 'til you came along. See, yer little stunt's gonna cost me. My business is gonna suffer thanks to you.
  Because of this, I don't really like you too much. In fact, I fuckin' hate you. But, I'm a business man, so if you need to barter,
  get to it. If not, fuck off.}
 {461}{}{Alright, let's see what you have in stock then.}
 {462}{}{I think I have all I need. Goodbye.}
 {463}{}{I think I'll stay... and kick your ass.}
-{470}{}{You again? You better be here to make some good trades, 'cause I'm getting real fuckin' sick of looking at you.
+{470}{flick23}{You again? You better be here to make some good trades, 'cause I'm getting real fuckin' sick of looking at you.
  In fact, I vomit in my mouth a little every time I see yer face. That's how much you disgust me. And if yer not here to
  trade, then I suggest you turn around and walk the fuck outta here.}
 {471}{}{Kereskedjünk!}

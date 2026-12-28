@@ -49,7 +49,7 @@
 {148}{}{Ez a legnagyobb lószar, amit életemben valaha is hallottam!}
 {149}{}{Ez hihetetlen! Nagyon jól informáltnak tûnsz. Kérdezhetek még?}
 {150}{}{Hmm... Oké.}
-{151}{}{::sigh:: They were captured by The Enclave. Gruthar and the pack were forced to aid in their
+{151}{goris13}{::sigh:: They were captured by The Enclave. Gruthar and the pack were forced to aid in their
  capture. They had no choice since they were slaves at the time. The fate of the humans has weighed
  heavily on Gruthar's mind. He's never really forgiven himself for his complicity in the affair. The
  humans were taken alive, but who knows what has happened to them since?}
@@ -170,3 +170,7 @@
 {2000}{goris50}{I think I broke a limb. Medical assistance is required.}
 {2001}{goris51}{I believe I am suffering from radiation poisoning. Do you have anything to aid me?}
 {2002}{goris52}{I believe I have been poisoned. Do you have anything to aid me?}
+
+{2112}{goris3}{Szóval beszéltél Gruthar-al. Elég túlzó véleménnyel van rólam. Valójában fele annyit sem tudok, mint ahogy azt õ hiszi. Akárhogy is... Tehát kívülálló vagy! Már láttam néhány hozzád hasonlót. Néhányan itt is maradtak a Menedékben, de te máshogy nézel ki. Sokkal 'érettebbnek' tûnsz, ha érted, mire gondolok. Fogadni mernék, hogy sok mindent láttál, sok mindent csináltál már. Igazam van?}
+{2120}{goris5}{Megegyeztünk! Nagyon szívesen meghallgatok bármit, amit elmesélsz nekem. Mit szeretnél tudni?}
+{2121}{goris6}{Mindamellett, nem utasíthatom vissza Gruthar barátját. Mit szeretnél tudni?}

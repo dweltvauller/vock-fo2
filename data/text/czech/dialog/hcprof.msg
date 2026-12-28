@@ -78,3 +78,5 @@
 {405}{}{Šaaach-mat!}
 {406}{scorp2}{::píp:: Zabít kytku! ::klik-klak-klik::}
 {407}{}{Podaøilo se ti pokoøit radškorpiona, který je chytøejší než ty.}
+
+{1103}{prof12}{Zase vy? Co chcete? Vyklopte to! Ale rychle, mám moc práce!}

@@ -214,3 +214,10 @@
 {709}{buck78}{Lass uns einfach in Ruhe.}
 {710}{buck75}{Ja, wie auch immer Wilder. Kümmer dich um deine eigenen Angelegenheiten.}
 {800}{}{Ich habe einen Haufen Käferteile in dem Schuppen oben bei der Weide gefunden. Wisst ihr für was die gut sind?}
+
+{2200}{buck16}{OK, das ist der Deal. Wir brauchen Hilfe, um einige Brahmin, äh, aus der Hand dieses Idioten Torr zu befreien. Du kannst ihn entweder mit Worten überzeugen oder ihn niederschlagen - aber tu ihm nicht zu sehr weh, sonst gibt's Krawalle? Fertig?}
+{2202}{buck61}{Wenn Torr auftaucht, musst du ihn eine Weile hier weg kriegen. Du kannst mit ihm reden oder ihn niederschlagen. Aber bring ihn nicht um, das würde die Leute aufbringen. Während du dich um Torr kümmerst, schnappen wir uns die Brahmin. Wir treffen uns morgen in unserem Laden. Dort bekommst du deine Belohnung.}
+{2203}{buck63}{Niemand beobachtet uns. Wir passen schon auf. Du willst doch nur kneifen, oder? Elender Feigling. Mach dich wieder an die Arbeit und schaff diesen Idioten Torr aus dem Weg!}
+{2204}{buck64}{Niemand beobachtet uns. Wir passen schon auf. Du willst doch nur kneifen, oder? Elender Feigling. Wenn dieser Idiot Torr auftaucht, kümmer dich am besten um ihn.}
+{2205}{buck67}{Hey du, Wilder. Ich bin Chuck Dunton.}
+{2206}{buck68}{Hey du, Wilder. Ich bin Buck Dunton.}

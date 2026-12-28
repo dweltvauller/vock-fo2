@@ -114,3 +114,5 @@
 {2903}{}{duch}
 {2904}{}{zaginiony traper}
 {2905}{}{. Klamath staje siê ostatnio bardzo gor¹cym miejscem.}
+
+{2915}{sajag42}{Klamath staje siê ostatnio bardzo gor¹cym miejscem.}

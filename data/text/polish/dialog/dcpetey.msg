@@ -71,3 +71,6 @@
 {335}{}{Prawdziwy z ciebie kumpel, Flick.}
 {340}{tubby21}{Proszê. A teraz, zje¿d¿aj æpunie.}
 {341}{tubby22}{Bierz to i siê st¹d wynoœ.}
+
+{2340}{flick30}{Proszê. A teraz, zje¿d¿aj æpunie.}
+{2341}{flick31}{Bierz to i siê st¹d wynoœ.}

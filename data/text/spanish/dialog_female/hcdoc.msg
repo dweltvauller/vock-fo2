@@ -45,7 +45,7 @@
 {144}{hol13}{Debería estar bien después de un poco de mi ayuda… ::resuello:: por la suma de 50 dólares.}
 {145}{}{Pagaré.}
 {146}{}{Olvídalo.}
-{147}{}{¿Has tenido algo de acción? Recuerdo cuando era un pequeño diablillo. Yo también acababa
+{147}{hol14}{¿Has tenido algo de acción? Recuerdo cuando era un pequeño diablillo. Yo también acababa
  lleno de agujeros. Esta desventura te costará 100 dólares.}
 {148}{}{Pagaré.}
 {149}{}{Olvídalo.}
@@ -69,7 +69,7 @@
 {167}{hol20}{::resuello:: ¿Estás herido? Déjame echarle un vistazo a eso. ¿Tienes dinero?}
 {168}{}{¿Di-nero?}
 {169}{}{¡S-sí!}
-{170}{}{Déjame echar un vistazo a tu mochila. (mira tu mochila y toma algo) Vale. Bien, esto
+{170}{hol21}{Déjame echar un vistazo a tu mochila. (mira tu mochila y toma algo) Vale. Bien, esto
  te puede doler un poco.}
 {171}{}{¿Duele?}
 {172}{hol22}{Sí. Y así… ¡Ya está! Hemos terminado. Buena suerte, ¿vale? ¡No te hagas daño!}
@@ -79,7 +79,7 @@
 {176}{}{No quiero seguir aguantando tus mierdas, viejo.}
 {177}{}{Mmmm.. Sí. Tengo más preguntas.}
 {178}{}{Adiós.}
-{179}{}{Amenazas al único doctor de la ciudad. Gran idea. ::tose:: Amigo, si quieres algo, puedes
+{179}{hol24}{Amenazas al único doctor de la ciudad. Gran idea. ::tose:: Amigo, si quieres algo, puedes
  pedirlo amablemente. De lo contrario, lárgate de mi hospital.}
 {180}{}{Que te den, viejo. Prepárate para morir.}
 {181}{}{Sí. Lo que sea.}
@@ -107,14 +107,14 @@
 {203}{}{¡Gracias! ¡Adiós!}
 {204}{hol32}{Sorprendentemente poco. Lo siento, pero cuando estoy concentrado en curar a alguien, no suelo prestar atención a sus mas íntimos secretos.}
 {205}{}{Oh. ¿Me responderás a más preguntas?}
-{206}{}{Entonces viajé a San Francisco y estudié allí con los chinos… un viejo caballero que
+{206}{hol33}{Entonces viajé a San Francisco y estudié allí con los chinos… un viejo caballero que
  se llamaba señor Fung me enseñó todo lo que sé sobre medicina. También me enseñó ciertos conocimientos.}
 {207}{}{¿Y entonces qué pasó?}
 {208}{}{¿Y qué tiene que ver esto con Broken Hills?}
 {209}{hol34}{¡Estoy llegando a eso! Los jóvenes de hoy día… tan impacientes.}
 {210}{}{Lo siento. Sigue.}
 {211}{}{Esto es una mierda. Me voy de aquí.}
-{212}{}{Entonces, vine aquí y vi que Marcus había convertido el poblado de chabolas que recuerdo de mi
+{212}{hol35}{Entonces, vine aquí y vi que Marcus había convertido el poblado de chabolas que recuerdo de mi
  juventud en la "creciente metrópoli" que ves ante ti. He visto a gente atraída por promesas de
  riqueza. He visto a personas crecer y morir. He visto el curso de la historia.}
 {213}{}{Entonces eso significa…}

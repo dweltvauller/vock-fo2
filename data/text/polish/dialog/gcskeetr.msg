@@ -154,12 +154,12 @@
 {627}{}{Jak dla mnie za drogo. Wrócê jak bêdê mieæ wiêcej kasy.}
 {630}{skeet54}{Na pewno mam poprawiæ tê broñ rêczn¹? Mogê ja pod³adowaæ za $}
 {631}{}{Jasne.}
-{640}{}{[Skeeter bierze twój sprzêt i patrzy na niego z dziwnym b³yskiem w oku.] 
+{640}{skeet55}{[Skeeter bierze twój sprzêt i patrzy na niego z dziwnym b³yskiem w oku.] 
 To dopiero wyzwanie! Ale myœlê, ¿e mogê zrobiæ z tego dla ciebie prawdziwe 
 cudo. Usi¹dŸ sobie wygodnie i poczekaj chwilê. [Skeeter bierze broñ na warsztat 
 i mocuje j¹ w wielkim imadle.]}
 {641}{}{W porz¹dku.}
-{650}{}{[Czekasz, a tymczasem widzisz jak Skeeter pracuje nad twoj¹ broni¹. Nie
+{650}{skeet56}{[Czekasz, a tymczasem widzisz jak Skeeter pracuje nad twoj¹ broni¹. Nie
  bardzo wiesz co robi, ale to dziwne zgrzytanie i stukanie
  zaczyna ciê denerwowaæ.]}
 {651}{}{Czekaj...}

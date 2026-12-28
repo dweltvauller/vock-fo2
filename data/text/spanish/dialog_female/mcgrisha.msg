@@ -138,7 +138,7 @@
 {1160}{grish88}{Cuida bien de mi sobrina.}
 {1161}{grish89}{Cuida bien de mi sobrino.}
 {1228}{grish49}{Chico, no intentes explicar esto. No quiero oírlo. Voy a llamar al predicador, vamos a hacer todo esto legalmente, y te llevarás a mi sobrino contigo cuando te vayas de aquí.}
-{1229}{grish50}{No puedo decir que no este un poco consternado por esto, pero debo hacer lo que Grisham hubiera querido que hiciera. Vosotros dos vais a venir conmigo y vamos a casaros.}
+{1229}{grish50}{No puedo decir que esto no me ponga un poco, pero tengo que hacer lo que Grisham habría querido. Os vais a tener que casar y marcharos.}
 {1230}{grish51}{¿Te importaría explicar qué estabas haciendo con mi sobrina?}
 {1231}{grish52}{¿Te importaría explicar qué estabas haciendo con mi sobrino?}
 {1232}{}{Déjeme explicárselo con suavidad, tío Biff. Están las flores y las abejas, sabe, y entonces éstas dejan su semillita }
@@ -151,3 +151,10 @@
 {1413}{}{hijo de mi hermano.}
 {1600}{}{. Espero que estés cuidando bien de mi hija Miria. Ella es la luz de mi vida y se me partiría el corazón si algo le ocurriera. ¿Dónde está, ya que estamos? Esperaba volver a verla.}
 {1601}{}{. ¿Qué tal la vida de casados? Veo que mi hijo Davin no viaja contigo. Le echo de menos. Quizás la próxima vez que vengas a visitarme puedas traerlo contigo. Harías muy feliz a este viejo si pudiera volver a ver a su hijo.}
+
+{470}{grish71}{¡Mi madre! Sabía que Miria era algo rarito, pero esto... ¡Sólo hay una forma de arreglarlo!}
+{471}{grish72}{¡Mi madre! Sabía que Davin era algo rarito, pero esto... ¡Sólo hay una forma de arreglarlo!}
+{472}{grish73}{Cómo te atreves a mancillar el honor de mi Miria. ¡Sólo hay una forma de arreglar esto!}
+{473}{grish74}{Cómo te atreves a mancillar el honor de mi Davin. ¡Sólo hay una forma de arreglar esto!}
+{476}{grish78}{No querrás que Miria se quede viuda, ¿no?.}
+{477}{grish79}{No querrás que Davin se quede viudo, ¿no?.}

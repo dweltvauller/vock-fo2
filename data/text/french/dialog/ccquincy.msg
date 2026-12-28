@@ -22,16 +22,16 @@
 {121}{quin5}{On ne peut les mettre que dans le hangar ou à l'extérieur. Va leur demander, Ok ?}
 {122}{}{Oh... Ok.}
 {123}{}{Oh, ouais. J'ai compris.}
-{124}{}{Hé bien... j'ai une copie des plans mais je ne peux pas les donner comme ça, à n'importe qui. Pourquoi les veux-tu ces plans ?}
+{124}{quin6}{Hé bien... j'ai une copie des plans mais je ne peux pas les donner comme ça, à n'importe qui. Pourquoi les veux-tu ces plans ?}
 {125}{}{Moi avoir amis dans le Sud qui veulent plans.}
 {126}{}{Hum... eh bien...}
 {127}{}{J'ai des amis dans le Sud qui aimeraient mettre la main sur ces plans.}
 {128}{}{Le Sergent m'a dit de venir les chercher.}
 {129}{quin7}{Dans le Sud, hein... merde ! Un espion ! Gardes ! Alerte !}
-{130}{}{Oh !}
+{130}{}{Ouups !}
 {131}{}{Ouuupela, j'ai dû faire une gaffe...}
-{132}{}{Il te manque un bout de cerveau à toi, non ? C'est pas pour rien qu'on vous appelle des bidasses. Ecoute, Einstein, je ne peux pas te donner ces plans sans autorisation, Ok ? Alors, retourne d'où tu viens et reviens avec les papiers qu'il faut !}
-{133}{}{Ecoute, Einstein, je peux pas te donner ces plans sans autorisation, Ok ? Alors, retourne d'où tu viens et reviens avec les papiers qu'il faut !}
+{132}{quin8}{Il te manque un bout de cerveau à toi, non ? C'est pas pour rien qu'on vous appelle des bidasses. Ecoute, Einstein, je ne peux pas te donner ces plans sans autorisation, Ok ? Alors, retourne d'où tu viens et reviens avec les papiers qu'il faut !}
+{133}{quin9}{Ecoute, Einstein, je peux pas te donner ces plans sans autorisation, Ok ? Alors, retourne d'où tu viens et reviens avec les papiers qu'il faut !}
 {134}{}{Ok, moi partir.}
 {135}{}{Non, un, moi te tuer, deux trouver plans, et... quoi être après deux ?}
 {136}{}{Hé, t'as tout compris.}
@@ -41,7 +41,7 @@
 {140}{}{Heu, non.}
 {141}{}{Ouais, c'est bien lui.}
 {142}{}{Non, je ne pense pas que c'était Raul.}
-{143}{}{Putain ! Tu sais, Raul perdrait sa tête si elle était pas aussi bien vissée à son arrière-train ! C'est la troisième fois ce trimestre qu'il les perd ces plans ! Et voilà qu'il a même pas assez d'cran pour venir me les demander en personne ?! Très bien, ils sont dans le placard là-bas. Oh et, quand tu les lui apporteras, dis à ce crétin que je veux le voir !}
+{143}{quin11}{Putain ! Tu sais, Raul perdrait sa tête si elle était pas aussi bien vissée à son arrière-train ! C'est la troisième fois ce trimestre qu'il les perd ces plans ! Et voilà qu'il a même pas assez d'cran pour venir me les demander en personne ?! Très bien, ils sont dans le placard là-bas. Oh et, quand tu les lui apporteras, dis à ce crétin que je veux le voir !}
 {144}{}{Merci.}
 {145}{quin12}{Alors t'es de retour ! Tu as obtenu l'autorisation ?}
 {146}{quin13}{Encore toi ?! Que veux-tu ?}

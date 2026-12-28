@@ -45,20 +45,20 @@
 {149}{ana10}{Biztosítalak, hogy a múmia tényleg, teljesen hammi-siíta-tatlan.}
 {150}{}{Aligha hiszek én neked! Tegyünk egy próbát! WOODY! Hé, WOODY! Te vagy az?}
 {151}{}{Ha te mondod. Nekem csak egy átlagos ghoulnak tûnik. Viszlát!}
-{152}{}{(Woody - merthogy az elõtted kissé kótyagosan álló alak nyilvánvalóan Woody és nem egy múmia -, megragadja a papírmasé szarkofág szélét, felsikolt, és az ajtó felé rohan. Ahogy távozik, csak egy tekergõzõ WC-papír "múmia-gyolcsot", és egy sietve kinyögött "Köszi szépen, Idegen"-t hagy maga után.)}
+{152}{ana11}{(Woody - merthogy az elõtted kissé kótyagosan álló alak nyilvánvalóan Woody és nem egy múmia -, megragadja a papírmasé szarkofág szélét, felsikolt, és az ajtó felé rohan. Ahogy távozik, csak egy tekergõzõ WC-papír "múmia-gyolcsot", és egy sietve kinyögött "Köszi szépen, Idegen"-t hagy maga után.)}
 {153}{}{Hah! Tudtam! Neked befellegzett ebben a városban. Többé már nem a Nagy Ananiás vagy, csak egy nagy segg.}
 {154}{}{Menj, Woody, menj! Haha! Tudtam én!!!}
 {155}{ana12}{(A Nagy Ananiás megvonja a vállát) Tudtam, hogy inkább az egyfejû brahmint kellett volna megszereznem. Na, most mehetünk vissza a rajztáblához...}
 {156}{}{Egyfejû brahmin? Ugyan, ki hinné el! Viszlát, te Csaló!}
 {157}{}{Felébresztetted Woody-t, a ghoult és kiszabadítottad a szerzõdéses múmia szerepébõl.}
 {158}{}{Azt hiszem, inkább kísértet históriákat hallgatok.}
-{200}{}{Olyan dolgokat tudok, amit halandó emberek nem tudhatnak. Áááááá! Nyarloth... ó, bocsánat (hehe). Kicsit elragadtattam magam. Vannak történeteim helyben kísértõ szellemekrõl, valamint van egy Hammi-siíta-tatlan Egy-ip-tomi Múmiám, amit szemügyre is vehetsz ebben a gyönyörû szarkofágban. }
+{200}{ana13}{Olyan dolgokat tudok, amit halandó emberek nem tudhatnak. Áááááá! Nyarloth... ó, bocsánat (hehe). Kicsit elragadtattam magam. Vannak történeteim helyben kísértõ szellemekrõl, valamint van egy Hammi-siíta-tatlan Egy-ip-tomi Múmiám, amit szemügyre is vehetsz ebben a gyönyörû szarkofágban. }
 {201}{}{Mondj valamit a múmiáról! Majd meghalok a kiváncsiságtól...}
 {202}{}{Meg kell hallgatnom azt a kísértet históriát. Öö, kapok egy csésze forró kakaót is mellé?}
 {203}{}{Nem hinném, hogy van elfecsérelni való idõm, akármit is akarsz rám sózni.}
-{300}{}{Rendben... (közelebb lép) volt egyszer egy nagy királynõ, aki meghódította a környezõ városokat. A trónját egy különleges nyakék segítségével volt képes megõrizni, amit állandóan viselt. Jó cucc, mi?}
+{300}{ana14}{Rendben... (közelebb lép) volt egyszer egy nagy királynõ, aki meghódította a környezõ városokat. A trónját egy különleges nyakék segítségével volt képes megõrizni, amit állandóan viselt. Jó cucc, mi?}
 {301}{}{Nem rossz! Tehát ennek a hercegnõnek volt egy mágikus nyakéke. Folytasd csak! Egyszerûen majd szétvet a kiváncsiság... (ásítasz).}
 {302}{}{Na, jó! Azt hiszem, eleget hallottam. Ég áldjon!}
-{400}{}{Jól van akkor, nem szaporítom a szót... Tehát a gonosz varázsló megmérgezte a hercegnõt, és elvette az amulettjét. Azóta is a mellettünk levõ szobában bolyong. Egész pontosan a bûvös óra tájékán. Ezért is tartom zárva az ajtót. Rém ijesztõ, mi?}
+{400}{ana15}{Jól van akkor, nem szaporítom a szót... Tehát a gonosz varázsló megmérgezte a hercegnõt, és elvette az amulettjét. Azóta is a mellettünk levõ szobában bolyong. Egész pontosan a bûvös óra tájékán. Ezért is tartom zárva az ajtót. Rém ijesztõ, mi?}
 {401}{}{Szóval a nyakék nélküli hercegnõ a szomszédos lerombolt szobában tartózkodik? Jól sejtem? NEM LÉTEZIK, hogy *ilyesmit* akarsz nekem beadni! Inkább mesélj az állítólagos idióta múmiádról!}
 {402}{}{Na, jó! Azt hiszem, eleget hallottam. Ég áldjon!}

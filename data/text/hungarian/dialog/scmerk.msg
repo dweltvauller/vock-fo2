@@ -173,3 +173,6 @@
 {272}{}{You retrieved Dr. Henry's papers.}
 {300}{merk86}{Where the hell do you think you are going?! Try that again and I'll kick your ass.}
 {301}{merk87}{I warned you!}
+
+{2200}{merk59}{Milyen igaz. Egy kicsit már úgyis eltompultam. Itt az idõ egy kis adok-kapokra az alagsorban. Gyerünk, Lenny, szeretném, ha látnád, hogy nyírom ki ezt a fickót.}
+{2201}{merk60}{Milyen igaz. Egy kicsit már úgyis eltompultam. Itt az idõ egy kis adok-kapokra az alagsorban. Gyerünk, Lenny, szeretném, ha látnád, hogy nyírom ki ezt a libát.}

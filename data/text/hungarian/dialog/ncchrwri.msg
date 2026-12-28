@@ -118,3 +118,10 @@
 {1221}{}{ barátoddal?}
 {1222}{}{. Hogy mennek a dolgok mostanában?}
 {1246}{}{? Jól bánnak veled? Nincs szükséged semmire?}
+
+{1301}{cw2}{Kitartás! Büszke lehetsz magadra!}
+{1302}{cw3}{Mindent bele!}
+{1303}{cw8}{Na, mi a helyzet. Mi járatban?}
+{1304}{cw9}{Nincsen meleg odabenn?}
+{1305}{cw10}{Na, mi a helyzet. Hogy mennek a dolgok mostanában?}
+{1308}{cw24}{(A fiatalember feléd fordul, végigmér tetõtõl talpig.) Vagy úgy. (Lekicsinylõen néz rád, és leköpi a lábad.) Miért nem teszed hasznossá magad azzal, hogy lenyalod, te fosarcú gyökér ?}

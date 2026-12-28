@@ -217,3 +217,9 @@
 {709}{buck78}{Just leave us alone.}
 {710}{buck75}{Yeah, whatever tribal. Just mind your own business.}
 {800}{}{I found a pile of bug parts in the cabin over at the grazing area. Do you know what they are?}
+
+{2202}{buck61}{Amikor meglátod Torrt, jobb lenne, ha félrehúzódnál. Beszélj vele, vagy üsd le, de ne öldd meg, mert mindenki utálni fog! Amikor megtetted, mi lépünk a brahminokkal. Holnap találkozunk a bolt mögött, ahol felveheted a részed.}
+{2203}{buck63}{Nem néz minket senki. Nagyon vigyázunk az ilyesmivel. Csak beszari vagy, nem? Reszketve visszatáncolsz. Most menj és intézd el azt az idióta Torrt!}
+{2204}{buck64}{Nem néz minket senki. Nagyon vigyázunk az ilyesmivel. Csak beszari vagy, nem? Reszketve visszatáncolsz. Amikor az az idióta Torr idejön, lásd el a baját!}
+{2205}{buck67}{Üdv, törzsbéli! A nevem Chuck Dunton.}
+{2206}{buck68}{Üdv, törzsbéli! Engem Buck Duntonnak hívnak.}

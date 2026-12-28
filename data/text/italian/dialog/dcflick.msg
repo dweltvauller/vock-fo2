@@ -15,10 +15,10 @@
 {240}{flick3}{Te va ben, amico?}
 {241}{}{Veramente, mi piacerebbe dare un'altra occhiata alla tua merce, se possibile.}
 {242}{}{Veramente, vorrei farti una domanda.}
-{243}{}{That did it. See you around, Flick.}
+{243}{}{Sono a posto. Ci vediamo, Flick.}
 {260}{flick4}{Mi so un mercante, cossa ti credi? 'na specie de bon Samurai-tano.}
 {261}{}{Come?}
-{262}{}{Certo, ehm, beh…lascia che ti chieda qualcos'altro.}
+{262}{}{Certo, ehm, beh...lascia che ti chieda qualcos'altro.}
 {263}{}{Ah, oh. OK. Ci vediamo, Flick.}
 {280}{flick5}{Vendo per i miei fioi.}
 {281}{}{Vendi fiori?}
@@ -29,9 +29,9 @@
 {301}{}{Uh, no.}
 {302}{}{Oh, OK. Lascia che ti chieda qualcos'altro, allora.}
 {303}{}{Ah, capisco. Beh, non vorrei rovinarti gli, ehm, affari, stando qui. Ci vediamo.}
-{315}{flick8}{They bring me stuff that they find. Little, little things. Stuff no one ain't usin' no more. In return, I takes care of 'em.}
-{316}{}{Sembra che vi siate sistemati bene.}
-{325}{flick9}{(alza le spalle) No me lamento.}
+{315}{flick8}{I me porta ea roba che i trova. Picole, picole cosse. Roba che nissun dopera pi'. In cambio, mi me ocupo de lori.}
+{316}{}{Sembra un ottimo accordo.}
+{325}{flick9}{(Alza le spalle) Non mi lamento.}
 {326}{}{Lascia che ti chieda qualcos'altro, allora.}
 {327}{}{Sicuramente ti hanno portato dei veri affari. Vediamo cos'hai da offrirmi.}
 {328}{}{Ero solo curioso. Beh, ci vediamo, Flick.}
@@ -54,35 +54,35 @@
 {402}{}{Grazie, ma cosa mi sai dire di Mama?}
 {403}{}{Grazie. Lascia che ti chieda qualcos'altro.}
 {404}{}{Grazie, e' tutto quello che mi serviva sapere. Ci vediamo.}
-{410}{}{Well fuck me sideways, look who came by. The good samaritan who "saved the children" decided to grace me with his presence.
- You know, I'm a good Samurai-itan guy myself -- providin' fer them little paisanos and all. That is, until you came along and made that
- fuckin' orphanage idea a reality.}
-{411}{}{Well fuck me sideways, look who came by. The good samaritan who "saved the children" decided to grace me with her presence.
- You know, I'm a good Samurai-itan guy myself -- providin' fer them little paisanos and all. That is, until you came along and made that
- fuckin' orphanage idea a reality.}
+{410}{flick16}{Ma porco can, varda chi che se vede. El bon samaritan che ga "salvato i bambini" el se ga degna' de farme visita.
+ Ti sa, anca mi son un bon Samurai-tano -- me ocupavo dei me fioi e tuto el resto. Cioe', fin che no ti xe riva' ti
+ a far diventar vera quea mona de idea de l'orfanotrofio.}
+{411}{flick17}{Ma porco can, varda chi che se vede. Ea bona samaritana che ga "salvato i bambini" ea se ga degna' de farme visita.
+ Ti sa, anca mi son un bon Samurai-tano -- me ocupavo dei me fioi e tuto el resto. Cioe', fin che no ti xe rivada ti
+ a far diventar vera quea mona de idea de l'orfanotrofio.}
 {412}{}{Vendi fiori?}
-{413}{}{You sound like you don't like the fact that the children are no longer roaming the streets.}
-{420}{flick18}{Hey, don't get me wrong. Life on the street is tough fer them kids, but it's the end of our little arrangement that gets me down.}
-{421}{}{What arrangement?}
-{422}{}{You mean them pickpocketing from people and bringing the items to you to sell.}
-{430}{flick19}{Don't you get smart with me asshole. The kids bring me items they *find.* I don't know where they get them and frankly, I don't give a fuck.}
-{431}{}{Right.}
-{432}{}{You're full of it. I'm sick of skum like you who use people for their own benefit. Time to die!}
+{413}{}{Sembra che non ti piaccia il fatto che i bambini non vaghino piu' per strada.}
+{420}{flick18}{Ehi, no sta capirme mal. Ea vita par strada xe dura par quei fioi, ma xe ea fine del nostro picolo acordo che me buta zo.}
+{421}{}{Quale accordo?}
+{422}{}{Intendi che borseggiavano la gente e ti portavano gli oggetti da vendere.}
+{430}{flick19}{No sta far el furbo co mi, stronzo. I fioi me porta robe che i *trova.* No so dove che i e ciapa e, sincero, no me ne frega un casso.}
+{431}{}{Certo.}
+{432}{}{Sei pieno di merda. Sono stufo di feccia come te che usa gli altri per il proprio tornaconto. E' ora di morire!}
 {440}{flick6}{Fi-o-i, ti sa, i bambini. I miei bambini.}
-{441}{}{And you have an arrangement with them?}
-{450}{flick8}{They bring me stuff that they find. Little, little things. Stuff no one ain't usin' no more. In return, I takes care of 'em.}
-{451}{}{Sembra che vi siate sistemati bene.}
-{460}{}{Yeah... business was good 'til you came along. See, yer little stunt's gonna cost me. My business is gonna suffer thanks to you.
- Because of this, I don't really like you too much. In fact, I fuckin' hate you. But, I'm a business man, so if you need to barter,
- get to it. If not, fuck off.}
-{461}{}{Alright, let's see what you have in stock then.}
-{462}{}{I think I have all I need. Goodbye.}
-{463}{}{I think I'll stay... and kick your ass.}
-{470}{}{You again? You better be here to make some good trades, 'cause I'm getting real fuckin' sick of looking at you.
- In fact, I vomit in my mouth a little every time I see yer face. That's how much you disgust me. And if yer not here to
- trade, then I suggest you turn around and walk the fuck outta here.}
+{441}{}{E avevi un accordo con loro?}
+{450}{flick8}{I me porta ea roba che i trova. Picole, picole cosse. Roba che nissun dopera pi'. In cambio, mi me ocupo de lori.}
+{451}{}{Sembra un ottimo accordo.}
+{460}{flick22}{Eh gia'... i afari andava ben fin che no ti xe riva' ti. Varda, sto to scherzeto me costara' caro. I me afari ghe rimetara' par colpa tua.
+ Par questo, no ti me sta tanto simpatico. Anzi, te odio proprio. Ma mi son un omo de afari, quindi se ti ga da baratar,
+ fa pur. Se no, va in mona.}
+{461}{}{Bene, vediamo cosa hai in magazzino allora.}
+{462}{}{Credo di avere tutto quello che mi serve. Arrivederci.}
+{463}{}{Penso che restero'... e ti spacchero' il culo.}
+{470}{flick23}{Ancora ti? Sara' mejo che ti sia qua par far qualche bon afare, parche' go e bae piene de vardarte.
+ Anzi, me vien su un fia' de vomito ogni volta che vedo ea to facia. Ecco quanto che ti me fa schifo. E se no ti xe qua par
+ baratar, alora te consiglio de girarte e andar fora dae bae.}
 {471}{}{Barattiamo.}
 {472}{}{Ero solo curioso. Beh, ci vediamo, Flick.}
-{480}{flick24}{You done wastin' my time?}
-{481}{}{Let me take another look.}
-{482}{}{That should do it. Goodbye Flick.}
+{480}{flick24}{Ti ga finio de farme perder tempo?}
+{481}{}{Fammi dare un'altra occhiata.}
+{482}{}{Dovrebbe bastare. Arrivederci, Flick.}

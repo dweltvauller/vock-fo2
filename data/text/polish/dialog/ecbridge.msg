@@ -79,3 +79,5 @@
 {178}{brige16}{Podobno w akwizycji mo¿na zrobiæ niez³¹ kasê.}
 {200}{brige17}{AAAAAAAAACH!}
 {1171}{}{Uh, yyy. Ja powinien zapisaæ stan gry w nowy slot.}
+
+{2200}{}{AAAAAAAAACH!}

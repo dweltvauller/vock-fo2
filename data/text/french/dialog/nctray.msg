@@ -64,19 +64,19 @@
 {331}{}{L'horloge du temps continue à faire tic-tac, tic-tac... vers le futur.}
 {333}{}{J'imagine que si tu sais attraper des chiens, tu peux faire tout ce qui te passe par la tête avec eux. Au revoir.}
 {334}{}{Pas étonnant que tu te tapes des chiens. Salut.}
-{340}{}{La Highwayman, là dehors ? UN PEU qu'elle est pas mal. C'est un joli joujou, une acquisition récente... On va juste l'astiquer, faire quelques réglages, et la vendre au vieux Bishop.}
+{340}{tray10}{La Highwayman, là dehors ? UN PEU qu'elle est pas mal. C'est un joli joujou, une acquisition récente... On va juste l'astiquer, faire quelques réglages, et la vendre au vieux Bishop.}
 {341}{}{Des *réglages* ? Quel genre de réglages ?}
 {342}{}{La vendre à BISHOP ? Ecoute, débile... Bishop est mor... Heu, je veux dire, je peux offrir le même prix que Bishop.}
 {343}{}{La vendre à Bishop ? Mais je peux en offrir le même prix que lui, et même un peu plus.}
 {344}{}{Quelle coïncidence. Je suis le lieutenant de Bishop, }
 {346}{}{En fait, tu ne vendras cette voiture à personne. C'est la mienne.}
 {347}{}{Ca me paraît intéressant. Je repasserai.}
-{360}{}{On va améliorer le moteur, nettoyer l'intérieur, ajouter un fil de cuivre autour de la plaque d'immatriculation, et virer les trucs inutiles du coffre, pour l'agrandir. Après, on en obtiendra un petit paquet de M. Bishop.}
+{360}{tray11}{On va améliorer le moteur, nettoyer l'intérieur, ajouter un fil de cuivre autour de la plaque d'immatriculation, et virer les trucs inutiles du coffre, pour l'agrandir. Après, on en obtiendra un petit paquet de M. Bishop.}
 {361}{}{La vendre à Bishop ? Je peux en offrir le même prix que lui, et même un peu plus.}
 {362}{}{Quelle coïncidence. Je suis l'un des lieutenants de Bishop : }
 {365}{}{Ca m'a l'air intéressant. Je repasserai.}
-{375}{}{Tu vas en offrir autant que BISHOP ? Ca fait un paquet de pépettes, mon pote. Un PAQUET de jetons. En plus, c'est un des hommes les plus importants de Reno. Si je lui donne cet engin, j'ai des avantages... en nature.}
-{376}{}{Tu vas en offrir autant que BISHOP ? Ca fait un paquet de pépettes poupée. Un PAQUET de fric. En plus, c'est un des hommes les plus importants de Reno. Si je lui donne cet engin, j'ai des avantages... en nature.}
+{375}{tray12}{Tu vas en offrir autant que BISHOP ? Ca fait un paquet de pépettes, mon pote. Un PAQUET de jetons. En plus, c'est un des hommes les plus importants de Reno. Si je lui donne cet engin, j'ai des avantages... en nature.}
+{376}{tray13}{Tu vas en offrir autant que BISHOP ? Ca fait un paquet de pépettes poupée. Un PAQUET de fric. En plus, c'est un des hommes les plus importants de Reno. Si je lui donne cet engin, j'ai des avantages... en nature.}
 {377}{tray14}{J'écoute.}
 {378}{}{1000 jetons, ça pourrait te faire changer d'avis ?}
 {379}{}{750 jetons, ça pourrait te faire changer d'avis ?}
@@ -92,7 +92,7 @@
 {399}{}{Ecoute, je ne peux pas te faire de proposition pour l'instant, mais quand j'aurai rassemblé le fric...}
 {401}{}{Non, mais ta vie, elle, elle vaut pas cher. Je te laisse en un seul morceau si tu me rends tout de suite MA voiture.}
 {402}{}{J'ai pas le temps pour l'instant. Au revoir.}
-{420}{}{Nan, j'ai déjà un chien à nourrir, je cherche pas à monter un chenil. A en juger par ce que je vois, t'as rien qui vaille la peine que je perde mon temps.}
+{420}{tray17}{Nan, j'ai déjà un chien à nourrir, je cherche pas à monter un chenil. A en juger par ce que je vois, t'as rien qui vaille la peine que je perde mon temps.}
 {421}{}{Tant pis pour toi. Fais voir ce que t'as en stock alors.}
 {422}{}{Tu sais quoi ? J'en ai MARRE de t'écouter débiter tes conneries. Je vais te découper en tellement de petits morceaux que tu pourras monter ta propre boucherie.}
 {423}{}{Très bien. Je m'en vais.}
@@ -105,7 +105,7 @@
 {457}{}{Les négociations on s'en fout. Rends-moi MA voiture, tout de suite. Sinon...}
 {458}{}{J'ai changé d'avis. Je pense que je vais plutôt te tuer.}
 {459}{}{Laisse tomber. Je m'en vais.}
-{470}{}{Ecoute, pourquoi me fais-tu perdre mon temps ? Si t'as pas de fric, y a pas d'affaire possible. J'ai mieux à faire que de parler à des minables fauchés comme toi.}
+{470}{tray20}{Ecoute, pourquoi me fais-tu perdre mon temps ? Si t'as pas de fric, y a pas d'affaire possible. J'ai mieux à faire que de parler à des minables fauchés comme toi.}
 {471}{}{La seule chose qui vaille pas cher ici, c'est ta vie. Je te laisserai en un seul morceau si tu me rends MA voiture tout de suite.}
 {472}{}{Tu sais, c'était ta dernière chance. Maintenant, il me reste plus qu'à te TUER.}
 {485}{}{TA voiture ? }
@@ -126,16 +126,16 @@
 {520}{tray25}{Ouais, c'est BIEN ce que je pensais. Tu ferais mieux de filer maintenant, ta môman va s'inquiéter.}
 {521}{}{Non, c'est TA maman qui va s'inquiéter si je suis pas là pour lui faire plaisir.}
 {522}{}{[Laisser tomber et file sans faire d'histoires]}
-{530}{}{Bon, d'accord. Marché conclu. [Il examine rapidement l'argent, puis le met dans sa poche.] La Highwayman est à toi. Elle a pas de jus, bien sûr, et aucun des équipements spéciaux que j'allais ajouter...}
+{530}{tray26}{Bon, d'accord. Marché conclu. [Il examine rapidement l'argent, puis le met dans sa poche.] La Highwayman est à toi. Elle a pas de jus, bien sûr, et aucun des équipements spéciaux que j'allais ajouter...}
 {531}{}{De quels équipements parles-tu ?}
 {532}{}{J'en ai marre de ces conneries. Je vais te faire bouffer du plomb...}
 {533}{}{Oh, mais tu m'as déjà TELLEMENT donné. Je me tire d'ici.}
-{540}{}{[T-Ray essuie la sueur de son corps.] Putain, poupée. Bon, d'accord, la Highwayman est à toi. Elle a aucun des équipements spéciaux que j'allais ajouter...}
+{540}{tray27}{[T-Ray essuie la sueur de son corps.] Putain, poupée. Bon, d'accord, la Highwayman est à toi. Elle a aucun des équipements spéciaux que j'allais ajouter...}
 {541}{}{<Huff-huff> De quels équipements... <Huff-huff> ... tu parles ?}
 {542}{}{J'en ai marre de ces... <Huff-huff> ... conneries. Je vais... [Respire bruyamment] ... te faire bouffer du plomb...}
 {543}{}{J'ai... <Huff-huff> ... ma voiture et je... <Huff-huff> ... veux plus que tu la touches. Je me... tire d'ici.}
-{550}{}{Bien sûr. Je peux améliorer le chargeur de la batterie, améliorer le moteur, nettoyer un peu l'intérieur, la faire reluire, mettre un fil de cuivre autour de la plaque d'immatriculation, et virer les trucs inutiles du coffre, pour l'agrandir. Le tout pour 500 jetons.}
-{551}{}{Tu sais quoi, je peux améliorer le chargeur de la batterie, améliorer le moteur, nettoyer un peu l'intérieur, la faire reluire, mettre un fil de cuivre autour de la plaque d'immatriculation, et virer les trucs inutiles du coffre, pour l'agrandir. Ca t'intéresse ? Je te la laisse pour 500 jetons.}
+{550}{tray28}{Bien sûr. Je peux améliorer le chargeur de la batterie, améliorer le moteur, nettoyer un peu l'intérieur, la faire reluire, mettre un fil de cuivre autour de la plaque d'immatriculation, et virer les trucs inutiles du coffre, pour l'agrandir. Le tout pour 500 jetons.}
+{551}{tray29}{Tu sais quoi, je peux améliorer le chargeur de la batterie, améliorer le moteur, nettoyer un peu l'intérieur, la faire reluire, mettre un fil de cuivre autour de la plaque d'immatriculation, et virer les trucs inutiles du coffre, pour l'agrandir. Ca t'intéresse ? Je te la laisse pour 500 jetons.}
 {552}{}{D'accord. Voilà 500 jetons.}
 {553}{}{Tu pourrais pas me la laisser pour 300 jetons ?}
 {554}{}{J'ai pas grand-chose sur moi. Pourrais-je te payer quand j'aurai plus de fric ?}
@@ -151,17 +151,17 @@
 {616}{}{En fait, j'aurais besoin de batteries tout de suite.}
 {617}{}{J'aurais besoin de batteries, mais tu sais quoi ? J'ai pas envie de payer avec des jetons... Tu ne serais pas intéressé par AUTRE CHOSE ?}
 {619}{}{Bon, très bien. A bientôt.}
-{630}{}{[Hausse les épaules.] Désolé, on n'a pas de batteries en ce moment... Reviens dans une semaine ou deux, peut-être qu'on en aura. Bon, mais ça nous empêche pas de faire des AFFAIRES...}
+{630}{tray33}{[Hausse les épaules.] Désolé, on n'a pas de batteries en ce moment... Reviens dans une semaine ou deux, peut-être qu'on en aura. Bon, mais ça nous empêche pas de faire des AFFAIRES...}
 {631}{}{Très bien.}
 {632}{}{Je regrette, seulement s'il s'agit d'affaires. A plus tard, T-Ray.}
 {640}{tray34}{Je t'ai déjà donné mon corps y a cinq minutes ! Tu veux me TUER ou quoi ?!}
 {641}{tray35}{Attends un peu...}
 {642}{}{Allez, j'ai besoin qu'on me redonne de la force et il y a que TOI qui peux faire ça.}
 {643}{}{Tant pis alors. Laisse tomber.}
-{650}{}{Nan, j'ai déjà un chien à nourrir et je cherche pas à monter un chenil. A en juger par les apparences, je vois rien qui vaille la peine que je perde mon temps. 500 jetons, c'est le prix à payer pour remettre la Highwayman sur son trente-et-un.}
+{650}{tray36}{Nan, j'ai déjà un chien à nourrir et je cherche pas à monter un chenil. A en juger par les apparences, je vois rien qui vaille la peine que je perde mon temps. 500 jetons, c'est le prix à payer pour remettre la Highwayman sur son trente-et-un.}
 {651}{}{Bon, très bien. Voilà 500 jetons.}
 {653}{}{Tu sais quoi ? J'en ai MARRE d'écouter tes conneries. Je vais te faire taire.}
-{660}{}{[Il t'arrête avant que tu aies tourné les talons.] Bon, attends un peu, poupée. J'ai pas dit que j'pouvais pas te donner de l'AMOUR. Passons aux choses sérieuses.}
+{660}{tray37}{[Il t'arrête avant que tu aies tourné les talons.] Bon, attends un peu, poupée. J'ai pas dit que j'pouvais pas te donner de l'AMOUR. Passons aux choses sérieuses.}
 {661}{tray38}{[Te regardant de la tête aux pieds :] Quand il faut y aller, faut y aller. Passons aux choses sérieuses.}
 {662}{}{Passons aux choses *sérieuses*.}
 {663}{}{Non, j'ai changé d'avis. Salut.}
@@ -174,12 +174,12 @@
 {691}{tray44}{T'en veux ENCORE ? Bon Dieu ! Tu refermes donc jamais tes jambes ?}
 {692}{tray45}{Bon...}
 {693}{}{Allez, j'ai besoin qu'on me remonte le moral et il y a que TOI qui sais faire ça.}
-{710}{}{[Il t'observe et fronce les sourcils.] Ouais, c'est ça. Je connais TOUS les lieutenants de Bishop et toi t'en fais pas partie. Sors d'ici avant que je perde mon calme.}
+{710}{tray46}{[Il t'observe et fronce les sourcils.] Ouais, c'est ça. Je connais TOUS les lieutenants de Bishop et toi t'en fais pas partie. Sors d'ici avant que je perde mon calme.}
 {711}{}{Mais, je SUIS l'un des lieutenants de Bishop. Bon, on peut faire affaire ou quoi ?}
 {712}{}{Je m'en vais, je m'en vais...}
 {720}{tray47}{[Ricane.] Ouais, on va en faire des affaires. J'espère pour toi que t'as pas de famille qui va te regretter...}
 {721}{}{J'espère pour toi que t'as de la famille qui pourra retrouver tous tes morceaux.}
-{730}{}{[T'observe.] T'es l'un des lieut'nants de Bishop ?!! Nan... Si c'était vrai, tu serais plus balaise, et t'aurais l'air un peu plus... [Il prend un air sceptique.] ... méchant.}
+{730}{tray48}{[T'observe.] T'es l'un des lieut'nants de Bishop ?!! Nan... Si c'était vrai, tu serais plus balaise, et t'aurais l'air un peu plus... [Il prend un air sceptique.] ... méchant.}
 {731}{}{[Il t'observe.] Tu es }
 {732}{}{Je le suis vraiment. Tu me provoques ?}
 {733}{}{Je m'appelle }
@@ -188,18 +188,18 @@
 {745}{tray50}{[Il Lève ses bras en faisant mine de se rendre.] Nan, nan, je me moquais gentiment de toi.}
 {746}{}{Parlons un peu de la voiture de M. Bishop.}
 {747}{}{La prochaine fois, fais gaffe à toi. Je me tire d'ici.}
-{755}{}{D'aaac, d'ac... Voilà ce que je te propose : on peut faire toutes les améliorations, l'astiquer et l'apporter tout de suite à M. Bishop. Le problème... [Il ricane et sourit.] ... c'est de déterminer le PRIX d'une Highwayman comme celle-ci...}
+{755}{tray51}{D'aaac, d'ac... Voilà ce que je te propose : on peut faire toutes les améliorations, l'astiquer et l'apporter tout de suite à M. Bishop. Le problème... [Il ricane et sourit.] ... c'est de déterminer le PRIX d'une Highwayman comme celle-ci...}
 {756}{}{Continue.}
 {757}{}{J'ai pas le TEMPS d'écouter tes conneries. Va droit au but.}
 {758}{}{T'as raison. On peut pas. Alors, écoute, j'emmène la voiture avec moi et M. Bishop te laissera continuer tes affaires ici.}
 {759}{}{J'ai pas le temps pour ça. Je me tire d'ici.}
-{770}{}{Je vois ça comme ça : cette Highwayman, probablement la dernière de son genre en état de fonctionnement, vaut au moins 3 000 jetons... mais tu sais quoi ? [Il te fait un clin d'oeil.] Je suis prêt à te la laisser pour 2700 jetons, vu son état. Bien sûr, il faut discuter des bénéfices en NATURE : privilèges du club, entrées gratuites...}
+{770}{tray52}{Je vois ça comme ça : cette Highwayman, probablement la dernière de son genre en état de fonctionnement, vaut au moins 3 000 jetons... mais tu sais quoi ? [Il te fait un clin d'oeil.] Je suis prêt à te la laisser pour 2700 jetons, vu son état. Bien sûr, il faut discuter des bénéfices en NATURE : privilèges du club, entrées gratuites...}
 {771}{}{2700 ? Marché conclu. Voilà.}
 {772}{}{M. Bishop est prêt à t'en offrir 1500 jetons.}
 {773}{}{2700 ? Non, non... M. Bishop t'en offre 900 jetons.}
 {774}{}{Je te fais une autre proposition. Je prends la voiture gratos et M. Bishop te laisse continuer tes affaires ici.}
 {775}{}{Je vais le dire à M. Bishop et je reviendrai te donner sa réponse.}
-{780}{}{[T-Ray te fait un clin d'oeil, puis sourit lentement au moment où tu lui donnes l'argent.] Bon, j'aime les marchés conclus vite faits bien faits. C'est un plaisir de traiter avec toi, un vrai plaisir... Bon, et à propos des avantages en nature... ?}
+{780}{tray53}{[T-Ray te fait un clin d'oeil, puis sourit lentement au moment où tu lui donnes l'argent.] Bon, j'aime les marchés conclus vite faits bien faits. C'est un plaisir de traiter avec toi, un vrai plaisir... Bon, et à propos des avantages en nature... ?}
 {781}{}{Tu devras discuter de ça avec M. Bishop. M. Bishop a une dernière requête : des batteries gratuites de ton magasin. C'est moi qui ferai ces livraisons.}
 {782}{}{Pour les autres avantages, tu devras en discuter avec M. Bishop lui-même. Je te conseille d'aller le voir armé et de te faire entendre sur ce qu'il te doit. Il ne respecte que les gens comme ça.}
 {783}{}{Tu devras discuter des avantages en nature avec M. Bishop. Au revoir.}
@@ -223,7 +223,7 @@
 {832}{}{Qu'est-ce que j'ai fait à Bishop pour mériter ça ? Hein ?}
 {834}{}{A ta place, j'en parlerais à M. Bishop. Oh... M. Bishop a une dernière requête : il veut des batteries gratuites de ton magasin. C'est moi qui ferai ces livraisons.}
 {835}{}{T'as sûrement fait quelque chose. Il t'aime pas tellement. C'était un plaisir de faire affaire avec toi.}
-{845}{}{Nan, nan, rien de tout ça ! Moi et M. Bishop, on partage le même point de vue, pas de problème. Il a été réglo avec moi et tu le lui diras, hein ? Mais... Heu... A propos des avantages en nature que j'ai mentionnés... ?}
+{845}{tray60}{Nan, nan, rien de tout ça ! Moi et M. Bishop, on partage le même point de vue, pas de problème. Il a été réglo avec moi et tu le lui diras, hein ? Mais... Heu... A propos des avantages en nature que j'ai mentionnés... ?}
 {846}{}{Tu devras discuter de ça avec M. Bishop. M. Bishop a une dernière requête : il veut des batteries gratuites de ton magasin. C'est moi qui ferai ces livraisons.}
 {847}{}{Pour les autres avantages, tu devras en discuter avec M. Bishop. Je te conseille d'aller le voir armé et de te faire entendre sur ce qu'il te doit. Il ne respecte que les gens comme ça.}
 {855}{tray61}{[Le sourire de T-Ray s'évanouit.] Bon... Bien sûr... Pas de problème.}
@@ -240,7 +240,7 @@
 {906}{}{Je peux voir ce que t'as en stock ?}
 {907}{}{Ben, j'en voudrais bien une, mais je ne veux pas payer pour ça. Je pourrais pas payer avec... AUTRE chose ?}
 {909}{}{Je vérifiais juste. A bientôt.}
-{915}{}{Des plaques à éperons ! Ouais, pour la prochaine fois que tu traverses le désert et que tu vois des connards que t'aimes pas ? Avec cette plaque, tu as la POSSIBILITE de les faire sortir de la route et de tout leur piquer. Qu'en penses-tu ? Tu la veux ?}
+{915}{tray66}{Des plaques à éperons ! Ouais, pour la prochaine fois que tu traverses le désert et que tu vois des connards que t'aimes pas ? Avec cette plaque, tu as la POSSIBILITE de les faire sortir de la route et de tout leur piquer. Qu'en penses-tu ? Tu la veux ?}
 {916}{}{Moi aimer, moi prendre.}
 {918}{}{Ca a l'air pas mal. Je prends.}
 {919}{}{Pas maintenant. Je suis ici pour les batteries gratuites de M. Bishop.}
@@ -264,3 +264,18 @@
 {5731}{}{ ?! J'ai entendu dire que }
 {5733}{}{. Tu me provoques ?}
 {6731}{}{ était un peu plus balaise, et avait l'air un peu plus... [Il prend un air sceptique.] ... méchant.}
+
+{2020}{tray15}{Mon pote, cette somme ne me permettrait même pas de changer de fringues, alors encore moins d'avis. Tu crois peut-être que les voitures valent pas cher.}
+{2021}{tray16}{Poupée, cette somme ne me permettrait même pas de changer de fringues, alors encore moins d'avis. Tu crois peut-être que les voitures valent pas cher.}
+{2022}{tray21}{TA voiture ? Mon pote, tu sais même pas de quoi tu parles. Cette Highwayman, c'était un bout de ferraille à l'abandon et devine quoi ? Maintenant, elle est à nous. Bien sûr, si ça te pose un PROBLEME, on peut le régler ici, maintenant...}
+{2023}{tray22}{TA voiture ? Poupée, tu sais même pas de quoi tu parles. Cette Highwayman, c'était un bout de ferraille à l'abandon et devine quoi ? Maintenant, elle est à nous. Bien sûr, si ça te pose un PROBLEME, on peut le régler ici, maintenant...}
+{2024}{tray23}{Holà, attends un peu ! *De la ferraille* ? *Elle pue le gecko* ? Mon pote, t'as pris trop de Jet ou quoi ? C'est une HIGHWAYMAN. Non seulement elle fonctionne, mais une fois réparée, elle va ronronner comme une bonne femme.}
+{2025}{tray24}{Holà, attends un peu ! *De la ferraille* ? *Elle pue le gecko* ? Poupée, t'as pris trop de Jet ou quoi ? C'est une HIGHWAYMAN. Non seulement elle fonctionne, mais une fois réparée, elle va ronronner comme une bonne femme.}
+{2026}{tray40}{Hé ! Le grand héros qui vient dans les parages de T-Ray ! Bienvenue, bienvenue... Ecoute... J'ai quelque chose qui pourrait t'intéresser pour ta bagnole... Si tu l'as encore.}
+{2027}{tray42}{Hé, ma jolie. Tu reviens te détendre avec Ray après avoir flanqué quelques dérouillées au monde ? Ecoute... J'ai quelque chose qui pourrait t'intéresser pour ta bagnole... Si tu l'as encore.}
+{2029}{tray54}{Mon pote, cette somme ne me permettrait même pas de changer de fringues ! Quoi, M. Bishop croit peut-être que les voitures ne valent rien ?!!}
+{2030}{tray55}{Poupée, cette somme ne me permettrait même pas de changer de fringues ! Quoi, M. Bishop croit peut-être que les voitures ne valent rien ?!!}
+{2031}{tray56}{Neuf cen... Attends, tu rigoles ?!! Arrête tes conneries ! C'est une HIGHWAYMAN. Ils en font PLUS des comme ça, tu vois ? Y'a d'AUTRES familles qui sont prêtes à payer le prix si ce gripsou de Bishop ne la veut pas...}
+{2032}{tray57}{Neuf cen... Eh poupée, tu rigoles ?!! Arrête tes conneries ! C'est une HIGHWAYMAN. Ils en font PLUS des comme ça, tu vois ? Y'a d'AUTRES familles qui sont prêtes à payer le prix si ce gripsou de Bishop ne la veut pas...}
+{2033}{tray58}{[T-Ray s'interrompt d'un coup. Pendant une seconde, tu penses qu'il va t'attaquer, mais il se détend.] Mon pote, c'est pas un cadeau. Qu'est-ce que j'ai fait à Bishop pour mériter ça ? Hein ?}
+{2034}{tray59}{[T-Ray s'interrompt d'un coup. Pendant une seconde, tu penses qu'il va t'attaquer, mais il se détend.] Poupée, c'est pas un cadeau. Qu'est-ce que j'ai fait à Bishop pour mériter ça ? Hein ?}

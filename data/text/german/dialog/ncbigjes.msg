@@ -234,3 +234,6 @@
 {1291}{}{Na schön. Bist du am Kauf von Sklaven interessiert?}
 {1621}{}{Gut... also in Ordnung. Ich werde es tun.}
 {5268}{}{?!! Dann KOMM, UND HOL'S DIR, DU FETTES A...}
+
+{1335}{bgjes19}{(Sieht dich prüfend an.) Ich... kenne dich nicht, aber ich werde dich... anhören. (Wischt Schweiß von seiner Stirn.) Du hast Sklaven zu verkaufen?}
+{1680}{bgjes68}{Das habe ich gehört. (Nickt respektvoll.) Du hast es... gut gemacht. Mein Vertrauen in dich hat sich gelohnt. Hier ist... dein Geld. Fünfhundert... Chips. Und... Rüstung und eine Waffe, die dir vielleicht... nützlich sein könnte.}

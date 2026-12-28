@@ -49,9 +49,9 @@
 {148}{}{Je regrette.}
 {149}{danbh17}{Je te déteste ! Tout le monde te déteste ! Va mourir ! [Sanglots...]}
 {150}{}{J'ai trouvé une lettre sur le corps de ta femme. Elle indique qu'elle a pu être impliquée dans une conspiration visant à exterminer les mutants des Collines Brisées.}
-{151}{}{Oh mon Dieu ! Je... Je n'y crois pas... Ce n'est pas... [Profond soupir...] J'imagine que ça pourrait être vrai. Elle avait l'air de détester les mutants et les Goules. Je n'ai jamais compris pourquoi.}
+{151}{danbh15}{Oh mon Dieu ! Je... Je n'y crois pas... Ce n'est pas... [Profond soupir...] J'imagine que ça pourrait être vrai. Elle avait l'air de détester les mutants et les Goules. Je n'ai jamais compris pourquoi.}
 {152}{}{Quoi qu'il en soit, tu devrais envisager que les meurtriers pourraient ne pas s'arrêter à ta femme. Si elle était impliquée, tu pourrais l'être aussi.}
-{153}{}{Tu veux dire que ma vie aussi est en danger ? Oh mon Dieu ! Tu as peut-être raison. J'entends souvent des bruits dehors la nuit. Des chuchotements et des pas.}
+{153}{danbh16}{Tu veux dire que ma vie aussi est en danger ? Oh mon Dieu ! Tu as peut-être raison. J'entends souvent des bruits dehors la nuit. Des chuchotements et des pas.}
 {154}{}{Je te conseille de partir. Fais attention à toi. Bonne chance.}
 {155}{danbh18}{Merci infiniment pour ton aide. Je ne resterai pas ici plus longtemps que nécessaire.}
 {156}{}{Tu as prévenu Dan du meurtre de sa femme.}

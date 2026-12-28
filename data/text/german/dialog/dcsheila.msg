@@ -48,7 +48,7 @@
 {198}{}{OK. Tschüss}
 {199}{}{Es war gut.}
 {200}{}{Wiedersehn.}
-{201}{}{Ich habe schon schlechte Nummern geschoben, aber ich finde fast, dass du mir nach der noch
+{201}{shela11}{Ich habe schon schlechte Nummern geschoben, aber ich finde fast, dass du mir nach der noch
  was schuldig bist.}
 {202}{}{Ich meine, du warst das Geld ohnehin nicht wert.}
 {203}{}{Ich werd dir fehlen.}
@@ -74,5 +74,5 @@
 {223}{shela17}{Komm mit.}
 {224}{shela25}{Hey Kumpel, Hände weg von der Ware.}
 {225}{shela26}{Hör auf, ich lasse mich nicht wie ein Spielzeug benutzen.}
-{230}{}{Ich habe ja schon einige schlechte Nummern geschoben, aber das muss wohl die mieseste
+{230}{shela15}{Ich habe ja schon einige schlechte Nummern geschoben, aber das muss wohl die mieseste
  aller Zeiten gewesen sein.}

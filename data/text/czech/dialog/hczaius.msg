@@ -122,3 +122,5 @@
 {407}{}{Taky doufám. Mám další otázky.}
 {408}{}{Já taky. Nashle.}
 {1130}{}{!}
+
+{2118}{zaius5}{No, tak doufám, že se ti bude v Broken Hills líbit. Jasnì. No, jmenuju se Zaius. Teï když jsme se pøedstavili... máš šikovné ruce? Máme tu takovej problém s èistièkou vzduchu ve spodním podlaží dolu a bohužel nemáme díly na to, abysme to spravili a ani ochrannou výstroj, kterou bysme se chránili pøed radonem, který se tam hromadí.}

@@ -15,7 +15,7 @@
 {114}{bhead11}{Ich bin sicher, diese steinefressenden Ameisen werden jeden Moment da sein und mich fressen.}
 {115}{bhead12}{"Ein großer Steinkopf sein! Die Welt sehn!" Was für ein Mist.}
 {116}{bhead13}{Es ist mir schleierhaft, wie ich hier in der Wüste gelandet bin.}
-{117}{}{Ich weiß immer noch nicht, wieso ich hier in der Wüste stehn muss während dieser andere Kopf im Dorf rumsteht.}
+{117}{bhead14}{Ich weiß immer noch nicht, wieso ich hier in der Wüste stehn muss während dieser andere Kopf im Dorf rumsteht.}
 {118}{bhead15}{Ich mein, er wird verehrt und gesäubert und angebetet...und ich muss den ganzen Tag auf Sand starren.}
 {119}{bhead16}{Die Jungs auf der Osterinsel haben's echt gut.}
 {120}{bhead17}{Stonehenge hat bestimmt viel mehr Besucher als ich.}

@@ -118,3 +118,8 @@
 {1221}{}{?}
 {1222}{}{. Comment vont les affaires ?}
 {1246}{}{ ? Les gens te traitent-ils bien ? As-tu besoin de quelque chose ?}
+
+{1302}{cw3}{Excellent!}
+{1306}{cw16}{Hé ! Comment ça va? Les gens te traitent-ils bien ? As-tu besoin de quelque chose ?}
+{1307}{cw17}{Hé, tous mes remerciements pour avoir trouvé qui a tué Richard. Je te dois beaucoup, et la famille Wright paie toujours ses dettes. Puis-je faire quelque chose pour toi ?}
+{1308}{cw24}{[Le jeune homme te regarde de haut en bas.] Alors, maintenant... [Il ricane, puis crache sur tes pieds.] rends-toi donc utile, lèche ça ! Espèce de pourriture !}

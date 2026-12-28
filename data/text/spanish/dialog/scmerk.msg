@@ -173,3 +173,6 @@
 {272}{}{Has recuperado los papeles del doctor Henry.}
 {300}{merk86}{¿Dónde diablos crees que vas?! Inténtalo otra vez y te voy a patear el culo.}
 {301}{merk87}{Yo lo advertí!}
+
+{2200}{merk59}{Cierto. Ha estado demasiado aburrido por aquí. Es hora de un poco de un uno-a-uno en el sótano. Vamos, Lenny, quiero verte matar a éste. tipo.}
+{2201}{merk60}{Cierto. Ha estado demasiado aburrido por aquí. Es hora de un poco de un uno-a-uno en el sótano. Vamos, Lenny, quiero verte matar a éste. chica.}

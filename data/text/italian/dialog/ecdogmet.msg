@@ -1,7 +1,7 @@
 {100}{}{Vedi un cane dall'aria cattiiiiiva.}
 {101}{}{Vedi Dogmeat.}
 {102}{}{Vedi Dogmeat.}
-{103}{dogmt1}{Il cane guaisce sommessamente quando vede l'abito da Abitante del Vault. Sembra che voglia venire con te.}
+{103}{dogmt1}{Il cane guaisce sommessamente quando vede la tuta del Vault. Sembra che voglia venire con te.}
 {104}{}{-Fischia-}
 {105}{}{Fosse tu potere venire co' me se io ha piu' spazzio.}
 {106}{}{Uh-uh, cagnolino. Tu stare.}
@@ -38,9 +38,9 @@
 {137}{}{Ehi, amico, che stai facendo al mio cane?}
 {138}{dogmt7}{Grrrrr....}
 {139}{}{(Forse posso farmi seguire da Dogmeat in maniera diversa...)}
-{150}{dogmt8}{Uff! Uff!}
-{200}{}{Here boy, I got something for you! Let's see somebody mess with you now! (You place the K-9 Kevlar on Dogmeat.)}
-{201}{}{Is the armor weighting you down, boy? Here, let's take that thing off. (You remove the K-9 Kevlar from Dogmeat.) }
-{300}{dogmt9}{*Frustata*}
-{301}{dogmt10}{Awooooooooooo! *frustata*}
+{150}{dogmt8}{Woof! Woof!}
+{200}{}{Ehi ragazzo, ho qualcosa per te! Vediamo chi avra' il coraggio di darti fastidio ora! (Metti il K-9 Kevlar su Dogmeat.)}
+{201}{}{L'armatura ti appesantisce, ragazzo? Vieni, togliamola. (Rimuovi il K-9 Kevlar da Dogmeat.) }
+{300}{dogmt9}{*Guaisce*}
+{301}{dogmt10}{Awooooooooooo! *guaisce*}
 {1110}{dogmt6}{Il cane divora ingordamente il contenuto della scatola di cibo per cani e poi ti guarda speranzoso.}

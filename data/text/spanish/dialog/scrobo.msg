@@ -37,11 +37,11 @@
 {1200}{dogr2}{¿Rowf? <boing> ¿Raggy?}
 {1300}{dogr3}{<click> whimper.}
 {1400}{dogr8}{¡How-woooo! <click-click> ¡How-wooo!}
-{1500}{}{¡Ee-bee-dee-bee-ee-bee-dee-bee!}
-{1600}{}{Sí, lo dejaré a un lado.}
-{1700}{}{Arf-arf proximidad cercana.}
-{1800}{}{Arf-arf proximidad media.}
-{1900}{}{Arf-arf proximidad lejana.}
+{1500}{dogr9}{¡Ee-bee-dee-bee-ee-bee-dee-bee!}
+{1600}{dogr10}{Sí, lo dejaré a un lado.}
+{1700}{dogr11}{Arf-arf proximidad cercana.}
+{1800}{dogr12}{Arf-arf proximidad media.}
+{1900}{dogr13}{Arf-arf proximidad lejana.}
 {2000}{dogr14}{.whirrrrr... No soy un perrito.}
 {2100}{dogr32}{¡GRRR-ROWF!}
 {2200}{dogr4}{¡Woof! Wo-wo-wo-<click>¿woof?}

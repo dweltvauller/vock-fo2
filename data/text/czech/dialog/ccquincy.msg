@@ -22,7 +22,7 @@
 {121}{quin5}{Kvùli svojí velikosti se vejdou jen do hangáru nebo venku. Rozumíš?}
 {122}{}{Hmm... jo.}
 {123}{}{Hmm, jasnì. Rozumím.}
-{124}{}{Hmm... no, já sice mám kopie tìch plánù, ale nemùu je dát kdejakımu pobudovi, kterej si o nì øekne. Na co je chceš?}
+{124}{quin6}{Hmm... no, já sice mám kopie tìch plánù, ale nemùu je dát kdejakımu pobudovi, kterej si o nì øekne. Na co je chceš?}
 {125}{}{Mít na jih pøátele co je moc potøebovat.}
 {126}{}{Hmm... no...}
 {127}{}{Mám dole na jihu pár pøátel, kteøí po nich moc touí.}
@@ -30,8 +30,8 @@
 {129}{quin7}{Tak dole na jihu... do prdele! Máme tu špeha! Stráe! Poplach!}
 {130}{}{Jejda.}
 {131}{}{A do prdele. Tak tohle se mi nepovedlo.}
-{132}{}{Ty jsi asi trochu pomalejší, e jo? No, neøíkají vám poskoci jen tak bez dùvodu. Podívej, Einsteine, nemùu ti ty plány dát jen tak bez povolení, rozumíš? Take se vra zpátky za tím, kdo tì sem poslal, a pìknì si od nìj pøines písemnı potvrzení.}
-{133}{}{Podívej, Einsteine, nemùu ti ty plány dát jen tak bez povolení. Rozumíš? Take se vra zpátky za tím, kdo tì sem poslal, a pìknì si od nìj pøines písemnı potvrzení.}
+{132}{quin8}{Ty jsi asi trochu pomalejší, e jo? No, neøíkají vám poskoci jen tak bez dùvodu. Podívej, Einsteine, nemùu ti ty plány dát jen tak bez povolení, rozumíš? Take se vra zpátky za tím, kdo tì sem poslal, a pìknì si od nìj pøines písemnı potvrzení.}
+{133}{quin9}{Podívej, Einsteine, nemùu ti ty plány dát jen tak bez povolení. Rozumíš? Take se vra zpátky za tím, kdo tì sem poslal, a pìknì si od nìj pøines písemnı potvrzení.}
 {134}{}{Dobøe, já jít.}
 {135}{}{Ne, zaprvé já tì zastøelit, zadruhé najít plány a pak... k sakru, co následovat po dvojka?}
 {136}{}{Fajn, máš to mít.}
@@ -41,7 +41,7 @@
 {140}{}{Eh, ne.}
 {141}{}{Jo, pøesnì on.}
 {142}{}{Ne, myslím, e se nejmenoval Raul.}
-{143}{}{Zatracenì! Víš, Raul by ztratil i svoji hlavu, kdyby mu ji tak pevnì nepøišili k prdeli. Sráè jeden! To je u potøetí v tomhle ètvrtletí, kdy ty plány ztratil! A teï u ani nemá odvahu na to, aby za mnou pøišel a øekl si o nì sám? Fajn, jsou támhle ve skøíni. Jo a a mu je doneseš, øekni tomu sráèovi, e bych ho rád vidìl.}
+{143}{quin11}{Zatracenì! Víš, Raul by ztratil i svoji hlavu, kdyby mu ji tak pevnì nepøišili k prdeli. Sráè jeden! To je u potøetí v tomhle ètvrtletí, kdy ty plány ztratil! A teï u ani nemá odvahu na to, aby za mnou pøišel a øekl si o nì sám? Fajn, jsou támhle ve skøíni. Jo a a mu je doneseš, øekni tomu sráèovi, e bych ho rád vidìl.}
 {144}{}{Díky.}
 {145}{quin12}{Zase zpátky? U máš to potvrzení?}
 {146}{quin13}{Zase ty? Co to bude tentokrát?}

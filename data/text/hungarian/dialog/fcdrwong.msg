@@ -72,7 +72,7 @@
 {204}{wong20}{Correct. Nor did anyone ask you to retrieve the subject. You did that and brought it here of your own volition. Now the stolen subject has been returned to its rightful owners, and we thank you for it.}
 {205}{}{That's nice, but I found it, so if you want it back, then it's going to cost you.}
 {206}{wong21}{I don't have time for this... Guards!}
-{207}{}{[The man looks like he is about to yell, then calms down.] Fine. Here is $500. More than enough for something
+{207}{wong22}{[The man looks like he is about to yell, then calms down.] Fine. Here is $500. More than enough for something
  that always belonged to us. Now leave, I'm a busy man.}
 {208}{}{Pleasure doing business with you. Bye.}
 {209}{}{Ó, a fenébe!}
@@ -165,3 +165,6 @@
 {600}{}{You eliminate Dr. Sheng for the Shi.}
 {601}{}{You deliver the plant sample to Dr. Wong.}
 {602}{}{You assassinate Dr. Wong.}
+
+{1151}{wong13}{Az egy emberi lép? La Chou ezt nem említette! Ennek ellenére, a hírvivõ kíméletlensége miatt, azt hiszem, a megállapodáshoz fogom tartani a feleket. Kísérleteket fogok végezni azon a lépen.}
+{1152}{wong14}{Az egy emberi lép? La Chou ezt nem említette! Mondja el a barátjának, hogy holnapig jöjjön érte, és akkor örömmel visszaadom. Remélem, megtalálja a módját, hogy idõben visszakerüljön a testébe.}

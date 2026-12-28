@@ -104,7 +104,7 @@
 {203}{}{I'll go ask them, then.}
 {204}{zaius40}{Azt kell mondjam, hogy egész tûrhetõen. Persze... mehetnének jobban is.}
 {205}{}{Heh. Kösz az infót.}
-{206}{}{Well, as the mutants are not only getting old and senile -- the gas keeps them young, or
+{206}{zaius41}{Well, as the mutants are not only getting old and senile -- the gas keeps them young, or
  something -- I'd have to say things are pretty good. I mean, we don't want to kill everyone, and as
  far as I can tell, the humans don't think too poorly of us. 'Course, that's not including the humans
  from the other places around here... now those are some bastards.}
@@ -125,3 +125,5 @@
 {407}{}{Én is remélem. Lenne pár kérdésem.}
 {408}{}{Én is. Viszlát!}
 {1130}{}{. menet!}
+
+{2118}{zaius5}{Hát, remélem, jól fogod érezni magad itt Broken Hillsben. Rendben. Nos, a nevem Zaius. Most pedig, hogy bemutatkoztunk... jó a kézügyességed? Van egy kis gond ugyanis a légtisztító berendezéssel a bánya alsó szintjén, de sajnos nincs hozzá megfelelõ alkatrészünk, sem védõruhánk, ami megvédjen minket az odalent szétterjedt radongáztól.}

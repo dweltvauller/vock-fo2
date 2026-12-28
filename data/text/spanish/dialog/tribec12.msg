@@ -16,7 +16,7 @@
 {122}{}{Oh, él está bien. Yo le dije a esperar aunque tengo algunas cosas que hacer.}
 {123}{}{Lo siento, pero está muerto.}
 {124}{chief7}{[Sulik y la tribu del jefe de intercambiar saludos.] Me da gran placer ver Sulik de nuevo. El bonespirits me dijo que había caído en problemas. Pero lo de su hermana, Kurisu?}
-{125}{}{Es bueno saber que Sulik está bien. Estábamos preocupados de que él se metió en problemas. Así, su hermana que aún falta?
+{125}{chief8}{Es bueno saber que Sulik está bien. Estábamos preocupados de que él se metió en problemas. Así, su hermana que aún falta?
  Ella es también un miembro de nuestra tribu.}
 {126}{chief9}{[Él frunce el ceño y fuma su pipa en silencio por un largo tiempo. Sólo cuando se considere la posibilidad de salir. Finalmente habla.] El espíritu era fuerte con Sulik. Siempre he pensado, que un día podrían tomar mi lugar. Ahora, puedo ver a los espíritus tenía otros planes para Sulik. Pero lo de su hermana, Kurisu?}
 {127}{}{Fue capturado por traficantes de esclavos. He ofrecido Sulik asistencia en la localización de ella. ¿Sabe usted algo que podría ayudar en la búsqueda?}

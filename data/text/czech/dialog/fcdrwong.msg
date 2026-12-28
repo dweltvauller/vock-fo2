@@ -72,7 +72,7 @@
 {204}{wong20}{Správnì. A také vás o to nikdo nežádal. Bylo to jen z vaší vlastní vùle. Nyní bude ukradený jedinec navrácen svým právoplatným majitelùm a za to vám dìkujeme.}
 {205}{}{To je sice hezké, ale já ho našel, takže jestli ho chcete zpìt, tak vás to bude nìco stát.}
 {206}{wong21}{Na tohle nemám èas...stráže!}
-{207}{}{(Vypadá to, že zaène øvát, ale poté se uklidní.) Fajn. Tady je $500. Více než adekvátní cena za nìco, co nám odjakživa patøilo. A teï odejdìte, mám práci.}
+{207}{wong22}{(Vypadá to, že zaène øvát, ale poté se uklidní.) Fajn. Tady je $500. Více než adekvátní cena za nìco, co nám odjakživa patøilo. A teï odejdìte, mám práci.}
 {208}{}{Bylo mi potìšením s tebou obchodovat. Nashle.}
 {209}{}{A do prdele!}
 {210}{}{Jdeme na to!}
@@ -164,3 +164,6 @@
 {600}{}{Podaøilo se ti zlikvidovat Dr. Shenga pro Shi.}
 {601}{}{Podaøilo se ti pøedat vzorek rostliny Dr. Wongovi.}
 {602}{}{Podaøilo se ti zavraždit Dr. Wonga.}
+
+{1151}{wong13}{To je lidská slezina? To mi Lao Chou neøekl! Hmm, v tom pøípadì na ní budu místo toho provádìt pokusy.}
+{1152}{wong14}{To je lidská slezina? To mi Lao Chou neøekl! Øeknìte vašemu kamarádovi, aby se pro ni bìhem zítøka stavil a já mu ji rád vrátím zpìt. Jenom doufám, že najdete zpùsob, jak mu ji voperovat vèas zpátky.}

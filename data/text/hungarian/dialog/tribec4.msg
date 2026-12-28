@@ -52,8 +52,8 @@
 {410}{SHAM4}{Ah! Dammit! Get out of here! Go!}
 {411}{}{Huh-huh! Bu-bye!}
 {420}{}{I told you before, Simple One, go on and leave me be.}
-{500}{}{You've given me the courage I need to serve this village. I can't thank you enough.}
-{501}{}{I will forever be in your debt.}
+{500}{sham25}{You've given me the courage I need to serve this village. I can't thank you enough.}
+{501}{sham26}{I will forever be in your debt.}
 {600}{SHAM16}{Thank you for helping us rescue Serin. I gave him some herbs to help him rest and ease his pain. He should be back up and about after a couple days.}
 {601}{}{That's good to hear. Anything else I can do?}
 {602}{}{I'm glad Serin will make it. Take care.}
@@ -62,7 +62,7 @@
 {612}{}{Looks like today's your lucky day. I already have what you're looking for right here. Take em, they're yours.}
 {613}{}{Sorry, but I'm far too busy to go gallivanting through the woods, gathering herbs for you.}
 {614}{}{Why such an exact amount?}
-{620}{}{Because, I'm very... particular about things. It's all about balance, certain numbers... [He frowns.] Look, I
+{620}{SHAM18}{Because, I'm very... particular about things. It's all about balance, certain numbers... [He frowns.] Look, I
  don't expect you to understand, but that's just the way I am. I need five Xander Roots and three Broc Flowers, no more,
  no less. Will you help me?}
 {630}{SHAM19}{Have you obtained the items I need?}
@@ -72,5 +72,5 @@
 {641}{}{Köszönöm. Viszlát.}
 {1000}{}{You relieve the Tribe's Shaman of his troubles.}
 {2000}{}{You deliver the herbs to the Shaman.}
-{3000}{}{I knew you were a great hero all along... The spirits told me so.}
-{3001}{}{I'm glad my healing powders protected you from the Enclave.}
+{3000}{sham27}{I knew you were a great hero all along... The spirits told me so.}
+{3001}{sham28}{I'm glad my healing powders protected you from the Enclave.}

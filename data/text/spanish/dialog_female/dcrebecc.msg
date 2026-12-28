@@ -29,7 +29,7 @@
 {225}{rbcca26}{No estoy de buen humor. ¿Qué quieres?}
 {226}{rbcca27}{¿Ya has vuelto? Supongo que querrás una copa?}
 {240}{rbcca28}{Claro, guapa.}
-{241}{rbcca29}{¿Qué es lo que quieres saber?}
+{241}{rbcca29}{¿Qué te gustaría saber?}
 {242}{rbcca30}{Me encantaría.}
 {243}{rbcca31}{Por supuesto.}
 {244}{rbcca32}{Claro.}
@@ -170,3 +170,8 @@
 {573}{}{No me sorprendería.}
 {580}{rbcca84}{Así que, ¿tú también eres una cobarde? Ya me lo figuraba.}
 {581}{}{...}
+{1230}{rbcca92}{Aléjate de ahí ahora mismo.}
+{1231}{rbcca93}{No vuelvas a tocarla.}
+{1232}{rbcca94}{¡Atrás!}
+{1233}{rbcca95}{Deja la puerta tranquila.}
+{1234}{rbcca96}{¿Qué crees que estás haciendo?}

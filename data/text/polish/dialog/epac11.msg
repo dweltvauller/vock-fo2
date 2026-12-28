@@ -1,0 +1,98 @@
+{100}{}{Widzisz sier¿anta Kota Julesa.}
+{101}{}{Widzisz dobrze wygl¹daj¹cego czarnego mê¿czyznê o ostrych rysach twarzy. Porusza siê dumnie, z ci¹g³ym wyrazem zadowolenia na twarzy.}
+{200}{}{[Podchodz¹c do komory kriogenicznej, widzisz smuk³ego, nagiego, czarnego mê¿czyznê skulonego na pod³odze.
+ Jego muskularne cia³o wci¹¿ dr¿y od lodowato zimnej wody. Kiedy podchodzisz do niego zwraca siê w twoja stronê.]}
+{201}{}{Kim jesteœ?}
+{210}{CAT3}{[Wstaje i otrz¹sa siê z wody jak dzikie zwierze, mê¿czyzna patrzy na ciebie i siê uœmiecha, ods³aniaj¹c dziwnie zaostrzone przednie zêby.]
+ Kim ja jestem? Kim ty jesteœ? Wygl¹dasz jak w³óczêga, ciê¿ko uzbrojony w³óczêga!}
+{211}{CAT4}{[Wstaje i otrz¹sa siê z wody jak dzikie zewrze, mê¿czyzna patrzy na ciebie i siê uœmiecha, ods³aniaj¹c dziwnie zaostrzone przednie zêby.]
+ Kim ja jestem. Jestem sier¿ant Jules, najlepiej wygl¹daj¹cy ¿o³nierz w tej bazie, piêkna!}
+{212}{}{Jestem }
+{213}{}{. A, jak ty masz na imiê?}
+{214}{}{Nie b¹dŸ taki zarozumia³y. A tak w ogóle co to za miejsce?}
+{215}{}{Rozumiem. Có¿, sier¿ancie Jules, co tu siê dzieje?}
+{216}{}{Jakim cudem ¿yjesz? Doktor mówi³, ¿e jest jedynym ocala³ym.}
+{220}{CAT5}{Jestem sier¿ant Jules, ale mo¿esz nazywaæ mnie Kot. Jestem najszybszym i najlepiej wygl¹daj¹cym ¿o³nierzem w tej bazie.}
+{221}{}{Ta, jasne, cokolwiek powiesz. Mów lepiej co wiesz o tym miejscu?}
+{230}{}{Masz na myœli Doktora C? Jak móg³ o mnie zapomnieæ? Cholera, sam pomaga³ stworzyæ to dzie³o sztuki. [Pokazuje na swoje cia³o.]}
+{231}{}{Ta, jasne, cokolwiek powiesz. Mów lepiej co wiesz o tym miejscu?}
+{232}{}{Pewnie chodzi o innego Doktora. Wiêc, co siê tutaj dzieje?}
+{240}{CAT6}{Z tego co wiem, to jakaœ placówka rz¹dowa. Robi¹ wszelkiego rodzaju tajne eksperymenty. Ale...[Rozgl¹da siê po pokoju.] strasznie tu cicho. Gdzie s¹ wszyscy?}
+{241}{}{Mo¿e to byæ dla ciebie szok, ale by³eœ zamro¿ony przez ponad wiek. Œwiat nie jest ju¿ taki jakim go pamiêtasz. Spad³y bomby i Ziemia ucich³a. Spo³eczeñstwo ci¹gle stara siê odbudowaæ z popio³ów.}
+{250}{CAT7}{[Sier¿ant Jules patrzy na ciebie z podniesion¹ brwi¹.] Mówisz serio? Czyli jednak to zrobili. Cholera. Chyba mia³em szczêœcie, ¿e przenieœli mnie z wojska tutaj.}
+{251}{}{Wiêc by³eœ w wojsku?}
+{260}{CAT8}{Ta. By³em ekspertem od broni energetycznej. Jestem te¿ ca³kiem zwinny. W wojsku by³em ledwie rok, kiedy przeniesiono mnie tutaj. Szkoda, ¿e nie zobaczê ju¿ nigdy moich przyjació³. Chcia³bym siê po¿egnaæ.}
+{261}{}{Przykro mi.}
+{262}{}{Wspó³czujê straty, ale musisz ¿yæ dalej. Pogr¹¿anie siê w rozpaczy do nik¹d nie prowadzi.}
+{270}{CAT9}{Ta, jak nam wszystkim. Ale co ja mam teraz robiæ?}
+{271}{CAT10}{Chyba masz racjê. Ale co ja mam teraz robiæ?}
+{272}{}{Có¿, przyda³ by mi siê ktoœ do pomocy. Przy³¹cz siê do mnie?}
+{273}{}{Muszê ju¿ iœæ. ¯yczê szczêœcia.}
+{280}{CAT12}{Hmm, czemu nie! Poka¿ê ci, ¿e Kot ci¹gle ma to coœ.}
+{281}{}{Brzmi nieŸle. Ruszajmy.}
+{282}{}{Jasne.}
+{290}{CAT11}{Nie martw siê starym mn¹. Znajdê miejsce dla siebie. A teraz zejdŸ mi z drogi.}
+{291}{}{[KONIEC]}
+{300}{}{Wiêc, jak skoñczy³eœ w tej komorze kriogenicznej? I co jest z twoimi zêbami?}
+{301}{CAT14}{By³em stra¿nikiem w jednym z laboratoriów genetycznych. Kombinowali coœ z DNA ludzi i kotów? Myœlê, ¿e próbuj¹c zrobiæ po³¹czenie najlepszych cech obu gatunków. I tutaj ja siê pojawiam.
+ [Kot uœmiecha siê ukazuj¹c bogate uzêbienie.] Potrzebowali ochotnika do tego eksperymentu. Coœ dla zwiadowców i tym podobnych, coœ co mia³o uczyniæ cz³owieka zrêczniejszym i bardziej elastycznym. Odpowiada³o mi to. Dosta³em zastrzyk, straci³em przytomnoœæ, nastêpne co pamiêtam to, ¿e obudzi³em siê ju¿ z tymi zêbami i czu³em siê... ostrzejszy? Jak drapie¿nik.}
+{302}{}{Mów dalej.}
+{303}{CAT15}{Okaza³o siê, ¿e eksperyment nie przebiega³ jak zaplanowali, a cokolwiek we mnie wstrzyknêli nie dzia³a³o najlepiej. Nie wiem co mieli na myœli, czu³em siê lepiej ni¿ kiedykolwiek. Ale oni zdecydowali, ¿e wrzuc¹ mnie do zamra¿arki, do czasu a¿ wymyœl¹ co ze mn¹ zrobiæ.}
+{304}{}{A potem mi uda³o siê ciebie rozmroziæ. Wygl¹da na to, ¿e jesteœ moim d³u¿nikiem.}
+{305}{CAT16}{Ta, jestem uratowany. W rewan¿u mogê uratowaæ twoje poczucie stylu, ma³po.}
+{306}{}{Ma³po? I kto to mówi. Mam doœæ s³uchania ciebie na dzisiaj.}
+{310}{}{Skoro by³eœ w wojsku, to mo¿e móg³byœ mnie czegoœ nauczyæ?}
+{311}{CAT17}{Móg³ bym, na temat broni ciê¿kiej i energetycznej. A teraz musisz pamiêtaæ ¿eby...}
+{312}{}{[Dalej.]}
+{313}{CAT18}{No i ju¿. To powinno ci pomóc stopiæ mutanty wchodz¹ce ci w drogê.}
+{314}{}{Dziêkujê.}
+{390}{CAT13}{Mo¿esz mnie ju¿ ze sob¹ zabraæ?}
+{391}{}{Ruszajmy.}
+{392}{}{Nie, jeszcze nie.}
+{400}{CAT25}{Potrzebujesz czegoœ?}
+{401}{CAT26}{W czym Kot mo¿e ci pomóc?}
+{402}{CAT27}{Tak?}
+{410}{CAT39}{Co chcesz wiedzieæ?}
+{411}{CAT41}{Có¿, jestem wyszkolony jak ka¿dy ¿o³nierz. Karabiny, pistolety, pistolety maszynowe i tym podobne. Ale preferujê broñ laserow¹. Maj¹ klasê! Ale jeœli dasz mi kastet albo jedn¹ z tych rêkawic wspomaganych, to rzucê siê na ka¿dego platfusa zanim ten zd¹¿y siê zorientowaæ co go walnê³o!}
+{421}{CAT38}{A co jest nie tak?}
+{422}{CAT35}{W porz¹dku. Os³aniam twoje ty³y.}
+{423}{CAT36}{Dla mnie bomba.}
+{424}{CAT37}{I tak lepiej mi siê pracuje solo.}
+{430}{CAT32}{Nie mam zbyt du¿o cierpliwoœci, wiêc wracaj szybko.}
+{431}{CAT33}{Nie jestem fanem czekania. Niech ci to nie zajmie zbyt d³ugo.}
+{440}{CAT23}{Wyruszamy?}
+{441}{CAT24}{Najwy¿szy czas.}
+{450}{CAT43}{Dobrze znowu byæ w ruchu. Moje nogi musz¹ siê ruszaæ.}
+{451}{CAT44}{Najwy¿szy czas zrobiæ coœ znowu razem.}
+{460}{CAT40}{Pewnie, i tak wygl¹da³a jak gówno. Masz mo¿e coœ niebieskiego?}
+{470}{CAT34}{Ok, ale to jest moja b³yszcz¹ca rzecz. Nie zabieraj mi jej, bo bêdê ciê musia³ zastrzeliæ.}
+{480}{CAT28}{Czujê siê... œwietnie.}
+{481}{CAT29}{Tylko kilka zadrapañ, nie ma o co siê martwiæ.}
+{482}{CAT30}{W wojsku widzia³em gorsze rany.}
+{483}{CAT31}{Wo³aj medyka. Schodzê, i to szybko.}
+{484}{cat50}{Wszystko siê ze mnie wylewa...}
+{490}{CAT19}{Jezu, ale morda. Wyszed³eœ, ¿eby siê wymeldowaæ. Spadam st¹d.}
+{491}{CAT20}{Dziecino, aleœ ty paskudna. Spadam st¹d.}
+{500}{CAT42}{Nie zrozum mnie Ÿle, dobrze jest siê trzymaæ w kupie, ale ty trochê przeginasz. Wróæ jak bêdzie z tob¹ mniej ludzi.}
+{501}{CAT21}{Nie zrozum mnie Ÿle, dobrze jest siê trzymaæ w kupie, ale ty trochê przeginasz. Wróæ jak bêdzie z tob¹ mniej ludzi. A kiedy ty bêdziesz robiæ miejsce, ja poszukam jakichœ ubrañ. [Rozgl¹da siê, Kot Jules zauwa¿a szafkê, otwiera i zagl¹da do œrodka.] To naprawdê nie w moim stylu, ale chyba bêdzie musia³o wystarczyæ. [Szybko siê ubiera.] Jak skoñczysz daj znaæ.}
+{510}{cat51}{Zjad³em nieœwie¿¹ rybê, albo coœ? Czujê siê struty.}
+{520}{cat52}{Mam wra¿enie jakbym siê topi³. Jestem napromieniowany.}
+{530}{cat53}{Jak mo¿esz spodziewaæ siê, ¿e bêdê pracowa³ na pe³nych obrotach z t¹ z³aman¹ koñczyn¹?}
+{540}{cat54}{Kto wy³¹czy³ œwiat³a? Myœlê, ¿e jest coœ nie tak z moimi oczyma.}
+{600}{cat55}{Niektórzy mog¹ twierdziæ, ¿e jestem p³ytki. Mo¿e i jestem, ale mam niez³y ty³ek.}
+{601}{cat56}{W wojsku zawsze by³o, "Kot, zrób to. Kot, zrób tamto." Co ja, pies jestem?}
+{602}{cat57}{[œpiewa] 'Sprawiasz ¿e stajê siê oniemia³y, oniemia³y... [œpiewa]}
+{700}{cat58}{PANIENKI! Panienki, nie wszystkie naraz, proszê!}
+{710}{cat59}{Mam nosa do k³opotów, a teraz ryczy jak syrena alarmowa przed atakiem atomowym!}
+{720}{cat60}{Kopalnia Z£OTA? To tu wykopuj¹ te b³yszcz¹ce rzeczy?}
+{730}{cat61}{Myœla³em, ¿e nie bêdziemy ju¿ tu wracaæ?}
+{800}{cat62}{Mam doœæ przem¹drza³ych schizów! Nie moglibyœmy siê pozbyæ tego ma³ego idioty?}
+{810}{cat63}{Co z t¹ koœci¹, Neandertalu?}
+{820}{cat64}{Przynajmniej nie skoñczy³em jak TY, Lenny!}
+{830}{cat65}{Przynajmniej nie skoñczy³em jak TY, Marcus!}
+{2900}{CAT22}{Najpierw muszê siê ubraæ. [Rozgl¹da siê, Kot Jules zauwa¿a szafkê, otwiera ja i zagl¹da do œrodka.]
+ To naprawdê nie w moim stylu, ale chyba musi wystarczyæ. [Szybko siê ubiera.] W porz¹dku, mo¿emy ruszaæ.}
+{2901}{}{[KONIEC]}
+{5000}{CAT2}{[Wstaje i otrz¹sa siê z wody jak dzikie zwierze, kiedy na ciebie patrzy, nagle jego oczy otwieraj¹ siê coraz szerzej i zaczyna ³apaæ oddech.]}
+{5001}{}{[KONIEC]}
+{5002}{}{O cholera!}

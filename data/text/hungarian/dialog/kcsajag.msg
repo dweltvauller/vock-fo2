@@ -92,7 +92,7 @@
 {301}{}{Kösz, lenne még kérdésem.}
 {302}{}{Azt hiszem, ez minden, amit tudnom kell. Ellenben szükségem lenne még valamire.}
 {303}{}{Most egyelõre ennyi. Ég veled!}
-{310}{}{There are a couple of settlements nearby. There are some tribals northwest of us -- but I 'spose
+{310}{sajag28}{There are a couple of settlements nearby. There are some tribals northwest of us -- but I 'spose
  you know about them. (smiles) Then there's the Den a few days southeast of here -- that's the closest --
  and there's a mining town called Redding quite a ways to the southeast.}
 {320}{sajag29}{Nincs túl sok kereskedõ a városban. Csak Vic, aki így hirtelen eszembe jutott. A város keleti felében van a háza. Háború elõtti cuccokkat árul Rejtekben és valami törzsnek szintén. Már jóideje nem láttam.}
@@ -103,7 +103,7 @@
 {342}{}{Azt hiszem, mégsem akarok veled kereskedni.}
 {343}{}{Kapcsolataid vannak Rejtekben. Biztos tudsz jobb árakat is mutatni.}
 {350}{sajag33}{Azt mondják, hogy bogárszerû, embernagyságú lények járkálnak az éjszakában és brahminokat tépnek széjjel. Csak Torr látta õket istenigazából. Félelmetes, mi?}
-{360}{}{Some say that there's a gigantic rat, the size of a Corvega, that rules over all the rats over
+{360}{sajag34}{Some say that there's a gigantic rat, the size of a Corvega, that rules over all the rats over
  in Trapper Town, west of here. They say that it lives in an old mine underneath Trapper Town and
  that all the other rats bring it any shiny objects that they find. (licks his lips) Mmm, shiny baubles.}
 {370}{sajag35}{Nos, a várostól nyugatra van egy kanyon. Néhány hónapja erõs fény jött onnan és állatok kezdtek eltûnni. Nyomok vezetnek be a kanyonba, de kifelé már nem. Kísérteties, mi? Néhányan még fura nyikorgó hangot is hallottak visszhangozni a kanyon falairól.}

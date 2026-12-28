@@ -2,8 +2,7 @@
 {101}{}{Vedi Metzger, il Mastro Schiavista.}
 {150}{}{Metzger e' il capo della Gilda degli Schiavisti.}
 {200}{metzg1}{La pagherai per questo.}
-{210}{}{What the fuck do you want? This is the Slaver's Guild, not some safe
- house for you fucking jetheads.}
+{210}{metzg2}{Che cosa cazzo vuoi? Questa e' la Gilda degli Schiavisti e non e' il posto adatto per i fottuti sballati di jet come te.}
 {211}{metzg3}{Che cosa diavolo vuoi, brutta troia? Questa e' la Gilda degli Schiavisti e non un fottuto bordello.}
 {212}{metzg4}{Che cosa diavolo vuoi, troia? Questa e' la Gilda degli Schiavisti e non un fottuto bordello.}
 {213}{metzg5}{Stai cominciando a farmi incazzare. Che cosa diavolo vuoi, adesso?}
@@ -44,17 +43,17 @@
 {259}{}{Posso entrare a far parte della gilda?}
 {260}{}{Cosa puoi dirmi a proposito della vostra gilda?}
 {261}{}{Vorrei partecipare ad un rastrellamento di schiavi.}
-{262}{}{Nulla. Arrivederci.}
+{262}{}{Lascia perdere. Ciao.}
 {263}{}{ vuole fare male.}
 {264}{}{Na.}
-{265}{}{I was looking over the slaves you got back there, but you see, I have very, uh...*selective* tastes, and none of
- them are quite what I'm looking for. Are these all the slaves you have to offer?}
+{265}{}{Stavo guardando gli schiavi che hai la' dietro, ma vedi, ho gusti molto, ehm...*selettivi*, e nessuno di
+ loro e' proprio quello che cerco. Sono tutti gli schiavi che hai da offrire?}
 {270}{metzg25}{Credi di potercela fare? Io non prendo il primo venuto... E che cazzo. Se sgarri, ti liquido all'istante. Dovrai farti fare un tatuaggio sulla fronte che ti identifichi come schiavista. E' permanente, percio' niente ripensamenti.}
 {271}{metzg26}{E cosi' il nostro gentile fiorellino e' tornato... Hai cambiato idea, allora? Hai deciso di farti fare quel tatuaggio?}
 {272}{metzg27}{Si', perche' no? Non hai bisogno di molto cervello per partecipare ad un raid. Tanto, se sgarri, ti liquido all'istante. Se pensi di potercela fare dovrai farti fare un tatuaggio sulla fronte che ti identifichi come schiavista.}
 {273}{}{Cominciamo.}
 {274}{}{Devo pensarci su. Tornero'.}
-{275}{}{Meglio di no. Addio.}
+{275}{}{Meglio di no. Ciao.}
 {276}{}{Uya! [annuisci]}
 {277}{}{No no no no no!}
 {285}{metzg28}{Che cosa cazzo pensi che sia? Questa e' una gilda schiavista. Io mi occupo della compravendita di schiavi.}
@@ -66,7 +65,7 @@
 {301}{}{Sembra divertente. Come faccio a partecipare?}
 {302}{}{Ho un'altra domanda.}
 {303}{}{Oh, okay. Ciao.}
-{310}{metzg30}{Chi l'avrebbe mai detto? Non hai nemmeno gridato. Sono fiero di te... e a dirla tutta, quel tatuaggio ti sta proprio bene. Fammi un fischio quando sei pronto per il tuo primo raid.}
+{310}{metzg30}{Chi l'avrebbe mai detto? Non hai nemmeno pianto. Sono fiero di te... e a dirla tutta, quel tatuaggio ti sta proprio bene. Fammi un fischio quando sei pronto per il tuo primo raid.}
 {311}{}{Grazie. Ciao.}
 {312}{}{Sono pronto anche subito.}
 {313}{}{Me uccide ORA!}
@@ -74,7 +73,7 @@
 {320}{metzg31}{Due dei miei uomini ti porteranno a poca distanza dai tuoi obiettivi. La tua paga si basera' sul numero di schiavi che avrai catturato, ma cerca di coprire le spalle anche ai tuoi compagni. Se qualcuno rimane ucciso, la tua paga verra' ridotta drasticamente.}
 {321}{metzg32}{Cazzo, abbiamo razziato tutto il razziabile. Adesso dobbiamo aspettare che qualche tribu' di primitivi ritorni in zona. Forse dovremmo cominciare ad allevarli.}
 {322}{metzg33}{Mi spiace, tu proprio non funzioni. Troppe perdite, e questi sono affari. Ho bisogno di farli, i soldi, non di perderli.}
-{323}{metzg34}{D'accordo. Sono pronto.}
+{323}{metzg34}{D'accordo. Sono pronti.}
 {324}{metzg35}{Bene, puoi partire subito.}
 {325}{metzg36}{Muoviti.}
 {326}{metzg37}{Bene. Torna da me quando avrai finito.}
@@ -86,13 +85,13 @@
 {350}{metzg39}{Una volta che sara' cominciata la marchiatura degli schiavi, puoi anche tornare, se vuoi. E' necessario un addestramento speciale, per cui non provare a catturare gli altri da solo. Puoi fare tutto quello che vuoi, purche' le tue azioni non danneggino la merce.}
 {351}{}{Okay.}
 {352}{}{Ah-a.}
-{360}{metzg40}{Ah, certo. E' piuttosto carina. Ti daro' }
-{361}{metzg41}{Mi pare in salute. Potrei togliertelo dai piedi per, oh, diciamo }
+{360}{metzg40}{Ah, si'. E' piuttosto carina. Ti daro' }
+{361}{metzg41}{Si', non e' male. Potrei anche toglierlo dalle tue mani per, uh... diciamo $}
 {362}{metzg42}{Fottuto idiota. Cosa diavolo ti fa pensare che io possa volere indietro quell'imbecille? Ci ha impiegato secoli solo per riparare una dannata ricetrasmittente! Una ricetrasmittente! Tientelo. Non lo voglio piu' vedere qui in giro a spaccare qualcos'altro.}
-{363}{metzg43}{Non so, questo mi pare un tantino troppo pelle e ossa... e' intelligente, dici? Forse potrebbe valere qualcosa. Ti daro' }
-{364}{metzg44}{Questo sembra proprio essere un buon combattente. Hmm... }
-{365}{metzg45}{Un altro primitivo. E questo sembra pure un fenomeno da baraccone. Tuttavia, sembra forte e questo aspetto potrebbe dargli un valore extra. }
-{366}{}{Che ne diresti se ti vendessi qualcos'altro?}
+{363}{metzg43}{Non so, questo mi pare un tantino troppo pelle e ossa... e' intelligente, dici? Forse potrebbe valere qualcosa. Ti daro' $}
+{364}{metzg44}{Questo sembra proprio essere un buon combattente. Hmm... $}
+{365}{metzg45}{Un altro primitivo. E questo sembra pure un fenomeno da baraccone. Tuttavia, sembra forte e questo aspetto potrebbe dargli un valore extra. $}
+{366}{}{Che ne diresti se ti vendessi qualcun altro?}
 {367}{}{Beh, allora vorrei farti un'altra domanda.}
 {368}{}{Okay.}
 {369}{}{Bene.}
@@ -105,10 +104,10 @@
 {390}{metzg48}{Beh, non sprecare il mio fottuto tempo, allora. Torna a trovarmi quando avrai qualcuno da vendermi.}
 {391}{}{Ho un'altra domanda da farti.}
 {392}{}{Okay. Ciao.}
-{400}{metzg49}{Cosa diavolo le e' saltato in testa, cosi' all'improvviso? Ho dato a quella puttanella una possibilita' proprio poco tempo fa. Non pensavo che avesse le palle per provarci.}
+{400}{metzg49}{Cosa diavolo le e' saltato in testa, cosi' all'improvviso? Ho dato a quella puttanella una possibilita' tempo fa. Non pensavo che avesse le palle per provarci.}
 {401}{}{Di cosa stai parlando?}
 {402}{}{Devo prenderlo come un si'?}
-{410}{metzg50}{Oh, non giocare con me. So esattamente cosa sta progettando di fare. Poco tempo fa le ho dato una possibilita' e non l'ha accettata, ma se adesso pensa di potercela fare...}
+{410}{metzg50}{Oh, non giocare con me. So esattamente cosa sta progettando di fare. Tempo fa le ho dato una possibilita' e non e' stata all'altezza, ma se adesso pensa di potercela fare...}
 {411}{}{Allora, e' okay?}
 {420}{metzg51}{Beh, le avevo detto che l'offerta sarebbe rimasta aperta. Se lei pensa finalmente di poterlo battere e crede di essere piu' brava di lui a controllare la mia roba...}
 {421}{}{Beh?}
@@ -117,15 +116,15 @@
 {431}{}{Un'altra domanda, per favore.}
 {432}{}{Okay, grazie.}
 {440}{metzg53}{Che cosa cazzo mi chiedi? Ti sembro forse un fottuto... oh, aspetta. Probabilmente stai cercando Vic, giusto?}
-{441}{metzg54}{E' lui quello 'specializzato' in tecnologia dei vault. O almeno cosi' dice lui. E' di mia proprieta', adesso. Non va da nessuna parte.}
+{441}{metzg54}{E' lui quello 'specializzato' in tecnologia dei Vault. O almeno cosi' dice lui. E' di mia proprieta', adesso. Non va da nessuna parte.}
 {442}{}{Cosa mi puoi dire di lui?}
 {443}{}{Si', e' lui.}
 {444}{}{Posso vederlo?}
 {445}{}{Perche' lo trattieni qui?}
 {446}{}{Okay, grazie. Ci vediamo.}
-{455}{metzg55}{Quello stronzo - mi ha venduto una ricetrasmittente che, a suo dire, mi avrebbe permesso di intercettare certe trasmissioni. Beh, non lo faceva. L'ho beccato mentre cercava di sgattaiolare fuori citta' prima che me ne accorgessi. Madornale errore. Nessuno puo' fregarmi. E' fortunato ad essere ancora vivo. }
-{456}{metzg56}{Come ti ho gia' detto, deve prima riparare una cosa. Dopo di che... vedremo. }
-{457}{metzg57}{Beh, finalmente e' riuscito a far funzionare quella dannata radio, ma questo non vuol dire che lo lascero' andar via cosi' facilmente. }
+{455}{metzg55}{Quello stronzo - mi ha venduto una ricetrasmittente che, a suo dire, mi avrebbe permesso di intercettare certe trasmissioni. Beh, non lo faceva. L'ho beccato mentre cercava di sgattaiolare fuori citta' prima che me ne accorgessi. Madornale errore. Nessuno puo' fregarmi. E' fortunato ad essere ancora vivo.}
+{456}{metzg56}{Come ti ho gia' detto, deve prima riparare una cosa. Dopo di che... vedremo.}
+{457}{metzg57}{Beh, finalmente e' riuscito a far funzionare quella dannata radio, ma questo non vuol dire che lo lascero' andar via cosi' facilmente.}
 {458}{metzg58}{Ha pur sempre cercato di fottermi.}
 {459}{}{Posso vederlo?}
 {460}{}{Di che tipo di trasmissioni stai parlando?}
@@ -138,7 +137,7 @@
 {485}{metzg60}{Quelle provenienti dall'Enclave e da New... ehi. Cazzo te ne frega? Questioni di affari. Ho bisogno di sapere se c'e' qualcuno che cerca di fottermi. Questo e' tutto quello che ti serve sapere.}
 {486}{metzg61}{Fatti gli affari tuoi.}
 {487}{}{Okay.}
-{495}{metzg62}{Certo, ma ti costera' }
+{495}{metzg62}{Certo, ma ti costera' $}
 {496}{metzg63}{$}
 {497}{}{Non possiamo metterci d'accordo in un altro modo?}
 {498}{}{Okay. Ecco.}
@@ -160,10 +159,10 @@
 {543}{metzg71}{Ecco i tuoi soldi, }
 {544}{metzg72}{$}
 {545}{metzg73}{Bene, stavolta sono }
-{546}{metzg74}{Non e' stata molto dura, no? La prossima volta niente errori. Ecco }
+{546}{metzg74}{Non e' stata molto dura, no? La prossima volta niente errori. Ecco $}
 {547}{metzg75}{$}
 {548}{metzg76}{E dai! }
-{549}{metzg77}{Ricorda: guarda le spalle agli altri schiavisti e uccidi solo gli schiavi ostili. Ecco }
+{549}{metzg77}{Ricorda: guarda le spalle agli altri schiavisti e uccidi solo gli schiavi ostili. Ecco $}
 {550}{metzg78}{Solo }
 {551}{metzg79}{Hai intenzione di fare soldi o no? Mi stai facendo incazzare. Quanto potra' mai essere difficile? Adesso prendi i tuoi }
 {552}{metzg80}{Quale cazzo e' il tuo problema? Non guadagni un cazzo, stavolta. Siamo qui per fare soldi, non per cazzeggiare.}
@@ -172,7 +171,7 @@
 {555}{}{Grazie.}
 {556}{}{Ug.}
 {570}{metzg81}{Dannata troia, era la tua prima volta? Ma certo che era la tua prima volta.}
-{571}{metzg82}{Dannata ragazza, era la tua prima volta?}
+{571}{metzg82}{Accidenti, ragazza, era la tua prima volta?}
 {572}{metzg83}{Non male, credo.}
 {573}{metzg84}{Niente male... magari potremmo farlo ancora, in un'altra occasione.}
 {574}{metzg85}{Cazzo! Che... soldi spesi bene.}
@@ -183,7 +182,7 @@
 {620}{metzg88}{Beh, sono felice che tu sia riuscito a tornare.}
 {621}{}{Si', e' stato un raid molto duro.}
 {622}{}{Grazie. Le cose si sono messe piuttosto male, laggiu'.}
-{623}{}{Agra Moo ne!}
+{623}{}{Agra Mu' ne!}
 {630}{metzg89}{Oh, vuoi dei soldi? Vuoi essere pagato?}
 {631}{}{Yah.}
 {632}{}{Ugh.}
@@ -191,7 +190,7 @@
 {641}{}{Mi dispiace! Io non volevo - cioe'... Ugh?}
 {642}{}{Uh, oh.}
 {650}{metzg91}{Oh, non preoccuparti. Credo proprio mi sia rimasta un po' di generosita' per pagarti - o meglio, per ri-pagarti. Ragazzi, e' giorno di paga.}
-{651}{metzg92}{Oh, non preoccuparti. Credo proprio sicuro mi sia rimasta un po' di generosita' per pagarti - o meglio, per ri-pagarti. Ragazzi, fate fuori questa troia.}
+{651}{metzg92}{Oh, non preoccuparti. Credo proprio mi sia rimasta un po' di generosita' per pagarti - o meglio, per ri-pagarti. Ragazzi, fate fuori questa troia.}
 {652}{}{Oops.}
 {653}{}{Garaka!}
 {654}{}{Uh... Grassie?}
@@ -209,55 +208,55 @@
 {701}{}{Uh, gli darei un avvertimento?}
 {702}{}{Ecco. Lascia che te lo mostri. [attacca]}
 {703}{}{Gliela farei pagare.}
-{710}{metzg97}{Davvero la pensi cosi'? Sicuro? Non saprei. Io stavo pensando a qualcosa di piu'... permanente. [con un ghigno demoniaco, Metzger guarda le sue guardie e fa un cenno con la testa.]}
+{710}{metzg97}{Davvero la pensi cosi'? Sicuro? Non saprei. Io stavo pensando a qualcosa di piu'... permanente. [Con un ghigno demoniaco, Metzger guarda le sue guardie e fa un cenno con la testa.]}
 {711}{}{Cosa?}
 {712}{}{Oh, capperi...}
 {720}{metzg98}{Sono felice che siamo d'accordo su questo punto. [Metzger guarda le sue guardie.] Ragazzi, e' giorno di paga.}
 {721}{}{Uh...}
-{730}{metzg99}{Si'. E' davvero un peccato. Questa persona sembra proprio che non capisca, ma penso che tra un po' lo fara'. [vedi Metzger fare un piccolo cenno con la mano ai suoi uomini.] Si comincia.}
+{730}{metzg99}{Si'. E' davvero un peccato. Questa persona sembra proprio che non capisca, ma penso che tra un po' lo fara'. [Vedi Metzger fare un piccolo cenno con la mano ai suoi uomini.] Si comincia.}
 {731}{}{Oh, davvero?}
 {732}{}{Uh-oh.}
 {740}{metzg100}{Si', temo che questi incidenti capitino piuttosto spesso da queste parti. Infatti, temo che ne accadra' un altro tra pochissimo. [Metzger sorride e fa un cenno con la testa ai suoi uomini.]}
 {741}{}{Fatevi sotto!}
-{742}{}{Non c'e' un altro modo per risolvere la questione, vero?}
+{742}{}{Non ho via d'uscita, vero?}
 {750}{metzg101}{Oh, ma questo sara' divertente. Credimi.}
 {751}{}{Fottiti.}
 {752}{}{Uh, okay.}
-{800}{}{Hai ucciso il leader della Gilda degli Schiavisti.}
-{900}{metzg102}{What you see is what you get. If you don't like my merchandise, then get the fuck out of my face and stop wasting my time.}
-{901}{}{Uh, sorry. Let me ask you something else then.}
-{902}{}{Right. I think I'll go then.}
-{903}{}{Actually, I think I'm going to waste *you* and your whole sick fucking operation.}
-{910}{}{This is all I've got in stock here, you picky fuck, but I've always got new merchandise coming in from my other slave camp.
- Maybe if you check back later, I'll have something that tickles your fancy -- but they're mostly ignorant tribals that all look the
- fucking same, so if that's not your thing, you might be shit outta luck.}
-{911}{}{Look, this might be an unusual request, but I'd really like to get first dibs on any new merchandise you got. Is there some
- way I could go check out the stock at your other camp? Of course, I'd be willing to pay a premium price.}
-{912}{}{Alright, I'll keep checking back then.}
-{913}{metzg104}{Good, but next time do me a favor and don't waste my time unless you've got actual business to discuss.}
-{914}{}{Premium price, huh? Now you're talking my kinda language. We usually handle sales here, but I suppose an exception could be made,
- as long as you're serious. I'll tell you how to get there, but you better keep it to your fucking self. I swear, if you turn out to be a
- spy for them fucking Rangers, I'll hunt you down and skin you alive. [You listen to his directions, and note the Slaver Camp's location in your Pip-Boy.]}
-{915}{}{Got it. Let me ask you something else.}
-{916}{}{Thanks. I'll be on my way now. Bye.}
+{800}{}{Hai ucciso il capo della Gilda degli Schiavisti.}
+{900}{metzg102}{Quello che vedi e' quello che ottieni. Se non ti piace la mia merce, togliti dal cazzo e smettila di farmi perdere tempo.}
+{901}{}{Uh, scusa. Lascia che ti chieda qualcos'altro, allora.}
+{902}{}{Giusto. Allora vado.}
+{903}{}{In realta', penso che faro' fuori *te* e tutto il tuo schifoso giro.}
+{910}{metzg103}{E' tutto quello che ho in magazzino qui, schizzinoso del cazzo, ma ho sempre nuova merce in arrivo dal mio altro campo schiavi.
+ Forse se torni piu' tardi, avro' qualcosa che stuzzica la tua fantasia -- ma sono per lo piu' tribali ignoranti che sembrano tutti
+ uguali, quindi se non e' roba per te, ti attacchi al cazzo.}
+{911}{}{Senti, potrebbe essere una richiesta insolita, ma vorrei davvero avere la precedenza su qualsiasi nuova merce che hai. C'e' un modo
+ per andare a controllare le scorte nel tuo altro campo? Naturalmente, sarei disposto a pagare un prezzo maggiorato.}
+{912}{}{Va bene. Ripassero' piu' tardi.}
+{913}{metzg104}{Bene, ma la prossima volta fammi un favore e non farmi perdere tempo a meno che tu non abbia affari concreti da discutere.}
+{914}{metzg105}{Prezzo maggiorato, eh? Ora parli la mia lingua. Di solito gestiamo le vendite qui, ma suppongo si possa fare un'eccezione,
+ purche' tu sia serio. Ti dico come arrivare la', ma tienilo per te, cazzo. Te lo giuro, se risulta che sei una
+ spia di quei maledetti Ranger, ti daro' la caccia e ti scortichero' vivo. [Ascolti le sue indicazioni e annoti la posizione del Campo degli Schiavisti nel tuo Pip-Boy.]}
+{915}{}{Capito. Lascia che ti chieda qualcos'altro.}
+{916}{}{Grazie. Ora vado. Ciao.}
 {1360}{}{$ per lei. Che ne dici?}
 {1361}{}{?}
 {1363}{}{.}
 {1364}{}{.}
 {1365}{}{?}
 {1496}{}{.}
-{1540}{}{$. Un lavoro niente male.}
+{1540}{}{$. Un cazzo di bel lavoro.}
 {1541}{}{$. Sei stato grande. Continua cosi'.}
 {1542}{}{.}
-{1543}{}{, }
-{1544}{}{$. Non c'e' molto da sorridere, ma non potevi pretendere di piu'.}
-{1545}{}{$. Un lavoro ben fatto.}
+{1543}{}{. $}
+{1544}{}{ non sono da buttar via, ma piu' di cosi' non si poteva fare.}
+{1545}{}{$. Bel lavoro.}
 {1546}{}{.}
-{1547}{}{$? Non male.}
+{1547}{}{? Non male.}
 {1548}{}{$? Puoi fare di meglio.}
 {1549}{}{.}
 {1550}{}{$! Pietoso! Rimettiti in riga o ti caccio.}
 {1551}{}{$ e sparisci.}
 {2540}{}{.}
 {2543}{}{.}
-{15401}{}{$. Un lavoro niente male, }
+{15401}{}{$. Un cazzo di bel lavoro, }

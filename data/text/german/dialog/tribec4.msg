@@ -52,9 +52,9 @@
 {410}{SHAM4}{Ah! Verdammt nochmal! Mach, dass du hier verschwindest! Hau ab!}
 {411}{}{Höh-höh! Tschössi!}
 {420}{}{I told you before, Simple One, go on and leave me be.}
-{500}{}{You've given me the courage I need to serve this village. I can't thank you enough.}
-{501}{}{Ich stehe tief in deiner Schuld.}
-{600}{}{Danke, dass du Serin gerettet hast. Ich hab ihn ein paar Kräuter zum mildern der Schmerzen gegeben.
+{500}{sham25}{You've given me the courage I need to serve this village. I can't thank you enough.}
+{501}{sham26}{Ich stehe tief in deiner Schuld.}
+{600}{SHAM16}{Danke, dass du Serin gerettet hast. Ich hab ihn ein paar Kräuter zum mildern der Schmerzen gegeben.
  Ihn sollte es in ein paar Tagen wieder besser gehen.}
 {601}{}{Schön zu hören. Gibt es noch irgend etwas, dass ich tun kann?}
 {602}{}{Ich bin sicher, dass es Serin schafft. Pass auf dich auf.}
@@ -63,7 +63,7 @@
 {612}{}{Ich helfe gern. Alle Zutaten, die du brauchst habe ich bei mir.}
 {613}{}{Tut mir leid, aber ich bin wirklich zu beschäftigt, um im Wald Kräuter für dich zu sammeln.}
 {614}{}{Warum genau diese Menge?}
-{620}{}{Weil ich sehr...viel Erfahrung in solchen Sachen habe. Ist alles eine Sache der Balance gewisser Zahlen... [Er runzelt die Stirn.]
+{620}{SHAM18}{Weil ich sehr...viel Erfahrung in solchen Sachen habe. Ist alles eine Sache der Balance gewisser Zahlen... [Er runzelt die Stirn.]
  Ich glaub nicht, dass du das verstehen würdrst, aber so ist es nun mal so. Ich brauche Fünf Xander Wurzeln und drei Broc Blumen, nicht
  mehr und nicht weniger. Wirst du mir nun helfen?}
 {630}{SHAM19}{Hast du alles was ich brauche?}
@@ -73,5 +73,5 @@
 {641}{}{Danke. Tschüss.}
 {1000}{}{Du hast den Schamanen dieses Stammes von seinen Sorgen befreit.}
 {2000}{}{Du hast die Kräuter dem Schamanen abgeliefert.}
-{3000}{}{Ich weiß, dass du ein Held bist...die Geister haben es mir gesagt.}
-{3001}{}{Ich freue mich, dass mein Heilpulver dich vor der Enclave geschützt hat.}
+{3000}{sham27}{Ich weiß, dass du ein Held bist...die Geister haben es mir gesagt.}
+{3001}{sham28}{Ich freue mich, dass mein Heilpulver dich vor der Enclave geschützt hat.}

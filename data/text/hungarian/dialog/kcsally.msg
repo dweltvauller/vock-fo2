@@ -7,7 +7,7 @@
 {204}{sally2}{Szép próbálkozás egy idiótától, de nem szeretem az ilyeneket a házamban. Takarodj! Sicc, sicc!}
 {205}{sally3}{Tudom, hogy törzsbéli vagy, meg minden, de ez egy fürdõház, nem budi. Tünjé' el, mielõtt kidobatlak!}
 {206}{sally4}{Tudom, hogy a fiaim összeálltak már sok szerencsétlennel, de te vagy eddig a legrosszabb. Nem tudom elhinni, hogy cserben hagytad õket. Takarodj a szemem elõl!}
-{210}{}{My name's Sally Dunton, but mostly they call me Big Nose Sally. I'm the owner of this here
+{210}{sally5}{My name's Sally Dunton, but mostly they call me Big Nose Sally. I'm the owner of this here
  bathhouse. We have a whole houseful of special, attended baths for you to pick from.}
 {211}{}{Miféle különleges, segédeket felvonultató fürdõkrõl van szó?}
 {212}{}{Nahát, Sally, én csak egy közönséges fürdõt szerettem volna. Nincsen pezsgõfürdõtök, ugye?}

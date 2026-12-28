@@ -214,3 +214,10 @@
 {709}{buck78}{Déjanos en paz.}
 {710}{buck75}{Sí, lo que sea, tribal. Sólo mejor que te metas en tus asuntos.}
 {800}{}{He encontrado un montón de partes de insecto en la cabaña en la área de pastoreo. ¿Sabéis qué pueden ser?}
+
+{2200}{buck16}{Vale, este es el asunto. Necesitamos ayuda para, eh, arrebatarle algunos brahmines a ese idiota de Torr. No deberías tener problemas en hacerlo. Tan sólo se trata de apartarle de ellos. ¿Qué dices? ¿Listo para ir?}
+{2202}{buck61}{Cuando Torr aparezca, tienes que alejarle de aquí durante un rato. Puedes hablar con él o dejarle inconsciente. Pero no le mates o harás que todo el pueblo entre en cólera. Mientras lo haces, nosotros nos llevamos a los brahmines. Reúnete con nosotros en nuestra tienda mañana por la mañana y te daremos tu recompensa.}
+{2203}{buck63}{Nadie nos está vigilando. Somos muy cuidadosos con eso. Tan solo estás acojonado, ¿no es eso? Maldita cobarde. ¡Ahora vuelve al trabajo y deshazte de ese idiota de Torr!}
+{2204}{buck64}{Nadie nos está vigilando. Somos muy cuidadosos con eso. Tan solo estás acojonado, ¿no es eso? Maldita cobarde. Cuando el idiota de Torr llegue aquí, será mejor que te libres de él.}
+{2205}{buck67}{Saludos, tribal. Soy Chuck Dunton.}
+{2206}{buck68}{Saludos, tribal. Soy Buck Dunton.}

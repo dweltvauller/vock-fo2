@@ -32,7 +32,7 @@
 {131}{STARK7}{Puis-je t'aider, citoyen ?}
 {132}{STARK8}{Que veux-tu ?}
 {133}{}{Ouais !}
-{134}{}{Dégage !}
+{134}{}{[S'en aller en traînant les pieds]}
 {135}{}{Qui es-tu ?}
 {136}{}{Rien, je ne voulais pas déranger.}
 {137}{STARK9}{Viens avec moi, mon garçon. MAINTENANT !}
@@ -232,7 +232,7 @@
 {331}{}{D'accord... As-tu un autre travail pour moi ?}
 {332}{}{Super. J'aurais d'autres questions...}
 {333}{}{Merci. C'est un plaisir de faire des affaires avec toi.}
-{334}{}{Ouais, en fait... J'ai besoin de quelqu'un qui pourrait se rendre en RNC. Dernièrement, j'ai entendu dire que la République renforçait ses forces militaires. Que ce soit vrai ou pas, j'ai besoin de quelqu'un pour établir un itinéraire détaillé conduisant en RNC et me faire un rapport.}
+{334}{STARK81}{Ouais, en fait... J'ai besoin de quelqu'un qui pourrait se rendre en RNC. Dernièrement, j'ai entendu dire que la République renforçait ses forces militaires. Que ce soit vrai ou pas, j'ai besoin de quelqu'un pour établir un itinéraire détaillé conduisant en RNC et me faire un rapport.}
 {335}{}{Pas de problème. C'est comme si c'était fait.}
 {336}{}{Simplement aller en RNC et revenir ?}
 {337}{}{Laisse tomber. J'ai d'autres questions à te poser...}
@@ -260,7 +260,7 @@
 {359}{STARK93}{Oui, citoyen. Que voulais-tu savoir ?}
 {360}{STARK94}{Comme quoi ?}
 {361}{}{Hep-Hep Schlep-Bep.}
-{362}{}{Dégage !}
+{362}{}{[S'en aller en traînant les pieds]}
 {363}{}{T'as un problème, sergent ?}
 {364}{}{C'est toi qui a flanqué en l'air le bar de Cassidy ?}
 {365}{}{As-tu entendu parler d'un domestique du nom de Joshua ?}
@@ -332,3 +332,9 @@
 {1224}{STARK50}{C'est vrai, cela veut dire qu'ils ne seront plus une menace ?}
 {1251}{}{En fait, je les ai déjà neutralisés. J'ai convaincu leur guide de ne plus les aider dans les montagnes. Ils n'en sortiront jamais sans lui.}
 {1422}{}{Eh bien, je suis d'accord. Ils seront mieux ainsi. Au revoir.}
+
+{7700}{STARK75}{S'ils continuent à empoisonner nos nappes phréatiques, nous serons forcés de prendre des mesures militaires. Tu acceptes ce travail ou pas ?}
+{7701}{STARK76}{Je veux voir à quel point la fusion de la centrale a endommagé la zone. Tu acceptes ce travail ou pas ?}
+{7702}{STARK77}{Nous serons peut-être forcés de prendre des mesures militaires contre eux à l'avenir, surtout s'ils recommencent à empoisonner notre nappe phréatique. Tu acceptes ce travail ou pas ?}
+{7703}{STARK78}{Ah bon ? Hé. Bon... Très bien. Bon travail. Transfère les informations sur mon Pip-Boy et je les consignerai dans les ordinateurs de la patrouille.}
+{7704}{STARK83}{C'est vrai ? Hein. Très bien. Transfère les informations dans mon Pip-Boy et je les consignerai dans les ordinateurs de la patrouille.}

@@ -8,7 +8,7 @@
 {109}{}{Ähh, ich glaub ich habe mein Auto doch woanders geparkt...}
 {200}{don2}{Du zuerst, Arschloch!}
 {201}{don3}{Ich habe keine Zeit für diesen Scheiß, schnappt sie euch Jungs.}
-{202}{}{Anschließen? Das hier ist kein verschissenes Rekrutierungsbüro. Wenn du zu den Sklavenhändlern willst dann geh
+{202}{don4}{Anschließen? Das hier ist kein verschissenes Rekrutierungsbüro. Wenn du zu den Sklavenhändlern willst dann geh
  zu Metzger in The Den. Wenn du also nichts brauchst sie zu, dass du dich verpisst.}
 {203}{don5}{Metzger hat dich geschickt? [Er zappelt nervös.] Sag nicht, er will schon wieder neue Sklaven — verdammt noch mal, er hat erst letzte Woche eine Lieferung erhalten.}
 {300}{}{Eigentlich schon, Ich brauche etwas.}
@@ -19,12 +19,12 @@
 {305}{}{Oh, ich werde gehen... aber erst nachdem ich dich und deine Kumpels unter die Erde gebracht habe.}
 {307}{}{In der Tat, das tut er. Er will einen Bonzen aus New Reno unterhalten und für diesen Anlass braucht er noch ein paar Mädchen.
  Aber, he, wenn du keine übrig hast... der Boss wird sich sicher wahnsinnig freuen, wenn ich mit leeren Händen zurückkomme.}
-{308}{}{Schweiß bildet sich auf seiner tätowierten Stirn.] Moment, wart eine Sekunde. Ich hab nie gesagt, dass ich nicht ein paar entbehren kann.
+{308}{don8}{Schweiß bildet sich auf seiner tätowierten Stirn.] Moment, wart eine Sekunde. Ich hab nie gesagt, dass ich nicht ein paar entbehren kann.
  Genau genommen, hier, nimm den Schlüssel zu der Hütte, in der wir unsere, äh, persönlichen Lieblinge aufbewahren. Die Rosinen vom Kuchen, könnte man sagen. [Mit einem nervösen Lächeln gibt er dir den Schlüssel.]}
 {309}{}{Danke. Ich leg ein gutes Wort für dich ein. Wiedersehen.}
-{310}{}{Metzger hat dich geschickt, ha? Glaubst du ich bin blind? Du trägst nicht einmal unser verdammtes Zeichen. Ich weiß nicht wer du bist, aber du redest nur Scheiße
+{310}{don9}{Metzger hat dich geschickt, ha? Glaubst du ich bin blind? Du trägst nicht einmal unser verdammtes Zeichen. Ich weiß nicht wer du bist, aber du redest nur Scheiße
  und verschwendest meine Zeit. Wird Zeit, dass du wegkommst. [Er winkt seinen Männern.] Kümmert euch um den Pisser.}
-{311}{}{Ja sicher. Du redest nur Scheiße und verschwendest meine Zeit. Wird Zeit, dass du wegkommst.
+{311}{don10}{Ja sicher. Du redest nur Scheiße und verschwendest meine Zeit. Wird Zeit, dass du wegkommst.
  [Er winkt seinen Männern.] Kümmert euch um den Pisser.}
 {400}{don13}{Ich bin ein vielbeschäftigter Mann. Geh zu Metzger in The Den wenn du eine Jagd starten willst.}
 {450}{don11}{Hab ich dir nicht gesagt, du sollst dich verpissen? Wir mögen keine Touristen, Zeit zu sterben.}
@@ -34,5 +34,5 @@
 {800}{don16}{Ämm... Bestell Metzger meine Empfehlung.}
 {900}{}{Nein, eigentlich soll ich einen Blick auf die Ware werfen. Weißt du, ich habe einen sehr speziellen Geschmack, 
  aber ich bin bereit, einen erstklassigen Preis zu zahlen.}
-{901}{}{Quatsch. Metzger hat noch nie einen Kunden hierhergeschickt. Ich weiß nicht, was du hier abziehen willst, 
+{901}{don12}{Quatsch. Metzger hat noch nie einen Kunden hierhergeschickt. Ich weiß nicht, was du hier abziehen willst, 
  aber du hast drei Sekunden um dich zu verpissen, bevor meine Jungs dich voll Blei pumpen.}

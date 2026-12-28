@@ -6,17 +6,17 @@
 {105}{dobbs2}{Ich... Ich bin Dobbs... Gefreiter.}
 {106}{}{Kannst du mir sagen, wie du hierhergekommen bist?}
 {107}{}{Tschüss.}
-{108}{}{Ich war in einer Schlacht. Jawohl, eine grässliche Schlacht. Überall Gewehrfeuer und
+{108}{dobbs3}{Ich war in einer Schlacht. Jawohl, eine grässliche Schlacht. Überall Gewehrfeuer und
  Explosionen. Menschen lagen im Sterben. Ich hatte Angst, aber ich musste weiterkämpfen. Und
  dann war da dieser grelle Lichtstrahl.}
 {109}{}{Was ist dann geschehen?}
 {110}{}{Tschüss!}
-{111}{}{Das nächste, woran ich mich erinnere, war, dass ich meinen eigenen Körper sah, wie wenn
+{111}{dobbs4}{Das nächste, woran ich mich erinnere, war, dass ich meinen eigenen Körper sah, wie wenn
  ich von oben daraufschauen würde. Ich hörte, wie die Ärzte sagten, dass ich tot sei. Dann haben
  sie mich auf einen Leichenhaufen geworfen.}
 {112}{}{Und dann?}
 {113}{}{Tschüss.}
-{114}{}{Dann kamen einige Männer und brachten mich in ein Labor. Ich hörte sie sagen, dass sie meinen
+{114}{dobbs5}{Dann kamen einige Männer und brachten mich in ein Labor. Ich hörte sie sagen, dass sie meinen
  Körper wiederbeleben wollten. Sie redeten davon, dass sie mich in etwas eintauchen wollten, was
  sie Bio-Gel nannten.}
 {115}{}{Und weiter?}

@@ -5,14 +5,14 @@
 {201}{salva41}{::Zihál::}
 {202}{salva42}{*Köhécsel*}
 {210}{salva43}{Õrség! Õr... *Köhécsel*... Õrség!}
-{215}{}{(Salvatore kõvé dermedt arccal fordul feléd. Egy röpke pillanatig végigtanulmányoz, aztán fura mozdulatot tesz a kezével. Abban a szent pillanatban beindul a kaszinó riasztója.)}
+{215}{SALVA2}{(Salvatore kõvé dermedt arccal fordul feléd. Egy röpke pillanatig végigtanulmányoz, aztán fura mozdulatot tesz a kezével. Abban a szent pillanatban beindul a kaszinó riasztója.)}
 {216}{}{Aúúúú! Kapcsolni ki! Fülek fáj! FÜLEK FÁJ!}
 {217}{}{NEM TUD BESZÉLNI NAGY ZAJBA. KAPCSOL KI OSZT BESZÉL!}
 {218}{}{Ki fogom magából vonni a zoxigént, papa! Többet az életben nem lesz gondja a lélegzéssel!}
 {219}{}{Tudtam, hogy elõbb engedélyt kellett volna kérnem...}
 {220}{}{Picsába!}
 {221}{}{Öö, ugye ezzel csak a szobapincért hívta.}
-{230}{}{(Az idõs ember rádnéz. Beesett arcát májfoltok borítják. Légzõmaszkot visel, amely az oldaláról lelógó oxigénpalackhoz van csatlakoztatva.) Mit... akarsz tõlem?}
+{230}{SALVA3}{(Az idõs ember rádnéz. Beesett arcát májfoltok borítják. Légzõmaszkot visel, amely az oldaláról lelógó oxigénpalackhoz van csatlakoztatva.) Mit... akarsz tõlem?}
 {231}{}{Én akar... én nem tud mit akar}
 {232}{}{Én akar}
 {233}{}{Én}
@@ -24,8 +24,8 @@
 {239}{}{Azt akartam tudni, honnan szerzik a fényhozókat.}
 {240}{}{Azt rebesgetik, hogy maguk mérgezték meg Mr. Wright gyerekét. Kérdem én: miért?}
 {241}{}{Azt hiszem, rossz szobába jöttem. Elnézést.}
-{250}{}{Elmondtam, miért kellett meghalnia a gyereknek, viszont ez nem fogja elhagyni a szoba négy falát. (Salvatore különös mozdulatot tesz a kezével, mire az egész kaszinóban beindul a riasztó.)}
-{251}{}{(Salvatore egy röpke pillanatig undorodva méreget, aztán fura mozdulatot tesz a kezével. Abban a pillanatban az egész kaszinó területén megszólal a riasztó.)}
+{250}{SALVA4}{Elmondtam, miért kellett meghalnia a gyereknek, viszont ez nem fogja elhagyni a szoba négy falát. (Salvatore különös mozdulatot tesz a kezével, mire az egész kaszinóban beindul a riasztó.)}
+{251}{SALVA5}{(Salvatore egy röpke pillanatig undorodva méreget, aztán fura mozdulatot tesz a kezével. Abban a pillanatban az egész kaszinó területén megszólal a riasztó.)}
 {254}{}{Ki fogom magából vonni a zoxigént, papa! Többet az életben nem lesz gondja a lélegzéssel!}
 {270}{}{(Vesz egy mély lélegzetet a maszkból, aztán megrázza a fejét.) Nem tudsz te semmit... amit nekem tudnom kéne, }
 {271}{}{Nem emlékszem, hogy bemutatkoztam volna. Honnan tudja a nevem?}
@@ -33,16 +33,16 @@
 {276}{}{Nagyon úgy fest, hogy rossz helyre jöttem. Elnézést.}
 {290}{}{(Csendesen néz rád egy pillanatig. Kérdésed lehet, hogy mulattatja, lehet, hogy bosszantja õt... nehéz megmondani.) Még mindig itt vagy, }
 {291}{}{Ööö... hmmm. Hát az a helyzet, hogy megbízatást keresek.}
-{305}{}{(Beleszippant az oxigénmaszkba, aztán megereszt egy halovány mosolyt.) Hát... persze... persze. Aztán miért is kéne téged felfogadnom?}
+{305}{SALVA8}{(Beleszippant az oxigénmaszkba, aztán megereszt egy halovány mosolyt.) Hát... persze... persze. Aztán miért is kéne téged felfogadnom?}
 {306}{}{Hát, miért is ne? Nevezzen meg egy feladatot, én megcsinálom! Keményen tudok dolgozni, és megvan hozzá a képességem, hogy elintézzek dolgokat.}
 {307}{}{A mindenit, azt mondtam volna, hogy munkát keresek? Azt akartam mondani, hogy menni szeretnék.}
-{315}{}{(Beleszippant az oxigénmaszkba, és megereszt egy halovány mosolyt.) Hát... persze. Viszont... szeretnék biztosítékot kapni a megbízhatóságodról. Ami bizonyítja, hogy... elkötelezetten dolgozol nekem.}
+{315}{SALVA9}{(Beleszippant az oxigénmaszkba, és megereszt egy halovány mosolyt.) Hát... persze. Viszont... szeretnék biztosítékot kapni a megbízhatóságodról. Ami bizonyítja, hogy... elkötelezetten dolgozol nekem.}
 {316}{}{Mit tegyek?}
 {317}{}{Mit tegyek, Mr. Salvatore?}
-{325}{}{(Kicsit megrázza a fejét.) Naivitásod... itt nemigen jön be. A szavak semmit sem érnek. Szóval Louis Salvatorénak szeretnél dolgozni? Akkor tudnom kell, mennyire bízhatom benned.}
+{325}{SALVA10}{(Kicsit megrázza a fejét.) Naivitásod... itt nemigen jön be. A szavak semmit sem érnek. Szóval Louis Salvatorénak szeretnél dolgozni? Akkor tudnom kell, mennyire bízhatom benned.}
 {326}{}{Számíthat rám.}
 {327}{}{Hadd bizonyítsam be, Mr. Salvatore! Bízzon meg valamivel!}
-{335}{}{(Mélyet szippant az oxigénmaszkból.) Van egy ember... aki arra használta... a kártyatudását, hogy meglopjon. Az összeg... triviális. A sérelem már korántsem. Azt akarom, hogy az az ember meghaljon, és a lopott pénz visszakerüljön a kezembe.}
+{335}{SALVA11}{(Mélyet szippant az oxigénmaszkból.) Van egy ember... aki arra használta... a kártyatudását, hogy meglopjon. Az összeg... triviális. A sérelem már korántsem. Azt akarom, hogy az az ember meghaljon, és a lopott pénz visszakerüljön a kezembe.}
 {336}{}{Ki lenne a tolvaj?}
 {338}{}{Mennyit lopott el?}
 {339}{}{Hát ez kemény küldetés is lehet. Kaphatok egy olyan lézerpisztolyt, amit a maguk családja használ?}
@@ -74,7 +74,7 @@
 {410}{}{Nem, Mr. Salvatore, nem bukkantam a pénz nyomára.}
 {411}{}{Nem, Mr. Salvatore. Lloyd már elköltötte a pénzt.}
 {412}{}{Igen, Mr. Salvatore.}
-{420}{}{Az volt a feladatod, hogy szerezd vissza az ellopott pénzt. Megcsináltad vagy sem?}
+{420}{SALVA18}{Az volt a feladatod, hogy szerezd vissza az ellopott pénzt. Megcsináltad vagy sem?}
 {421}{}{Hát az a helyzet, hogy nem, mert...}
 {422}{}{Ööö, itt van a pénz nálam...}
 {423}{}{Hát, tudja, én nem...}
@@ -86,9 +86,9 @@
 {435}{}{Adsz neki 1000 dollárt.}
 {436}{}{Adsz neki 1000 dollárt. (Ez a megfelelõ összeg)}
 {437}{}{(Gyorsan elslisszolsz.)}
-{450}{}{Ez az összeg... nem az az összeg, amit ellopott tõlem az a fickó. Lehet, hogy nem tudod, mennyit lopott el, lehet, hogy egyszerûen csak le akarod nyelni. Bármelyik is legyen...}
+{450}{SALVA20}{Ez az összeg... nem az az összeg, amit ellopott tõlem az a fickó. Lehet, hogy nem tudod, mennyit lopott el, lehet, hogy egyszerûen csak le akarod nyelni. Bármelyik is legyen...}
 {451}{}{Ó, elnézést, nyilván elszámoltam magam...}
-{455}{}{(Ahogy átadod neki a pénzt, Salvatore bólogat, de a felénél felemeli a kezét.) A maradék... téged illet.}
+{455}{SALVA21}{(Ahogy átadod neki a pénzt, Salvatore bólogat, de a felénél felemeli a kezét.) A maradék... téged illet.}
 {456}{}{Ó, köszönöm!}
 {468}{}{Ó, köszönöm, Mr. Salvatore!}
 {475}{SALVA22}{(Mr. Salvatore beleszippant a maszkba.) Van egy másik ügy... amire rá kéne nézned.}
@@ -96,7 +96,7 @@
 {477}{}{Érdekel a megbízatás, Mr. Salvatore. Mit szeretne, hogy tegyek?}
 {478}{}{Nem-nem, befejeztem a behajtós melót. Felhagyok az ilyesmivel.}
 {479}{}{Én több munkát nem vállalok, Mr. Salvatore. Mennem kell.}
-{485}{}{A területemen tevékenykedõ egyik polgár... az általunk nyújtott szolgáltatásért... nem fizette ki a tartozását... Szedd be tõle a pénzt! Ha tiltakozna, közöld vele, hogy te... az én képviselõm vagy. Beszéld meg Masonnel a részleteket!}
+{485}{SALVA23}{A területemen tevékenykedõ egyik polgár... az általunk nyújtott szolgáltatásért... nem fizette ki a tartozását... Szedd be tõle a pénzt! Ha tiltakozna, közöld vele, hogy te... az én képviselõm vagy. Beszéld meg Masonnel a részleteket!}
 {487}{}{Igenis, Mr. Salvatore. Megyek, és megtárgyaljuk.}
 {488}{}{Nem, köszönöm! Nem végzek zsarolós megbízatásokat.}
 {495}{SALVA24}{Te... hazudsz itt nekem. Tudom, hogy még mindig él.}
@@ -110,22 +110,22 @@
 {527}{}{Adsz neki 900 dollárt.}
 {528}{}{Adsz neki 800 dollárt.}
 {529}{}{Igazság szerint, most épp nincs NÁLAM az összeg...}
-{540}{}{Ez az összeg... nem az az összeg, amit ellopott tõlem az a fickó. Lehet, hogy nem tudod, mennyit lopott el, lehet, hogy egyszerûen csak le akarod nyelni. Bármelyik is legyen...}
-{545}{}{(Miközben átnyújtod a pénzt, Salvatore bólogat.) Ez... jó munka volt. Tied lehet a 25 százaléka.}
-{546}{}{(Miközben átnyújtod a pénzt, Salvatore bólogat.) Ez... tûrhetõ munka volt. Tied lehet a 10 százaléka.}
-{555}{}{(Beleszippant a maszkba.) Megcsináltad... amit kértem. Mostantól nincs szükségem a... szolgálataidra. (A kijárat felé mutat.) Távozhatsz!}
+{540}{SALVA28}{Ez az összeg... nem az az összeg, amit ellopott tõlem az a fickó. Lehet, hogy nem tudod, mennyit lopott el, lehet, hogy egyszerûen csak le akarod nyelni. Bármelyik is legyen...}
+{545}{SALVA29}{(Miközben átnyújtod a pénzt, Salvatore bólogat.) Ez... jó munka volt. Tied lehet a 25 százaléka.}
+{546}{SALVA30}{(Miközben átnyújtod a pénzt, Salvatore bólogat.) Ez... tûrhetõ munka volt. Tied lehet a 10 százaléka.}
+{555}{SALVA31}{(Beleszippant a maszkba.) Megcsináltad... amit kértem. Mostantól nincs szükségem a... szolgálataidra. (A kijárat felé mutat.) Távozhatsz!}
 {556}{}{Öhm... oké.}
 {557}{}{Mielõtt elmennék, fizetségképpen kaphatnék egy lézerpisztolyt?}
-{565}{}{(Beleszippant a maszkba.) Van egy... másik ügy, amiben közre kéne mûködnöd.}
+{565}{SALVA32}{(Beleszippant a maszkba.) Van egy... másik ügy, amiben közre kéne mûködnöd.}
 {566}{}{Miért is ne? Mi volna a feladat? Újabb zsarolás?}
 {568}{}{Nem, a zsarolás nem az én asztalom. Itt most szépen abbahagyom.}
-{575}{}{Nos, egy... fontos tranzakció várat magára. Szükségem van egy plusz... õrre, hogy biztos lehessek a tranzakció problémamentes lefutásában. Beszélj Masonnel, és tedd azt, amit mond!}
+{575}{SALVA33}{Nos, egy... fontos tranzakció várat magára. Szükségem van egy plusz... õrre, hogy biztos lehessek a tranzakció problémamentes lefutásában. Beszélj Masonnel, és tedd azt, amit mond!}
 {576}{}{Mi ez a tranzakció?}
 {577}{}{Hol lesz a tranzakció?}
 {578}{}{Kaphatnék egyet a lézerpisztolyaikból?}
 {579}{}{Ezt a küldetést most nem vállalhatom el, Mr. Salvatore. Sajnos mennem kell.}
 {585}{SALVA34}{A részleteket majd... Mason elmondja. Eridj!}
-{595}{}{Igeeeen. Ezúttal igen. Ezenkívül más fegyverzetet is vinned kell. Beszélj Masonnel a részleteket illetõen! Majd ad neked egy fényhozót.}
+{595}{SALVA35}{Igeeeen. Ezúttal igen. Ezenkívül más fegyverzetet is vinned kell. Beszélj Masonnel a részleteket illetõen! Majd ad neked egy fényhozót.}
 {596}{}{Jól van.}
 {605}{}{Foglalj helyet, }
 {607}{}{Megtiszteltetésnek venném, Mr. Salvatore.}
@@ -136,7 +136,7 @@
 {617}{}{Valóban? Ne zavartassa magát! Egyenként fogom lehentelni az egész családját.}
 {620}{SALVA1}{Nagyszerû! Válassz egy nevet magadnak...}
 {621}{}{Mi lenne ha...}
-{630}{}{(Bólint) Ez bizony... jó név. Most menj és beszélj Masonnel. Adni fog majd... valamit.}
+{630}{SALVA38}{(Bólint) Ez bizony... jó név. Most menj és beszélj Masonnel. Adni fog majd... valamit.}
 {640}{}{Légy üdvözölve, }
 {645}{}{Nincs szükségem többé a szolgálataidra, }
 {650}{}{Ó...}
@@ -150,7 +150,7 @@
 {658}{salva51}{...Meg f...}
 {659}{}{::Leáll a légzése::}
 {660}{}{He-he, szeretek öreg embereket gyilkolni.}
-{675}{}{(Mr. Salvatore hosszas hallgatás után megszólal.) New Renót... mi Salvatorék fogjuk uralni. Ha a cél érdekében meg kell halnia egy gyereknek, hát meg kell halnia... ez az oka.}
+{675}{SALVA39}{(Mr. Salvatore hosszas hallgatás után megszólal.) New Renót... mi Salvatorék fogjuk uralni. Ha a cél érdekében meg kell halnia egy gyereknek, hát meg kell halnia... ez az oka.}
 {676}{}{Mi köze van egy gyerek halálának New Reno kézben tartásához? Ennek nincs SEMMI DE SEMMI értelme.}
 {677}{}{Meggyilkolta egy másik ember FIÁT, Salvatore. Ezzel aláírta a saját halálos ítéletét...}
 {678}{}{Értem. Csak tudni akartam, mi vezérelte.}

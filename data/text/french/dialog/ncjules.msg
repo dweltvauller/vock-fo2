@@ -98,8 +98,8 @@
 {452}{}{ BIENVENUE à New Reno, la perle du désert !}
 {453}{}{Hein ? Qu --}
 {454}{}{Et tu es... ?}
-{460}{}{Je m'appelle Jules et je serai RAVI de faire ta connaissance, de te faire visiter le coin, et de te fournir tout ce dont tu pourras avoir besoin.}
-{461}{}{Je m'appelle Jules, et je dois dire que j'ai JAMAIS vu de femme aussi jolie dans cette rue. Je serai RAVI de te faire visiter Reno et te fournir TOUT ce dont tu pourras avoir besoin.}
+{460}{jules3}{Je m'appelle Jules et je serai RAVI de faire ta connaissance, de te faire visiter le coin, et de te fournir tout ce dont tu pourras avoir besoin.}
+{461}{jules4}{Je m'appelle Jules, et je dois dire que j'ai JAMAIS vu de femme aussi jolie dans cette rue. Je serai RAVI de te faire visiter Reno et te fournir TOUT ce dont tu pourras avoir besoin.}
 {462}{jules5}{Salut ! Ravi de te revoir. Que peut Jules faire pour toi, camarade ?}
 {463}{}{Moi chercher... Heu... Moi encore oublier.}
 {464}{}{[Partir]}
@@ -114,9 +114,9 @@
 {480}{jules6}{Hé... Ne réfléchis pas trop, petit frère. Tu risquerais de te faire du mal.}
 {481}{jules7}{Hé... Ne réfléchis pas trop, soeurette. Tu risquerais de te faire du mal.}
 {482}{}{<Héhé hoho héhé ohoho>}
-{490}{}{Je peux te fournir TOUT ce que tu veux, frère. Que ce soit planer, monter au plus haut ou descendre au plus bas, Jules sait où trouver TON bonheur. Je peux t'avoir le plaisir, mais quel est ton désir ?}
-{491}{}{Jules peux t'avoir TOUT ce que tu veux, soeurette. Que ce soit planer, monter au plus haut ou descendre au plus bas, Jules sait où trouver TON bonheur. Je peux t'avoir le plaisir, mais quel est ton désir ?}
-{492}{}{Jules peux t'avoir TOUT ce que tu veux, ma douce. Que ce soit planer, monter au plus haut ou descendre au plus bas, Jules sait où trouver TON bonheur. Je peux t'avoir le plaisir, mais quel est ton désir ?}
+{490}{jules8}{Je peux te fournir TOUT ce que tu veux, frère. Que ce soit planer, monter au plus haut ou descendre au plus bas, Jules sait où trouver TON bonheur. Je peux t'avoir le plaisir, mais quel est ton désir ?}
+{491}{jules9}{Jules peux t'avoir TOUT ce que tu veux, soeurette. Que ce soit planer, monter au plus haut ou descendre au plus bas, Jules sait où trouver TON bonheur. Je peux t'avoir le plaisir, mais quel est ton désir ?}
+{492}{jules10}{Jules peux t'avoir TOUT ce que tu veux, ma douce. Que ce soit planer, monter au plus haut ou descendre au plus bas, Jules sait où trouver TON bonheur. Je peux t'avoir le plaisir, mais quel est ton désir ?}
 {493}{jules11}{Bien sûr, bien sûr. Je peux t'avoir le plaisir, mais quel est ton désir ?}
 {494}{}{Peux-tu m'en dire un peu plus sur New Reno ?}
 {495}{}{Où puis-je trouver des stimulants ?}
@@ -128,7 +128,7 @@
 {501}{}{Tu saurais réparer un pétrolier ?}
 {502}{}{Je cherche un Jardin d'Eden en Kit.}
 {503}{}{Rien pour aujourd'hui, merci.}
-{515}{}{Si je le peux ? Bien sûr !! La première chose à savoir, c'est que New Reno est dirigée par quatre familles : les Mordino, les Salvatore, les Bishop et les Wright. Ils se partagent le gâteau.}
+{515}{jules12}{Si je le peux ? Bien sûr !! La première chose à savoir, c'est que New Reno est dirigée par quatre familles : les Mordino, les Salvatore, les Bishop et les Wright. Ils se partagent le gâteau.}
 {516}{jules13}{Reno est dirigée par quatre familles : les Mordino, les Salvatore, les Bishop et les Wright. Ils se partagent le gâteau.}
 {517}{}{Parle-moi de ces familles.}
 {518}{}{Qui représente la loi ?}
@@ -137,9 +137,9 @@
 {525}{jules14}{Il n'y a ni police, ni shérif, ni gouvernement. Il n'y a QUE les quatre familles.}
 {527}{}{Qui maintient l'ordre ici, alors ?}
 {528}{}{Je vois. J'ai d'autres questions à poser...}
-{535}{}{Les Familles. Elles aiment PAS qu'il y ait des problèmes à Reno, ça porterait un coup au tourisme et donc à leurs revenus. N'aie pas d'ennuis, paie tes dettes de jeu, et tu éviteras Golgotha.}
+{535}{jules15}{Les Familles. Elles aiment PAS qu'il y ait des problèmes à Reno, ça porterait un coup au tourisme et donc à leurs revenus. N'aie pas d'ennuis, paie tes dettes de jeu, et tu éviteras Golgotha.}
 {537}{}{Le Golgotha ?}
-{545}{}{Oui, c'est le cimetière en dehors de la ville. C'est là qu'on met les mauvais payeurs et les gens qui ont causé du souci aux familles. On les suspend à des poteaux et on les laisse mourir au soleil. Très peu pour moi. Et ça pue, là-bas.}
+{545}{jules16}{Oui, c'est le cimetière en dehors de la ville. C'est là qu'on met les mauvais payeurs et les gens qui ont causé du souci aux familles. On les suspend à des poteaux et on les laisse mourir au soleil. Très peu pour moi. Et ça pue, là-bas.}
 {547}{}{Intéressant. J'avais d'autres questions...}
 {548}{}{Ca a l'air super. Merci du renseignement.}
 {555}{jules17}{Une autre chose à SAVOIR, c'est qu'on a rien pour rien, à New Reno. Si c'est gratuit, méfie-toi.}
@@ -164,50 +164,50 @@
 {592}{}{J'ai toujours pensé que Jésus avait des liens avec le crime organisé.}
 {594}{}{Revenons-en aux autres familles.}
 {596}{}{Peu importe, en fait. Merci.}
-{615}{}{Il y a le père, Big Jésus Mordino, et le fils, P'tit Jésus, et ce sont tous deux des salauds. Ils étaient esclaves ici, mais ils ont retourné la situation et ils se sont taillé leur empire.}
+{615}{jules22}{Il y a le père, Big Jésus Mordino, et le fils, P'tit Jésus, et ce sont tous deux des salauds. Ils étaient esclaves ici, mais ils ont retourné la situation et ils se sont taillé leur empire.}
 {616}{}{De quelle taille est cet *empire* ?}
-{625}{}{Ils sont propriétaires du Desperado, en bas de la rue. Tu peux pas le manquer. Ce sont aussi les plus gros fournisseurs de Jet de tout New Reno. Si t'as envie de planer...}
+{625}{jules23}{Ils sont propriétaires du Desperado, en bas de la rue. Tu peux pas le manquer. Ce sont aussi les plus gros fournisseurs de Jet de tout New Reno. Si t'as envie de planer...}
 {626}{}{A ce propos, tu sais où je peux trouver du matos, par ici ?}
 {627}{}{Comment se fait-il que ce soit la famille Mordino qui ait le plus de Jet ?}
 {628}{}{Parle-moi des autres familles.}
-{635}{}{Ils sont au sommet de l'échelle, voilà tout. Ils ont l'usine, le créateur et la chaîne de distribution. Ils font planer tant de monde qu'on croirait une compagnie aérienne.}
+{635}{jules24}{Ils sont au sommet de l'échelle, voilà tout. Ils ont l'usine, le créateur et la chaîne de distribution. Ils font planer tant de monde qu'on croirait une compagnie aérienne.}
 {636}{jules25}{Oui, et alors ?}
 {637}{}{Quelle usine ?}
 {638}{}{Quel *créateur* ?}
 {639}{}{Quelle est l'étendue de leur réseau de distribution ?}
-{650}{}{Ils ont des usines dans tout New Reno, qui bossent jour et nuit. C'est pour ça que tu peux te procurer tout le Jet que tu veux partout, dans les bars, dans les casinos, dans la rue... et auprès de MOI, bien sûr.}
+{650}{jules26}{Ils ont des usines dans tout New Reno, qui bossent jour et nuit. C'est pour ça que tu peux te procurer tout le Jet que tu veux partout, dans les bars, dans les casinos, dans la rue... et auprès de MOI, bien sûr.}
 {651}{}{Je peux jeter un coup d'oeil à ta réserve ?}
 {652}{}{Revenons aux Mordino et au Jet.}
-{660}{}{Ouais... [Il se penche vers toi.] Les Mordino ont trouvé le filon, et il s'appelle Myron. C'est lui qui a CREE le Jet.}
+{660}{jules27}{Ouais... [Il se penche vers toi.] Les Mordino ont trouvé le filon, et il s'appelle Myron. C'est lui qui a CREE le Jet.}
 {662}{}{J'en sais assez sur les Mordino et les familles. Parle-moi de ce Myron...}
-{670}{}{Ils alimentent tout New Reno, déjà. Au Nord, ils vont jusqu'à La Fosse, et... [Il hésite, hausse les épaules et continue.] On en trouve même à Redding, de nos jours, ce qui fait pas de mal à l'escarcelle des Mordino.}
+{670}{jules28}{Ils alimentent tout New Reno, déjà. Au Nord, ils vont jusqu'à La Fosse, et... [Il hésite, hausse les épaules et continue.] On en trouve même à Redding, de nos jours, ce qui fait pas de mal à l'escarcelle des Mordino.}
 {672}{}{Parle-moi de Redding.}
-{685}{}{Bof. Une cité minière au Nord-Ouest. Il paraît que Mordino veut y avoir de l'influence, et mettre la main sur l'OR qu'ils exploitent. Il leur expédie du Jet, ils lui réexpédient de l'or, tout le monde est content.}
-{695}{}{Des calmes, ceux-là. C'est Louis Salvatore, un gangster âgé, qui les dirige. Leur territoire, c'est le quartier Ouest, et leur repaire, Chez Salvatore, un bar sur la 2ème Rue. Ne t'avise pas de chercher des ennuis là-bas.}
+{685}{jules29}{Bof. Une cité minière au Nord-Ouest. Il paraît que Mordino veut y avoir de l'influence, et mettre la main sur l'OR qu'ils exploitent. Il leur expédie du Jet, ils lui réexpédient de l'or, tout le monde est content.}
+{695}{jules30}{Des calmes, ceux-là. C'est Louis Salvatore, un gangster âgé, qui les dirige. Leur territoire, c'est le quartier Ouest, et leur repaire, Chez Salvatore, un bar sur la 2ème Rue. Ne t'avise pas de chercher des ennuis là-bas.}
 {696}{}{Pourquoi ça ?}
-{710}{}{Un conseil gratuit : si tu vois un Salvatore, tu la fermes et tu baisses la tête, ou ils te coupent en deux. Ils ont le meilleur arsenal d'ici jusqu'en Californie, et à moins d'être frappé, il faut pas se frotter à eux. Pigé ?}
+{710}{jules31}{Un conseil gratuit : si tu vois un Salvatore, tu la fermes et tu baisses la tête, ou ils te coupent en deux. Ils ont le meilleur arsenal d'ici jusqu'en Californie, et à moins d'être frappé, il faut pas se frotter à eux. Pigé ?}
 {711}{}{Quel genre d'*arsenal* ?}
 {712}{}{Des armes de première, quoi. Dans quel genre ?}
 {715}{}{Intéressant. Merci du conseil.}
-{725}{}{Des pistolets... sauf qu'ils tirent de la LUMIERE. Reno est une ville de lumières, mais celle de ces pistolets peut couper un homme en eux... <Zip> [Jules fait le geste de trancher quelque chose.] Et les deux moitiés sont bien cautérisées, en plus.}
+{725}{jules32}{Des pistolets... sauf qu'ils tirent de la LUMIERE. Reno est une ville de lumières, mais celle de ces pistolets peut couper un homme en eux... <Zip> [Jules fait le geste de trancher quelque chose.] Et les deux moitiés sont bien cautérisées, en plus.}
 {726}{}{De la lumière ? Ils les appellent des *pisto-lasers*, non ?}
 {727}{}{Je ferai attention, alors. Que peux-tu me dire sur les autres familles ?}
-{735}{}{Heu, j'en sais trop rien... Je vois pas de quoi tu parles. Mais crois-moi, t'avise pas de le demander aux Salvatore. Ils ont cette drôle d'habitude de tuer les gens trop curieux.}
+{735}{jules33}{Heu, j'en sais trop rien... Je vois pas de quoi tu parles. Mais crois-moi, t'avise pas de le demander aux Salvatore. Ils ont cette drôle d'habitude de tuer les gens trop curieux.}
 {736}{}{Des *pisto-lasers*, Jules, ce sont des armes qui émettent un rayon de lumière cohérente. Un rayon dont la puissance (disons plusieurs mégawatts) pourrait faire de gros dégâts sur une cible en quelques secondes. Y compris la couper en deux.}
 {737}{}{Ils ont toujours eu ces pistolets ?}
-{750}{}{Non. Autrement, ils régneraient sur New Reno. Sur TOUT New Reno. En fait, les Salvatore sont de plus en plus puissants. On a vu apparaître ces pistolets... il y a quelques mois, à l'époque du massacre, à peu près.}
+{750}{jules34}{Non. Autrement, ils régneraient sur New Reno. Sur TOUT New Reno. En fait, les Salvatore sont de plus en plus puissants. On a vu apparaître ces pistolets... il y a quelques mois, à l'époque du massacre, à peu près.}
 {751}{}{Le massacre ?}
-{765}{}{Ca, oui. Deux des jeunes Salvatore se sont servi de ces pistolets pour dessouder des gars à Bishop, puis des types à Mordino qui voulaient mettre un pied dans le quartier Ouest. Depuis, les autres familles fichent la paix aux Salvatore.}
+{765}{jules35}{Ca, oui. Deux des jeunes Salvatore se sont servi de ces pistolets pour dessouder des gars à Bishop, puis des types à Mordino qui voulaient mettre un pied dans le quartier Ouest. Depuis, les autres familles fichent la paix aux Salvatore.}
 {766}{}{On dirait bien des lasers. Tu sais comment ils les alimentent en énergie ? A l'aide de batteries, de cellules à fusion, de générateurs électriques ?}
 {767}{}{Tu sais où ils les trouvent, ces pistolets ?}
-{780}{}{Aucune idée. Je ne pose pas de questions là-dessus, et je te conseille de faire pareil. Si tu veux des armes, il y a des endroits plus... sûrs.}
+{780}{jules36}{Aucune idée. Je ne pose pas de questions là-dessus, et je te conseille de faire pareil. Si tu veux des armes, il y a des endroits plus... sûrs.}
 {781}{}{Par exemple ?}
 {782}{}{Dis-moi en davantage sur les familles.}
-{795}{}{Heu... Bref, je n'en sais rien, et, hum... Tu sais, tu parles comme les blouses blanches, là-bas, aux Etables. T'en serais pas, par hasard ?}
+{795}{jules37}{Heu... Bref, je n'en sais rien, et, hum... Tu sais, tu parles comme les blouses blanches, là-bas, aux Etables. T'en serais pas, par hasard ?}
 {796}{}{Les Etables ?}
-{810}{}{[Il se penche vers toi.] Je n'aime pas parler des coins les moins PLAISANTS de New Reno, mais il y a des blouses blanches qui parlent comme toi dans ce bâtiment, les Etables, au Nord de Reno. Gardé par les hommes de Mordino.}
+{810}{jules38}{[Il se penche vers toi.] Je n'aime pas parler des coins les moins PLAISANTS de New Reno, mais il y a des blouses blanches qui parlent comme toi dans ce bâtiment, les Etables, au Nord de Reno. Gardé par les hommes de Mordino.}
 {811}{}{Que font-ils là-bas ?}
-{825}{}{Ils testent de nouvelles sortes de Jet, à ce qu'on dit. Je te dis ça en toute CONFIANCE : ne va pas fouiner là-bas... Les Mordino aiment pas avoir de la visite... Et puis Jules peut te trouver tout le Jet que tu veux.}
+{825}{jules39}{Ils testent de nouvelles sortes de Jet, à ce qu'on dit. Je te dis ça en toute CONFIANCE : ne va pas fouiner là-bas... Les Mordino aiment pas avoir de la visite... Et puis Jules peut te trouver tout le Jet que tu veux.}
 {826}{}{Pourquoi tester de nouvelles sortes de Jet ? Ils trouvent que les gens ne sont pas déjà assez accros ?}
 {827}{}{Sur qui les Mordino testent-ils leurs stimulants ?}
 {828}{}{Sais-tu comment je peux entrer dans les Etables ?}
@@ -215,27 +215,27 @@
 {841}{}{Les Mordino en achètent aux esclavagistes de passage.}
 {842}{}{Les Mordino en achètent aux esclavagistes de passage dans ton genre.}
 {843}{}{Ils en achètent plein, en plus, vu que les esclaves arrêtent pas de tomber malade, de s'enfuir ou de mourir. Surtout de mourir.}
-{860}{}{Pour l'améliorer, je suppose... Pour raffiner le produit. Le Jet, c'est bon, mais s'il était encore MEILLEUR... Ce serait plus pour planer, mais pour atteindre la lune, j'imagine.}
-{880}{}{Hé, une minute. ôte-toi cette idée de la tête, camarade. Les Mordino surveillent cet endroit comme des chiens enragés. N'y pense MEME PAS.}
+{860}{jules42}{Pour l'améliorer, je suppose... Pour raffiner le produit. Le Jet, c'est bon, mais s'il était encore MEILLEUR... Ce serait plus pour planer, mais pour atteindre la lune, j'imagine.}
+{880}{jules43}{Hé, une minute. ôte-toi cette idée de la tête, camarade. Les Mordino surveillent cet endroit comme des chiens enragés. N'y pense MEME PAS.}
 {881}{}{Il doit bien y avoir un moyen d'entrer...}
 {886}{}{D'accord, laisse tomber. Merci du renseignement.}
-{895}{}{Bon... Si tu peux causer bien, comme tu fais là, tu pourrais sans doute te faire passer pour une des blouses blanches. Ou te faire engager par les Mordino...}
+{895}{jules44}{Bon... Si tu peux causer bien, comme tu fais là, tu pourrais sans doute te faire passer pour une des blouses blanches. Ou te faire engager par les Mordino...}
 {910}{jules45}{Ha ! John Bishop ? Rien à dire, ou presque. Bishop est dur, futé, et il veut TOUT.}
 {911}{}{Dans ce cas, il faudra qu'il me batte. Où a-t-il sa base, cet imbécile ?}
 {912}{}{Où a-t-il sa base ?}
-{925}{}{Au Shark Club, sur la 2ème Rue. Il est entouré de gardes. Ne va pas lui rendre visite sans une bonne raison. [Il a un sourire mauvais.] Et ne ramène pas ta fraise auprès de sa femme. Ni de sa fille.}
+{925}{jules46}{Au Shark Club, sur la 2ème Rue. Il est entouré de gardes. Ne va pas lui rendre visite sans une bonne raison. [Il a un sourire mauvais.] Et ne ramène pas ta fraise auprès de sa femme. Ni de sa fille.}
 {926}{}{Ma fraise ?}
 {927}{}{Aucune crainte à avoir.}
-{935}{}{Tu m'as compris, frère. Tiens-toi à l'écart de ces deux-là, à moins que tu veuilles te retrouver sur la liste noire de Bishop.}
+{935}{jules47}{Tu m'as compris, frère. Tiens-toi à l'écart de ces deux-là, à moins que tu veuilles te retrouver sur la liste noire de Bishop.}
 {936}{jules48}{Peut-être bien, mais ce que tu as entre les jambes, ça lui est égal, à la p'tite Bishop. Elle vire sa cuti sans cesse.}
 {937}{}{Heu, dis m'en davantage sur les familles.}
-{945}{}{Les Wright ? Hé hé. Les Wright, c'est la seule famille qui soit une VRAIE famille. Les autres, elles emploient des mercenaires et des vermines pour faire le sale boulot, mais la famille Wright, c'est la FAMILLE Wright, pigé ?}
+{945}{jules49}{Les Wright ? Hé hé. Les Wright, c'est la seule famille qui soit une VRAIE famille. Les autres, elles emploient des mercenaires et des vermines pour faire le sale boulot, mais la famille Wright, c'est la FAMILLE Wright, pigé ?}
 {946}{jules50}{J'ai un conseil, concernant les Wright, l'esclavagiste. Tu vois, les Wright, c'est la seule famille qui soit une VRAIE famille.}
 {947}{}{Une vraie famille ? Combien sont-ils ?}
 {960}{jules51}{Il y a une bonne vingtaine de Wright pur-sang. Tous plus laids et plus méchants les uns que les autres.}
-{961}{}{Il y a une bonne vingtaine de Wright pur-sang, et ils n'aiment pas trop les gens qui bossent dans ton domaine. A ce qu'il paraît, un esclavagiste a fauché une de leurs soeurs, et ils ont la rancune tenace.}
+{961}{jules52}{Il y a une bonne vingtaine de Wright pur-sang, et ils n'aiment pas trop les gens qui bossent dans ton domaine. A ce qu'il paraît, un esclavagiste a fauché une de leurs soeurs, et ils ont la rancune tenace.}
 {962}{}{Que contrôlent-ils, à New Reno ?}
-{975}{}{Ils ont pas de casino, alors ils trafiquent surtout dans l'alcool. Ils fournissent les autres familles. Si tu veux de la bibine... Ils crèchent dans le quartier Est, dans une sorte de manoir.}
+{975}{jules53}{Ils ont pas de casino, alors ils trafiquent surtout dans l'alcool. Ils fournissent les autres familles. Si tu veux de la bibine... Ils crèchent dans le quartier Est, dans une sorte de manoir.}
 {985}{}{Frère, inutile de chercher plus loin que ce bon vieux Jules. }
 {986}{}{Soeurette, inutile de chercher plus loin que ce bon vieux Jules. }
 {987}{}{Ma douce, inutile de chercher plus loin que ce bon vieux Jules. }
@@ -244,23 +244,23 @@
 {990}{}{Quel genre de matos puis-je trouver à New Reno ?}
 {991}{}{Pas tout de suite. J'avais encore deux ou trois questions...}
 {992}{}{En fait, je ne veux pas de matos pour l'instant. Il faut que j'y aille.}
-{1005}{}{De TOUT, je te dis. De quoi te donner envie de sexe, de quoi donner envie de sexe à ta nana, de quoi faire de toi un étalon, de quoi te rendre plus fort, ou plus intelligent... et j'ai LE truc pour planer... du Jet, quoi.}
-{1006}{}{De TOUT, je te dis. De quoi te donner envie de sexe, de quoi t'exciter, te calmer, te rendre heureuse, ou plus forte, ou plus intelligente... et j'ai LE truc pour planer... du Jet, quoi.}
+{1005}{jules57}{De TOUT, je te dis. De quoi te donner envie de sexe, de quoi donner envie de sexe à ta nana, de quoi faire de toi un étalon, de quoi te rendre plus fort, ou plus intelligent... et j'ai LE truc pour planer... du Jet, quoi.}
+{1006}{jules58}{De TOUT, je te dis. De quoi te donner envie de sexe, de quoi t'exciter, te calmer, te rendre heureuse, ou plus forte, ou plus intelligente... et j'ai LE truc pour planer... du Jet, quoi.}
 {1008}{}{D'où ça vient, le Jet ? Ca a toujours existé ?}
-{1025}{}{Ben... Heu... Ca vient d'ici... De Reno, quoi. Il y en a pas depuis longtemps, mais c'est vachement RECHERCHE, si tu vois ce que je veux dire. [clin d'oeil.] C'est ce qui attire les touristes dans ton genre.}
+{1025}{jules59}{Ben... Heu... Ca vient d'ici... De Reno, quoi. Il y en a pas depuis longtemps, mais c'est vachement RECHERCHE, si tu vois ce que je veux dire. [clin d'oeil.] C'est ce qui attire les touristes dans ton genre.}
 {1026}{}{Oui, je voudrais acheter du matos. Parlons affaires.}
 {1027}{}{Mais pourquoi est-ce que le Jet vient d'ici ?}
-{1035}{}{Ah... Tu vois, un jour, les Mordino ont touché le jackpot. Ils ont découvert un cerveau, un certain Myron. Apparemment, il est hyper doué pour fabriquer du matos. Il a CREE le Jet.}
+{1035}{jules60}{Ah... Tu vois, un jour, les Mordino ont touché le jackpot. Ils ont découvert un cerveau, un certain Myron. Apparemment, il est hyper doué pour fabriquer du matos. Il a CREE le Jet.}
 {1036}{}{Myron, hein ? Où puis-je le trouver ?}
-{1045}{}{[Il se penche vers toi.] Je n'aime pas parler des coins les moins PLAISANTS de New Reno, mais il y a ce bâtiment, les Etables, au Nord de la ville. Il est gardé par les hommes de Mordino et c'est là que se trouve Myron.}
+{1045}{jules61}{[Il se penche vers toi.] Je n'aime pas parler des coins les moins PLAISANTS de New Reno, mais il y a ce bâtiment, les Etables, au Nord de la ville. Il est gardé par les hommes de Mordino et c'est là que se trouve Myron.}
 {1046}{}{Les Etables ? Hors de la ville ?}
-{1055}{}{Ouais, c'est là que les Mordino gardent leur petit trésor. Ils lui donnent des jetons, des putes, tout ce qu'il veut, tant qu'il crée du matos. Le Jet, c'est son chef d'oeuvre. Jamais rien vu qui rende accro aussi vite. Ca a changé le visage de Reno.}
+{1055}{jules62}{Ouais, c'est là que les Mordino gardent leur petit trésor. Ils lui donnent des jetons, des putes, tout ce qu'il veut, tant qu'il crée du matos. Le Jet, c'est son chef d'oeuvre. Jamais rien vu qui rende accro aussi vite. Ca a changé le visage de Reno.}
 {1056}{}{Tu crois que je pourrais le voir ce Myron ?}
 {1065}{}{[Jules, sans rien dire, t'étudie des pieds à la tête.]}
 {1066}{}{Jules ? Hou hou ? Je t'ai demandé si je pouvais voir ce Myron, à ton avis.}
-{1075}{}{Oh là là, un bon conseil. N'essaie pas de rencontrer Myron, parce que si jamais les Mordino l'apprennent, ils vont t'éventrer et te laisser crever à Golgotha.}
-{1076}{}{J'essaierais pas, à ta place. Si tu veux du Jet, tu n'as pas besoin de Myron, je peux te fournir. Si jamais les Mordino apprennent que tu as vu Myron, ils vont t'éventrer et te laisser crever à Golgotha.}
-{1077}{}{Ouais... Peut-être que TOI, tu pourrais le voir. Mais si jamais les Mordino l'apprennent, ils vont t'éventrer et te laisser crever à Golgotha.}
+{1075}{jules65}{Oh là là, un bon conseil. N'essaie pas de rencontrer Myron, parce que si jamais les Mordino l'apprennent, ils vont t'éventrer et te laisser crever à Golgotha.}
+{1076}{jules66}{J'essaierais pas, à ta place. Si tu veux du Jet, tu n'as pas besoin de Myron, je peux te fournir. Si jamais les Mordino apprennent que tu as vu Myron, ils vont t'éventrer et te laisser crever à Golgotha.}
+{1077}{jules67}{Ouais... Peut-être que TOI, tu pourrais le voir. Mais si jamais les Mordino l'apprennent, ils vont t'éventrer et te laisser crever à Golgotha.}
 {1078}{}{Je n'ai aucun moyen de le voir ?}
 {1079}{}{Moi, je pourrais le voir ? Comment ça ?}
 {1080}{}{Pourquoi m'étudiais-tu sous tous les angles comme une statue ?}
@@ -276,18 +276,18 @@
 {1119}{}{Ah, parfait. Merci, Jules. Mais dis-moi...}
 {1120}{}{Bon, sur ce, je crois qu'il vaut mieux que je m'en aille.}
 {1121}{}{Quelle éloquence ! C'est de la poésie. L'image du chou... Très frappante, je dois dire. MERCI.}
-{1130}{}{Si tu étais jolie, peut-être, mais il te faudrait d'abord l'accord des Mordino. L'un est à peu près aussi improbable que l'autre.}
+{1130}{jules68}{Si tu étais jolie, peut-être, mais il te faudrait d'abord l'accord des Mordino. L'un est à peu près aussi improbable que l'autre.}
 {1132}{}{Je vois. J'ai d'autres questions à poser...}
-{1145}{}{Pour les armes, va voir mon pote Eldridge, dans le quartier Ouest. Il a des trucs pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
-{1146}{}{J'entends bien, frère, j'entends bien. Si tu veux le meilleur, va voir mon pote Eldridge, dans le quartier Ouest. Il a des trucs pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
-{1147}{}{J'entends bien, soeurette. Si tu veux le meilleur, va voir mon pote Eldridge, dans le quartier Ouest. Il a des truc pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
-{1148}{}{Ma douce, avec ce corps-là, tu as déjà TOUT ce qu'il te faut. Si tu en veux quand même plus, va voir mon pote Eldridge, dans le quartier Ouest. Il a des trucs pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
+{1145}{jules69}{Pour les armes, va voir mon pote Eldridge, dans le quartier Ouest. Il a des trucs pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
+{1146}{jules70}{J'entends bien, frère, j'entends bien. Si tu veux le meilleur, va voir mon pote Eldridge, dans le quartier Ouest. Il a des trucs pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
+{1147}{jules71}{J'entends bien, soeurette. Si tu veux le meilleur, va voir mon pote Eldridge, dans le quartier Ouest. Il a des truc pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
+{1148}{jules72}{Ma douce, avec ce corps-là, tu as déjà TOUT ce qu'il te faut. Si tu en veux quand même plus, va voir mon pote Eldridge, dans le quartier Ouest. Il a des trucs pour tuer les gens dont tu as même pas encore entendu parler. Dis-lui que tu viens de ma part.}
 {1150}{}{Merci du tuyau. Je crois que je ferais mieux d'y aller, là.}
-{1165}{}{Tu cherches à t'approvisionner ? Oh, tu PEUX aller voir Renesco, dans le quartier Ouest... mais ne lui achète JAMAIS de matos, parce que le sien n'est pas sûr. Si tu veux du matériel, il a ce qu'il faut, mais pour le matos... adresse-toi plutôt à moi.}
+{1165}{jules73}{Tu cherches à t'approvisionner ? Oh, tu PEUX aller voir Renesco, dans le quartier Ouest... mais ne lui achète JAMAIS de matos, parce que le sien n'est pas sûr. Si tu veux du matériel, il a ce qu'il faut, mais pour le matos... adresse-toi plutôt à moi.}
 {1166}{}{J'y penserai. Dis, j'ai d'autres questions...}
 {1167}{}{Son matos n'est pas sûr ? Merci du tuyau. Je crois que je ferais mieux d'y aller, là.}
-{1175}{}{J'entends bien, frère. La plupart des TOURISTES, tu vois, ils descendent la rue de la Vierge et ils se font agrafer par une pute à deux jetons. Tu as l'air d'avoir de la classe, va donc au Cat's Paw, là en face. Dis que tu viens de la part de Jules.}
-{1176}{}{J'entends bien, soeurette. La plupart des TOURISTES, tu vois, elles descendent la rue de la Vierge et ils se font agrafer par un gigolo de bas étage. Tu as l'air d'avoir de la classe, va donc au Cat's Paw, là en face. Dis que tu viens de la part de Jules.}
+{1175}{jules74}{J'entends bien, frère. La plupart des TOURISTES, tu vois, ils descendent la rue de la Vierge et ils se font agrafer par une pute à deux jetons. Tu as l'air d'avoir de la classe, va donc au Cat's Paw, là en face. Dis que tu viens de la part de Jules.}
+{1176}{jules75}{J'entends bien, soeurette. La plupart des TOURISTES, tu vois, elles descendent la rue de la Vierge et ils se font agrafer par un gigolo de bas étage. Tu as l'air d'avoir de la classe, va donc au Cat's Paw, là en face. Dis que tu viens de la part de Jules.}
 {1177}{jules76}{[Il sourit et tend les bras.] Tu as trouvé, ma douce. Jules est à tes ordres !}
 {1178}{}{Heu, merci, Jules, mais non. Dis, j'ai d'autres questions...}
 {1180}{}{Merci du tuyau. Je crois que je ferais mieux d'y aller, là.}
@@ -302,22 +302,22 @@
 {1211}{}{Peut-être. J'ai d'autres questions...}
 {1220}{jules80}{Un quoi ?}
 {1221}{}{Laisse tomber. J'ai d'autres questions à te poser...}
-{1230}{}{Le môme Wright ? J'ai entendu ça, oui. Une honte. J'suis sûr qu'il était clean ce gosse. On a encore tant de choses à vivre, à cet âge-là... C'est idiot de prendre ce genre de saloperies. }
+{1230}{jules81}{Le môme Wright ? J'ai entendu ça, oui. Une honte. J'suis sûr qu'il était clean ce gosse. On a encore tant de choses à vivre, à cet âge-là... C'est idiot de prendre ce genre de saloperies. }
 {1231}{}{A propos de saloperies, Renesco dit que tu vends du Jet coupé à l'arsenic.}
 {1232}{}{Comment ça, des *saloperies* ?}
 {1233}{}{Tu sais quelque chose sur ce tube de Jet vide ?}
 {1234}{}{Intéressant, comme remarque... Je ne crois pas qu'il ait fait une overdose de Jet. Je crois plutôt qu'on l'a empoisonné.}
-{1250}{}{[Il hausse les épaules.] Il y a des revendeurs qui se fichent de ce qu'ils vendent et on a des morts. Je n'accuse personne, mais si j'étais toi, j'irais voir Renesco, l'homme fusée, et je m'assurerais qu'il vend du bon matos.}
+{1250}{jules82}{[Il hausse les épaules.] Il y a des revendeurs qui se fichent de ce qu'ils vendent et on a des morts. Je n'accuse personne, mais si j'étais toi, j'irais voir Renesco, l'homme fusée, et je m'assurerais qu'il vend du bon matos.}
 {1251}{}{J'ai vu Renesco... Il dit que tu vends du Jet coupé à l'arsenic.}
 {1252}{}{Reno est une grande ville, Jules. Tu vois quelqu'un d'autre qui pourrait être responsable ?}
 {1253}{}{J'ai d'autres questions...}
 {1254}{}{Bien. J'irai le voir.}
-{1270}{}{Les dealers, ça manque pas. P'tit Jésus Mordino ? Mais je le vois pas vendre à un Wright. Il y a aussi Jimmy J l'édenté, sur la 2ème, au Nord, mais c'est un tout petit poisson. J'irais quand même voir Renesco, à ta place.}
+{1270}{jules83}{Les dealers, ça manque pas. P'tit Jésus Mordino ? Mais je le vois pas vendre à un Wright. Il y a aussi Jimmy J l'édenté, sur la 2ème, au Nord, mais c'est un tout petit poisson. J'irais quand même voir Renesco, à ta place.}
 {1272}{}{"Jimmy J l'édenté" ? Qui c'est ?}
 {1273}{}{P'tit Jésus Mordino ? Où puis-je le trouver ?}
 {1274}{}{Je ferai peut-être ça. Dis, j'aurais d'autres questions...}
 {1275}{}{P'tit Jésus... Jimmy J l'édenté... Renesco. C'est bon. Merci.}
-{1290}{}{[Le sourire de Jules se fige.] Je cherche des gens comme toi, qui débarquent à Reno. C'est le meilleur coin pour dealer. Et puis, certains établissements me paient pour leur envoyer les nouveaux venus. Ca te va ?}
+{1290}{jules84}{[Le sourire de Jules se fige.] Je cherche des gens comme toi, qui débarquent à Reno. C'est le meilleur coin pour dealer. Et puis, certains établissements me paient pour leur envoyer les nouveaux venus. Ca te va ?}
 {1291}{}{Oui. Maintenant, il me faut des réponses à d'autres questions.}
 {1292}{}{Simple curiosité. Merci de ta franchise.}
 {1305}{jules85}{Ta BAGNOLE ? Garée ici ? Je l'ai pas vue.}
@@ -349,7 +349,7 @@
 {1377}{}{Une dernière chose, Jules. Si j'apprends que tu as fait le moindre problème à Cody, je te tue. Maintenant, emmène-moi à ma voiture.}
 {1378}{}{[Le suivre]}
 {1385}{jules95}{S-salut. [Rictus gêné. L'odeur de son eau de Cologne t'emplit les narines.] Je m'appelle Jules. Je peux t'aider, camarade ? H-hein ? }
-{1386}{}{Re-rebonjour. [Rictus gêné. L'odeur de son eau de Cologne t'emplit les narines.] Jules peut t'aider, camarade ? H-hein ? }
+{1386}{jules96}{Re-rebonjour. [Rictus gêné. L'odeur de son eau de Cologne t'emplit les narines.] Jules peut t'aider, camarade ? H-hein ? }
 {1389}{}{J'ai quelques questions...}
 {1390}{}{Sympa, ton parfum, Jules. On le sent à trois mètres sur le cadavre de Cody. T'es un homme mort.}
 {1391}{}{Cody est mort, Jules. Je parie que c'est toi le coupable. T'es un homme mort.}
@@ -357,10 +357,10 @@
 {1406}{}{Sympa, ton parfum, Jules. On le sent à trois mètres sur le cadavre de Cody. Je vais te crever.}
 {1407}{}{Cody est mort, Jules. Je parie que c'est toi le coupable. Je vais te crever.}
 {1408}{}{A bientôt, Jules.}
-{1415}{}{C'est ce gros con qui se prend pour un super dealer. Tu peux pas le rater... Il a le visage tout tailladé. Ce taré planait au Jet un soir et il a voulu se raser avec un poignard de combat. Manque de pot, ça l'a pas tué.}
+{1415}{jules98}{C'est ce gros con qui se prend pour un super dealer. Tu peux pas le rater... Il a le visage tout tailladé. Ce taré planait au Jet un soir et il a voulu se raser avec un poignard de combat. Manque de pot, ça l'a pas tué.}
 {1416}{}{Et P'tit Jésus Mordino ? Où puis-je le trouver ?}
 {1417}{}{C'est pas l'amour qui manque par ici... Dis, j'ai d'autres questions.}
-{1425}{}{Tu vois, camarade, j'irais pas accuser P'tit Jésus comme ça, à ta place. Mais si tu veux VRAIMENT lui causer, c'est ton problème. Il traîne au Desperado, en face.}
+{1425}{jules99}{Tu vois, camarade, j'irais pas accuser P'tit Jésus comme ça, à ta place. Mais si tu veux VRAIMENT lui causer, c'est ton problème. Il traîne au Desperado, en face.}
 {1426}{}{Et "Jimmy J l'édenté" ? Qui c'est, ça ?}
 {1427}{}{Dites, j'ai d'autres questions...}
 {1435}{jules100}{Ca me surprend pas. Ces trucs-là, ça arrive TOUT LE TEMPS, ici.}
@@ -371,13 +371,31 @@
 {1451}{}{Jimmy J l'édenté ?}
 {1452}{}{Renesco ?}
 {1453}{}{Hum. J'avais d'autres questions...}
-{1470}{}{C'est ce gros con sur la 2ème Rue, au Nord d'ici. Tu peux pas le rater... Il a le visage tout tailladé. Ce taré planait au Jet un soir et il a voulu se raser avec un poignard de combat. Manque de pot, ça l'a pas tué.}
+{1470}{jules102}{C'est ce gros con sur la 2ème Rue, au Nord d'ici. Tu peux pas le rater... Il a le visage tout tailladé. Ce taré planait au Jet un soir et il a voulu se raser avec un poignard de combat. Manque de pot, ça l'a pas tué.}
 {1471}{}{Et Renesco ? Où puis-je le trouver ?}
 {1473}{}{D'accord. Merci.}
-{1485}{}{C'est un vieux débris, il tient la pharmacie de la Rue marchande. Remonte de quelques rues vers le Nord, tourne à gauche au coin de chez Salvatore et du casino Bishop, descends cette rue, et tu verras, c'est sur ta droite.}
+{1485}{jules103}{C'est un vieux débris, il tient la pharmacie de la Rue marchande. Remonte de quelques rues vers le Nord, tourne à gauche au coin de chez Salvatore et du casino Bishop, descends cette rue, et tu verras, c'est sur ta droite.}
 {1486}{}{Et "Jimmy J l'édenté" ? Où puis-je le trouver ?}
 {1487}{}{Parfait... Dis, j'aurais d'autres questions...}
-{1500}{}{Dis à cet enfoiré que s'il raconte des conneries pareilles, c'est MOI qui vais le tuer, et pas le vieux Wright. Tu sais ce que c'est, ces conneries ? Celles d'un type qui a les FOIES, voilà !}
+{1500}{jules104}{Dis à cet enfoiré que s'il raconte des conneries pareilles, c'est MOI qui vais le tuer, et pas le vieux Wright. Tu sais ce que c'est, ces conneries ? Celles d'un type qui a les FOIES, voilà !}
 {1501}{}{Je vois... J'avais d'autres questions...}
 {1502}{}{Pigé. Je vais aller voir.}
 {2000}{jules198}{Ca, une BAGNOLE ? Meeerde.}
+
+{2010}{jules1}{[Il sourit, montrant une dent en or scintillante. L'odeur de son eau de Cologne est à vomir.] BIENVENUE à New Reno, la perle du désert !}
+{2011}{jules2}{[Il sourit, montrant une dent en or scintillante. L'odeur de son eau de Cologne est à vomir.] BIENVENUE à New Reno, la perle du désert !}
+{2012}{jules40}{Sur des esclaves, surtout. Il les gardent dans des stalles, comme des Brahmines. Les Mordino en achètent aux esclavagistes de passage. Ils en achètent plein, en plus, vu que les esclaves arrêtent pas de tomber malade, de s'enfuir ou de mourir. Surtout de mourir.}
+{2013}{jules41}{Sur des esclaves, surtout. Il les gardent dans des stalles, comme des Brahmines. Les Mordino en achètent aux esclavagistes de passage dans ton genre. Ils en achètent plein, en plus, vu que les esclaves arrêtent pas de tomber malade, de s'enfuir ou de mourir. Surtout de mourir.}
+{2014}{jules54}{Frère, inutile de chercher plus loin que ce bon vieux Jules. J'ai TOUT, et si j'ai pas, c'est que t'en as pas besoin. Bon, on deale ou pas ?}
+{2015}{jules55}{Soeurette, inutile de chercher plus loin que ce bon vieux Jules. J'ai TOUT, et si j'ai pas, c'est que t'en as pas besoin. Bon, on deale ou pas ?}
+{2016}{jules56}{Ma douce, inutile de chercher plus loin que ce bon vieux Jules. J'ai TOUT, et si j'ai pas, c'est que t'en as pas besoin. Bon, on deale ou pas ?}
+{2017}{jules63}{J'essayais de voir si tu étais le genre de Myron, mais non... Si tu faisais un brin de toilette, il t'accorderait peut-être un deuxième coup d'oeil... Tu vois, c'est un mec à gonzesses. Ce type, c'est un vrai lapin. Il lui faut un nouveau chou par jour, au minimum...}
+{2018}{jules64}{[Il sourit, l'air lubrique.] Parce que tu es sacrément CANON. Et Myron aime bien les nanas CANONS. Ce type, c'est un vrai lapin. Il lui faut un nouveau chou par jour, au minimum...}
+{2019}{jules86}{Non, je l'ai pas vue. J'ouvrirai l'oeil. [Il hausse les épaules.] Mais Reno est une grande ville...}
+{2020}{jules87}{Non, je l'ai pas vue. J'ouvrirai l'oeil. [Il hausse les épaules.] Mais Reno est une grande ville...}
+{2021}{jules88}{Je sais RIEN sur ta bagnole. J'ai pas VU ce qu'elle est devenue, et je sais PAS où elle est passée.}
+{2022}{jules89}{Ecoute bien mon vieux, je sais RIEN sur ta bagnole. J'ai pas VU ce qu'elle est devenue, et je sais PAS où elle est passée.}
+{2023}{jules90}{Je sais RIEN sur ta bagnole. J'ai pas VU ce qu'elle est devenue, et je sais PAS où elle est passée. [Il jette un regard haineux à Cody, de l'autre côté de la rue.]}
+{2024}{jules91}{Ecoute bien mon vieux, je sais RIEN sur ta bagnole. J'ai pas VU ce qu'elle est devenue, et je sais PAS où elle est passée. [Il jette un regard haineux à Cody, de l'autre côté de la rue.]}
+{2025}{jules92}{D'accord, d'accord !... J'ai vu des types l'embarquer il n'y a pas longtemps. Mais ils étaient trop nombreux pour que j'essaie de les arrêter, et...}
+{2026}{jules93}{D'accord, d'accord !... J'ai vu des types l'embarquer il n'y a pas longtemps. Mais ils étaient trop nombreux pour que j'essaie de les arrêter, et...}

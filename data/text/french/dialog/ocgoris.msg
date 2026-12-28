@@ -167,3 +167,7 @@
 {2000}{goris50}{Je pense que je me suis cassé un membre. Une assistance médicale va être nécessaire.}
 {2001}{goris51}{Je crois que je souffre des radiations. As-tu quelque chose pour me guérir ?}
 {2002}{goris52}{Je crois que j'ai été empoisonné. As-tu quelque chose pour me guérir ?}
+
+{2112}{goris3}{Alors, tu as parlé avec Gruthar. Il a une opinion plutôt flatteuse de moi. Je ne dois connaître que la moitié de ce dont il m'imagine capable. Enfin... Alors, tu viens de l'extérieur ! J'ai déjà vu des gens comme toi, il y en a quelques-uns à l'abri, mais tu n'es pas tout à fait comme eux. Tu as l'air plus *chevronné*, si tu vois ce que je veux dire. Je parie que tu as déjà bien bourlingué et que tu as accompli pas mal de choses. J'ai raison ?}
+{2120}{goris5}{Marché conclu ! J'ai vraiment envie d'entendre tout ce que tu as à me raconter. Que veux-tu savoir ?}
+{2121}{goris6}{De plus, je ne peux rien refuser à un ami de Gruthar. Que veux-tu savoir ?}

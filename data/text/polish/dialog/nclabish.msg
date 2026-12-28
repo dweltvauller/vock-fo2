@@ -305,7 +305,7 @@
 {800}{lbshp109}{Jet jest w Kryptopolis oczywiœcie nielegalny. Inni Obywatele dowiedzieli siê i uniewa¿nili moje obywatelstwo. John by³ jedyn¹ osob¹, do której mog³am siê zwróciæ... i on to oczywiœcie wiedzia³. Zaplanowa³ sobie to wszystko.}
 {801}{}{A wiêc twoje wykszta³cenie pochodzi z Kryptopolis? To dlatego mówisz inaczej ni¿ wszyscy w Nowym Reno?}
 {810}{lbshp110}{Po prostu umocuj opaskê, umieœæ czujnik optyczny nad prawym okiem, potem pod³¹cz drug¹ koñcówkê... hmpph... (Obraca siê) ...do Pip-Boya. Poczujesz lekkie uderzenie, trochê bólu, a potem poczujesz, ¿e twoja g³owa... mniej ci ci¹¿y.}
-{815}{}{Mmmmmnnn...? Nie wiem. Mo¿e w sejfie Johna w jego pokoju... on lubi przetrzymywaæ materia³y dotycz¹ce nawet najdrobniejszych szczegó³ów, na wypadek gdyby chcia³ kiedyœ kogoœ szanta¿owaæ.}
+{815}{lbshp111}{Mmmmmnnn...? Nie wiem. Mo¿e w sejfie Johna w jego pokoju... on lubi przetrzymywaæ materia³y dotycz¹ce nawet najdrobniejszych szczegó³ów, na wypadek gdyby chcia³ kiedyœ kogoœ szanta¿owaæ.}
 {820}{lbshp112}{(Na twoje pytanie odpowiada milczenie... pani Bishop zasnê³a. Uœmiecha siê szeroko, kurczowo tul¹c swoj¹ poduszkê i mrucz¹c twoje imiê.)}
 {821}{lbshp113}{(Na twoje pytanie odpowiada milczenie... pani Bishop zasnê³a. Nie daje ci spokoju uporczywe wra¿enie, ¿e mo¿e zasnê³aby póŸniej, gdyby... twoje umiejêtnoœci by³y wiêksze, ale szybko pozbywasz siê tej myœli, zanim zd¹¿y zraniæ twoje ego.)}
 {822}{}{(Po cichu wstañ z ³ó¿ka.)}
@@ -322,3 +322,22 @@
 {1760}{}{. Rozszerzacz le¿y w przegródce na samym spodzie sejfu... ¿aden z³odziej nie znajdzie go, o ile nie bêdzie wiedzia³, czego szuka.}
 {2315}{}{" ...jak ci siê, na litoœæ Bosk¹ wydaje - w czym mogê ci pomóc?}
 {2511}{}{... mmm}
+
+{2250}{lbshp12}{(Unosi brew) Wydaje mi siê, ¿e to *ja* powinnam tutaj zadawaæ pytania. (Krzy¿uje rêce) Nazywam siê Leslie Anne Bishop. Mój m¹¿ jest g³ow¹ rodziny Bishopów w Nowym Reno. A TY jesteœ...?}
+{2251}{lbshp13}{(Unosi brew) Wydaje mi siê, ¿e to *ja* powinnam tutaj zadawaæ pytania. (Krzy¿uje rêce) Nazywam siê Leslie Anne Bishop. Mój œwiêtej pamiêci m¹¿ by³ g³ow¹ rodziny Bishopów w Nowym Reno. A TY jesteœ...?}
+{2295}{lbshp19}{((Rzuca zdziwione spojrzenie twojej drugiej po³owie) A twoje jest? (Znowu siê marszczy) Nie... mój œwiêtej pamiêci ma³¿onek by³ zajêty gromadzeniem potêgi. To rzadko kiedy pozostawia miejsce na... cokolwiek innego. Ponadto moja ukochana córka szybko nauczy³a siê, co oznacza bycie kobiet¹ w Nowym Reno.}
+{2296}{lbshp20}{((Rzuca zdziwione spojrzenie twojej drugiej po³owie) A twoje jest? (Znowu siê marszczy) Nie... mój ma³¿onek jest zajêty gromadzeniem potêgi. To rzadko kiedy pozostawia miejsce na... cokolwiek innego. Ponadto moja ukochana córka szybko nauczy³a siê, co oznacza bycie kobiet¹ w Nowym Reno.}
+{2297}{lbshp21}{((Rzuca zdziwione spojrzenie twojej drugiej po³owie) A twoje jest? (Znowu siê marszczy) Nie... mój œwiêtej pamiêci ma³¿onek by³ zajêty gromadzeniem potêgi. To rzadko kiedy pozostawia miejsce na... cokolwiek innego.}
+{2298}{lbshp22}{((Rzuca zdziwione spojrzenie twojej drugiej po³owie) A twoje jest? (Znowu siê marszczy) Nie... mój ma³¿onek jest zajêty gromadzeniem potêgi. To rzadko kiedy pozostawia miejsce na... cokolwiek innego.}
+{2299}{lbshp23}{Nie... mój œwiêtej pamiêci ma³¿onek by³ zajêty gromadzeniem potêgi. To rzadko kiedy pozostawia miejsce na... cokolwiek innego. Ponadto moja ukochana córka szybko nauczy³a siê, co oznacza bycie kobiet¹ w Nowym Reno.}
+{2300}{lbshp24}{Nie... mój ma³¿onek jest zajêty gromadzeniem potêgi. To rzadko kiedy pozostawia miejsce na... cokolwiek innego. Ponadto moja ukochana córka szybko nauczy³a siê, co oznacza bycie kobiet¹ w Nowym Reno.}
+{2370}{lbshp38}{Mój drogi... Ludziom z Nowego Reno wystarczaj¹co du¿o k³opotu sprawia przypomnienie sobie z rana, u której dziwki zostawili swojego ptaszka, nie wspominaj¹c ju¿ o znalezieniu czegokolwiek w rodzaju rzeczy, o której mówisz.}
+{2371}{lbshp39}{Moja droga... Ludziom z Nowego Reno wystarczaj¹co du¿o k³opotu sprawia przypomnienie sobie z rana, u której dziwki zostawili swojego ptaszka, nie wspominaj¹c ju¿ o znalezieniu czegokolwiek w rodzaju rzeczy, o której mówisz.}
+{2400}{lbshp43}{(Œmieje siê) Przeceniasz siê. To tylko drink. A JEŒLI cokolwiek mia³oby siê staæ, zapewniam ciê, ¿e mój m¹¿ jest CA£KIEM martwy.}
+{2401}{lbshp44}{(Œmieje siê) Przeceniasz siê. To tylko drink. A JEŒLI cokolwiek mia³oby siê staæ, zapewniam ciê, ¿e mój m¹¿ NIE jest zazdrosnym typem.}
+{2470}{lbshp55}{(Marszczy siê) Nie. A powinnam? (Przygl¹da ci siê uwa¿nie i uœmiecha siê zalotnie) Z ca³¹ pewnoœci¹ zadajesz mnóstwo niebezpiecznych pytañ o interesy mojego mê¿a. Na twoim miejscu by³abym *bardzo* ostro¿na.}
+{2471}{lbshp55}{(Marszczy siê) Nie. A powinnam? (Przygl¹da ci siê uwa¿nie i znów zalotnie siê uœmiecha) Z ca³¹ pewnoœci¹ zadajesz mnóstwo niebezpiecznych pytañ o interesy mojego mê¿a. Na twoim miejscu by³abym *bardzo* ostro¿na.}
+{2670}{lbshp85}{(Marszczy brwi) *Czemu* pytasz? Jeœli chcesz opowiadaæ tym nierz¹dzie, który wspólnie uprawiacie, to *nie* chcê tego s³uchaæ. Mam nadziejê, ¿e dla w³asnego dobra u¿y³eœ prezerwatywy. Ta ma³a latawica przeœpi siê z ka¿dym dzikusem, który pomacha jej przed nosem swoj¹ fajk¹ pokoju...}
+{2671}{lbshp86}{(Marszczy brwi) *Czemu* pytasz? Ta ma³a latawica przeœpi siê z ka¿dym dzikusem, który pomacha jej przed nosem swoj¹ fajk¹ pokoju...}
+{2680}{lbshp88}{A twoje jest? Hmmmpf. Nie, moje "ma³¿eñstwo" nie by³o zdrowe. Mój œwiêtej pamiêci ma³¿onek by³ zajêty gromadzeniem potêgi, a to rzadko kiedy zostawia miejsce na... cokolwiek innego.}
+{2681}{lbshp89}{A twoje jest? Hmmmpf. Nie, moje "ma³¿eñstwo" nie jest zdrowe. Mój ma³¿onek jest zajêty gromadzeniem potêgi, a to rzadko kiedy zostawia miejsce na... cokolwiek innego.}

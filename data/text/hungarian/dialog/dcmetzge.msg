@@ -227,14 +227,14 @@
 {901}{}{Uh, sorry. Let me ask you something else then.}
 {902}{}{Right. I think I'll go then.}
 {903}{}{Actually, I think I'm going to waste *you* and your whole sick fucking operation.}
-{910}{}{This is all I've got in stock here, you picky fuck, but I've always got new merchandise coming in from my other slave camp.
+{910}{metzg103}{This is all I've got in stock here, you picky fuck, but I've always got new merchandise coming in from my other slave camp.
  Maybe if you check back later, I'll have something that tickles your fancy -- but they're mostly ignorant tribals that all look the
  fucking same, so if that's not your thing, you might be shit outta luck.}
 {911}{}{Look, this might be an unusual request, but I'd really like to get first dibs on any new merchandise you got. Is there some
  way I could go check out the stock at your other camp? Of course, I'd be willing to pay a premium price.}
 {912}{}{Alright, I'll keep checking back then.}
 {913}{metzg104}{Good, but next time do me a favor and don't waste my time unless you've got actual business to discuss.}
-{914}{}{Premium price, huh? Now you're talking my kinda language. We usually handle sales here, but I suppose an exception could be made,
+{914}{metzg105}{Premium price, huh? Now you're talking my kinda language. We usually handle sales here, but I suppose an exception could be made,
  as long as you're serious. I'll tell you how to get there, but you better keep it to your fucking self. I swear, if you turn out to be a
  spy for them fucking Rangers, I'll hunt you down and skin you alive. [You listen to his directions, and note the Slaver Camp's location in your Pip-Boy.]}
 {915}{}{Got it. Let me ask you something else.}

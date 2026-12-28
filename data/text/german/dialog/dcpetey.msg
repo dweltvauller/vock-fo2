@@ -72,3 +72,6 @@
 {335}{}{Bist echt ein Kumpel, Flick.}
 {340}{tubby21}{Hier. Jetzt verschwinde du Jettie.}
 {341}{tubby22}{Nimm es und verpiss dich.}
+
+{2340}{flick30}{Hier. Jetzt verschwinde du Jettie.}
+{2341}{flick31}{Nimm es und verpiss dich.}

@@ -5,7 +5,7 @@
 {104}{}{Uumph.}
 {105}{}{Ecch.}
 {106}{}{Portzebie.}
-{107}{}{Dégage !}
+{107}{}{[S'en aller en traînant les pieds]}
 {108}{}{Ben, non... non, non.}
 {109}{}{Et tu es... ?}
 {110}{}{Euh, non, et j'en ai pas envie. Au revoir.}
@@ -100,7 +100,7 @@
 {199}{}{Uumph.}
 {200}{}{Ecch.}
 {201}{}{Portzebie.}
-{202}{}{Dégage !}
+{202}{}{[S'en aller en traînant les pieds]}
 {203}{}{Hé, je faisais seulement semblant d'être esclavagiste pour avoir des renseignements.}
 {204}{}{Ben, j'avais quelque chose à te demander : pourquoi y a-t-il des esclaves dans la Cité de l'Abri ? Je croyais que c'était une ville libre.}
 {205}{}{Hé, même les moyens les plus méprisables justifient une fin honorable.}
@@ -143,3 +143,5 @@
 {242}{moore38}{Nous devons ouvrir grandes les portes de la Cité de l'Abri et accueillir le monde extérieur !}
 {243}{moore39}{Pourquoi ne pourrions-nous pas partager nos richesses ?!}
 {244}{moore40}{N'entends-tu pas les cris de ceux qui souffrent, de l'autre côté de nos murs ?!}
+
+{2116}{moore3}{Oui ! Il est TEMPS de prêter l'oreille à la plainte de nos semblables de l'autre côté de ces murs et de les laisser entrer ! Nous avons largement de quoi nourrir et abriter nos frères... Nous n'avons pas besoin de richesses alors que TANT d'autres vivent dans la pauvreté.}

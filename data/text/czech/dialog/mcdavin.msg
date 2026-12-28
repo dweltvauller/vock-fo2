@@ -57,7 +57,7 @@
 {1009}{}{Díky, stejnì to zaèalo bejt na prd. A co teï, lásko??}
 {1010}{davin30}{Na jatkách jsem stahoval kùži z brahmín, takže to s noži docela umím. Táta mì taky jednou nechal umlátit brahmínu páèidlem, takže když bude potøeba, mùžu použít kyj. Ehh, jo a jednou mì táta nechal vystøelit z pistole, ale docela mì to vydìsilo a málem jsem ho omylem zastøelil.}
 {1020}{}{Potøebuju trochu víc místa, Davine.}
-{1100}{davin31}{Už jsem úplnì vyléèená a pøipravená vyrazit.}
+{1100}{davin31}{Už jsem úplnì vyléèený a pøipravený vyrazit.}
 {1200}{davin32}{Už mám jen pár škrábancù.}
 {1300}{davin33}{No, jsem témìø zdravý, ale budu potøebovat další léky, až bude pøíležitost.}
 {1400}{davin34}{Vyléèila jsem se, jak jen to šlo, ale poøád jsem dost zranìná.}

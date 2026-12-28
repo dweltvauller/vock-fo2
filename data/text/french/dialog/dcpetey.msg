@@ -71,3 +71,6 @@
 {335}{}{T'es vraiment un pote, Flick.}
 {340}{tubby21}{Ici. Maintenant barre-toi, sale drogué.}
 {341}{tubby22}{Prends-le et va te faire foutre.}
+
+{2340}{flick30}{Ici. Maintenant barre-toi, sale drogué.}
+{2341}{flick31}{Prends-le et va te faire foutre.}

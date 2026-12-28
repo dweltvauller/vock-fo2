@@ -11,45 +11,44 @@
 {110}{}{D'accordo. Lo prendo.}
 {111}{}{Eh, ottocento? Tornero'... con i soldi.}
 {112}{}{Scordatelo. Gli Smith possono anche morire di fame.}
-{113}{hhary3}{E' tuo. [incassa il denaro.] Lo prendi subito, o desideri che venga recapitato da qualche parte?}
+{113}{hhary3}{E' tuo. [Intasca il denaro.] Lo prendi subito, o desideri che venga recapitato da qualche parte?}
 {114}{}{Consegnalo agli Smith.}
-{115}{hhary4}{Spiacente, amico. Ti costera' ottocento monete.}
+{115}{hhary4}{Spiacente, amico. Ti costera' ottocento.}
 {119}{hhary5}{Hai bisogno dei soldi per pagarmi, amico.}
 {120}{}{Tornero' con i soldi.}
 {121}{hhary6}{Nessun problema. Lo faro' consegnare immediatamente.}
 {122}{hhary17}{Credevi di poterti servire da solo, eh? Dannato ladro... Guardie! Guardie!}
-{123}{}{Dave sent me. We're trying to fix a broken water pump, and he said you'd have a replacement motor.}
-{124}{}{Working with Dave, eh? Yeah, I know the fella. I see he's still got a knack for getting others to do his leg work--lazy bastard.
- [He chuckles.] Anyway, I think I got what you're lookin for, but lemme just go back an' check. [Harry goes into his back room where you
- hear boxes being shuffled and moved around. He returns a minute later.] Yep, got it right here. $500 and she's all yours.}
-{125}{}{Sure. Here's the money.}
-{126}{}{500? Damn. I hope I get reimbursed for this. Fine, here is the money.}
-{127}{hhary8}{Thanks for the business. Take care.}
-{128}{}{Addio.}
-{129}{}{Connar sent me for the goods.}
-{130}{hhary9}{[Harry's eyes dart around quickly, he seems a bit nervous] Yes, sure. Just a moment...}
-{131}{hhary10}{[Harry brings you the rifles.] Here, take em. That'll be ten thousand, and let's make this snappy.}
-{132}{}{Of course, here's the money.}
-{133}{}{But Connar only gave me five grand.}
-{134}{}{But Connar only gave me two grand.}
-{135}{hhary11}{Not my problem. Look, my business struggles enough as it is. If anyone finds out I'm providing Connar with weapons, then things will turn real ugly, real fast. Besides, I'm giving him a discount already.}
-{136}{hhary12}{Look, I'm putting my neck on the line . . . Oh, to hell with it, I don't have time to argue. Just take em. [He quickly pockets your money.] Now get outta here. And remember, you didn't buy those from me.}
-{137}{hhary13}{Excellent. But remember, you didn't buy these weapons here.}
-{138}{}{It's a deal. Bye.}
+{123}{}{Dave mi ha mandato. Stiamo cercando di riparare una pompa dell'acqua rotta, e ha detto che tu avresti un motore di ricambio.}
+{124}{hhary7}{Lavori con Dave, eh? Si', conosco quel tizio. Vedo che ha ancora il talento di far fare agli altri il lavoro duro--bastardo pigro.
+ [Ride.] Comunque, credo di avere quello che cerchi, ma fammi controllare dietro. [Harry va nel retrobottega da cui senti provenire un rumore di scatole spostate. Torna un minuto dopo.] Si', ce l'ho proprio qui. 500$ ed e' tuo.}
+{125}{}{Certo. Ecco i soldi.}
+{126}{}{500? Dannazione. Spero che mi rimborsino per questo. Va bene, ecco i soldi.}
+{127}{hhary8}{Grazie per l'affare. Abbi cura di te.}
+{128}{}{Ciao.}
+{129}{}{Connar mi ha mandato a prendere la merce.}
+{130}{hhary9}{[Gli occhi di Harry guizzano rapidamente, sembra un po' nervoso] Si', certo. Solo un momento...}
+{131}{hhary10}{[Harry ti porta i fucili.] Tieni, prendili. Sono diecimila, e facciamo in fretta.}
+{132}{}{Certo, ecco i soldi.}
+{133}{}{Ma Connar mi ha dato solo cinquemila.}
+{134}{}{Ma Connar mi ha dato solo duemila.}
+{135}{hhary11}{Non e' un mio problema. Guarda, la mia attivita' fatica gia' abbastanza cosi'. Se qualcuno scopre che sto fornendo armi a Connar, le cose si metteranno davvero male, molto in fretta. Inoltre, gli sto gia' facendo uno sconto.}
+{136}{hhary12}{Guarda, sto rischiando il collo... Oh, al diavolo, non ho tempo per discutere. Prendili e basta. [Si infila rapidamente i tuoi soldi in tasca.] Ora vattene. E ricorda, non li hai comprati da me.}
+{137}{hhary13}{Eccellente. Ma ricorda, non hai comprato queste armi qui.}
+{138}{}{Affare fatto. Ciao.}
 {139}{}{[AVANTI]}
-{140}{}{Well then, wait a bit until I get the money.}
-{141}{hhary14}{Well, have you brought the money?}
-{142}{}{What if I just give you five grand?}
-{143}{}{What about two grand?}
-{144}{}{Ehmmm... ten grand?! I don't have that much money; wait a bit until I get it.}
-{145}{hhary18}{Damn! Who could possibly have turned me in?!}
-{146}{hhary19}{Hey! What was I imprisoned for?}
-{147}{hhary20}{Well, at least the food's not bad.}
+{140}{}{Allora aspetta un po' mentre recupero i soldi.}
+{141}{hhary14}{Allora, hai portato i soldi?}
+{142}{}{E se ti dessi cinquemila?}
+{143}{}{E duemila?}
+{144}{}{Ehmmm... diecimila?! Non ho tutti quei soldi; aspetta un po' finche' non li recupero.}
+{145}{hhary18}{Dannazione! Chi diavolo potrebbe avermi denunciato?!}
+{146}{hhary19}{Ehi! Per cosa sono stato imprigionato?}
+{147}{hhary20}{Beh, almeno il cibo non e' male.}
 {148}{hhary21}{Che cosa stai guardando?}
-{149}{hhary22}{What will happen to my shop now?}
-{200}{}{$500? Hey, maybe you could give me some kind of discount, I mean, you and Dave are friends, right?}
-{201}{hhary15}{To tell you the truth, I never really cared for the fella. $500 for the motor. Take it or leave it.}
-{202}{}{Fine. Here's the money.}
-{203}{}{Forget it, I'm outta here.}
-{204}{}{$500!? Forget this, I'm outta here.}
-{1288}{}{Looks like I don't have enough money. Bye.}
+{149}{hhary22}{Cosa ne sara' ora del mio negozio?}
+{200}{}{500$? Ehi, magari potresti farmi un qualche sconto, voglio dire, tu e Dave siete amici, giusto?}
+{201}{hhary15}{A dire la verita', non mi e' mai importato molto di quel tizio. 500$ per il motore. Prendere o lasciare.}
+{202}{}{Bene. Ecco i soldi.}
+{203}{}{Lascia perdere. Me ne vado.}
+{204}{}{500$?! Lascia perdere, me ne vado.}
+{1288}{}{Sembra che non abbia abbastanza soldi. Ciao.}

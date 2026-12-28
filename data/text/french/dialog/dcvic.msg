@@ -3,7 +3,7 @@
 {150}{}{On dirait que cet esclave est sous haute surveillance.}
 {151}{}{C'est Vic.}
 {152}{}{[Parler]}
-{153}{}{Pourrais-tu lui dire que je ne peux pas... attendre ? Qui es-tu ? Tu n'es pas esclavagiste. Que fais-tu ici ?}
+{153}{vic1}{Pourrais-tu lui dire que je ne peux pas... attendre ? Qui es-tu ? Tu n'es pas esclavagiste. Que fais-tu ici ?}
 {154}{}{Je m'appelle }
 {155}{}{. Je suis là pour t'aider à sortir d'ici.}
 {156}{}{Je m'appelle }
@@ -13,17 +13,17 @@
 {160}{}{. Je reviens tout de suite.}
 {161}{}{Moi être }
 {162}{}{.}
-{163}{}{Metzger m'en veut encore, même après lui avoir réparé sa foutue radio. Il menace de me vendre ! Je ferai tout ce que tu veux pour que tu me sortes de ce pétrin !}
+{163}{vic2}{Metzger m'en veut encore, même après lui avoir réparé sa foutue radio. Il menace de me vendre ! Je ferai tout ce que tu veux pour que tu me sortes de ce pétrin !}
 {164}{}{D'accord. Compte sur moi.}
 {165}{}{Je regrette, je peux pas. Salut.}
 {166}{}{Eh ben !}
-{167}{}{Oh, salut ! Encore toi ! Cette foutue radio ne va pas se réparer toute seule. Comment veut-il que j'arrive à la réparer ?}
+{167}{vic3}{Oh, salut ! Encore toi ! Cette foutue radio ne va pas se réparer toute seule. Comment veut-il que j'arrive à la réparer ?}
 {168}{}{Où puis-je trouver des pièces de rechange ?}
 {169}{}{Je peux peut-être la réparer.}
 {170}{}{Peux-tu utiliser cette radio que j'ai trouvée ?}
 {171}{}{Je vais voir ce que je peux faire.}
 {172}{}{Pèz de change ?}
-{173}{}{Je peux le faire ! Mais il me faut des pièces de rechange. Je pourrais les prendre sur une vieille radio que j'ai dans ma cabane à Klamath. Tu vois le magasin des Dunton ? Ben, ma cabane se trouve à l'Est de chez eux.}
+{173}{vic4}{Je peux le faire ! Mais il me faut des pièces de rechange. Je pourrais les prendre sur une vieille radio que j'ai dans ma cabane à Klamath. Tu vois le magasin des Dunton ? Ben, ma cabane se trouve à l'Est de chez eux.}
 {174}{}{Tu veux parler de cette radio ?}
 {175}{}{Je vais aller la chercher.}
 {176}{}{Hum... Je vais revenir.}
@@ -38,10 +38,10 @@
 {186}{}{Viens avec moi. J'ai besoin d'un coup de main.}
 {187}{}{Il n'y a pas de quoi. Au revoir.}
 {188}{}{Bonbon ?}
-{189}{}{L'Abri 13 ? La Cité de l'Abri se trouve au Sud-Est. Je vais faire des échanges là-bas de temps en temps.}
+{189}{vic9}{L'Abri 13 ? La Cité de l'Abri se trouve au Sud-Est. Je vais faire des échanges là-bas de temps en temps.}
 {190}{}{Tu veux venir avec moi là-bas ?}
 {191}{}{Merci. Au revoir.}
-{192}{}{Bien sûr ! Je t'accompagne. Ce vieux machin a encore une belle vie devant lui. J'en suis certain. Metzger a beau dire, je me débrouille pas mal en bricolage.}
+{192}{vic10}{Bien sûr ! Je t'accompagne. Ce vieux machin a encore une belle vie devant lui. J'en suis certain. Metzger a beau dire, je me débrouille pas mal en bricolage.}
 {193}{}{Génial. Allons-y !}
 {194}{}{Bienvenue à bord.}
 {195}{}{Peu importe.}
@@ -62,11 +62,11 @@
 {352}{vic119}{J'en ai assez de tout ça.}
 {353}{vic120}{Je ferai n'importe quoi pour toi si tu m'aides.}
 {354}{vic121}{Je payerai toutes les dépenses que tu auras dû engager.}
-{400}{}{J'ai vraiment besoin de cette radio ! Metzger est chaque jour un peu plus en colère contre moi.}
+{400}{vic16}{J'ai vraiment besoin de cette radio ! Metzger est chaque jour un peu plus en colère contre moi.}
 {450}{}{Où as-tu eu cette fiole d'eau ?}
 {451}{}{J'avais une fiole d'eau sur laquelle un grand 13 jaune était inscrit. Tu te souviens de l'endroit où tu l'as eue ?}
 {500}{vic17}{Ouais. Je me souviens. C'est Ed qui me l'a vendue. C'est un marchand de Brahmines de la Cité de l'Abri.}
-{501}{}{Une fiole d'eau ? Oh, attends. Ouais, j'en avais une bonne douzaine. Ca se vendait plutôt bien. Je les ai eues par Ed, un marchand de Brahmines de la Cité de l'Abri.}
+{501}{vic18}{Une fiole d'eau ? Oh, attends. Ouais, j'en avais une bonne douzaine. Ca se vendait plutôt bien. Je les ai eues par Ed, un marchand de Brahmines de la Cité de l'Abri.}
 {502}{}{La Cité de l'Abri ?}
 {550}{}{Tu veux bien arrêter de m'appeler *Patron* ?}
 {600}{vic19}{Pas de blème, Chef !}
@@ -75,11 +75,11 @@
 {650}{vic20}{Ok, mon vieux !}
 {651}{}{Oouggh !}
 {700}{}{Toi et moi faire ami-ami.}
-{710}{}{Dis-lui que je ne peux pas réparer sa radio sans pièces de rechange. Je sais pas... Attends. Qui es-tu ? Une nouvelle recrue ? Il a encore chargé quelqu'un de venir me tirer les bretelles, hein ? Ca ne changera rien, je ne peux pas la réparer ici.}
-{750}{}{Tu ferais ça pour moi ? Je ferais n'importe quoi pour que tu me sortes d'ici. Le problème, c'est que Metzger ne me laissera pas sortir d'ici tant que j'aurai pas réparé sa radio et je n'ai pas les pièces de rechange.}
+{710}{vic21}{Dis-lui que je ne peux pas réparer sa radio sans pièces de rechange. Je sais pas... Attends. Qui es-tu ? Une nouvelle recrue ? Il a encore chargé quelqu'un de venir me tirer les bretelles, hein ? Ca ne changera rien, je ne peux pas la réparer ici.}
+{750}{vic22}{Tu ferais ça pour moi ? Je ferais n'importe quoi pour que tu me sortes d'ici. Le problème, c'est que Metzger ne me laissera pas sortir d'ici tant que j'aurai pas réparé sa radio et je n'ai pas les pièces de rechange.}
 {753}{}{Où puis-je trouver les pièces dont tu as besoin ?}
 {754}{}{Je vais voir ce que je peux faire.}
-{760}{}{C'est une longue histoire. Disons que Metzger me garde ici jusqu'à ce que j'aie réparé cette foutue radio. La galène est foutue et je n'ai pas de pièces de rechange. Comment veut-il que j'arrive à la réparer ?}
+{760}{vic23}{C'est une longue histoire. Disons que Metzger me garde ici jusqu'à ce que j'aie réparé cette foutue radio. La galène est foutue et je n'ai pas de pièces de rechange. Comment veut-il que j'arrive à la réparer ?}
 {761}{}{Je suis ici pour te sortir de là.}
 {764}{}{Aucune idée. Salut.}
 {800}{vic24}{Il faut que je répare cette radio. Avec ton aide, on pourra peut-être le raisonner.}
@@ -136,7 +136,7 @@
 {1905}{vic67}{Je m'éloigne, Patron.}
 {1906}{vic68}{D'accord, Patron.}
 {2000}{vic69}{Heu... Patron ? Tu as l'air un peu perturbé. Je t'attends ici.}
-{2100}{}{Tu me fais peur, Patron. Que t'arrive-t-il ? Tu as l'air... effrayant. Je crois que je vais attendre un petit moment par ici.}
+{2100}{vic198}{Tu me fais peur, Patron. Que t'arrive-t-il ? Tu as l'air... effrayant. Je crois que je vais attendre un petit moment par ici.}
 {2200}{vic70}{Certainement, Patron.}
 {2201}{vic71}{Tu peux compter sur moi, Patron.}
 {2202}{vic72}{Pas de problème, Patron.}
@@ -150,7 +150,7 @@
 {2210}{vic80}{Je ne te laisserai pas tomber, Boss !}
 {2211}{vic81}{Tu es formidable, Boss !}
 {2212}{vic82}{Je savais que je n'étais pas trop que je n'avais pas dépassé l'âge pour ça. C'était juste de la malchance. D'accord, Boss ?}
-{2300}{}{De la part d'Ed. Il est trafiquant de Brahmines à la Cité de l'Abri. Tu y es déjà allé ? Je vais te montrer sur la carte.}
+{2300}{vic83}{De la part d'Ed. Il est trafiquant de Brahmines à la Cité de l'Abri. Tu y es déjà allé ? Je vais te montrer sur la carte.}
 {2305}{vic199}{La Cité de l'Abri. Ici. Je vais te montrer sur cette drôle de carte.}
 {2310}{vic84}{Il devrait être quelque part par ici.}
 {2311}{vic85}{La Cité de l'Abri. Regardes sur cette drôle de carte.}
@@ -168,8 +168,8 @@
 {2603}{vic95}{Que puis-je faire pour toi, Boss ?}
 {2604}{vic96}{Les plans ont changé, Boss ?}
 {2605}{vic97}{Une nouvelle stratégie, Boss ?}
-{2700}{}{Boss, ils m'ont bien eu. Tu dois me conduire chez un docteur. Je ne sais pas si je vais encore pouvoir te couvrir.}
-{2701}{}{J'ai besoin d'un docteur, Boss. Ca ne va vraiment pas. Je ne sais pas si je vais encore pouvoir me battre à tes côtés.}
+{2700}{vic98}{Boss, ils m'ont bien eu. Tu dois me conduire chez un docteur. Je ne sais pas si je vais encore pouvoir te couvrir.}
+{2701}{vic99}{J'ai besoin d'un docteur, Boss. Ca ne va vraiment pas. Je ne sais pas si je vais encore pouvoir me battre à tes côtés.}
 {2702}{vic100}{Boss, ça ne va vraiment pas. Tu dois aller chercher Lenny pour qu'il m'ausculte.}
 {2800}{vic101}{Hé, Boss. Tu veux bien que je t'accompagne ?}
 {2801}{vic102}{Hé, Boss. Ca ne m'ennuie pas de t'attendre. Je suis quelqu'un de très patient.}

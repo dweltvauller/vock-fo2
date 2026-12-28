@@ -67,7 +67,7 @@
 {219}{grish25}{Kissé kifogyott a pénzbõl. Hitel nincs és ne higgye, hogy semmiért adok valamit.}
 {221}{grish26}{That's what I get for sending a Neanderthal. Just go!}
 {222}{grish27}{Uh... sznarf ikk unga bunga. Most pedig fogd a pénzt kis Neandervölgyim, és irány az ajtó.}
-{223}{}{You are quick, aren't you? Well, if you ask you can retrieve any part of the animal you want.
+{223}{grish28}{You are quick, aren't you? Well, if you ask you can retrieve any part of the animal you want.
  Balthas will usually buy the hides, and Rose will buy whatever scraps you don't want. She uses it to
  make soup and feed her dogs.}
 {225}{grish29}{Maga viccel! Mindenki tudja, hogy Farrel tette zsebre az órát. Ugyan miért kerestetné magával... hacsak tényleg nem Farrel lopta el! Az is lehet, hogy ez a trükk, amivel mindenkit meg akar gyõzni, hogy nem õ volt. Meg kéne ezt még hányni-vetni.}
@@ -79,7 +79,7 @@
 {233}{}{Orvos vagyok, csak ellátásban részesítettem a hölgyet.}
 {234}{}{Orvos vagyok, csak ellátásban részesítettem az urat.}
 {235}{}{Ez nem úgy van, ahogy gondolja!}
-{236}{}{That's just great. I'm going to have a smart-ass as son-in-law. Well, come on... son. Let's get
+{236}{grish34}{That's just great. I'm going to have a smart-ass as son-in-law. Well, come on... son. Let's get
  this over with.}
 {237}{grish35}{Ez nagyszerû! Egy okostojás lesz a menyem. Na, lányom... akkor essünk túl rajta.}
 {238}{grish36}{Ami azt illeti, nekem úgy tûnt, mintha te meg a lányom az üzekedõ brahminokat utánoztátok volna.}
@@ -140,23 +140,26 @@
 {1159}{grish66}{Gondolom most már egy a család.}
 {1160}{grish88}{You take good care of my niece.}
 {1161}{grish89}{You take good care of my nephew.}
-{1228}{}{Boy, dont even try to explain this. I dont want to hear it. I'm gonna get the preacher, make
- this all lawful like, and you will leave and take my nephew with you when you go.}
-{1229}{}{I can't say Im not just a little turned on by this, but I've got to do what Grisham would've
- wanted. You two are going to have to get hitched and leave.}
+{1228}{grish49}{Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed az unokaöcsémet.}
+{1229}{grish50}{Nem mondanám, hogy nem izgat fel egy kicsit a dolog, de azt kell tennem, amit Grisham akart volna. Ti ketten összeházasodtok, aztán elmentek.}
 {1230}{grish51}{You mind explaining what yer doing with my niece?}
 {1231}{grish52}{You mind explaining what yer doing with my nephew?}
 {1232}{}{Let me explain it to you gently, Uncle Biff. There are these birds and bees, you see }
-{1236}{}{That's just great. I'm going to have a smart-ass as an in-law. Well... come on nephew, let's get
+{1236}{grish53}{That's just great. I'm going to have a smart-ass as an in-law. Well... come on nephew, let's get
  this over with.}
-{1237}{}{That's just great. I'm going to have a smart-ass as an in-law. Well... come on niece, let's get
+{1237}{grish54}{That's just great. I'm going to have a smart-ass as an in-law. Well... come on niece, let's get
  this over with.}
-{1238}{}{Let me see. It looked to me that you and my niece were imitating the brahmin during mating
+{1238}{grish55}{Let me see. It looked to me that you and my niece were imitating the brahmin during mating
  season.}
-{1239}{}{Let me see. It looked to me that you and my nephew were doing the horizontal tango between the
+{1239}{grish56}{Let me see. It looked to me that you and my nephew were doing the horizontal tango between the
  sheets.}
 {1403}{}{How dare you sully the honor of my brother's }
 {1412}{}{daughter.}
 {1413}{}{son.}
 {1600}{}{. Õ az életem értelme és a szívem szakadna meg, ha valami történne vele. Hol van egyébként? Reméltem, hogy hamarosan láthatom.}
 {1601}{}{. Milyen amúgy a házasélet? Davint nem látom veled. Nagyon hiányzik. Ha legközelebb erre járnál, hozd magaddal. Az öregember szívét megmelengetné, ha látná néha egyetlen fiát.}
+
+{470}{grish71}{Szent ég! Tudtam, hogy Miria amolyan másféle... ezt viszont csak egy módon lehet helyrehozni.}
+{471}{grish72}{Szent ég! Tudtam, hogy Davin amolyan másféle... ezt viszont csak egy módon lehet helyrehozni.}
+{476}{grish78}{Ne akard, hogy özvegyet csináljak Miria "testvérünkbõl"!}
+{477}{grish79}{Ne akard, hogy özvegyet csináljak Davin "testvérünkbõl"!}

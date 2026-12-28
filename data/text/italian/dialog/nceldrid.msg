@@ -5,7 +5,7 @@
 {201}{eld44}{::Esplode qualche colpo di pistola per aria, inizia a gridare e urlare:: L'Enclave e' MORTA! MORTA! MORTA! Yeeee-haw!}
 {202}{eld45}{::Ding-dong, l'Enclave e' morta, l'Enclave e' morta... ::}
 {203}{eld46}{L'Enclave e' un'ottima ragione per la quale ogni cittadino deve avere il diritto di possedere un'arma.}
-{204}{}{La prossima volta, non andare all'Enclave senza prima esser passato qui da me... Faro' in modo di procurarti tutta la potenza di fuoco che ti SERVE.}
+{204}{eld47}{La prossima volta, non andare all'Enclave senza prima esser passato qui da me... Faro' in modo di procurarti tutta la potenza di fuoco che ti SERVE.}
 {210}{eld48}{Santissimi Pietro Paolo e Maria. Una Power-Armor!}
 {211}{eld49}{Shooooo-eeee. ::Si stropiccia gli occhi:: E' una Power-Armor quella?!}
 {212}{eld50}{Qualcuno mi dia un pizzicotto. Quella e' una POWER-ARMOR?!}
@@ -21,19 +21,19 @@
 {227}{eld60}{Quell'arma? E' in grado di fare un buco in un muro di metallo, te lo posso assicurare.}
 {228}{eld61}{Quel ragazzo e' un genio... a vederlo non si direbbe...}
 {229}{eld62}{Sara' meglio portare i cani a fare un giretto, prima che comincino a pisciare dappertutto.}
-{230}{eld63}{Gli "Unwashed Villagers" stanno accumulando altre armi... sono davvero tosti.}
+{230}{eld63}{Quei Paesani Sudici stanno accumulando altre armi... sono davvero tosti.}
 {231}{eld64}{Vorrei tanto che qualcuno mi derubasse... cosi' potrei sparargli!}
 {232}{eld65}{Devo decidermi a pulire gli scaffali...}
 {233}{eld66}{Non vedo l'ora di andare a caccia di furfanti, la prossima settimana...}
 {234}{eld67}{Ho mitragliette, pistole, dinamite, granate... eppure c'e' ancora gente che entra qui e mi chiede se vendo spade e balestre.}
-{240}{}{Benvenuto, eroe! Hai fatto davvero un gran bel lavoro, giu' all'Enclave... hai salvato la pelle a tutti e te ne sono grato. Mi chiamo Eldridge. Sei qui per comprare un po' di ferro per riempire la tua fondina?}
+{240}{eld1}{Benvenuto, eroe! Hai fatto davvero un gran bel lavoro, giu' all'Enclave... hai salvato la pelle a tutti e te ne sono grato. Mi chiamo Eldridge. Sei qui per comprare un po' di ferro per riempire la tua fondina?}
 {241}{eld2}{Benvenuto, signore... Mi chiamo Eldridge. Sei qui per comprare un po' di ferro per riempire la tua fondina?}
-{242}{eld3}{Benvenuto, viandante... Mi chiamo Eldridge. Sei qui per comprare un po' di ferro per riempire la tua fondina?}
+{242}{eld3}{Benvenuta, viandante... Mi chiamo Eldridge. Sei qui per comprare un po' di ferro per riempire la tua fondina?}
 {243}{}{Ernnnnh? Fontinaaaaaa?}
 {244}{eld87}{Dipende da quello che hai da vendermi.}
 {250}{}{Bentornato, eroe! Hai fatto davvero un gran bel lavoro, giu' all'Enclave... hai salvato la pelle a tutti e te ne sono grato. }
 {251}{eld5}{Se vedi qualcosa che ti piace, fammelo sapere e ti faro' uno sconto *speciale*, okay?}
-{252}{}{Occhei.}
+{252}{}{Occhei}
 {253}{}{-Allontanati-}
 {254}{}{Ottimo! Posso vedere la tua mercanzia?}
 {255}{}{Non so se sei in grado di aiutarmi... Sto cercando qualcosa di speciale.}
@@ -44,7 +44,7 @@
 {260}{}{Sei in grado di modificare le armi?}
 {261}{}{Tornero' a darci un'occhiata, allora.}
 {262}{}{Magnifico... Posso vedere i tuoi pezzi speciali?}
-{270}{eld6}{Qui al New Reno Arms abbiamo i piu' recenti strumenti di difesa personale necessari per stecchire sul posto qualsiasi smidollato figlio di puttana (sorride diabolicamente).}
+{270}{eld6}{Qui al New Reno Arms abbiamo i piu' recenti strumenti di difesa personale necessari per stecchire sul posto qualsiasi smidollato figlio di puttana. (Sorride diabolicamente.)}
 {272}{eld7}{Bentornato, amico. Cosa posso fare per te?}
 {273}{eld8}{Ovvero?}
 {274}{}{Roba me piace roba tu anche piacere robaaaaaaa?}
@@ -62,7 +62,7 @@
 {310}{}{Jules ti ha mandato qui, eh? }
 {311}{}{Era ora che quel poltrone bastardo facesse il suo lavoro. Allora... cosa posso fare per te, mister?}
 {312}{}{Era ora che quel poltrone bastardo facesse il suo lavoro. Allora... cosa posso fare per te, miss?}
-{330}{}{No, no... una volta lo facevamo, ma... (Sembra addolorato.)... beh, c'e' stato un incidente... e da allora non lo facciamo piu'. C'e' qualcos'altro che posso fare per te?}
+{330}{eld13}{No, no... una volta lo facevamo, ma... (Sembra addolorato.)... beh, c'e' stato un incidente... e da allora non lo facciamo piu'. C'e' qualcos'altro che posso fare per te?}
 {331}{}{D'accordo. Mi interessa qualcos'altro...}
 {340}{eld14}{Sicuro come il demonio che posso. Cosa vorresti potenziare?}
 {341}{}{Puoi fare qualcosa con una delle mie pistole?}
@@ -70,8 +70,8 @@
 {343}{}{Puoi fare qualcosa con questo pungolo per il bestiame?}
 {344}{}{Lasciamo perdere. Mi interessa qualcos'altro...}
 {345}{}{Veramente... nulla, al momento.}
-{350}{eld15}{(Vede la tua magnum.) Posso piazzarti un caricatore rapido su quella magnum per }
-{351}{eld16}{Quella Desert Eagle che hai li'... se vuoi posso dotarla di un caricatore piu' capiente per }
+{350}{eld15}{(Vede la tua magnum.) Posso piazzarti un caricatore rapido su quella magnum per $}
+{351}{eld16}{Quella Desert Eagle che hai li'... se vuoi posso dotarla di un caricatore piu' capiente per $}
 {352}{}{Monta il caricatore rapido sulla magnum.}
 {353}{}{Aumenta la capacita' del caricatore della Desert Eagle.}
 {354}{}{Veramente avevo un'altra arma in mente...}
@@ -79,29 +79,29 @@
 {356}{}{In realta' non voglio nulla. Devo andare.}
 {357}{}{E' un po' troppo caro per le mie tasche. Tornero' quando avro' piu' soldi.}
 {365}{eld17}{(Osserva i tuoi fucili. Annuisce.) }
-{366}{eld18}{Posso mettere un mirino telescopico su quel fucile da caccia per }
-{367}{eld19}{Quel fucile d'assalto che hai li'... posso dotarlo di un caricatore piu' capiente per }
-{368}{eld20}{Ho un mirino per la visione notturna che potrei applicare a quel tuo FN FAL per }
+{366}{eld18}{Posso mettere un mirino telescopico su quel fucile da caccia per $}
+{367}{eld19}{Quel fucile d'assalto che hai li'... posso dotarlo di un caricatore piu' capiente per $}
+{368}{eld20}{Ho un mirino per la visione notturna che potrei applicare a quel tuo FN FAL per $}
 {369}{}{D'accordo... monta il mirino su quel Colt da caccia.}
 {370}{}{Aumenta la capienza del caricatore di questo fucile d'assalto AK-112.}
-{371}{}{Monta quel mirino ad infrarossi sul FN FAL.}
-{385}{eld21}{Vuoi spremere a dovere questo pungolo per il bestiame? Posso dargli una carica SUPER per }
-{386}{}{Bene.}
-{395}{}{(Eldridge prende l'oggetto, lo esamina attentamente.) D'accordo... tu sta' qui buono per un attimo, mentre io vedo cosa posso fare. (scompare nel retro del negozio)}
+{371}{}{Monta quel mirino notturno sul FN FAL.}
+{385}{eld21}{Vuoi dare una bella carica a questo pungolo per il bestiame? Posso dargli una carica SUPER per $}
+{386}{}{Certo.}
+{395}{eld22}{(Eldridge prende l'oggetto, lo esamina attentamente.) D'accordo... tu sta' qui buono per un attimo, mentre io vedo cosa posso fare. (Scompare nel retro del negozio.)}
 {396}{}{Okay.}
 {400}{eld23}{(Aspetti...)}
 {401}{}{Aspetta...}
 {405}{eld24}{(E aspetti ancora...)}
 {406}{}{Dum de dum de dum...}
-{410}{}{(Stai quasi per addormentarti, quando improvvisamente Eldridge ritorna.) Scusa se ti ho fatto aspettare... ecco qua. Questo ti tornera' sicuramente utile nel caso in cui un figlio di puttana qualsiasi cercasse di calpestare la tua ombra.}
+{410}{eld25}{(Stai quasi per addormentarti, quando improvvisamente Eldridge ritorna.) Scusa se ti ho fatto aspettare... ecco qua. Questo ti tornera' sicuramente utile nel caso in cui un figlio di puttana qualsiasi cercasse di calpestare la tua ombra.}
 {411}{}{Grazie. Puoi intervenire anche su un'altra delle mie armi?}
 {412}{}{Grazie. Vorrei qualcos'altro...}
 {413}{}{Grazie. Lo provero' al piu' presto.}
-{420}{}{Oh... abbiamo trovato un cliente che sa il fatto suo, eh? Beh, a volte alcuni pezzi di valore riescono ad arrivare in citta'... prendi questo, per esempio. (Tiene in mano qualcosa di... strano). Autentica tecnologia prebellica. E' davvero qualcosa di speciale, eh?}
+{420}{eld26}{Oh... abbiamo trovato un cliente che sa il fatto suo, eh? Beh, a volte alcuni pezzi di valore riescono ad arrivare in citta'... prendi questo, per esempio. (Tiene in mano qualcosa di... strano.) Autentica tecnologia prebellica. E' davvero qualcosa di speciale, eh?}
 {423}{}{Uh... che sia un "qualcosa" e' fuori discussione. Posso dare un'occhiata?}
 {424}{}{Gia'. A me pero' interessava qualcos'altro...}
 {425}{}{Non mi interessa. Grazie lo stesso.}
-{430}{eld27}{(E' un carinissimo quadrato di plastica con dei buchi e delle linee metalliche disegnate sopra. Ci sono anche delle buffe lettere scritte sopra. Assomiglia a una tartina meccanica e la tua bocca comincia a gocciolare.)}
+{430}{eld27}{(E' un carinissimo quadrato di plastica con dei buchi e delle linee metalliche disegnate sopra. Ci sono anche delle buffe lettere scritte sopra. Assomiglia a una tartina meccanica e ti viene l'acquolina in bocca.)}
 {431}{eld28}{(Si direbbe un circuito stampato. E' ricoperto da un leggero strato di polvere, ma sembra essere in buone condizioni. Sembrerebbe fare parte di... qualcosa. Stampata sul circuito c'e' la scritta: "Modulo di riconoscimento vocale Vault Tec".)}
 {432}{eld29}{(E' un circuito stampato piuttosto complesso. Ha un modulo di memoria e su di un lato ci sono diverse prese, incluse quelle per l'input e l'output. Stampata sul circuito c'e' la scritta: "Modulo di riconoscimento vocale Vault Tec".)}
 {433}{}{Me vole buona barretta}
@@ -125,15 +125,15 @@
 {473}{}{No grazie, allora. Ci si vede.}
 {474}{}{E' troppo per le mie tasche. Riparliamone un'altra volta, quando avro' qualche soldo in piu'.}
 {480}{}{(Sorride e si strofina le mani mentre tu appoggi il denaro sul tavolo.) Bene, ecco a te. }
-{481}{}{(Ci pensa su per un attimo, ti osserva, poi annuisce.) D'accordo, allora... E' praticamente un furto, ma ecco qua. (Ti porge il modulo, prende i tuoi soldi.) }
+{481}{}{(Ci pensa su per un attimo, ti osserva, poi annuisce.) D'accordo, allora... Te lo sto praticamente regalando, ma ecco qua. (Ti porge il modulo, prende i tuoi soldi.) }
 {482}{}{Altro?}
 {485}{}{Si', mi interessa un'altra cosa...}
 {486}{}{Per oggi nient'altro, grazie.}
-{495}{}{(Sbatte le palpebre per la sorpresa, poi ride.) Haw! No, no... quelle armi sono un qualcosa "a parte". Certo, mi PIACEREBBE poter mettere le mani su una di quelle pistole... verificarne la gittata, la potenza, la velocita'... (Il suo sguardo si perde nel vuoto, sospira.)}
+{495}{eld35}{(Sbatte le palpebre per la sorpresa, poi ride.) Haw! No, no... quelle armi sono un qualcosa "a parte". Certo, mi PIACEREBBE poter mettere le mani su una di quelle pistole... verificarne la gittata, la potenza, la cadenza di fuoco... (Il suo sguardo si perde nel vuoto, sospira.)}
 {496}{}{Cosa ne diresti se io mi offrissi di procurartene una?}
 {497}{}{Gia', sarebbe bello averne una. Senti, vorrei un'altra cosa...}
 {498}{}{Oh, beh. Ci ho provato. Grazie, Eldridge.}
-{505}{}{(Ti guarda con sospetto, come se stesse decidendo se fidarsi o meno di te.) Non direi di no... se tu lo facessi senza fare troppo casino. Ti paghero' per il disturbo... (Aggrotta le sopracciglia.)... sempre che tu non faccia guai.}
+{505}{eld36}{(Ti guarda con sospetto, come se stesse decidendo se fidarsi o meno di te.) Non direi di no... se tu lo facessi senza fare troppo casino. Ti paghero' per il disturbo... (Aggrotta le sopracciglia.)... sempre che tu non faccia guai.}
 {506}{}{Niente guai... ne ho una proprio qui con me. Ecco.}
 {507}{}{D'accordo. Prima, pero', vorrei un'altra cosa...}
 {508}{}{Come non detto, allora. Forse puoi aiutarmi con qualcos'altro...}
@@ -141,10 +141,10 @@
 {510}{}{Non posso promettertelo... sembra che i guai mi seguano ovunque io vada. Ci vediamo, Eldridge.}
 {520}{}{Beh, pisciatemi sulla schiena e ditemi che sta piovendo! }
 {521}{}{Beh, diavolo! Come ti avevo promesso, ecco qualcosa per il disturbo... }
-{522}{}{(Ti da' dei soldi, prende la pistola.) Diamine... ha un aspetto davvero strano, eh? (Esamina la canna) Hmmm...}
+{522}{}{(Ti da' dei soldi, prende la pistola.) Diamine... ha un aspetto davvero strano, eh? (Esamina la canna.) Hmmm...}
 {523}{}{Vorrei un'altra cosa...}
 {524}{}{E' un piacere fare affari con te, Eldridge. Divertiti.}
-{530}{}{(Eldridge ti osserva da capo a piedi e il suo tono di voce si fa piu' rispettoso.) Certo, naturalmente... lascia che ti mostri i nostri pezzi speciali... scontati, naturalmente.}
+{530}{eld39}{(Eldridge ti osserva da capo a piedi e il suo tono di voce si fa piu' rispettoso.) Certo, naturalmente... lascia che ti mostri i nostri pezzi speciali... scontati, ovviamente.}
 {532}{}{Veramente, al momento mi interessa un'altra cosa...}
 {533}{}{Lasciamo perdere. Tornero'.}
 {545}{eld68}{Volete smetterla con questo casino del demonio, bastardi rognosi?}
@@ -166,13 +166,23 @@
 {601}{}{Signorina, siamo chiusi... }
 {610}{}{Quindi ti suggerisco di sparire prima che io ti spari un colpo in fronte.}
 {700}{eld88}{Dannatissimi cani! Me ne torno a letto.}
-{701}{eld85}{Stupidi cani! Domattina vi sistemo io!}
-{702}{eld86}{Would you dogs shut up! Nobody's stupid enough to break into a gun store!}
+{701}{eld85}{Stupidi cani! Domattina vi faccio sopprimere tutti.}
+{702}{eld86}{Volete tacere, cani?! Nessuno e' cosi' stupido da scassinare un'armeria!}
 {800}{}{Hai consegnato la pistola laser a Eldridge.}
 {801}{eld40}{Ehi, ti sembro forse un mago io? Avrai bisogno dell'arma se vuoi che te la potenzi. Adesso fuori di qui e vattene a cercare una che io possa potenziare... Bah!}
 {802}{eld41}{Torna quando avrai il denaro.}
-{1340}{}{Sicuro come il demonio che posso. (Da' uno sguardo al tuo equipaggiamento.) Ma non mi pare che tu abbia qualcosa sul quale io possa lavorare. Portami qualche pistola o fucile vergini... ehm, "normali", e forse saro' in grado di aiutarti.}
+{1340}{eld42}{Sicuro come il demonio che posso. (Da' uno sguardo al tuo equipaggiamento.) Ma non mi pare che tu abbia qualcosa sul quale io possa lavorare. Portami qualche pistola o fucile vergini... ehm, "normali", e forse saro' in grado di aiutarti.}
 {1345}{}{D'accordo. Mi interessa qualcos'altro...}
-{1346}{}{Lo faro'. Ci vediamo.}
-{5256}{}{... mi ha detto di passare di qui e che tu mi avresti "servito a puntino".}
+{1346}{}{Lo faro'. Arrivederci.}
+{5256}{}{... mi ha detto di passare di qui e che tu mi avresti "servito a puntino."}
 {5500}{}{.}
+
+{245}{eld4}{Bentornato, eroe! Hai fatto davvero un gran bel lavoro, giu' all'Enclave... hai salvato la pelle a tutti e te ne sono grato. Se vedi qualcosa che ti piace, fammelo sapere e ti faro' uno sconto *speciale*, okay?}
+{313}{eld11}{Jules ti ha mandato qui, eh? Era ora che quel poltrone bastardo facesse il suo lavoro. Allora... cosa posso fare per te, mister?}
+{314}{eld12}{Jules ti ha mandato qui, eh? Era ora che quel poltrone bastardo facesse il suo lavoro. Allora... cosa posso fare per te, miss?}
+{483}{eld33}{(Sorride e si strofina le mani mentre tu appoggi il denaro sul tavolo.) Bene, ecco a te. Altro?}
+{484}{eld34}{(Ci pensa su per un attimo, ti osserva, poi annuisce.) D'accordo, allora... Te lo sto praticamente regalando, ma ecco qua. (Ti porge il modulo, prende i tuoi soldi.) Altro?}
+{525}{eld37}{Beh, pisciatemi sulla schiena e ditemi che sta piovendo! (Ti da' dei soldi, prende la pistola.) Diamine... ha un aspetto davvero strano, eh? (Esamina la canna.) Hmmm...}
+{526}{eld38}{Beh, diavolo! Come ti avevo promesso, ecco qualcosa per il disturbo... (Ti da' dei soldi, prende la pistola.) Diamine... ha un aspetto davvero strano, eh? (Esamina la canna.) Hmmm...}
+{602}{eld83}{Ragazzo, siamo chiusi... Quindi ti suggerisco di sparire prima che io ti spari un colpo in fronte.}
+{603}{eld84}{Signorina, siamo chiusi... Quindi ti suggerisco di sparire prima che io ti spari un colpo in fronte.}

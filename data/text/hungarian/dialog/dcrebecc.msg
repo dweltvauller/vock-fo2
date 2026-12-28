@@ -153,9 +153,9 @@
 {532}{}{Nagyon köszönöm.}
 {533}{}{Kösz!}
 {534}{}{Úg!}
-{540}{}{Csodálatos ember vagy. Még akkor is, ha nem tudom neked elnézni, amiket tettél. 
+{540}{rbcca80}{Csodálatos ember vagy. Még akkor is, ha nem tudom neked elnézni, amiket tettél. 
  Nagy szolgálatot tettél az emberiségnek.}
-{541}{}{Csodálatos ember vagy. Még akkor is, ha nem tudom neked elnézni, amiket tettél. 
+{541}{rbcca81}{Csodálatos ember vagy. Még akkor is, ha nem tudom neked elnézni, amiket tettél. 
  Nagy szolgálatot tettél az emberiségnek.}
 {542}{}{Kösz.}
 {550}{rbcca90}{Nem látunk itt szívesen. Menj el, kérlek!}
@@ -172,3 +172,8 @@
 {573}{}{Nem lennék meglepve.}
 {580}{rbcca84}{Tehát te is ilyen beszari vagy? Jellemzõ...}
 {581}{}{Ó...}
+{1230}{rbcca92}{Takarodj onnan most azonnal!}
+{1231}{rbcca93}{Ne merj még egyszer hozzáérni!}
+{1232}{rbcca94}{Állj hátrébb!}
+{1233}{rbcca95}{Hagyd békén!}
+{1234}{rbcca96}{Mi a szart csinál?}

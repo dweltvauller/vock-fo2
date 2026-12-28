@@ -130,3 +130,5 @@
 {229}{vaj49}{Lección 1: Aquí está la eternidad, la Gran Rueda. [señala algo] Y aquí es donde estamos. [señala algo] Ahora, todo lo que tenemos que hacer es caminar muy lejos y reunirnos con nuestros hermanos estelares allí.}
 {230}{}{Pues vamos a necesitar un montón de zapatos.}
 {231}{vaj29}{l: ¡Ahora sólo tienes que ir a hablar con AHS-7 u seremos compañeros en la Hubología! Ella: ¡Estoy tan excitada! Él: Conseguir nuevos reclutas me pone cachondo. Ella: Oh, cariño... Él: Oh, muñeca...}
+
+{1121}{vaj7}{Ella: ¿por Qué, estábamos en el negocio del cine en New Reno. Hemos hecho cientos de películas, muchos de ellos clásicos, como "Top Bun," "Juguetón Bizness", y "Días de Goma". Eso es lo que nos hace famosos. Él: Pero, desde luego, como miembro de la industria, ya lo sabías.}

@@ -17,27 +17,27 @@
 {116}{}{Che cosa state progettando?}
 {117}{}{Come si fa ad accedere alla rete informatica?}
 {118}{}{Ho delle altre domande.}
-{119}{}{Capisco. Arrivederci.}
+{119}{}{Capisco. Ciao.}
 {120}{wong5}{Ah, ma se io le rivelassi i nostri progetti, tutti li conoscerebbero. Mi dispiace, ma i nostri progetti sono segreti, per il momento.}
 {121}{}{D'accordo, d'accordo. Ho delle altre domande.}
 {122}{}{Grazie. Ciao.}
-{123}{}{Cosa ne diresti se ti piantassi una pistola nel naso e ti obbligassi a rivelarmeli?}
+{123}{}{Cosa ne diresti se ti piantassi una pistola sotto il naso e ti obbligassi a rivelarmeli?}
 {124}{wong6}{Beh, per farlo, una persona dovrebbe scoprire o come violare il sistema o come farsi amico uno dei miei sottoposti. Sto scherzando, ovviamente, a proposito di violare il sistema - se lei tentasse di farlo, manderei qualcuno ad ucciderla. [Sorride per indicare che non sta minacciando.]}
 {125}{}{Davvero mi farebbe uccidere?}
 {126}{}{Dunque lei non porrebbe nessuna reale opposizione se io tentassi di accedere al computer?}
 {127}{}{Ho delle altre domande.}
-{128}{}{Certo che lo farei. Arrivederci.}
+{128}{}{Certo, come no. Arrivederci.}
 {129}{wong7}{A quel punto io dovrei considerarla come una minaccia e dovrei avvertirla che un tale comportamento potrebbe essere dannoso per la sua salute.}
 {130}{}{Facciamo una prova.}
 {131}{}{Stavo solo scherzando. Ho delle altre domande.}
 {132}{wong8}{[Sorride] Dobbiamo difendere il nostro onore, straniero.}
 {133}{}{Err, giusto. Dunque lei non porrebbe nessuna reale opposizione se io tentassi di accedere al computer?}
 {134}{}{Giussssto. Ho delle altre domande.}
-{135}{}{Posso immaginarlo. Addio.}
+{135}{}{Ci scommetto. Arrivederci.}
 {136}{wong9}{Solo se lei riuscisse a convincere uno dei miei sottoposti a farlo. Ma io di certo non lo farei.}
-{137}{}{E se ficcassi una pistola nel tuo naso?}
+{137}{}{E se ti piantassi una pistola sotto il naso?}
 {138}{}{Ottimo. Beh, ho delle altre domande.}
-{139}{}{Hmm. Capisco. Beh, addio.}
+{139}{}{Hmm. Capisco. Beh, arrivederci.}
 {140}{wong10}{Ahh, si'! E' vero. La preparero' con un contorno di fave e un buon Chianti.}
 {141}{}{Ce l'ha ancora? Bene. Chip la rivuole.}
 {142}{}{Quella e' una milza umana, pazzo bastardo!}
@@ -65,103 +65,105 @@
 {164}{wong18}{Parli con Ken Lee, che decidera' cosa sara' del suo futuro. Grazie. Con questi saremo in grado di verificare alcuni nostri dati. Buona giornata.}
 {165}{}{Veramente avrei delle altre domande.}
 {166}{}{Ci vediamo.}
-{200}{}{I found this corpse stashed over at the Hubologists' base. I believe it might be your missing Xeno Project specimen.}
-{201}{wong19}{Yes, it is indeed! My predecessor had much invested in this subject and was quite distressed when it went missing. Although he is now gone, we still may have some use for this specimen. Thank you for retrieving this.}
-{202}{}{No problem. See you later.}
-{203}{}{Hold on there. No one said I did this for free.}
-{204}{wong20}{Correct. Nor did anyone ask you to retrieve the subject. You did that and brought it here of your own volition. Now the stolen subject has been returned to its rightful owners, and we thank you for it.}
-{205}{}{That's nice, but I found it, so if you want it back, then it's going to cost you.}
-{206}{wong21}{I don't have time for this... Guards!}
-{207}{}{[The man looks like he is about to yell, then calms down.] Fine. Here is $500. More than enough for something
- that always belonged to us. Now leave, I'm a busy man.}
-{208}{}{Pleasure doing business with you. Bye.}
+{200}{}{Ho trovato questo cadavere nascosto nella base degli Hubologisti. Credo possa essere il vostro esemplare mancante del Progetto Xeno.}
+{201}{wong19}{Si', e' proprio lui! Il mio predecessore aveva investito molto in questo soggetto ed era molto turbato quando scomparve. Anche se ora non c'e' piu', potremmo comunque trovare un uso per questo esemplare. Grazie per averlo recuperato.}
+{202}{}{Nessun problema. Ci vediamo dopo.}
+{203}{}{Aspetta un attimo. Nessuno ha detto che lo faccio gratis.}
+{204}{wong20}{Corretto. E nessuno le ha chiesto di recuperare il soggetto. L'ha fatto e l'ha portato qui di sua spontanea volonta'. Ora il soggetto rubato e' stato restituito ai suoi legittimi proprietari, e gliene siamo grati.}
+{205}{}{Bello, ma l'ho trovato io, quindi se lo rivolete, vi costera'.}
+{206}{wong21}{Non ho tempo per questo... Guardie!}
+{207}{wong22}{[L'uomo sembra sul punto di urlare, poi si calma.] Va bene. Ecco 500$. Piu' che sufficienti per qualcosa che e' sempre appartenuto a noi. Ora vada, sono un uomo impegnato.}
+{208}{}{E' stato un piacere fare affari con te. Ciao.}
 {209}{}{Oh, merda!}
-{210}{}{Let's dance!}
-{211}{}{You recover the missing Xeno Program specimen.}
-{220}{wong23}{So where is it then? Are you trying to play games with me?}
-{221}{}{Sorry, I like to try and hoard as many items as I can. It's kinda my thing.}
-{230}{wong24}{I don't have time for this. Come back when you have the specimen.}
-{240}{wong25}{[He sniffs the air.] What is that smell? Like rotten meat. [He looks at you and raises an eyebrow.]}
-{241}{}{Oh, you must be smelling this body I found. I'm not really sure why I'm carrying it around, to be honest.}
-{242}{}{Huh-huh! [You pull out the decomposing corpse] Stinky body! U want?}
-{250}{wong26}{Wait a second, that's the subject from the Xeno Project! My predecessor had much invested in this subject and was quite distressed when it went missing. Although he is now gone, we still may have some use for this subject. Thank you.}
-{251}{wong27}{No, I do not want-- Wait a second, that's the subject from the Xeno Project! My predecessor had much invested in . . . [He notices your blank stare.] Ahem. I mean, thank you for the body. Good job. Don't bring any more though. This is enough. Bye now!}
-{252}{}{Bye Bye!}
-{253}{}{Me hoard tings. Me hide it.}
-{300}{}{So what's the deal with this Dr. Sheng?}
-{310}{wong28}{How do you know about Dr. Sheng? Eh, I suppose it doesn't matter. Dr. Sheng Ming was a brilliant, but rather unpleasant man who served as my predecessor. He is no longer of any great relevance here.}
-{311}{}{Well if he's not relevant to you, then why should *I* care? Let me ask you something else.}
-{312}{}{So what happened to him?}
-{320}{wong29}{What happened? I'd say he lost his mind. During his experiments he stumbled upon something which I admit was rather remarkable, but it was also extremely dangerous and in no way related to the goals of the Shi. But that did not matter to Dr. Sheng. He became obsessed with his creation and since his experiments were deemed too dangerous to continue here, he decided to take them elsewhere. He left on sabbatical and never returned. That is when I stepped up to fill his position.}
-{321}{}{What kind of experiments was Dr. Sheng performing? And what exactly was his big discovery?}
-{322}{}{So where is Dr. Sheng now?}
-{330}{wong30}{As a man of science, I respect your inquisitive nature. However, I'm afraid I am not willing to share the secrets of the Shi with you, stranger.}
-{331}{}{So where is Dr. Sheng now?}
-{332}{}{Fine, you keep your fancy secrets. I have secrets of my own, you know. Better secrets than you could ever possibly imagine.}
-{340}{wong31}{[He smiles politely.] I'm sure you do. Now if you will excuse me, I have plenty of work that needs doing. Good day.}
+{210}{}{Balliamo!}
+{211}{}{Recuperi l'esemplare mancante del Programma Xeno.}
+{220}{wong23}{E allora dov'e'? Sta cercando di prendermi in giro?}
+{221}{}{Mi scusi, mi piace accumulare piu' oggetti possibile. E' un po' il mio stile.}
+{230}{wong24}{Non ho tempo per questo. Torni quando avra' l'esemplare.}
+{240}{wong25}{[Annusa l'aria.] Che odore e'? Sembra carne marcia. [Ti guarda e alza un sopracciglio.]}
+{241}{}{Oh, sara' l'odore di questo corpo che ho trovato. A dire il vero non so nemmeno perche' lo sto portando in giro.}
+{242}{}{Uh-uh! [Tiri fuori il cadavere in decomposizione] Corpo puzzolente! Tu volere?}
+{250}{wong26}{Aspetta un secondo, questo e' il soggetto del Progetto Xeno! Il mio predecessore aveva investito molto in questo soggetto ed era piuttosto sconvolto quando scomparve. Anche se ora non c'e' piu', potremmo comunque trovare un uso per questo soggetto. Grazie.}
+{251}{wong27}{No, non lo voglio-- Aspetta un secondo, questo e' il soggetto del Progetto Xeno! Il mio predecessore aveva investito molto in... [Nota il tuo sguardo vuoto.] Ehm. Voglio dire, grazie per il corpo. Ben fatto. Ma non ne porti altri. Questo basta. Arrivederci!}
+{252}{}{Ciao, ciao!}
+{253}{}{Io tenere cose. Io nascondere tutto.}
+{300}{}{Allora, qual e' la storia di questo dottor Sheng?}
+{310}{wong28}{Come fa a conoscere il dottor Sheng? Eh, suppongo non importi. Il dottor Sheng Ming era un uomo brillante, ma piuttosto sgradevole, che mi ha preceduto in questo incarico. Non ha piu' alcuna grande rilevanza qui.}
+{311}{}{Se non e' importante per lei, perche' dovrebbe importare a me? Lasci che le chieda qualcos'altro.}
+{312}{}{Allora, cosa gli e' successo?}
+{320}{wong29}{Cosa e' successo? Direi che ha perso la testa. Durante i suoi esperimenti si imbatti' in qualcosa che, lo ammetto, era piuttosto notevole, ma anche estremamente pericoloso e del tutto estraneo agli obiettivi degli Shi. Ma questo non importava al dottor Sheng. Divenne ossessionato dalla sua creazione e, poiche' i suoi esperimenti furono giudicati troppo pericolosi per continuare qui, decise di portarli altrove. Parti' per un congedo e non torno' mai piu'. Fu allora che presi il suo posto.}
+{321}{}{Che tipo di esperimenti stava conducendo il dottor Sheng? E qual era esattamente la sua grande scoperta?}
+{322}{}{E ora dove si trova il dottor Sheng?}
+{330}{wong30}{Come uomo di scienza, rispetto la sua natura inquisitiva. Tuttavia, temo di non essere disposto a condividere i segreti degli Shi con lei, straniero.}
+{331}{}{E ora dove si trova il dottor Sheng?}
+{332}{}{Bene, tieniti pure i tuoi segreti raffinati. Anch'io ho i miei segreti, sai. Segreti migliori di quanto tu possa mai immaginare.}
+{340}{wong31}{[Sorride educatamente.] Ne sono certo. Ora, se vuole scusarmi, ho molto lavoro da fare. Buona giornata.}
 {341}{}{[FATTO]}
-{350}{wong32}{Dr. Sheng was escorted a day or so to the south. He took up residence in some abandoned home, if I'm not mistaken. He was only supposed to be gone for a month, but it's been much longer and we have yet to hear from him. If I were to guess, I would say he was either destroyed by his own creations, or else fell victim to the numerous hazards of the wasteland.}
-{351}{}{One of your lead scientists could be dead, and you don't care? You're not even going to go look into it?}
-{352}{}{I think I'd like follow up on this Dr. Sheng guy. Could you give me his last known location?}
-{353}{}{Well, that's that. Let me ask you something else.}
-{360}{wong33}{You'll have to excuse me for seeming so callous about the matter. The truth is, Dr. Sheng was not very popular around here and I do not believe any of us miss him in the slightest.}
-{361}{}{I think I'd like follow up on this Dr. Sheng guy. Could you give me his last known location?}
+{350}{wong32}{Il dottor Sheng fu accompagnato verso sud, un giorno o giu' di li'. Si stabili' in una casa abbandonata, se non sbaglio. Doveva restare via solo un mese, ma e' passato molto piu' tempo e non abbiamo ancora sue notizie. Se dovessi indovinare, direi che e' stato distrutto dalle sue stesse creazioni, oppure e' caduto vittima dei numerosi pericoli delle Lande.}
+{351}{}{Uno dei vostri scienziati principali potrebbe essere morto, e non vi importa? Non avete nemmeno intenzione di indagare?}
+{352}{}{Penso che vorrei approfondire la questione del dottor Sheng. Potrebbe darmi la sua ultima posizione conosciuta?}
+{353}{}{Bene, questo e' tutto. Ora vorrei farle un'altra domanda.}
+{360}{wong33}{Dovra' scusarmi se sembro cosi' indifferente alla questione. La verita' e' che il dottor Sheng non era molto popolare da queste parti e non credo che nessuno di noi senta minimamente la sua mancanza.}
+{361}{}{Penso che vorrei approfondire la questione del dottor Sheng. Potrebbe darmi la sua ultima posizione conosciuta?}
 {362}{}{Capisco. Lascia che ti chieda qualcos'altro.}
-{370}{wong34}{I suppose I could... I must admit I am somewhat curious to learn of his fate. Here, I'll mark Dr. Sheng's last known location on your mapping device. But I must warn you that it could prove to be highly dangerous. Of course, it is always dangerous out there in the wastes. Anyway, if you find something of interest, do let me know.}
-{371}{}{Thanks, I'll do that. Bye.}
+{370}{wong34}{Suppongo di poterlo fare... Devo ammettere che sono un po' curioso di conoscere la sua sorte. Ecco, segnero' l'ultima posizione conosciuta del dottor Sheng sul suo dispositivo di mappatura. Ma devo avvertirla che potrebbe essere molto pericoloso. Naturalmente, e' sempre pericoloso nelle Lande. Comunque, se trova qualcosa di interessante, me lo faccia sapere.}
+{371}{}{Grazie, lo faro'. Arrivederci.}
 {372}{}{Lascia che ti chieda qualcos'altro.}
-{380}{}{Dr. Sheng is still alive and he's created some kind of plant that takes root in and controls human corpses.}
-{390}{wong35}{So he has achieved some success with his Xeno Project. How fascinating ... and disturbing. We put an end to his sentient plant experiments here after we lost one our techs. When he left to continue his research, I assumed he'd fall victim to his own creations. Has he managed to assume some form of control over them?}
-{391}{}{Yeah, some of them seem to be subservient. They even refer to him as 'master.'}
-{400}{wong36}{Hmm... If he were to somehow establish an army of those plant-creatures, that would not bode well for the Shi. I was hoping it wouldn't come to this, but it seems we have no choice but to ensure that Dr. Sheng and his experiments are eliminated. Since he trusts you enough to allow you get close to him, you are the best candidate. Is that something you'd be willing to do? You would be compensated, of course.}
-{401}{}{It'd be a pleasure. The guy and his whole operation creeps me out.}
-{402}{}{What kind of compensation are we talking here?}
-{403}{}{Not interested. Dr. Sheng's your problem--you guys can deal with him.}
-{410}{wong37}{The Shi will be most grateful for this service. Once Dr. Sheng and all of his creations have been eliminated, report back to me to receive your reward.}
+{380}{}{Il dottor Sheng e' ancora vivo e ha creato una sorta di pianta che mette radici e controlla i cadaveri umani.}
+{390}{wong35}{Dunque ha ottenuto qualche successo con il suo Progetto Xeno. Affascinante... e inquietante. Abbiamo posto fine ai suoi esperimenti sulle piante senzienti dopo aver perso uno dei nostri tecnici. Quando se ne ando' per continuare le sue ricerche, pensai che sarebbe caduto vittima delle sue stesse creazioni. E' riuscito a ottenere una qualche forma di controllo su di esse?}
+{391}{}{Si', alcune sembrano essere sottomesse. Lo chiamano persino "padrone".}
+{400}{wong36}{Hmm... Se riuscisse in qualche modo a creare un esercito di quelle creature vegetali, non sarebbe affatto un bene per gli Shi. Speravo non si arrivasse a questo, ma sembra che non abbiamo altra scelta che assicurarci che il dottor Sheng e i suoi esperimenti vengano eliminati. Dato che si fida abbastanza di lei da permetterle di avvicinarsi, e' lei la persona piu' adatta. Accetterebbe l'incarico? Naturalmente avrebbe un compenso.}
+{401}{}{Sarebbe un piacere. Lui e tutta la sua operazione mi fanno venire i brividi.}
+{402}{}{Di che tipo di compenso stiamo parlando?}
+{403}{}{Non mi interessa. Il dottor Sheng e' un vostro problema: arrangiatevi voi.}
+{410}{wong37}{Gli Shi le saranno estremamente grati per questo servizio. Una volta che il dottor Sheng e tutte le sue creazioni saranno stati eliminati, torni da me per ricevere la sua ricompensa.}
 {411}{}{[FATTO]}
-{420}{wong38}{I'll leave that up to you. We could grant you weapons, supplies, or money. You may decide once the task is complete.}
-{421}{}{All right. I'll do it.}
-{422}{}{Not interested. Dr. Sheng's your problem--you guys can deal with him.}
-{423}{}{All right. I'll do it. But before I go, Dr. Sheng wanted me to deliver this plant sample to you. He said it should help you achieve the goal of creating radiation-resistant plant life.}
-{430}{wong39}{Fair enough. We will handle the problem ourselves, but it will have to wait, as we don't have the resources to expend at the moment. Hopefully it won't be too late once we are able to act. In the meantime, if you should change your mind, please let me know.}
-{431}{}{Don't count on it. Bye.}
-{432}{}{I'll think about it. Bye.}
-{433}{}{We'll see. Let me ask you something else.}
-{440}{wong40}{I don't suppose you have changed your mind? Will you help us eliminate Dr. Sheng and his creations?}
-{441}{}{Nope, I actually wanted to ask you about something else.}
-{442}{}{Alright, I'll take him out for you.}
-{443}{}{I'll do it, but for a price. You were talking about compensation before?}
-{450}{wong41}{Our scouts have reported that Dr. Sheng and his experiments have been destroyed. Such a waste of a brilliant mind... Anyway, you may claim your reward. Are you interested in weapons, supplies, or cash?}
-{451}{wong42}{Our scouts have reported that Dr. Sheng and his experiments have been destroyed. Such a waste of a brilliant mind... Anyway, we never asked you to get so involved, but we are grateful. For your troubles, you may claim a reward. Are you interested in weapons, supplies, or cash?}
-{452}{}{I'll take weapons.}
-{453}{}{I could always use more supplies.}
-{454}{}{Just give me money.}
-{455}{}{Keep your reward. I only did it because it was the right thing to do.}
-{460}{wong43}{Here you go. [He hands you various high powered weapons]}
+{420}{wong38}{Lo lascio decidere a lei. Possiamo offrirle armi, provviste o denaro. Potra' scegliere una volta completato il compito.}
+{421}{}{D'accordo. Lo faro'.}
+{422}{}{Non mi interessa. Il dottor Sheng e' un vostro problema: arrangiatevi voi.}
+{423}{}{D'accordo. Lo faro'. Ma prima di andare, il dottor Sheng voleva che le consegnassi questo campione vegetale. Ha detto che dovrebbe aiutarvi a raggiungere l'obiettivo di creare vita vegetale resistente alle radiazioni.}
+{430}{wong39}{D'accordo. Ci occuperemo noi del problema, ma per ora dovremo aspettare, dato che al momento non disponiamo delle risorse necessarie. Speriamo che non sia troppo tardi quando potremo intervenire. Nel frattempo, se dovesse cambiare idea, me lo faccia sapere.}
+{431}{}{Non contarci. Addio.}
+{432}{}{Ci pensero'. Arrivederci.}
+{433}{}{Vedremo. Lasci che le chieda qualcos'altro.}
+{440}{wong40}{Ha cambiato idea? Ci aiutera' a eliminare il dottor Sheng e le sue creature?}
+{441}{}{No, volevo chiederle qualcos'altro.}
+{442}{}{D'accordo, me ne occupero' io.}
+{443}{}{Lo faro', ma per un prezzo. Prima parlava di un compenso?}
+{450}{wong41}{I nostri esploratori hanno riferito che il dottor Sheng e i suoi esperimenti sono stati distrutti. Che spreco di una mente brillante... Ad ogni modo, puo' reclamare la sua ricompensa. Le interessano armi, rifornimenti o denaro?}
+{451}{wong42}{I nostri esploratori hanno riferito che il dottor Sheng e i suoi esperimenti sono stati distrutti. Che spreco di una mente brillante... Comunque, non le avevamo mai chiesto di farsi coinvolgere cosi' tanto, ma gliene siamo grati. Per il disturbo, puo' reclamare una ricompensa. Le interessano armi, rifornimenti o denaro?}
+{452}{}{Prendero' delle armi.}
+{453}{}{Un po' di provviste in piu' fanno sempre comodo.}
+{454}{}{Mi dia solo dei soldi.}
+{455}{}{Si tenga la ricompensa. L'ho fatto solo perche' era la cosa giusta da fare.}
+{460}{wong43}{Ecco a lei. [Ti porge varie armi ad alto potenziale]}
 {461}{}{[FATTO]}
-{470}{wong43}{Here you go. [He hands you various supplies]}
+{470}{wong43}{Ecco a lei. [Ti porge vari rifornimenti]}
 {471}{}{[FATTO]}
-{480}{wong43}{Here you go. [He hands you $5,000]}
+{480}{wong43}{Ecco a lei. [Ti porge 5.000 dollari]}
 {481}{}{[FATTO]}
-{490}{wong46}{The Shi appreciates your assistance. Now, I have much work to do. Good day.}
+{490}{wong46}{Gli Shi apprezzano il suo aiuto. Ora, ho molto lavoro da fare. Buona giornata.}
 {491}{}{[FATTO]}
-{500}{}{Before I go, Dr. Sheng wanted me to deliver this plant sample to you. He said it should help you achieve the goal of creating radiation-resistant plant life.}
-{501}{}{Dr. Sheng wanted me to deliver this plant sample to you. He said it should help you achieve the goal of creating radiation-resistant plant life.}
-{502}{}{Dr. Sheng wanted me to give you this plant sample as a gift, but I thought I should warn you that it's infused with his sentience serum. I don't know what it's supposed to do, but I'm pretty sure it won't be good for the Shi.}
-{510}{wong47}{Interesting. [He takes the sample and stores it away.] My team and I will examine it later. I can't say I trust any gift from Dr. Sheng, but I suppose there is an off chance that it'll prove useful. We shall see. Now if there is nothing else, I should be getting back to work.}
-{511}{wong48}{Interesting. [He takes the sample and stores it away.] My team and I will examine it later. I can't say I trust any gift from Dr. Sheng, but I suppose there is an off chance that it'll prove useful. We shall see. But I thought you were going to eliminate Dr. Sheng, not be his courier? In any case, I should be getting back to work.}
-{512}{}{Actually, I would like to ask you something else.}
+{500}{}{Prima di andare, il dottor Sheng voleva che le consegnassi questo campione di pianta. Ha detto che dovrebbe aiutarla a raggiungere l'obiettivo di creare flora resistente alle radiazioni.}
+{501}{}{Il dottor Sheng voleva che le consegnassi questo campione di pianta. Ha detto che dovrebbe aiutarla a raggiungere l'obiettivo di creare flora resistente alle radiazioni.}
+{502}{}{Il dottor Sheng voleva che le dessi questo campione di pianta come regalo, ma ho pensato di doverla avvertire che e' infuso con il suo siero di senzienza. Non so cosa dovrebbe fare, ma quasi di sicuro non sara' una buona cosa per gli Shi.}
+{510}{wong47}{Interessante. [Prende il campione e lo ripone.] Il mio team ed io lo esamineremo piu' tardi. Non posso dire di fidarmi di nessun regalo del dottor Sheng, ma suppongo che ci sia una remota possibilita' che si riveli utile. Lo vedremo. Ora se non c'e' altro, dovrei tornare al lavoro.}
+{511}{wong48}{Interessante. [Prende il campione e lo ripone.] Il mio team ed io lo esamineremo piu' tardi. Non posso dire di fidarmi di nessun regalo del dottor Sheng, ma suppongo che ci sia una remota possibilita' che si riveli utile. Lo vedremo. Ma pensavo che dovesse eliminare il dottor Sheng, non fare il suo corriere? In ogni caso, dovrei tornare al lavoro.}
+{512}{}{In realta' vorrei chiederle qualcos'altro.}
 {513}{}{Arrivederci.}
-{514}{}{Actually, I went through quite a bit of trouble to get that sample for you. I think it's worth a reward.}
-{520}{wong49}{Do you, now? The Shi did not solicit this plant sample from you, but if you feel your deeds have earned some compensation, I suppose we could spare this. [He hands you a super stimpak.] Now I really should be getting back to work.}
-{521}{}{Actually, I would like to ask you something else.}
+{514}{}{In realta', ho fatto parecchia fatica per procurarle quel campione. Credo che valga una ricompensa.}
+{520}{wong49}{Davvero? Gli Shi non le hanno chiesto questo campione di pianta, ma se ritiene che le sue azioni meritino un compenso, suppongo che potremmo cederle questo. [Ti porge un Super Stimpak.] Ora devo davvero tornare al lavoro.}
+{521}{}{In realta' vorrei chiederle qualcos'altro.}
 {522}{}{Grazie. Ciao.}
-{523}{}{Really? You call this a reward? I'm gonna knock you around until something more valuable falls out.}
-{530}{wong50}{[Takes the seed.] Thank you, I will dispose of this immediately. [He sighs.] I knew Dr. Sheng had lost it, but I didn't think he'd go so far as to try and destroy his own people. He must be dealt with immediately.}
-{531}{}{I agree. He's quite the madman.}
-{540}{wong52}{*clutches heart* Wahh.}
+{523}{}{Davvero? Chiami questa una ricompensa? Ti faccio a pezzi finche' non cade fuori qualcosa di piu' prezioso.}
+{530}{wong50}{[Prende il seme.] Grazie, lo elimino immediatamente. [Sospira.] Sapevo che il dottor Sheng aveva perso la testa, ma non pensavo si sarebbe spinto fino a cercare di distruggere il suo stesso popolo. Deve essere eliminato immediatamente.}
+{531}{}{Sono d'accordo. E' completamente fuori di testa.}
+{540}{wong52}{*si porta la mano al cuore* Wahh.}
 {541}{wong53}{Urgh.}
-{542}{}{Dr. Wong!}
-{600}{}{You eliminate Dr. Sheng for the Shi.}
-{601}{}{You deliver the plant sample to Dr. Wong.}
-{602}{}{You assassinate Dr. Wong.}
+{542}{}{Dottor Wong!}
+{600}{}{Elimini il dottor Sheng per gli Shi.}
+{601}{}{Consegni il campione di pianta al dottor Wong.}
+{602}{}{Hai assassinato il dottor Wong.}
+
+{1151}{wong13}{E' una milza umana? Lao Chou non me l'aveva detto! Tuttavia, a causa della scortesia del messaggero, credo che riterro' comunque valido l'affare. Invece di cucinarla, la usero' per i miei esperimenti.}
+{1152}{wong14}{E' una milza umana? Lao Chou non me l'aveva detto! Dica al suo amico di venire a riprendersela entro domani e saro' ben lieto di restituirgliela. Spero solo che possiate trovare un modo per rimetterla nel suo corpo in tempo.}

@@ -15,7 +15,7 @@
 {114}{}{(zu dir selbst) Hmm, eine Mumie würde ziemlich genauso aussehen, wie ein Ghul.
  OK, ich riskiere einen Blick -- wieviel kostet das?}
 {115}{}{Ich hab schon genügend Leichen gesehen. Auf Wiedersehen.}
-{116}{}{Hallo, Willkommen, Salut! Ich bin der Große Ananias (er verneigt sich leicht vor dir mit
+{116}{ana2}{Hallo, Willkommen, Salut! Ich bin der Große Ananias (er verneigt sich leicht vor dir mit
  einem Schnörkel). Ich bringe Mysterien von nah und fern. Mysterien aus einer Welt, die jenseits
  der unseren liegt... aus der Unterwelt.}
 {117}{ana3}{Du bist zurück, um vom Großen Ananias mehr über die Mysterien der Unterwelt zu erfahren, nicht wahr?}
@@ -48,7 +48,7 @@
 {149}{ana10}{Ich versichere Dir, dass die Mumie in der Tat ziemlich wahrhaftig ist.}
 {150}{}{Irgendwie nehme ich Dir das nicht ab. WOODY! Hey WOODY! Bist Du das?}
 {151}{}{Tja, wenn Du das sagst. Ich finde aber trotzdem, dass sie wie ein normaler Ghul aussieht. Auf Wiedersehen.}
-{152}{}{(Woody -- das Wesen, das da ziemlich schläfrig vor Dir steht, ist auf jeden Fall Woody und keine Mumie, -- greift nach den Seiten des Pappmache-Sarkophags, 
+{152}{ana11}{(Woody -- das Wesen, das da ziemlich schläfrig vor Dir steht, ist auf jeden Fall Woody und keine Mumie, -- greift nach den Seiten des Pappmache-Sarkophags, 
  
 stößt einen Schrei aus und rennt zur Tür, wobei seine Mumienverpackung eine Spur aus Toilettenpapier hinterlässt, während
  hinter ihm ein hastiges "Viiielen Dank, Fremder" ertönt.)}
@@ -58,16 +58,16 @@ stößt einen Schrei aus und rennt zur Tür, wobei seine Mumienverpackung eine Spur
 {156}{}{Einköpfiges Brahmin? Klar, wer würde das jemals glauben! Auf Wiedersehen, Du Scharlatan.}
 {157}{}{Du hast Woody den Ghul aufgeweckt und ihn von seiner vertraglichen Verpflichtung als Mumie befreit.}
 {158}{}{Ich glaube, ich möchte lieber die Geistergeschichte hören.}
-{200}{}{Ich weiß Dinge, die sonst kein Sterblicher wissen darf. Aiiieeee! Nyarloth... Oh, Entschuldigung (he, he). Für einen Moment ist es mit mir durchgegangen. Ich kenne Geschichten von einem Geist, der sich in genau diesen Gebieten herumtreibt sowie eine wahrhaftige ägyptische Mumie, die Du hier in diesem unglaublichen Sarkophag bewundern kannst.}
+{200}{ana13}{Ich weiß Dinge, die sonst kein Sterblicher wissen darf. Aiiieeee! Nyarloth... Oh, Entschuldigung (he, he). Für einen Moment ist es mit mir durchgegangen. Ich kenne Geschichten von einem Geist, der sich in genau diesen Gebieten herumtreibt sowie eine wahrhaftige ägyptische Mumie, die Du hier in diesem unglaublichen Sarkophag bewundern kannst.}
 {201}{}{Erzähl mir von der Mumie. Ich sterbe vor Spannung.}
 {202}{}{Ich habe mir gerade schon diese Geistergeschichte angehört. Äh, bekomme ich dazu eine schöne heiße Tasse Kakao?}
 {203}{}{Ich glaube, ich möchte keine Sekunde länger mit Deinen Geschichten verschwenden.}
-{300}{}{Tja, Du musst wissen, (er winkt Dich näher heran) einst gab es eine mächtige Königin, die über diese Stadt und das gesamte Umland regierte. Sie behauptete ihren Thron mit der Kraft eines besonderen Amuletts, welches sie stets um ihren Hals trug.
+{300}{ana14}{Tja, Du musst wissen, (er winkt Dich näher heran) einst gab es eine mächtige Königin, die über diese Stadt und das gesamte Umland regierte. Sie behauptete ihren Thron mit der Kraft eines besonderen Amuletts, welches sie stets um ihren Hals trug.
  Gute Geschichte, was?}
 {301}{}{Äh, ja. Darauf kannst Du wetten. Diese Prinzessin hatte also ein *magisches* Amulett. Oh, erzähl weiter. Ich kann diese Spannung nicht mehr ertragen
  (gähn).}
 {302}{}{OK. Ich glaube, ich habe jetzt genug gehört. Auf Wiedersehen.}
-{400}{}{Naja, ich verkürze das Ganze dann mal. Also, ein böser Zauberer vergiftete die junge Prinzessin und nahm das Amulett an sich. Seitdem wandert sie im Zimmer nebenan umher.
+{400}{ana15}{Naja, ich verkürze das Ganze dann mal. Also, ein böser Zauberer vergiftete die junge Prinzessin und nahm das Amulett an sich. Seitdem wandert sie im Zimmer nebenan umher.
  Tja, äh, auf jeden Fall passiert das immer genau zur Geisterstunde. Darum halte ich die Tür immer verschlossen.
  Ganz schön angsteinflößend, was?}
 {401}{}{Der Geist einer amulettlosen Prinzessin ist in dem schäbigen Zimmer nebenan? Ich kann nicht glauben, dass Du *das* eine gute Geschichte nennst.

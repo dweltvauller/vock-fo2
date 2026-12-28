@@ -114,3 +114,5 @@
 {2903}{}{un Esprit Ambulant}
 {2904}{}{un trappeur disparu}
 {2905}{}{. Klamath est devenue un vrai point chaud !}
+
+{2915}{sajag42}{Klamath est devenue un vrai point chaud !}

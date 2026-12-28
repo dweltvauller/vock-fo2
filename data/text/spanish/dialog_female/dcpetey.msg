@@ -71,3 +71,6 @@
 {335}{}{Eres un amigo, Flick.}
 {340}{tubby21}{Aquí tienes. Ahora lárgate, adicto.}
 {341}{tubby22}{Toma esto y lárgate de aquí.}
+
+{2340}{flick30}{Aquí tienes. Ahora lárgate, adicto.}
+{2341}{flick31}{Toma esto y lárgate de aquí.}

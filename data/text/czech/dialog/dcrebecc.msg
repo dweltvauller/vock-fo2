@@ -170,3 +170,8 @@
 {573}{}{To mì nepøekvapuje.}
 {580}{rbcca84}{Takže vy jste také zbabìlec? To jsem si mohla myslet.}
 {581}{}{...}
+{1230}{rbcca92}{Okamžitì vypadni od tìch dveøí.}
+{1231}{rbcca93}{Už se jich pøíštì nedotýkej.}
+{1232}{rbcca94}{Drž se od nich dál!}
+{1233}{rbcca95}{Nech je na pokoji.}
+{1234}{rbcca96}{Co si myslíš, že dìláš?}

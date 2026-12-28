@@ -16,7 +16,7 @@
 {112}{dogr25}{Japs! Japs! Japs!}
 {113}{dogr26}{Gefahr! Gefahr!}
 {114}{dogr27}{Rawuff! <tick-tick-tick> Rawuff!}
-{115}{}{<schwirrr> Weder Vogel noch Flugzeug, nicht mal ein Bock, nur ich, der kleine alte
+{115}{dogr28}{<schwirrr> Weder Vogel noch Flugzeug, nicht mal ein Bock, nur ich, der kleine alte
  Robodog!<klick>}
 {116}{dogr29}{Robi-Duh!}
 {117}{dogr9}{I-bi-di-bi-i-bi-di-bi!}
@@ -41,11 +41,11 @@
 {1200}{dogr2}{Rawuff? <boing> Raggy?}
 {1300}{dogr3}{<klick> winsel.}
 {1400}{dogr8}{Ha-wuh! <klick-klick> Ha-wuh!}
-{1500}{}{I-bi-di-bi-i-bi-di-bi!}
-{1600}{}{Klare Sache, ich tu's weg.}
-{1700}{}{Arf-arf-Abstand auf nah eingestellt.}
-{1800}{}{Arf-arf-Abstand auf mittel eingestellt.}
-{1900}{}{Arf-arf-Abstand auf weit eingestellt.}
+{1500}{dogr9}{I-bi-di-bi-i-bi-di-bi!}
+{1600}{dogr10}{Klare Sache, ich tu's weg.}
+{1700}{dogr11}{Arf-arf-Abstand auf nah eingestellt.}
+{1800}{dogr12}{Arf-arf-Abstand auf mittel eingestellt.}
+{1900}{dogr13}{Arf-arf-Abstand auf weit eingestellt.}
 {2000}{dogr14}{.schwirrrrr... Ich bin kein Daggit.}
 {2100}{dogr32}{GRRR-RAWUFF!}
 {2200}{dogr4}{Wuff! Wu-wu-wu-<klick>wuff?}

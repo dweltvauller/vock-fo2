@@ -76,3 +76,5 @@
 {300}{}{Tu laisses Chad quitter la ville.}
 {400}{chad34}{Laisse-moi tranquille.}
 {2040}{chad23}{Ah putain Je savais que ça ne durerait pas éternellement. [Il regarde autour de lui et baisse la voix.] Très bien écoute. Garde le silence à propos de cette petite affaire. Voila $1 000 et on est quitte. [Il te tend l'argent et tu lui tends son attaché-case.] Maintenant si tu veux bien m'excuser je dois y aller.}
+
+{2200}{chad21}{Oh, vraiment... ? Je pensais que je t'aurais reconnu. De toute façon, puisque je n'ai pas l'intention de rester plus longtemps dans cette ville je vais te confier mon petit secret. Oui, j'ai détourné de l'argent des voyages de la caravane. A chaque voyage j'ai augmenté le prix, le dernier voyage à Gecko je me suis fait $6 000 et encore aujourd'hui $1 000. Je revenais prendre mes affaires avant de quitter la ville, quand je t'ai chopé ici. Et j'aurais pu partir avec bien plus si tu n'avais pas fourré ton nez là-dedans. Quel dommage que tu n'aies pas mis la main sur les documents contenus dans l'attaché-case caché dans la commode, n'est-ce pas ?}

@@ -3,7 +3,7 @@
 {150}{}{Ten niewolnik jest pilnie strze¿ony.}
 {151}{}{To Vic!}
 {152}{}{[ROZMAWIAJ]}
-{153}{}{Powiedz mu, ¿e nie mogê... czekaj. Kim jesteœ? Nie jesteœ £owc¹. Co tu robisz?}
+{153}{vic1}{Powiedz mu, ¿e nie mogê... czekaj. Kim jesteœ? Nie jesteœ £owc¹. Co tu robisz?}
 {154}{}{Nazywam siê }
 {155}{}{. Chcê ciê st¹d wydostaæ.}
 {156}{}{Jestem }
@@ -13,17 +13,17 @@
 {160}{}{. Zaraz wracam.}
 {161}{}{Dubba iba }
 {162}{}{.}
-{163}{}{Metzger ci¹gle jest na mnie z³y, chocia¿ naprawi³em to jego cholerne radio. Grozi, ¿e gdzieœ mnie sprzeda! Zrobiê co tylko zechcesz, ale pomó¿ mi siê st¹d wydostaæ.}
+{163}{vic2}{Metzger ci¹gle jest na mnie z³y, chocia¿ naprawi³em to jego cholerne radio. Grozi, ¿e gdzieœ mnie sprzeda! Zrobiê co tylko zechcesz, ale pomó¿ mi siê st¹d wydostaæ.}
 {164}{}{OK, spróbujê.}
 {165}{}{Przykro mi, nie mam czasu. Pa.}
 {166}{}{Ktoo.}
-{167}{}{Och, witaj ponownie. To cholerne radio samo siê nie naprawi. Jak ja niby mam to zrobiæ?}
+{167}{vic3}{Och, witaj ponownie. To cholerne radio samo siê nie naprawi. Jak ja niby mam to zrobiæ?}
 {168}{}{Gdzie mogê znaleŸæ czêœci?}
 {169}{}{Mo¿e mi uda siê je naprawiæ.}
 {170}{}{Mo¿e przyda ci siê moje radio?}
 {171}{}{Zobaczê, co da siê zrobiæ.}
 {172}{}{Spa pa?}
-{173}{}{Wiem co trzeba zrobiæ, potrzebujê tylko odpowiednich czêœci. W mojej szopie w Klamath mam stare radio, które mog³oby mi siê przydaæ. Wiesz gdzie urzêduj¹ Duntonowie? Moja szopa jest... no, na wschód od nich.}
+{173}{vic4}{Wiem co trzeba zrobiæ, potrzebujê tylko odpowiednich czêœci. W mojej szopie w Klamath mam stare radio, które mog³oby mi siê przydaæ. Wiesz gdzie urzêduj¹ Duntonowie? Moja szopa jest... no, na wschód od nich.}
 {174}{}{Masz na myœli to radio?}
 {175}{}{Poszukam go.}
 {176}{}{Hmmm... Jeszcze tu wrócê.}
@@ -38,10 +38,10 @@
 {186}{}{ChodŸ ze mn¹, przyda mi siê pomoc.}
 {187}{}{Nie ma o czym mówiæ. Do widzenia.}
 {188}{}{Cu-ke-rek?}
-{189}{}{Krypta 13? Niedaleko st¹d jest Kryptopolis. Tam wiedz¹ o takich rzeczach.}
+{189}{vic9}{Krypta 13? Niedaleko st¹d jest Kryptopolis. Tam wiedz¹ o takich rzeczach.}
 {190}{}{Chcesz siê tam ze mn¹ wybraæ?}
 {191}{}{Dziêki. Na razie.}
-{192}{}{Pewnie! Chêtnie do ciebie do³¹czê! Tego starego psa jeszcze staæ na to i owo. Mo¿esz na mnie liczyæ! Mimo tego co mówi Metzger, nieŸle sobie radzê z naprawianiem starego z³omu.}
+{192}{vic10}{Pewnie! Chêtnie do ciebie do³¹czê! Tego starego psa jeszcze staæ na to i owo. Mo¿esz na mnie liczyæ! Mimo tego co mówi Metzger, nieŸle sobie radzê z naprawianiem starego z³omu.}
 {193}{}{Œwietnie, zatem w drogê.}
 {194}{}{Witaj na pok³adzie.}
 {195}{}{Jak chcesz.}
@@ -62,11 +62,11 @@
 {352}{vic119}{D³u¿ej tego nie wytrzymam.}
 {353}{vic120}{Zrobiê co zechcesz, tylko mnie st¹d wydostañ.}
 {354}{vic121}{Odp³acê ci za wszystko z nawi¹zk¹!}
-{400}{}{Kiedy wreszcie zajrzysz do mojej szopy w Klamath? Naprawdê potrzebujê tego radia. Metzger z dnia na dzieñ bardziej siê na mnie z³oœci.}
+{400}{vic16}{Kiedy wreszcie zajrzysz do mojej szopy w Klamath? Naprawdê potrzebujê tego radia. Metzger z dnia na dzieñ bardziej siê na mnie z³oœci.}
 {450}{}{Sk¹d masz tê manierkê?}
 {451}{}{Mia³em kiedyœ tak¹ manierkê z du¿¹ ¿ó³t¹ trzynastk¹. Sk¹d masz swoj¹?}
 {500}{vic17}{A, tak. Przypominam sobie. Kupi³em j¹ od Eda. Handluje braminami w Kryptopolis.}
-{501}{}{Manierka? A, czekaj! Tak, mia³em ich kilka. NieŸle siê sprzedawa³y. Kupowa³em je od Eda. Facet handluje braminami w Kryptopolis.}
+{501}{vic18}{Manierka? A, czekaj! Tak, mia³em ich kilka. NieŸle siê sprzedawa³y. Kupowa³em je od Eda. Facet handluje braminami w Kryptopolis.}
 {502}{}{Kryptopolis?}
 {550}{}{Przestañ wreszcie mówiæ do mnie "szefie"!}
 {600}{vic19}{Nie ma sprawy, szefie!}
@@ -75,11 +75,11 @@
 {650}{vic20}{Nie ma sprawy, Wodzu!}
 {651}{}{Uggg!}
 {700}{}{Tyy przyjació³!}
-{710}{}{Powiedz mu, ¿e bez odpowiednich czêœci nic tu nie zdzia³am... czekaj. Kim jesteœ? Jakiœ nowy rekrut? Masz mi znowu daæ wycisk, co? To i tak bez znaczenia. Nie naprawiê tego z³omu.}
-{750}{}{Tak! Zrobisz to dla mnie? Zrobiê wszystko, tylko mnie st¹d uwolnij. Ca³y problem w tym, ¿e Metzger nie chce mnie puœciæ zanim nie naprawiê dla niego tego radia, a ja nie mam odpowiednich czêœci.}
+{710}{vic21}{Powiedz mu, ¿e bez odpowiednich czêœci nic tu nie zdzia³am... czekaj. Kim jesteœ? Jakiœ nowy rekrut? Masz mi znowu daæ wycisk, co? To i tak bez znaczenia. Nie naprawiê tego z³omu.}
+{750}{vic22}{Tak! Zrobisz to dla mnie? Zrobiê wszystko, tylko mnie st¹d uwolnij. Ca³y problem w tym, ¿e Metzger nie chce mnie puœciæ zanim nie naprawiê dla niego tego radia, a ja nie mam odpowiednich czêœci.}
 {753}{}{Gdzie mogê znaleŸæ czêœci, których potrzebujesz?}
 {754}{}{Zobaczê, co da siê zrobiæ.}
-{760}{}{To d³uga historia. W wielkim skrócie: Metzger przetrzymuje mnie tu, ¿ebym naprawi³ to przeklête radio. Niestety, bez czêœci zamiennych nie dam rady! Czy ten cz³owiek nie mo¿e tego poj¹æ?}
+{760}{vic23}{To d³uga historia. W wielkim skrócie: Metzger przetrzymuje mnie tu, ¿ebym naprawi³ to przeklête radio. Niestety, bez czêœci zamiennych nie dam rady! Czy ten cz³owiek nie mo¿e tego poj¹æ?}
 {761}{}{Jestem tu, ¿eby ciê uwolniæ.}
 {764}{}{Nie wiem. Czeœæ.}
 {800}{vic24}{Muszê jakoœ naprawiæ ten odbiornik. Jeœli mi w tym pomo¿esz, mo¿e Metzger da siê jakoœ ub³agaæ.}
@@ -136,7 +136,7 @@
 {1905}{vic67}{Wiêkszy dystans... Przyj¹³em, szefie.}
 {1906}{vic68}{Dobra, szefie.}
 {2000}{vic69}{Eee, szefie? Prowadzisz ze sob¹ niez³e stadko. Mo¿e lepiej bêdzie jak tu sobie poczekam.}
-{2100}{}{Przera¿asz mnie, szefie. Co ci siê sta³o? Wygl¹dasz... no... strasznie. Mo¿e lepiej bêdzie jak sobie jeszcze trochê poczekam...}
+{2100}{vic198}{Przera¿asz mnie, szefie. Co ci siê sta³o? Wygl¹dasz... no... strasznie. Mo¿e lepiej bêdzie jak sobie jeszcze trochê poczekam...}
 {2200}{vic70}{Jasna sprawa, szefie!}
 {2201}{vic71}{Jestem na rozkazy, szefie.}
 {2202}{vic72}{Ju¿ siê robi, szefie.}
@@ -150,7 +150,7 @@
 {2210}{vic80}{Nie zawiodê ciê, szefie!}
 {2211}{vic81}{Jesteœ super, szefie!}
 {2212}{vic82}{Wiedzia³em, ¿e jeszcze nie jestem za stary na przygodê. Po prostu mia³em trochê pecha, co, szefie?}
-{2300}{}{Od Eda. Goœæ handluje braminami w Kryptopolis. Zdarzy³o ci siê tam zawêdrowaæ? Poka¿ê ci gdzie to jest na tej twojej œmiesznej mapie.}
+{2300}{vic83}{Od Eda. Goœæ handluje braminami w Kryptopolis. Zdarzy³o ci siê tam zawêdrowaæ? Poka¿ê ci gdzie to jest na tej twojej œmiesznej mapie.}
 {2305}{vic199}{Kryptopolis. Tutaj. Poka¿ê ci na tej twojej fikuœnej mapie.}
 {2310}{vic84}{Powinien gdzieœ siê tu krêciæ.}
 {2311}{vic85}{Kryptopolis. Rzuæ okiem na tê swoj¹ fikuœn¹ mapê.}
@@ -168,8 +168,8 @@
 {2603}{vic95}{Co mogê dla ciebie zrobiæ, szefie?}
 {2604}{vic96}{Zmiana planów, szefie?}
 {2605}{vic97}{Zmiana strategii, szefie?}
-{2700}{}{Szefie, nieŸle oberwa³em. Musimy znaleŸæ jakiegoœ lekarza. Nie wiem, czy jeszcze na coœ ci siê przydam.}
-{2701}{}{Potrzebujê lekarza, szefie. Naprawdê Ÿle ze mn¹. Nie wiem, czy dam radê jeszcze walczyæ.}
+{2700}{vic98}{Szefie, nieŸle oberwa³em. Musimy znaleŸæ jakiegoœ lekarza. Nie wiem, czy jeszcze na coœ ci siê przydam.}
+{2701}{vic99}{Potrzebujê lekarza, szefie. Naprawdê Ÿle ze mn¹. Nie wiem, czy dam radê jeszcze walczyæ.}
 {2702}{vic100}{Szefie, powa¿nie oberwa³em. Ka¿ Lenny'emu rzuciæ na to okiem.}
 {2800}{vic101}{Hej, szefie. Mam ju¿ do ciebie do³¹czyæ?}
 {2801}{vic102}{Hej, szefie. Chcia³em ci tylko powiedzieæ, ¿e nie mam nic przeciwko czekaniu tu na ciebie.}

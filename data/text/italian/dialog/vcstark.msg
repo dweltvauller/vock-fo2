@@ -12,8 +12,8 @@
 {111}{stark118}{Un ghoul! Guardie!}
 {112}{stark119}{Devo redigere queste liste di munizioni...}
 {113}{stark120}{Domani devo controllare gli armadietti delle armi, giu' nel Vault...}
-{114}{stark121}{Forse passare qualche giorno in cella ti insegnera' a comportarti bene. }
-{115}{stark122}{E RIMARRAI in quella cella finche' il Primo Cittadino non ti avra' perdonato. }
+{114}{stark121}{Forse passare qualche giorno in cella ti insegnera' a comportarti bene.}
+{115}{stark122}{E RIMARRAI in quella cella finche' il Primo Cittadino non ti avra' perdonato.}
 {116}{stark123}{Sono spiacente, Cittadino, ma a nessuno e' permesso entrare nel Centro Correttivo dopo il tramonto. Ritorni domattina.}
 {117}{STARK1}{E' cominciato il coprifuoco. Che cosa ci fai ancora in citta'?}
 {118}{}{Yah!}
@@ -36,18 +36,18 @@
 {135}{}{Chi sei?}
 {136}{}{Niente, scusa se ti ho disturbato.}
 {137}{STARK9}{Vieni con me, ragazzo. ADESSO.}
-{138}{STARK10}{Vieni con me, ragazza. ADESSO.}
+{138}{STARK10}{Vieni con me, signorina. ADESSO.}
 {139}{}{Me andare? Me andare!}
 {140}{}{ME NO VA. ADESSO.}
-{141}{STARK11}{Ti pentirai di questa risposta.}
-{142}{}{ME NO VA ALLA POSTA!}
+{141}{STARK11}{Ti pentirai di non aver levato le tende.}
+{142}{}{IO NO AVERE TENDE.}
 {143}{STARK12}{Sergente Stark... signore. Le serve qualcosa?}
 {144}{STARK14}{Io sono il Cittadino SERGENTE Stark, Cittadino. Posso aiutarla in qualche modo?}
 {145}{}{Io sono il Cittadino SERGENTE Stark, Esterno. Che cosa vuoi?}
 {146}{}{Di che cosa ti occupi?}
 {147}{}{Puo' dirmi dove si trova il Vault?}
 {148}{}{Niente, scusa se ti ho disturbato.}
-{149}{STARK16}{Faccio il SUO STESSO lavoro, signore.}
+{149}{STARK16}{Faccio il SUO lavoro, signore.}
 {150}{STARK18}{Sono il responsabile del Centro Correttivo. Ed eseguo i suoi ordini, signore.}
 {151}{STARK20}{Sono il responsabile del Centro Correttivo. Tengo in riga gli Esterni. Mi assicuro che i Servi si comportino bene. Pianifico i pattugliamenti. Cerco di proteggere la citta' dai predoni.}
 {152}{}{Ha qualche problema, Sergente?}
@@ -56,7 +56,7 @@
 {155}{}{Pattugliamenti?}
 {156}{}{Predoni?}
 {157}{}{A proposito di quei Predoni...}
-{158}{}{Posso farti qualche domanda?}
+{158}{}{Posso farle qualche domanda?}
 {159}{}{Grazie. Arrivederci.}
 {160}{STARK21}{Vorrei il permesso di parlare liberamente, signore.}
 {161}{}{Concesso.}
@@ -91,13 +91,13 @@
 {190}{STARK36}{Ecco a lei, SIGNORE.}
 {191}{}{Adesso vorrei farle qualche domanda, Sergente.}
 {192}{}{Molto bene, Sergente. Continui cosi'.}
-{193}{STARK38}{Certo, si tratta di quell'Esterno ubriaco che ha colpito una delle mie guardie durante l'irruzione allo Spittoon. Adesso si trova al Centro di Collocamento Servi dove lo stanno... educando. E' in fondo a questa strada.}
+{193}{STARK38}{Certo, si tratta di quell'Esterno ubriaco che ha colpito una delle mie guardie durante la rissa allo Spittoon. Adesso si trova al Centro di Collocamento Servi dove lo stanno... educando. E' in fondo a questa strada.}
 {194}{}{Avrei un'altra domanda...}
 {195}{}{Hmmm. Ci vado subito.}
 {196}{STARK39}{Il Vault si trova proprio qua fuori... signore.}
 {197}{STARK41}{Il Vault si trova proprio qua fuori. Basta che dica alle guardie che lei e' un Cittadino, e loro la lasceranno passare.}
 {198}{STARK42}{Il Vault si trova proprio qua fuori. Solo ai Cittadini e' permesso l'ingresso, percio' non voglio nemmeno vederti a discutere con le guardie.}
-{199}{}{Posso chiederle qualcos'altro?}
+{199}{}{Posso chiederti qualcos'altro?}
 {200}{}{Ma io sono un Cittadino.}
 {201}{}{Come si diventa Cittadini?}
 {202}{}{Grazie. Arrivederci.}
@@ -109,7 +109,7 @@
 {208}{}{Toccami e te ne pentirai.}
 {209}{}{Mi muovo, mi muovo. Smettila di spingere.}
 {210}{STARK45}{Io sono NATO Cittadino. Sei interessato a diventare un Cittadino? Allora parla con un membro del Consiglio.}
-{211}{}{Posso chiederle qualcos'altro?}
+{211}{}{Posso chiederti qualcos'altro?}
 {212}{}{Lo faro', grazie. Arrivederci.}
 {213}{STARK46}{Si', cosa vuoi dirmi?}
 {214}{}{Ho trovato la loro base.}
@@ -169,7 +169,7 @@
 {268}{STARK61}{D'accordo... d'accordo...}
 {269}{}{Whoa! Whoa! Io non --}
 {270}{}{Fatti sotto, morto ambulante.}
-{271}{STARK62}{Non credo che dovremmo lasciar cadere l'argomento cosi' facilmente. Ora... che cosa sai a proposito dei predoni?}
+{271}{STARK62}{Non credo che lasceremo cadere l'argomento cosi' facilmente. Ora... che cosa sai a proposito dei predoni?}
 {272}{}{Vorrei provare a scoprire dove si trova la loro base, e magari mettere fine ai loro attacchi, se posso.}
 {273}{}{Ero semplicemente curioso.}
 {274}{}{Ascolti, adesso io me ne vado. Se prova a fermarmi, ci saranno guai.}
@@ -193,7 +193,7 @@
 {292}{}{Probabilmente io saprei trovarli.}
 {293}{}{Avrei delle altre domande...}
 {294}{}{Hmmm. Me ne ricordero'. Arrivederci.}
-{295}{STARK68}{Accomodati pure. In credo che l'unico modo per trovarli sia sperare che ci diano una mappa.}
+{295}{STARK68}{Accomodati pure. Scommetto che l'unico modo per trovarli e' sperare che ci diano una mappa.}
 {296}{}{Avrei delle altre domande...}
 {297}{}{Se l'unica soluzione e' questa... grazie dell'informazione.}
 {298}{STARK69}{Certo, abbiamo un piccolo gruppo di pattuglie. Abbiamo gia' pochi uomini per proteggere Vault City, figurarsi se posso mandare delle guardie ad effettuare le perlustrazioni necessarie.}
@@ -206,37 +206,37 @@
 {305}{}{Potrei fare un po' di esplorazioni per conto vostro, se siete a corto di uomini.}
 {306}{}{Lasciamo perdere. Avrei delle altre domande...}
 {307}{}{Come non detto, allora. Arrivederci.}
-{308}{STARK72}{No, ti servirebbe un Pip Boy per fare bene questo lavoro, e non posso dartene uno, al momento.}
-{309}{}{Sono gia' in possesso di un Pip Boy. E' vecchio... e scassato... e mancano un sacco di cavi e di pulsanti... ma funziona.}
+{308}{STARK72}{No, ti servirebbe un Pip-Boy per fare bene questo lavoro, e non posso dartene uno, al momento.}
+{309}{}{Sono gia' in possesso di un Pip-Boy. E' vecchio... e scassato... e mancano un sacco di cavi e di pulsanti... ma funziona.}
 {310}{}{Bene, d'accordo. Avrei delle altre domande...}
 {311}{}{Come non detto, allora. Arrivederci.}
 {312}{STARK73}{Davvero? Ha in memoria la mappa della California settentrionale?}
-{313}{}{Si'. Beh, almeno a giudicare da quanto riesco a vedere attraverso tutta questa dannata "fog of war".}
-{314}{STARK74}{Allora ho un lavoro per te. Mi serve che qualcuno esplori i terreni intorno a Gecko... l'insediamento ghoul a nordest. Tocca gli otto settori che circondano la citta', e poi torna qui per il rapporto.}
+{313}{}{Si'. Beh, almeno da quel che riesco a vedere attraverso la "nebbia di guerra" di questo dannato aggeggio.}
+{314}{STARK74}{Allora ho un lavoro per te. Mi serve che qualcuno esplori i terreni intorno a Gecko... l'insediamento ghoul a nordest. Passa per gli otto settori della mappa intorno alla citta', e poi torna qui a fare rapporto.}
 {315}{}{Perche'?}
 {316}{}{Nessun problema. Ho gia' esplorato quella zona.}
 {317}{}{D'accordo. Tornero' quando avro' esplorato la zona.}
-{318}{}{Ripensandoci: non contate su di me. Addio.}
-{319}{}{Se i ghoul continuano ad avvelenare le falde acquifere, potremmo essere costretti ad intraprendere un'azione militare contro di loro. }
-{320}{}{Voglio vedere quali danni ha causato l'esplosione della centrale in quella zona. }
-{321}{}{Potremmo essere costretti ad intraprendere un'azione militare contro di loro, in futuro... soprattutto nel caso in cui ricominciassero ad avvelenare le falde acquifere. }
+{318}{}{Ripensandoci: non contate su di me. Arrivederci.}
+{319}{}{Se i ghoul continuano ad avvelenare le falde acquifere, potremmo essere costretti ad intraprendere un'azione militare contro di loro.}
+{320}{}{Voglio vedere quali danni ha causato alla zona la fusione del reattore della centrale.}
+{321}{}{Potremmo essere costretti ad intraprendere un'azione militare contro di loro, in futuro... soprattutto nel caso in cui ricominciassero ad avvelenare le falde acquifere.}
 {322}{}{Ora: lo vuoi il lavoro o no?}
 {323}{}{Si'. Pero' io ho gia' esplorato la zona.}
 {324}{}{Accetto. Faro' rapporto non appena avro' portato a termine la missione.}
 {325}{}{Accetto. Prima avrei delle domande da farle, pero'...}
 {326}{}{No, grazie. Magari un'altra volta.}
 {327}{}{Davvero? Eh. Beh... d'accordo allora.}
-{328}{STARK79}{Ben fatto. Scarica le informazioni da te raccolte nel mio Pip Boy e io le inseriro' nei computer delle pattuglie.}
+{328}{STARK79}{Ben fatto. Scarica le informazioni da te raccolte nel mio Pip-Boy e io le inseriro' nei computer delle pattuglie.}
 {329}{}{D'accordo...}
 {330}{STARK80}{Queste informazioni sembrano buone. Ben fatto. Ecco la tua ricompensa... trecento dollari.}
 {331}{}{D'accordo, allora... avete dell'altro da farmi fare?}
 {332}{}{Ottimo. Avrei delle altre domande...}
-{333}{}{Grazie. E' stato un piacere fare affari con te.}
-{334}{}{Veramente si'... Mi serve che qualcuno vada fino a NCR. Da alcuni rapporti recenti pare che la Repubblica stia potenziando il suo esercito. Che questo sia vero o no, mi serve che qualcuno tracci un percorso fino a NCR e che torni a fare rapporto.}
+{333}{}{Grazie. E' stato un piacere fare affari con lei.}
+{334}{STARK81}{Veramente si'... Mi serve che qualcuno vada fino a NCR. Da alcuni rapporti recenti pare che la Repubblica stia potenziando il suo esercito. Che questo sia vero o no, mi serve che qualcuno tracci un percorso fino a NCR e che torni a fare rapporto.}
 {335}{}{Nessun problema. L'ho gia' fatto.}
 {336}{}{Basta arrivare a NCR e poi tornare indietro?}
 {337}{}{Lasciamo perdere. Avrei delle altre domande...}
-{338}{}{No, grazie. Addio.}
+{338}{}{No, grazie. Arrivederci.}
 {339}{STARK82}{Questo e' tutto quello che chiedo. Mi interessa soprattutto il percorso, piu' che la Repubblica in se', ma comunque e' necessario che tu entri in citta', una volta giuntovi.}
 {340}{}{Nessun problema. L'ho gia' fatto.}
 {341}{}{Accetto. Faro' rapporto non appena avro' portato a termine la missione.}
@@ -244,13 +244,13 @@
 {343}{}{No grazie. Avrei delle altre domande, pero'...}
 {344}{}{Non credo di volere questo lavoro. Magari un'altra volta.}
 {345}{}{Davvero? Eh.}
-{346}{STARK84}{D'accordo, allora. Scarica le informazioni da te raccolte nel mio Pip Boy e io le inseriro' nei computer delle pattuglie.}
+{346}{STARK84}{D'accordo, allora. Scarica le informazioni da te raccolte nel mio Pip-Boy e io le inseriro' nei computer delle pattuglie.}
 {347}{}{Okay.}
 {348}{STARK85}{Queste informazioni sembrano buone. Ben fatto. Ecco la ricompensa per il lavoro svolto: cinquecento dollari... in piu', forse questo ti tornera' utile.}
-{349}{}{Cosa?}
-{350}{STARK86}{E' un sensore di movimento Vault-Tec. Volevamo ricavarne pezzi di ricambio, dal momento che e' troppo vecchio per i nostri Pip Boy, ma sembra essere compatibile con il tuo modello.}
+{349}{}{Cos'e'?}
+{350}{STARK86}{E' un sensore di movimento Vault-Tec. Volevamo ricavarne pezzi di ricambio, dal momento che e' troppo vecchio per i nostri Pip-Boy, ma sembra essere compatibile con il tuo modello.}
 {351}{}{Come funziona?}
-{352}{STARK87}{Basta tenerlo in mano e, quando usato, identifichera' i bersagli ostili nelle immediate vicinanze. Oppure puoi accedere normalmente alla funzione Automappa del Pip Boy, e premere il pulsante "scanner" e i bersagli ostili si illumineranno come un'insegna al neon.}
+{352}{STARK87}{Basta tenerlo in mano e, quando usato, identifichera' i bersagli ostili nelle immediate vicinanze. Oppure puoi accedere normalmente alla funzione Automappa del Pip-Boy, e premere il pulsante "scanner" e i bersagli ostili si illumineranno come un'insegna al neon.}
 {353}{}{Grazie, potrebbe tornarmi utile. Senta, posso farle qualche altra domanda?}
 {354}{}{Grazie mille. Vado subito a provarlo.}
 {355}{STARK88}{Salve... Capitano. Desidera qualcosa?}
@@ -275,7 +275,7 @@
 {374}{stark125}{Vault City prevale... signora.}
 {375}{STARK6}{Capitano... Posso aiutarla... signora?}
 {376}{STARK13}{Sergente Stark... signora. Le serve qualcosa?}
-{377}{STARK17}{Faccio il SUO STESSO lavoro, signora.}
+{377}{STARK17}{Faccio il SUO lavoro, signora.}
 {378}{STARK19}{Sono il responsabile del Centro Correttivo. Ed eseguo i suoi ordini, signora.}
 {379}{STARK22}{Vorrei il permesso di parlare liberamente, signora.}
 {380}{STARK24}{Lei non MERITA di ricoprire questo incarico. Io sono nato e vissuto a Vault City. Gli uomini e le donne sotto il MIO comando si fidano di me e rispettano me, non lei... signora.}
@@ -289,46 +289,52 @@
 {388}{}{Hai esplorato Gecko per Vault City.}
 {389}{}{Hai esplorato NCR per Vault City.}
 {390}{STARK92}{Ad esempio... signora?}
-{391}{STARK95}{Yeah, there is something... I have been looking through your reconnaissance report and I found a small village nearby swarming with uhh..."mole rats", that's what the outsiders call them, right? I want you to go there and exterminate all those beasts.}
-{392}{}{Just gun down a few rats? Ok, I'm on it.}
+{391}{STARK95}{Si', c'e' qualcosa... Ho dato un'occhiata al tuo rapporto di ricognizione e ho trovato un piccolo villaggio qui vicino infestato da ehm... "ratti-talpa", e' cosi' che li chiamano gli Esterni, giusto? Voglio che tu vada li' ed elimini tutte quelle bestie.}
+{392}{}{Solo abbattere qualche ratto? Ok, ci penso io.}
 {393}{}{Perche'?}
-{394}{}{What about the NCR expedition?}
-{395}{}{I'll think about it. Can I ask you a few questions?}
-{396}{}{No, not my kind of job. Goodbye.}
-{397}{STARK96}{Excellent. Here, let me show you the exact location of the village. [Stark marks the village on your Pip-Boy map.] Pay's $750, just come back and collect once you finish the task. One more thing -- if you don't deal with it in a month, I'll send a squad there to eliminate the monsters... and any other threat.}
-{398}{}{Addio.}
-{399}{STARK97}{What for? [He hesitates for a moment, then frowns.] I don't need to explain my motives to you. I give orders, and you take them -- That's how it is. If you don't want the job, I'll send a squad to do it instead... but things sometimes get a little "messy" when I set my boys loose.}
-{400}{}{Got it. I'll take the job.}
-{401}{}{It's clear. What's with that village, anyway?}
-{402}{}{About that village...}
-{403}{STARK101}{You killed all those big ugly rats? Really?}
-{404}{}{I was told you plan on turning the people of that village into servants, and that the mole rats were preventing you from doing it -- that's the real reason you wanted them exterminated.}
+{394}{}{E la spedizione a NCR?}
+{395}{}{Ci pensero'. Posso farti qualche domanda?}
+{396}{}{No, non e' il tipo di lavoro per me. Arrivederci.}
+{397}{STARK96}{Eccellente. Vieni, lascia che ti mostri l'esatta posizione del villaggio. [Stark segna il villaggio sulla mappa del tuo Pip-Boy.] La paga e' di 750$, torna a riscuotere quando avrai finito il lavoro. Un'ultima cosa -- se non te ne occupi entro un mese, mandero' una squadra a eliminare i mostri... e qualsiasi altra minaccia.}
+{398}{}{Ciao.}
+{399}{STARK97}{Per cosa? [Esita un momento, poi aggrotta la fronte.] Non devo spiegarti le mie motivazioni. Io do ordini, e tu li esegui -- e' cosi' che funziona. Se non vuoi il lavoro, mandero' una squadra a farlo al posto tuo... ma a volte le cose diventano un po' "disordinate" quando lascio liberi i miei ragazzi.}
+{400}{}{Capito. Accetto il lavoro.}
+{401}{}{Chiaro. Ma che succede in quel villaggio, esattamente?}
+{402}{}{A proposito di quel villaggio...}
+{403}{STARK101}{Hai ucciso tutti quei grossi ratti schifosi? Davvero?}
+{404}{}{Mi hanno detto che intendi trasformare la gente di quel villaggio in servi, e che i ratti-talpa te lo stavano impedendo -- e' questo il vero motivo per cui volevi che fossero sterminati.}
 {405}{}{Si'.}
 {406}{}{Non ancora.}
-{407}{STARK102}{Oh, you heard that, did you? Well, you heard right -- it's for their own good. Here, they'd be well fed and taken care of. I'm sure they'd come to realize how much better it is to serve in the great Vault City than dwell in their little village with rat shit up to their knees.}
-{408}{}{They're happy right where they are.}
-{409}{STARK103}{Doesn't matter. Will you complete your task or not?}
-{410}{}{Ok. I'll finish it.}
-{411}{}{No, I don't think so. }
-{412}{STARK104}{Great, return when you are done.}
-{413}{STARK105}{Doesn't matter, they'll all become servants just the same. I'm sending a battle squad there immediately. Soon, there'll be nothing left of their little village.}
+{407}{STARK102}{Ah, l'hai saputo, eh? Beh, hai sentito bene -- e' per il loro bene. Qui sarebbero ben nutriti e accuditi. Sono sicuro che capirebbero quanto e' meglio servire la grande Vault City che vivere nel loro villaggetto con la merda di ratto fino alle ginocchia.}
+{408}{}{Stanno bene esattamente dove sono.}
+{409}{STARK103}{Non importa. Porterai a termine il compito o no?}
+{410}{}{D'accordo. Lo finiro'.}
+{411}{}{No, non credo proprio. }
+{412}{STARK104}{Bene. Torna quando avrai finito.}
+{413}{STARK105}{Non importa, diventeranno tutti servi comunque. Sto mandando subito una squadra da combattimento. Presto non restera' nulla del loro piccolo villaggio.}
 {414}{}{[FATTO]}
-{415}{STARK106}{Return when all is done.}
-{416}{STARK107}{Great work, soldier. Here's your $750 -- a small price to pay for a village full of new servants. You've done Vault City a great service.}
-{417}{}{Wait -- You never said anything about making the villagers your servants.}
+{415}{STARK106}{Torna quando avrai completato tutto.}
+{416}{STARK107}{Ottimo lavoro, soldato. Ecco i tuoi 750$ -- un piccolo prezzo da pagare per un villaggio pieno di nuovi servi. Hai reso un grande servizio a Vault City.}
+{417}{}{Aspetta -- non hai mai detto niente sul fare degli abitanti del villaggio i tuoi servi.}
 {418}{}{Vabbe'. Arrivederci.}
-{419}{STARK108}{It's for their own good. Once they're servants of Vault City, there'll be no need for them to strife for survival. They'll be fed and taken care of. In return, they'll work for the good of the City. Everyone wins.}
-{420}{}{But it's slavery!}
-{421}{STARK109}{It's not slavery, but a mutually beneficial co-existence, a symbiosis so to speak.}
-{422}{}{Disgusting! Goodbye.}
-{423}{STARK98}{Those primitives must have lost their minds completely. They obtained weapons from somewhere, and started shooting us on sight! So I gave it another thought. Hell with them. After all, it's not like we're short on slaves... I mean servants.}
-{424}{STARK100}{What village? Oh, the one we got our new servants from... what about it?}
-{425}{}{You say what!? You enslaved them all?}
-{426}{}{I know who provided them with weapons. It was that trader in the courtyard, Harry. }
-{427}{STARK110}{Happy Harry, you say? ... figures it'd be one of them scumbags in the courtyard. Ok I'll deal with him. We'll see how "Happy" he is when I'm through. As for you, you can take whatever you find in his store as a reward for selling him out.}
-{428}{STARK99}{I don't know why, but proconsul McClure has ordered me to wait with the village a little. It's applying to you as well. }
+{419}{STARK108}{E' per il loro bene. Una volta che saranno servi di Vault City, non avranno piu' bisogno di lottare per sopravvivere. Saranno nutriti e accuditi. In cambio, lavoreranno per il bene della Citta'. Tutti vincono.}
+{420}{}{Ma questa e' schiavitu'!}
+{421}{STARK109}{Non e' schiavitu', ma una coesistenza reciprocamente vantaggiosa, una simbiosi per cosi' dire.}
+{422}{}{Rivoltante! Addio.}
+{423}{STARK98}{Quei primitivi devono essere completamente impazziti. Si sono procurati delle armi chissa' dove e hanno cominciato a spararci a vista! Cosi' ci ho ripensato. Al diavolo, loro. Dopotutto, non e' che ci manchino gli schiavi... cioe', i servi.}
+{424}{STARK100}{Quale villaggio? Oh, quello da cui abbiamo preso i nostri nuovi servi... che c'e'?}
+{425}{}{Cosa!? Li hai ridotti tutti in schiavitu'?}
+{426}{}{So chi ha fornito loro le armi. E' stato quel mercante nel cortile, Harry. }
+{427}{STARK110}{Happy Harry, dici? ...ovvio che fosse uno di quei farabutti del cortile. Ok, me ne occupo io. Vedremo quanto sara' "Happy" quando avro' finito con lui. Quanto a te, puoi prenderti tutto quello che trovi nel suo negozio come ricompensa per avercelo consegnato.}
+{428}{STARK99}{Non so perche', ma il Proconsole McClure mi ha ordinato di aspettare un po' riguardo al villaggio. Vale anche per te. }
 {429}{}{Hmm... Ok.}
-{1215}{}{I convinced their guide to no longer lead them through the mountains. They will never find their way without him.}
-{1224}{STARK50}{You did? So, they will no longer be a threat to us?}
-{1251}{}{Actually, I already put a stop to them. I convinced their guide to no longer lead them through the mountains. They will never find their way without him.}
-{1422}{}{Well, I agree. They're better off this way. Goodbye.}
+{1215}{}{Ho convinto la loro guida a non condurli piu' attraverso le montagne. Senza di lui non troveranno mai la strada.}
+{1224}{STARK50}{Davvero? Quindi non saranno piu' una minaccia per noi?}
+{1251}{}{In realta', li ho gia' fermati. Ho convinto la loro guida a non condurli piu' attraverso le montagne. Senza di lui non troveranno mai la strada.}
+{1422}{}{Bene, sono d'accordo. Stanno meglio cosi'. Arrivederci.}
+
+{7700}{STARK75}{Se i ghoul continuano ad avvelenare le falde acquifere, potremmo essere costretti ad intraprendere un'azione militare contro di loro. Ora: lo vuoi il lavoro o no?}
+{7701}{STARK76}{Voglio vedere quali danni ha causato alla zona la fusione del reattore della centrale. Ora: lo vuoi il lavoro o no?}
+{7702}{STARK77}{Potremmo essere costretti ad intraprendere un'azione militare contro di loro, in futuro... soprattutto nel caso in cui ricominciassero ad avvelenare le falde acquifere. Ora: lo vuoi il lavoro o no?}
+{7703}{STARK78}{Davvero? Eh. Beh... d'accordo allora. Ben fatto. Scarica le informazioni da te raccolte nel mio Pip-Boy e io le inseriro' nei computer delle pattuglie.}
+{7704}{STARK83}{Davvero? Eh. D'accordo, allora. Scarica le informazioni da te raccolte nel mio Pip-Boy e io le inseriro' nei computer delle pattuglie.}

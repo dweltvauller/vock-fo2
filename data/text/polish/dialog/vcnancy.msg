@@ -196,3 +196,6 @@
 {295}{}{Uda³o ci siê przekonaæ Fillis, ¿eby zobaczy³a œwiat na zewn¹trz.}
 {296}{}{Szybko siê orientujesz, ¿e Fillis jest raczej nudna i skupiona na sobie. Postanawiasz nigdy wiêcej nie umawiaæ siê z kimœ takim jak ona.}
 {297}{}{Skoro ju¿ mowa o oœmio-dzielnik-, eee, oœmiodziesi¹tkach, eee, starych ludziach, to zwróci³o moj¹ uwagê, ¿e w Kryptopolis nie ma ¿adnych dzieci.}
+
+{298}{phl43}{Och! Có¿, witamy w Kryptopolis, Kapitanie. Rzadko zagl¹da tu ktoœ nowy. Jestem Fillis. A ty jak masz na imiê?}
+{299}{phl44}{Có¿, drogi Obywatelu, witamy w Kryptopolis. Rzadko zagl¹da tu ktoœ nowy. Jestem Fillis. A ty jak masz na imiê?}

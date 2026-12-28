@@ -85,11 +85,11 @@
 {201}{}{Zanim pójdê, mam pewne informacje, które mog¹ ciê zainteresowaæ.}
 {202}{elise33}{W porz¹dku. Dawaj.}
 {203}{}{Znam po³o¿enie obozu ³owców niewolników niedaleko na pó³nocny-zachód od Nory. Jeden z g³ównych obozów Metzgera.}
-{204}{}{Naprawdê? Có¿, w takim razie musi byæ jak najszybciej zniszczony. Nasi ludzie na pó³nocy próbowali znaleŸæ takie miejsca, ale bez skutku. Zniszczenie tego okropnego obozu jest istotne dla naszej misji zwalczenia niewolnictwa. Jak dobrze jest strze¿ony? I gdzie?}
+{204}{elise34}{Naprawdê? Có¿, w takim razie musi byæ jak najszybciej zniszczony. Nasi ludzie na pó³nocy próbowali znaleŸæ takie miejsca, ale bez skutku. Zniszczenie tego okropnego obozu jest istotne dla naszej misji zwalczenia niewolnictwa. Jak dobrze jest strze¿ony? I gdzie?}
 {205}{}{Spokojnie. Ju¿ za³atwione. Obóz ³owców jest ju¿ zniszczony.}
 {206}{}{Strze¿e go ponad tuzin ludzi.}
 {207}{}{Nie mam pewnoœci jak wielu ich jest. Jeszcze mnie tam nie by³o.}
-{208}{}{Co? To œwietnie. To musia³ byæ cios dla ³owców niewolników. Jesteœmy twoimi d³u¿nikami.}
+{208}{elise35}{Co? To œwietnie. To musia³ byæ cios dla ³owców niewolników. Jesteœmy twoimi d³u¿nikami.}
 {209}{}{Wasza wdziêcznoœæ jest dla mnie wystarczaj¹c¹ nagrod¹. Trzymajcie siê.}
 {210}{}{Nie pogardzê pieniêdzmi. Mogê trochê dostaæ?}
 {211}{elise36}{Musimy ich natychmiast zaatakowaæ. Bardzo przyda³aby siê nam twoja pomoc?}

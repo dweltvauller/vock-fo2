@@ -79,3 +79,5 @@
 {178}{brige16}{He oído que es donde está el dinero ahora.}
 {200}{brige17}{¡AAAAAAAHHHHHHHHhhhhhh!}
 {1171}{}{Oh, oh. Yo debía haber salvado juego en nuevo espacio.}
+
+{2200}{}{¡AAAAAAAHHHHHHHHhhhhhh!}

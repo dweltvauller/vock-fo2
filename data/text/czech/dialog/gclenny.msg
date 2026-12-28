@@ -4,7 +4,7 @@
 {110}{lenny1}{Nazdar, jmenuju se Lenny. J-jak ti mùu p-pomoct?}
 {111}{lenny2}{Ještì j-jednou nazdar. J-jak ti mùu pomoct?}
 {112}{lenny3}{Doslechl jsem se, e jsi potomek Zakladatele. Víš, jednou jsem se se Zakladatelem setkal.}
-{113}{}{Nazdar. N-nepøestávám se d-divit, j-jak moc se podobáš Zakladatelovi. C-co pro tebe m-mùu udìlat?}
+{113}{lenny4}{Nazdar. N-nepøestávám se d-divit, j-jak moc se podobáš Zakladatelovi. C-co pro tebe m-mùu udìlat?}
 {114}{}{Dìda? Jùùù.}
 {115}{}{Co tady dìláš?}
 {116}{}{Mám zranìní. Pomùeš mi?}
@@ -21,7 +21,7 @@
 {140}{lenny65}{B-bì radši domù.}
 {141}{lenny66}{N-nemám na tebe èas.}
 {142}{lenny67}{P-padej. Jdi pryè!}
-{150}{}{G-GECK? Slyšel jsem, e jeden mìli ve Vault City. O jinım jsem nikdy neslyšel.}
+{150}{lenny7}{G-GECK? Slyšel jsem, e jeden mìli ve Vault City. O jinım jsem nikdy neslyšel.}
 {151}{}{Mám zranìní. Pomùeš mi?}
 {152}{}{Jeden z mıch pøátel je zranìnı. Pomùeš mu?}
 {153}{}{No, mùj pøedek Zakladatel øíkal, e Vault 13 nám jeden dluí. Musím ho najít.}
@@ -45,7 +45,7 @@
 {183}{}{Díky Lenny. Chci se ještì na nìco zeptat.}
 {184}{}{Díky Lenny. Sbohem.}
 {185}{lenny13}{T-tvùj p-pøítel je zranìnı. D-dám ho d-dokupy za $30. P-poøebuju ty p-peníze na m-materiál.}
-{186}{}{Lidi, co jste d-dìlali? V-vypadá to, e byste opravdu p-potøebovali vyléèit. Uzdravení všech tì b-bude stát $60.}
+{186}{lenny14}{Lidi, co jste d-dìlali? V-vypadá to, e byste opravdu p-potøebovali vyléèit. Uzdravení všech tì b-bude stát $60.}
 {187}{lenny15}{Tvùj p-pøítel je podle mì v poøádku.}
 {190}{lenny16}{M-mno, ve skuteènosti jsem se se Z-zakladatelem a jeho partou pøímo osobnì n-nesetkal. Ale vidìl jsem je. Jednou. }
 {191}{}{Ty jsi vidìl Zakladatele? Kde?}
@@ -53,7 +53,7 @@
 {200}{lenny17}{No, p-pøed v-válkou jsem b-byl doktor.}
 {201}{}{Pøed válkou? Ale to muselo bıt skoro pøed 160-ti lety.}
 {202}{}{Aha. No, tím se všechno vysvìtluje. Díky. Sbohem.}
-{210}{}{To je p-pravda. Zdá se, e nám g-ghoulùm d-darovala radiace delší ivot. Ale skoro všechno ostatní nám vzala.}
+{210}{lenny18}{To je p-pravda. Zdá se, e nám g-ghoulùm d-darovala radiace delší ivot. Ale skoro všechno ostatní nám vzala.}
 {211}{}{Co vám vzala?}
 {212}{}{Všechno má oèividnì svoje pro i proti. Sbohem.}
 {220}{lenny19}{N-no, a-ano. Vypadáme j-jako p-podìlanı z-zrùdy. N-nemáme -ádnou kùi, do háje.}
@@ -62,33 +62,33 @@
 {230}{lenny20}{D-dalo by se to t-tak øíct. V-vymìnil bych všechny ty roky za to, abych b-byl zase n-normální èlovìk.}
 {231}{}{No, moc velkou nadìji asi nemáš.}
 {232}{}{To vìøím. Sbohem.}
-{240}{}{Jsem si jistı, e bysme se dokázali z-zbavit pøebyteèné r-radiace a sami sebe vyléèit, ale to by se s námi ti h-hlupáci ve Vault City museli p-podìlit o svoji lékaøskou technologii.}
+{240}{lenny21}{Jsem si jistı, e bysme se dokázali z-zbavit pøebyteèné r-radiace a sami sebe vyléèit, ale to by se s námi ti h-hlupáci ve Vault City museli p-podìlit o svoji lékaøskou technologii.}
 {241}{}{Oni vám nepomùou?}
 {242}{}{Myslím, e u to nechci poslouchat. Sbohem.}
-{250}{}{T-ty jsi byl ve Vault City, e? P-potom mi t-tedy øekni, jaké m-myslíš, e máme šance na to, aby nám ti pánbíèkáøi p-pomohli. T-to asi døív zamrzne p-peklo.}
+{250}{lenny22}{T-ty jsi byl ve Vault City, e? P-potom mi t-tedy øekni, jaké m-myslíš, e máme šance na to, aby nám ti pánbíèkáøi p-pomohli. T-to asi døív zamrzne p-peklo.}
 {251}{}{To nerad slyším, ale asi máš pravdu. Chci se ještì na nìco zeptat.}
 {252}{}{To nerad slyším. Sbohem.}
-{260}{}{N-ne. -ivot je pøíliš krátkı... hehe... no, pro v-vìtšinu lidí... na to, aby se èlovìk r-rozèiloval nad prkotinama. Víš ty co? Všechno jsou to prkotiny. Máš to z-zadarmo.}
+{260}{lenny23}{N-ne. -ivot je pøíliš krátkı... hehe... no, pro v-vìtšinu lidí... na to, aby se èlovìk r-rozèiloval nad prkotinama. Víš ty co? Všechno jsou to prkotiny. Máš to z-zadarmo.}
 {261}{}{Díky Lenny.}
-{270}{}{B-bylo t-to pøed mnoha lety. V místì zvaném N-necropolis. ilo tam spousta ghoulù. Jednoho dne jsem vidìl, jak nìkdo bìí mìstem.}
+{270}{lenny24}{B-bylo t-to pøed mnoha lety. V místì zvaném N-necropolis. ilo tam spousta ghoulù. Jednoho dne jsem vidìl, jak nìkdo bìí mìstem.}
 {271}{}{Bìí?}
 {272}{}{Myslím, e u mám dost tvıch nejasnıch vzpomínek. Sbohem.}
-{280}{}{Ano, bìí. Víš, my ghoulové u n-nemùeme moc bìhat. Take kdy jsem je vidìl, vìdìl jsem, e jsou odjinud. Bìeli tak blízko mì, e jsem se jich mohl skoro dotknout. Ké bych se byl bıval pøipojil k Zakladateli...}
+{280}{lenny25}{Ano, bìí. Víš, my ghoulové u n-nemùeme moc bìhat. Take kdy jsem je vidìl, vìdìl jsem, e jsou odjinud. Bìeli tak blízko mì, e jsem se jich mohl skoro dotknout. Ké bych se byl bıval pøipojil k Zakladateli...}
 {281}{}{Ty ses chtìl pøipojit k mému pøedkovi?}
 {282}{}{No jasnì, mùj pøedek by urèitì dovolil takové ohyzdné zrùdì, jako jsi ty, aby se k nìmu pøipojil. Sbohem.}
 {283}{}{Eh, no, strašnì rád si poslechnu celı pøíbìh, ale mám nìco na práci. Sbohem.}
 {290}{lenny26}{Ano. M-mìl jsem ivotní šanci a zahodil jsem ji.}
 {291}{}{Co tím myslíš?}
 {292}{}{No, tak u to chodí. Sbohem.}
-{300}{}{P-pozdìji jsem se d-doslechl, e Zakladatel opravil náš vodní systém. Z-Zakladatel nás zachránil, nás všechny. Rozumíš? Bylo mu jedno, e jsme ghoulové. To bylo poprvé, kdy na tom nìkomu nezáleelo. B-byli jsem znovu lidmi. Hodni záchrany.}
+{300}{lenny27}{P-pozdìji jsem se d-doslechl, e Zakladatel opravil náš vodní systém. Z-Zakladatel nás zachránil, nás všechny. Rozumíš? Bylo mu jedno, e jsme ghoulové. To bylo poprvé, kdy na tom nìkomu nezáleelo. B-byli jsem znovu lidmi. Hodni záchrany.}
 {301}{}{Mùj pøedek byl zakladatelem našeho kmene. Moji lidé si tohoto skutku váí.}
 {302}{}{No, mì jde jen o záchranu mého kmene. Ostatní a se starají sami o sebe. Sbohem.}
-{310}{}{P-pozdìji jsem se d-doslechl, e Zakladatel znièil zdroj armády m-mutantù. Z-Zakladatel nás všechny zachránil. Lidi i ghouly... mohl jsem toho bıt souèástí, ale chybìla mi o-odvaha. Nikdy jsem si to neodpustil.}
+{310}{lenny28}{P-pozdìji jsem se d-doslechl, e Zakladatel znièil zdroj armády m-mutantù. Z-Zakladatel nás všechny zachránil. Lidi i ghouly... mohl jsem toho bıt souèástí, ale chybìla mi o-odvaha. Nikdy jsem si to neodpustil.}
 {311}{}{Jdu ve stopách svého pøedka. Nechtìl bys ještì jednu šanci? Pøidáš se ke mnì?}
 {312}{}{Jsem si jistı, e ta práce, kterou mezi ghouly dìláš, má cenu a smysl. Jsem rád, e jsi mi vyprávìl o mém pøedkovi. Chci se ještì na nìco zeptat.}
 {313}{}{No, spousta lidí je hluboko uvnitø zbabìlá. Není dùvod se za to nìjak zvláš stydìt. Jsi prostì slabı. Sbohem.}
 {314}{}{Ta správná cesta èasto není úplnì jasná. My všichni jsme tu z nìjakého dùvodu. Díky, e jsi mi vyprávìl o mém pøedkovi. Sbohem.}
-{320}{}{Jsem š-šastnìjší ne b-brahmíní bık na pastvinì plnı krav! B-bude mi ctí se k tobì p-pøidat. M-moná jsem starı a nemùu se p-pohybovat moc rychle, alespoò ne moc dlouho, ale urèitì tì mùu zafáèit, a to budeš p-potøebovat.}
+{320}{lenny29}{Jsem š-šastnìjší ne b-brahmíní bık na pastvinì plnı krav! B-bude mi ctí se k tobì p-pøidat. M-moná jsem starı a nemùu se p-pohybovat moc rychle, alespoò ne moc dlouho, ale urèitì tì mùu zafáèit, a to budeš p-potøebovat.}
 {321}{}{Mám radost, e se ke mnì mùeš pøidat. Vím urèitì, e se tvé léèitelské schopnosti budou hodit.}
 {322}{}{Hmm, mohlo by to bıt pøíliš nároèné pro takového staøíka. Myslím, e bys mìl zùstat tady. Promiò. Sbohem.}
 {330}{lenny30}{Mám tu práci. N-nemùu jít s tebou.}
@@ -99,12 +99,12 @@
 {340}{lenny31}{P-pomáhám H-Haroldovi se správou mìsta. P-poøád je tøeba vyplòovat nìjaké p-papíry.}
 {341}{}{Co jsi øíkal, e tady ještì dìláš?}
 {342}{}{Myslím, e to bude všechno. Nashle.}
-{350}{}{N-nemáš dost p-penìz... ale s-stejnì ti pomùu. N-nemùu vystát, kdy lidé t-trpí.}
+{350}{lenny32}{N-nemáš dost p-penìz... ale s-stejnì ti pomùu. N-nemùu vystát, kdy lidé t-trpí.}
 {351}{}{Nevím, jak ti dostateènì podìkovat, Lenny. Ale potøebuju od tebe ještì nìjaké informace.}
 {352}{}{Díky, Lenny. Máš to u mì. Sbohem.}
 {360}{lenny33}{Je tu t-tolik l-lidí. U moji pomoc n-nepotøebuješ. Pøeju h-hodnì štìstí.}
-{370}{}{Nikdy jsem si n-nemyslel, e se d-doèkám d-dne, kdy se b-budu stydìt za to, e jsem souèástí tvıch skutkù. Dìláš ostudu památce Zakladatele. Šupity, dupity, sbohem.}
-{371}{}{Víš, m-myslel jsem si, e by m-mohlo bıt fajn s t-tebou c-cestovat, ale jsi nepøíjemnı a k-konfliktní jako brahmíní bık s k-kaktusem v zadku. A o moc líp t-taky n-nevoníš. Šupity, dupity, sbohem.}
+{370}{lenny46}{Nikdy jsem si n-nemyslel, e se d-doèkám d-dne, kdy se b-budu stydìt za to, e jsem souèástí tvıch skutkù. Dìláš ostudu památce Zakladatele. Šupity, dupity, sbohem.}
+{371}{lenny34}{Víš, m-myslel jsem si, e by m-mohlo bıt fajn s t-tebou c-cestovat, ale jsi nepøíjemnı a k-konfliktní jako brahmíní bık s k-kaktusem v zadku. A o moc líp t-taky n-nevoníš. Šupity, dupity, sbohem.}
 {372}{}{Je mi líto, e odcházíš, Lenny.}
 {373}{}{Nedokáeš se s tím vyrovnat, co? V tom pøípadì bys mìl radìji odtáhnout tu svoji na pùl shnilou prdel, ne si rozmyslím, jestli má cenu na tebe plıtvat náboje.}
 {374}{}{*krk* Jo, jak myslíš. Asi máš na práci nìco jiného, jako tøeba trávit všechen svùj volnı èas vzpomínkami na to, jaké to bylo mít kùi, která nevypadá jako tøi mìsíce stará mrtvola na silnici. Vypadni odsud, ty zasraná zrùdo.}
@@ -187,13 +187,13 @@
 {1200}{lenny37}{Jsem trochu z-zranìnı, ale mùu p-pokraèovat.}
 {1300}{lenny38}{To je d-dobrı nápad. Øíkal j-jsem si, e b-bysme se mohli zastavit. J-jsem docela z-zranìnej.}
 {1400}{lenny39}{Potøebuju ihned vyléèit, nebo u-umøu.}
-{1500}{}{Aha, dobøe. P-poèkám tu, dokud se n-nevrátíš. N-nechám odpoèívat svoje bolavé k-klouby.}
+{1500}{lenny40}{Aha, dobøe. P-poèkám tu, dokud se n-nevrátíš. N-nechám odpoèívat svoje bolavé k-klouby.}
 {1600}{lenny41}{Dobøe.}
 {1700}{lenny42}{Budu se d-dret p-poblí.}
 {1800}{lenny43}{H-hádám, e takhle n-nás tak snadno n-netrefí, co?}
 {1900}{lenny44}{Dobøe, b-budu stát o t-trochu d-dál. S-stejnì to vypadá, e chtìjí všichni z-zabít jenom tebe.}
 {2000}{lenny33}{U máš h-hodnì l-lidí. U moji pomoc n-nepotøebuješ. Pøeju h-hodnì štìstí.}
-{2100}{}{Nikdy jsem si n-nemyslel, e se d-doèkám d-dne, kdy se b-budu stydìt za to, e jsem souèástí tvıch skutkù. Dìláš ostudu památce Zakladatele. Šupity, dupity, sbohem.}
+{2100}{lenny46}{Nikdy jsem si n-nemyslel, e se d-doèkám d-dne, kdy se b-budu stydìt za to, e jsem souèástí tvıch skutkù. Dìláš ostudu památce Zakladatele. Šupity, dupity, sbohem.}
 {2200}{lenny47}{N-nebyl jsem si j-jistej, jestli se v-vrátíš.}
 {2300}{}{Proè poøád tak spìcháme?}
 {2301}{}{Aha, promiò. Uhnu ti z cesty.}

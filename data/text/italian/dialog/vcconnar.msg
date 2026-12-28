@@ -1,35 +1,35 @@
 {100}{}{Vedi un uomo sporco ma dall'aspetto robusto.}
 {101}{}{Vedi Connar.}
-{102}{cnr42}{Hey you! What're you doing here?!}
+{102}{cnr42}{Ehi, tu! Cosa ci fai qui?!}
 {103}{cnr1}{Adesso sta' fermo dove sei, viaggiatore. Che cosa ci fai qui?}
-{104}{}{I'm killing off all these mole rats.}
+{104}{}{Sto eliminando tutti questi ratti-talpa.}
 {105}{}{Perche', cosa ti interessa?}
 {106}{}{Perche' tu URLA!}
-{107}{cnr2}{I bet those bastards at Vault City sent you. Well, you best be off, and leave everything else alive.}
+{107}{cnr2}{Scommetto che ti hanno mandato quei bastardi di Vault City. Meglio che te ne vada e lasci tutto il resto in vita.}
 {108}{}{Beh, e' un po' tardi per farlo.}
 {109}{}{Perche'?}
 {110}{}{Scusa, ho del lavoro da fare.}
-{111}{cnr3}{Those creatures are the only thing stopping Vault City from making us their so-called "servants".}
-{112}{}{Look, they're paying me to get rid of these beasts, so that's what I'm gonna do.}
+{111}{cnr3}{Quelle creature sono l'unica cosa che impedisce a Vault City di farci diventare i loro "servi".}
+{112}{}{Mi pagano per eliminare queste bestie, quindi e' quello che faro'.}
 {113}{}{Questo non me l'avevano detto.}
-{114}{}{Loro mi pagano perche' io mi sbarazzi dei mostri e ho completato il mio lavoro.}
-{115}{cnr4}{Idiota! Perche' diavolo l'hai fatto?}
+{114}{}{Mi pagano per sbarazzarmene, e il lavoro e' fatto.}
+{115}{cnr4}{Idiota! Perche' diavolo l'hai fatto?!}
 {116}{}{Mi servivano i soldi.}
-{117}{cnr5}{Verrano a prenderci se lo fai, lo sai questo?}
+{117}{cnr5}{Verranno a prenderci se lo fai, lo sai questo?}
 {118}{}{Non e' un problema mio.}
 {119}{cnr6}{Beh, spero che ti vadano di traverso. Presto, loro verranno a prenderci.}
 {120}{}{Non sapevo che fosse questo il motivo per cui volevano che qualcuno lo facesse.}
 {121}{}{Certo, beh, comunque non tratto con la spazzatura come te.}
 {122}{cnr7}{Beh, noi non possiamo permettere che tu lo faccia.}
 {123}{}{Bisogna fare quello che bisogna fare.}
-{124}{cnr8}{E hai creduto a loro sulla parola? Hai un sacco di cose da imparare dal mondo, amico.}
+{124}{cnr8}{E hai creduto a loro sulla parola? Hai un sacco di cose da imparare sul mondo, amico.}
 {125}{}{C'e' niente che possa fare per aiutarvi?}
-{126}{}{I tipi di Vault City non sono certo i piu' coraggiosi del mondo. Basta un po' di casino e scappano come conigli. Se avessimo un po' di armi, credo che potremmo tenerli a distanza.}
-{127}{}{I might be able to help you out, but guns aren't cheap. What sort of guns you looking for?}
-{128}{}{[He eyes you with a tentative grin.] You're serious about helping us, aren't you? Alright, if you're up for it,
- then some rifles would be ideal--that way we could start picking them off from a distance. So if you truly wanna help,
- then bring us some automatic rifles--four would do it. Oh, and a shotgun would be nice too, in case things get close and dirty.}
-{129}{}{I'll see what I can do. But like I said, guns aren't cheap, so I'm gonna need some money.}
+{126}{cnr9}{I tipi di Vault City non sono certo i piu' coraggiosi del mondo. Basta un po' di casino e scappano come conigli. Se avessimo un po' di armi, credo che potremmo tenerli a distanza.}
+{127}{}{Potrei aiutarti, ma le armi non sono economiche. Che tipo di armi cerchi?}
+{128}{cnr10}{[Ti guarda con un sorriso incerto.] Fai sul serio, vuoi davvero aiutarci? Va bene, se te la senti,
+ allora dei fucili sarebbero l'ideale--cosi' potremmo iniziare a farli fuori da lontano. Quindi, se vuoi davvero aiutare,
+ portaci dei fucili automatici--quattro basteranno. Oh, e anche un fucile a pompa sarebbe utile, nel caso si arrivi a combattere da vicino.}
+{129}{}{Vedro' cosa posso fare. Ma come ho detto, le armi costano, quindi avro' bisogno di soldi.}
 {130}{cnr11}{Non sei il benvenuto qui. Vattene.}
 {131}{}{Ho cambiato idea. Cosa posso fare per aiutarvi?}
 {132}{}{Certo... beh, voi non rimarrete qui a lungo, comunque.}
@@ -37,99 +37,98 @@
 {134}{cnr12}{Sei tornato! Hai portato le armi per noi?}
 {135}{}{Che cos'e' che vi serviva?}
 {136}{}{Si', eccole qua.}
-{137}{cnr13}{We need four assault rifles and a shotgun. The sooner you can get them to us, the better.}
+{137}{cnr13}{Ci servono quattro fucili d'assalto e un fucile a pompa. Prima ce li porti, meglio e'.}
 {138}{}{Okay.}
-{139}{}{Alright! With these babies, we should able to make something of this place over the next couple months. Thanks a
- lot, and hey, if you ever need a place to rest, you'll always be welcome here, friend.}
+{139}{cnr14}{Perfetto! Con queste bellezze, nei prossimi mesi riusciremo a fare qualcosa di questo posto. Grazie mille e, se mai avrai bisogno di un posto dove riposare, sarai sempre il benvenuto qui, amico.}
 {140}{}{Di nulla.}
-{141}{cnr43}{Hello! Things are going well. We're going to work on expanding the Village in the next month.}
-{142}{}{Ehila'! Le cose vanno bene, come vedi. Da' un'occhiata in giro, se ne hai il tempo.}
+{141}{cnr43}{Ciao! Le cose vanno bene. Il mese prossimo lavoreremo per espandere il villaggio.}
+{142}{}{Rieccoti! Le cose vanno bene, come vedi. Da' un'occhiata in giro, se ne hai il tempo.}
 {143}{cnr44}{Stiamo continuando a costruire. Speriamo di espandere nuovamente le mura entro la fine del prossimo mese.}
-{144}{cnr52}{Greetings! The village has expanded again, just as we've hoped. Of course, you're welcome as always.}
-{145}{cnr45}{We no longer have anything to fear from Vault City--it looks like we'll be able to live here in peace. Thanks again, wanderer.}
+{144}{cnr52}{Saluti! Il villaggio si e' espanso di nuovo, proprio come speravamo. Sei il benvenuto, come sempre.}
+{145}{cnr45}{Non abbiamo piu' nulla da temere da Vault City -- sembra che potremo vivere qui in pace. Grazie ancora, viaggiatore.}
 {146}{cnr15}{Cerca solo di non uccidere niente qui intorno, sempliciotto.}
-{147}{cnr16}{What the hell have you done?!?! You fucking traitor! I hate you!!!}
-{148}{}{Oooooops...}
-{149}{cnr46}{Let me out of here!!!}
+{147}{cnr16}{Che diavolo hai fatto?! Fottuto traditore! Ti odio!!!}
+{148}{}{Ooops...}
+{149}{cnr46}{Fammi uscire di qui!!!}
 {150}{cnr47}{Cosa ti ho fatto di male?}
 {151}{cnr48}{Aiutatemi!}
-{152}{}{Of course. Here, this is all we can afford. [He hands you $5,000.] I might be a damn fool for trusting it to a
- stranger, but you're the only hope we've got of staying free. Speak to Old Joe in Vault City's courtyard. He's usually
- in or around the bar. He'll know what to do.}
+{152}{cnr17}{Certo. Tieni, questo e' tutto quello che possiamo permetterci. [Ti porge 5.000$.] Forse sono un dannato idiota a fidarmi
+ di uno sconosciuto, ma sei la nostra unica speranza di restare liberi. Parla con Vecchio Joe nel cortile di Vault City. Di solito
+ e' dentro o vicino al bar. Sapra' cosa fare.}
 {153}{}{Sto andando.}
 {154}{}{Posso farti un paio di domande?}
-{155}{cnr18}{Certainly, what's on your mind?}
-{156}{}{Where did these mole rats come from, and why aren't they aggressive?}
-{157}{}{Nothing, bye.}
-{158}{}{Well, it's kind of a strange story. You see, a bunch of ghouls came here one day, mumbling something about a "renewal",
- and giving out these funky amulets. [He shows you an Ankh shaped amulet.] These big rodents came with em, and the ghouls said
- they'd be protecting us from now on. The ghouls left--probably back up to Gecko--but the rodents stayed put, and they've
- been here ever since. Like I said, it's pretty strange stuff. It's kind of a pain to clean up after these things, but hell,
- if they keep Vault City off our ass, then I suppose I can put up with a little rat shit.}
-{159}{}{Very interesting. Do you think I could have one of those amulets?}
-{160}{cnr20}{By all means. They gave us so many, and we don't know what the hell to do with em. Here, take one.}
-{161}{}{Thanks a lot. Bye.}
-{162}{}{No, but I've got some great news: I convinced the Vault City council not to touch your village.}
-{163}{cnr21}{What? They're seriously going to just leave us alone? I don't understand... how did you that? I swear if you're bullshitting me...}
-{164}{}{It's true--trust me. I was able to pull some strings and broker a deal, but the details don't matter. The important thing is that you and your people are safe now.}
-{165}{cnr22}{Thank you from the bottom of my heart... em... By the way, I still don't know your name.}
-{166}{}{My name is - }
-{167}{}{Thank you, }
-{168}{}{, but what about the money I gave you to buy the guns?}
-{169}{cnr23}{You are always welcome here! Goodbye.}
-{170}{}{Yes, but I don't think you're gonna need them. At least not against Vault City. You see, I've convinced the Vault City council not to touch your village.}
-{171}{}{I'll do it. I have some questions before I go though.}
-{172}{}{Lasciamo perdere. Ci vediamo.}
-{173}{}{Not yet. I'll return when I have them.}
-{174}{}{Thanks! See you around.}
-{200}{}{It just so happens that I've already got what you need right here.}
-{201}{}{As it turns out, I'm already carrying all those guns. I suppose I could spare a few, but are you sure this is the best way to go about this?}
-{202}{}{I've got the guns you need, but honestly, I think there could be a better way to do this. There's a reasonable man on the council in Vault City, Senior Council Member McClure. I'm sure I could get him to convince the council to come to a peaceful solution.}
-{203}{}{Honestly, I think there could be a better way to do this. There's a reasonable man on the council in Vault City, Senior Council Member McClure. I'm sure I could get him to convince the council to come to a peaceful solution.}
-{205}{cnr24}{Ha! You really think any of those big shot council members give a damn about what happens to us? Don't be so naive my friend, those bastards in Vault City can't be trusted. Now please, go find Joe in the Vault City courtyard. If he's not in the bar, then he's probably not far from it. Old Joe will know what to do. You can trust him. Please hurry.}
-{206}{}{Ok. I'll report back when I have some news.}
-{210}{cnr25}{Trust me, we've considered the alternative, but the only thing these Vault City bastards will respond to is violence. Now, will you give us the weapons? I'll pay $5,000 for em. No price can be set on freedom.}
-{211}{cnr26}{You do?! Excellent. Here, I'll give you $5,000 for those weapons. It's all the money we have, but there's no price too high for freedom. You've done us a great service, and shall always be welcome here.}
-{212}{}{Alright. Here are the weapons.}
-{213}{}{No, I have decided not to. Goodbye.}
-{214}{}{No price too high, eh? Well, I know how economics work. Increase in demand means an increase in prices.}
+{155}{cnr18}{Certo, cosa hai in mente?}
+{156}{}{Da dove vengono questi ratti-talpa, e perche' non sono aggressivi?}
+{157}{}{Niente, ciao.}
+{158}{cnr19}{Beh, e' una storia un po' strana. Vedi, un giorno e' arrivato qui un gruppo di ghoul, borbottando qualcosa su una "rinascita",
+ e distribuendo questi strani amuleti. [Ti mostra un amuleto a forma di Ankh.] Questi grossi roditori sono venuti con loro, e i ghoul hanno detto
+ che d'ora in poi ci avrebbero protetti. I ghoul se ne sono andati--probabilmente tornati a Gecko--ma i roditori sono rimasti, e
+ sono qui da allora. Come ho detto, roba piuttosto strana. E' una scocciatura pulire dopo queste bestie, ma diamine,
+ se tengono Vault City lontana dal nostro culo, allora credo di poter sopportare un po' di merda di ratto.}
+{159}{}{Molto interessante. Pensi che potrei avere uno di quegli amuleti?}
+{160}{cnr20}{Certo. Ce ne hanno dati cosi' tanti, e non sappiamo che diavolo farcene. Tieni, prendine uno.}
+{161}{}{Grazie mille. Ciao.}
+{162}{}{No, ma ho una grande notizia: ho convinto il consiglio di Vault City a non toccare il vostro villaggio.}
+{163}{cnr21}{Cosa? Ci lasceranno davvero in pace? Non capisco... come ci sei riuscito? Giuro che se mi stai prendendo in giro...}
+{164}{}{E' vero--fidati. Sono riuscito a muovere qualche filo e a trovare un accordo, ma i dettagli non contano. La cosa importante e' che tu e la tua gente ora siete al sicuro.}
+{165}{cnr22}{Grazie dal profondo del cuore... em... A proposito, ancora non so il tuo nome.}
+{166}{}{Il mio nome e' - }
+{167}{}{Grazie, }
+{168}{}{, ma che mi dici dei soldi che ti ho dato per comprare le armi?}
+{169}{cnr23}{Sarai sempre il benvenuto qui! Arrivederci.}
+{170}{}{Si', ma non credo che ti serviranno. Almeno non contro Vault City. Vedi, ho convinto il consiglio di Vault City a non toccare il vostro villaggio.}
+{171}{}{Lo faro'. Ma prima ho alcune domande.}
+{172}{}{Lasciamo perdere. Ciao.}
+{173}{}{Non ancora. Tornero' quando li avro'.}
+{174}{}{Grazie! Ci vediamo.}
+{200}{}{Guarda caso ho gia' quello che ti serve proprio qui.}
+{201}{}{A quanto pare, ho gia' tutte quelle armi con me. Suppongo di poterne cedere alcune, ma sei sicuro che questo sia il modo migliore di procedere?}
+{202}{}{Ho le armi che ti servono, ma onestamente penso che ci possa essere un modo migliore per farlo. C'e' un uomo ragionevole nel consiglio di Vault City, il Consigliere Anziano McClure. Sono sicuro di poterlo convincere a spingere il consiglio verso una soluzione pacifica.}
+{203}{}{Onestamente, penso che ci possa essere un modo migliore per farlo. C'e' un uomo ragionevole nel consiglio di Vault City, il Consigliere Anziano McClure. Sono sicuro di poterlo convincere a spingere il consiglio verso una soluzione pacifica.}
+{205}{cnr24}{Ha! Pensi davvero che a quei pezzi grossi del consiglio importi qualcosa di quello che ci succede? Non essere cosi' ingenuo, amico mio, quei bastardi di Vault City non sono affidabili. Ora per favore, vai a cercare Joe nel cortile di Vault City. Se non e' nel bar, allora non sara' lontano. Vecchio Joe sapra' cosa fare. Puoi fidarti di lui. Per favore, fai presto.}
+{206}{}{D'accordo. Tornero' quando avro' novita'.}
+{210}{cnr25}{Credimi, abbiamo considerato l'alternativa, ma l'unica cosa a cui quei bastardi di Vault City risponderanno e' la violenza. Ora, ci darai le armi? Paghero' 5.000$ per averle. La liberta' non ha prezzo.}
+{211}{cnr26}{Davvero?! Eccellente. Tieni, ti do 5.000$ per quelle armi. Sono tutti i soldi che abbiamo, ma non c'e' prezzo troppo alto per la liberta'. Ci hai reso un grande servizio, e sarai sempre il benvenuto qui.}
+{212}{}{D'accordo. Ecco le armi.}
+{213}{}{No, ho deciso di no. Arrivederci.}
+{214}{}{Nessun prezzo troppo alto, eh? Beh, so come funziona l'economia. Un aumento della domanda significa un aumento dei prezzi.}
 {215}{}{[FATTO]}
-{216}{}{[ATTACK]}
-{217}{}{Listen, starting a war with Vault City isn't the answer. Sure, you might be able to fend them off for months, maybe even years, but you can't hold out forever. And in the meantime, lives will be needlessly lost. But if I can just get one member of the Vault City council to see reason, then I know we can reach a peaceful agreement.}
-{218}{cnr27}{Hmm... Alright, I trust you have our best interests in mind. If you really think you can reason with one of their council members, then by all means, give it a shot. However, I think you should talk to Old Joe and see what he has to say. You can find him in or around the courtyard bar. Good luck. We're all counting on you.}
-{220}{cnr28}{I shoulda known you'd be another heartless opportunist. It's people like you that we started this community to try and get away from. You know what? Forget it. We don't need the help of someone like you. Now I suggest you leave.}
-{221}{cnr29}{I shoulda known you'd be another heartless opportunist. It's people like you that we started this community to try and get away from. [He sighs.] Fine, we'll throw in an extra thousand, but that leaves us with nothing. Will you give us the guns now?}
-{222}{}{Sure, pleasure doing business with you. Bye.}
-{223}{}{Actually, I think I can find a better deal elsewhere. Goodbye.}
-{225}{cnr30}{Excellent. Here, I'll give you $5,000 for those weapons. It's all the money we have, but there's no price too high for freedom. You've done us a great service, and shall always be welcome here.}
-{226}{}{Alright, take care then.}
-{300}{cnr31}{Any news on our dilemma?}
-{301}{}{Not yet. I'll report back when I find something.}
-{302}{}{Good news: I've convinced the Vault City council not to touch your village.}
-{310}{cnr32}{If you're willing to part with those weapons you're carrying, we're willing to pay you $5,000 for them.}
-{311}{}{You've got yourself a deal. Here's the weapons.}
-{312}{}{No deal. It's a dangerous world out there and I need all the guns I can get my hands on. Goodbye.}
-{400}{cnr49}{Thanks friend. With these weapons we stand a chance!}
-{401}{cnr50}{Welcome back. Thanks to you we were successful in pushing back the Vault City patrol. They won't be bothering us anymore.}
+{216}{}{[ATTACCA]}
+{217}{}{Ascolta, iniziare una guerra con Vault City non e' la risposta. Certo, potreste respingerli per mesi, forse anche anni, ma non potrete resistere per sempre. E nel frattempo, vite andranno perse inutilmente. Ma se riuscissi a convincere anche solo un membro del consiglio di Vault City a ragionare, allora so che potremmo raggiungere un accordo pacifico.}
+{218}{cnr27}{Hmm... Va bene, mi fido che tu abbia a cuore i nostri interessi. Se davvero pensi di poter ragionare con uno dei loro consiglieri, allora fai pure un tentativo. Tuttavia, penso che dovresti parlare con Vecchio Joe e sentire cosa ha da dire. Lo trovi nel bar del cortile o nei dintorni. Buona fortuna. Contiamo tutti su di te.}
+{220}{cnr28}{Dovevo immaginarlo che saresti stato un altro opportunista senza cuore. Abbiamo fondato questa comunita' proprio per allontanarci da gente come te. Sai che c'e'? Lascia perdere. Non abbiamo bisogno dell'aiuto di uno come te. Ora ti suggerisco di andartene.}
+{221}{cnr29}{Dovevo immaginarlo che saresti stato un altro opportunista senza cuore. Abbiamo fondato questa comunita' proprio per allontanarci da gente come te. [Sospira.] Va bene, aggiungeremo un altro migliaio, ma questo ci lascia senza nulla. Ora ci darai le armi?}
+{222}{}{Certo, e' stato un piacere fare affari con te. Ciao.}
+{223}{}{In realta' penso di poter trovare un'offerta migliore altrove. Arrivederci.}
+{225}{cnr30}{Eccellente. Tieni, ti do 5.000$ per quelle armi. Sono tutti i soldi che abbiamo, ma non c'e' prezzo troppo alto per la liberta'. Ci hai reso un grande servizio, e sarai sempre il benvenuto qui.}
+{226}{}{D'accordo, abbi cura di te, allora.}
+{300}{cnr31}{Ci sono novita' sul nostro dilemma?}
+{301}{}{Non ancora. Tornero' quando avro' trovato qualcosa.}
+{302}{}{Buone notizie: ho convinto il consiglio di Vault City a non toccare il vostro villaggio.}
+{310}{cnr32}{Se sei disposto a separarti da quelle armi che porti, siamo pronti a pagarti 5.000$ per averle.}
+{311}{}{Affare fatto. Ecco le armi.}
+{312}{}{Niente accordo. E' un mondo pericoloso la' fuori e ho bisogno di tutte le armi che posso procurarmi. Arrivederci.}
+{400}{cnr49}{Grazie, amico. Con queste armi abbiamo una possibilita'!}
+{401}{cnr50}{Bentornato. Grazie a te siamo riusciti a respingere la pattuglia di Vault City. Non ci daranno piu' fastidio.}
 {500}{cnr51}{Non scocciarmi.}
-{600}{}{What was the name of your contact in Vault City again?}
-{601}{cnr33}{Old Joe. As the name implies, he's a real old fella. You'll either find him in the courtyard bar or wandering nearby.}
+{600}{}{Come si chiamava il tuo contatto a Vault City?}
+{601}{cnr33}{Vecchio Joe. Come suggerisce il nome, e' davvero un vecchio tizio. Lo trovi nel bar del cortile o a vagare nei dintorni.}
 {602}{}{Okay, grazie.}
-{603}{}{So, who exactly is he?}
-{604}{cnr34}{Old Joe's a real character, is who he is. Claims to be over a hundred years old, but I dunno if I buy it. He claims all sorts of things. Even says he helped save the world once. The guy's full of stories--I reckon most of em are bullshit, but they sure are entertaining. He keeps an eye on things in Vault City for us, and he does a damn fine job considering he's old as dirt and nearly blind.}
-{605}{}{Interesting. I must be going.}
-{606}{}{He says he helped save the world? You know, I'm kind of on a world saving quest myself--at least a quest to save *my* world.}
-{610}{cnr35}{Right. Good for you. Well, you keep at it then. Just don't forget about helping us.}
-{611}{}{Oh I won't. See you later.}
-{612}{}{I probably will, actually. I get so many quests it's hard to keep track. If it wasn't for this handy Pip-Boy, who knows where I'd be? See ya.}
-{700}{}{Oh, right. Here you go. [Hand him $5,000.]}
-{701}{}{Sorry, I had to spend it as part of the deal.}
-{702}{}{Shit, I don't have enough to pay you back. I must've spent some without thinking about it. I'll get it back to you as soon as I can.}
-{710}{cnr36}{Thanks. Here. [He hands you back $2,500.] Keep it. It's the least we could do to repay you.}
-{720}{cnr37}{Oh, I see. Well, if it bought us our freedom, then it was worth every coin. Thanks again for all you've done for us.}
-{730}{cnr38}{Tell you what--how 'bout you just pay us back half? Do you have $2,500?}
-{731}{}{Sure, here. [You give him $2,500.]}
-{732}{}{Sorry, I don't even have that much.}
-{740}{}{Thank you, }
-{741}{}{. We won't forget what you've done for us.}
-{750}{cnr39}{I see . . . well, don't worry about it. The money isn't as important as our freedom. Thank you.}
+{603}{}{Quindi, chi e' esattamente?}
+{604}{cnr34}{Vecchio Joe e' davvero un personaggio, questo e' certo. Dice di avere piu' di cent'anni, ma non so se credergli. Racconta ogni sorta di cosa. Dice perfino di aver salvato il mondo una volta. L'uomo e' pieno di storie--credo che la maggior parte siano stronzate, ma sono davvero divertenti. Tiene d'occhio le cose a Vault City per noi, e fa un lavoro dannatamente buono considerando che e' vecchio come la terra e quasi cieco.}
+{605}{}{Interessante. Devo andare.}
+{606}{}{Lui dice di aver aiutato a salvare il mondo? Sai, anch'io sono in una sorta di missione per salvare il mondo--o almeno per salvare *il mio* mondo.}
+{610}{cnr35}{Bene. Buon per te. Continua cosi'. Ma non dimenticarti di aiutarci.}
+{611}{}{Tranquillo, non me ne dimentichero'. A dopo.}
+{612}{}{Probabilmente me ne dimentichero', in effetti. Ho cosi' tante missioni che e' difficile tenerne traccia. Se non fosse per questo comodo Pip-Boy, chissa' dove sarei. Ci si vede.}
+{700}{}{Ah, giusto. Ecco. [Gli dai 5.000$.]}
+{701}{}{Scusa, ho dovuto spenderli come parte dell'accordo.}
+{702}{}{Merda, non ho abbastanza per ripagarti. Devo averne spesi alcuni senza pensarci. Te li restituiro' appena posso.}
+{710}{cnr36}{Grazie. Tieni. [Ti restituisce 2.500$.] Tienili. E' il minimo che possiamo fare per ripagarti.}
+{720}{cnr37}{Oh, capisco. Beh, se ci ha comprato la liberta', allora valeva ogni moneta. Grazie ancora per tutto quello che hai fatto per noi.}
+{730}{cnr38}{Facciamo cosi'--che ne dici di restituirci solo la meta'? Hai 2.500$?}
+{731}{}{Certo, tieni. [Gli dai 2.500$.]}
+{732}{}{Mi spiace, non ne ho cosi' tanti.}
+{740}{}{Grazie, }
+{741}{}{. Non dimenticheremo cio' che hai fatto per noi.}
+{750}{cnr39}{Capisco... beh, non preoccuparti. I soldi non sono importanti quanto la nostra liberta'. Grazie.}

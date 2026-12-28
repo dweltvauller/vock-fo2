@@ -154,11 +154,11 @@
 {627}{}{Das ist ein bisschen viel für mich. Da muss ich erst mehr Geld auftreiben.}
 {630}{skeet54}{Möchtest du, dass ich diese Nahkampfwaffe frisiere? Ich könnte sie auch mit einer *Superladung* versehen. Kostet $}
 {631}{}{Sicher.}
-{640}{}{[Skeeter nimmt das Teil und sieht es sich mit einem irren Glitzern in den Augen von allen Seiten an.]
+{640}{skeet55}{[Skeeter nimmt das Teil und sieht es sich mit einem irren Glitzern in den Augen von allen Seiten an.]
  Tja, das ist nicht ganz einfach, aber ich denk, ich krieg das schon hin. Setz dich doch solange hin.
  [Skeeter geht mit der Waffe zu seiner Werkbank und klemmt sie in einen riesigen Schraubstock ein.]}
 {641}{}{OK.}
-{650}{}{[Beim Warten siehst du Skeeter' Rücken, während er an deiner Waffe arbeitet. Du siehst nicht genau,
+{650}{skeet56}{[Beim Warten siehst du Skeeter' Rücken, während er an deiner Waffe arbeitet. Du siehst nicht genau,
  was er macht, aber sein beklopptes Kichern und das ganze Gehämmere machen dich nervös.]}
 {651}{}{Moment...}
 {660}{skeet57}{[Noch mehr Gehämmere und irres Kichern, während du immer noch wartest...]}

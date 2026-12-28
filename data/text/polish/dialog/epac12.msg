@@ -4,11 +4,11 @@
 {103}{}{Widzisz szczup³¹, ciemnow³os¹ kobietê o nieprzewidywalnym wygl¹dzie.}
 {104}{}{Ma delikatnie zarysowana twarz i czaruj¹ce oczy.}
 {150}{}{Nie ³adnie tak siê gapiæ.}
-{200}{}{Przed tob¹ znajduje siê otwarty zbiornik z lodowato zimn¹ wod¹ powoli odprowadzan¹ przez d³ug¹ spiralnie skrêcon¹ rurê. Wewn¹trz le¿y kobieta, naga od stóp do g³ów, le¿y ciê¿ko ³api¹c oddech. Rozgl¹daj¹c siê poœpiesznie, zauwa¿asz stertê luŸnej odzie¿y w jednej z szafek i okrywasz j¹, by j¹ ogrzaæ.}
+{200}{kit1}{Przed tob¹ znajduje siê otwarty zbiornik z lodowato zimn¹ wod¹ powoli odprowadzan¹ przez d³ug¹ spiralnie skrêcon¹ rurê. Wewn¹trz le¿y kobieta, naga od stóp do g³ów, le¿y ciê¿ko ³api¹c oddech. Rozgl¹daj¹c siê poœpiesznie, zauwa¿asz stertê luŸnej odzie¿y w jednej z szafek i okrywasz j¹, by j¹ ogrzaæ.}
 {201}{}{£o³. To musia³ byæ niez³y odlot. Wszystko w porz¹dku?}
 {202}{kit2}{T-tak, p-p-prezerwator p-przywróci³ w³aœciw¹ temperaturê, mojemu cia³u.}
 {203}{}{Wygl¹da, ¿e chyba nie do koñca. }
-{204}{}{[Dajesz jej chwilê na uspokojenie szczêkaj¹cych zêbów. Dochodzi do siebie szybciej ni¿ mo¿na by siê tego spodziewaæ i patrzy na ciebie z powag¹.] Czy... to koniec?}
+{204}{kit3}{[Dajesz jej chwilê na uspokojenie szczêkaj¹cych zêbów. Dochodzi do siebie szybciej ni¿ mo¿na by siê tego spodziewaæ i patrzy na ciebie z powag¹.] Czy... to koniec?}
 {205}{}{Koniec? Czego? }
 {206}{}{Masz na myœli Wojnê?}
 {207}{kit4}{Wojna. Te wszystkie atomówki.}
@@ -31,7 +31,7 @@
 {224}{}{Mam po prostu taki okropny zwyczaj dotykania wszystkiego co napotkam. A potem to ju¿ jakoœ samo posz³o.}
 {225}{kit13}{Czyli nawet tu nie pracujesz?}
 {226}{}{To w³aœnie staram Ci siê powiedzieæ.}
-{227}{}{Czyli gdyby nie Ty, by³abym dalej zamro¿ona. Mo¿e nawet na zawsze. [Naci¹ga jedn¹ z koszul w które uda³o ci j¹ zawin¹æ na g³owê.] Jak teraz wygl¹da œwiat? Mówisz, ¿e jest zniszczony w 90%?}
+{227}{kit14}{Czyli gdyby nie Ty, by³abym dalej zamro¿ona. Mo¿e nawet na zawsze. [Naci¹ga jedn¹ z koszul w które uda³o ci j¹ zawin¹æ na g³owê.] Jak teraz wygl¹da œwiat? Mówisz, ¿e jest zniszczony w 90%?}
 {228}{}{Mój œwiat to pustkowie gdzie ka¿dy dzieñ jest zmaganiem o przetrwanie. Wiêkszoœæ ludzi schroni³a siê w zrujnowanych pozosta³oœciach po staro¿ytnych. Inni, jak moje plemiê, próbuj¹ wieœæ proste ¿ycie w dziczy. Tak po prawdzie, mog¹ min¹æ ca³e stulecia nim ludzkoœæ w ogóle zacznie, siê odradzaæ.}
 {229}{kit15}{Nie mo¿e byæ a¿ tak Ÿle jak mówisz. [ Wydaje siê, ¿e sama nie jest przekonana do tego co mówi.]}
 {230}{}{Napewno, nie przypomina Ameryki z 2077.}
@@ -42,7 +42,7 @@
 {235}{}{Kitsune, co robi³aœ zamro¿ona w tym pojemniku?}
 {236}{kit18}{Nie jestem pewna. Wiedzieli, ¿e bêdzie wojna, wiêc postanowili mnie przechowaæ jak innych.}
 {237}{}{Wiesz mo¿e, co to jest za miejsce?}
-{238}{}{Z tego co wiem, jest to oddzia³ Agencji Ochrony Œrodowiska Stanów Zjednoczonych. By³am w Arizonie kiedy wybuch³a wojna. Natychmiast przewieziono mnie tutaj.}
+{238}{kit19}{Z tego co wiem, jest to oddzia³ Agencji Ochrony Œrodowiska Stanów Zjednoczonych. By³am w Arizonie kiedy wybuch³a wojna. Natychmiast przewieziono mnie tutaj.}
 {239}{}{Musia³aœ byæ bardzo wa¿na skoro chcieli Ciê zachowaæ. Jesteœ Dzieckiem Przeznaczenia, jak ja?}
 {240}{kit20}{Uch, nie zupe³nie. Zajmowa³am siê domem, mój m¹¿ by³ radnym. Przed tym pisa³am ró¿ne artyku³u prasowe. Nie mo¿na tego nazwaæ zbyt ekscytuj¹cym ¿yciem.}
 {241}{}{Co siê sta³o z twoim mê¿em?}
@@ -51,10 +51,10 @@
 {246}{kit22}{[Patrzy na ciebie bez s³owa.]}
 {247}{}{Och, to znaczy, oczywiœcie, ¿e Ci pomogê. [Pomagasz jej wstaæ.]}
 {250}{}{Co zamierzasz teraz zrobiæ?}
-{251}{}{Nie wiem. A co siê robi po ponad stuletniej hibernacji? Nawet niedŸwiedzie nie œpi¹ tak d³ugo. Œwiat na zewn¹trz nie jest ju¿ tym który zna³am. Nie wiem nawet czy zniosê widok tego co siê z nim sta³o.}
+{251}{kit23}{Nie wiem. A co siê robi po ponad stuletniej hibernacji? Nawet niedŸwiedzie nie œpi¹ tak d³ugo. Œwiat na zewn¹trz nie jest ju¿ tym który zna³am. Nie wiem nawet czy zniosê widok tego co siê z nim sta³o.}
 {252}{}{Wiem, ¿e jest tam pustkowie, ale ci¹gle masz przed sob¹ ca³e ¿ycie. Zmarnujesz siê tutaj. ChodŸ ze mn¹ mo¿e coœ na to poradzimy.}
 {253}{}{Wygl¹da na to, ¿e nie masz za du¿ego wyboru. Mo¿esz tu siedzieæ i gniæ, albo pójœæ ze mn¹. To zale¿y tylko od ciebie.}
-{260}{}{A wiesz, chyba masz racjê. Mog³a bym wróciæ do komory hibernacyjnej i przespaæ kolejny wiek, ale to by³o by iœcie na ³atwiznê. Muszê zobaczyæ na w³asne oczy co sta³o siê ze œwiatem, a mo¿e nawet pomóc w jego odbudowie.}
+{260}{kit24}{A wiesz, chyba masz racjê. Mog³a bym wróciæ do komory hibernacyjnej i przespaæ kolejny wiek, ale to by³o by iœcie na ³atwiznê. Muszê zobaczyæ na w³asne oczy co sta³o siê ze œwiatem, a mo¿e nawet pomóc w jego odbudowie.}
 {261}{}{W takim razie ruszamy. Najpierw pójdziemy na stek z brahminy.}
 {262}{kit97}{Obym tego nie ¿a³owa³a.}
 {270}{kit25}{Zapomnij o tym. By³o tak przez ponad sto lat. Dlaczego s¹dzisz, ¿e teraz to naprawimy?}
@@ -87,7 +87,7 @@
 {319}{}{To nie mog³o siê dla niego dobrze skoñczyæ.}
 {320}{kit42}{Nie wysz³o tak Ÿle. Okaza³o siê, ¿e na temat polityki maj¹ te same pogl¹dy, a po kilku nastêpnych miesi¹cach wziêli œlub.}
 {321}{}{Niektórzy to maj¹ szczêœcie, co?}
-{322}{}{Urodzi³am siê rok póŸniej. By³am wychowywana w Chinach, w duchu patriotyzmu. W szkole pisa³am jak mocne s¹ zjednoczone Chiny i jak musimy wytrwaæ w d¹¿eniu do spo³ecznej równoœci. Kiedy by³am starsza pisa³am artyku³y do nacjonalistycznych gazet i uczestniczy³am w debatach popieraj¹c rz¹dz¹c¹ partiê.}
+{322}{kit43}{Urodzi³am siê rok póŸniej. By³am wychowywana w Chinach, w duchu patriotyzmu. W szkole pisa³am jak mocne s¹ zjednoczone Chiny i jak musimy wytrwaæ w d¹¿eniu do spo³ecznej równoœci. Kiedy by³am starsza pisa³am artyku³y do nacjonalistycznych gazet i uczestniczy³am w debatach popieraj¹c rz¹dz¹c¹ partiê.}
 {323}{}{Du¿o informacji na jeden raz jak dla mnie. Ale je¿eli dobrze ciê rozumiem, ty i twoi rodzice zwodziliœcie Chiñczyków aby myœleli, ¿e jesteœcie lojalni.}
 {324}{}{Twoi rodzice byli gotowi na wielkie poœwiecenie, aby tylko ukryæ swoja lojalnoœæ wobec Stanów.}
 {325}{kit44}{Wszystkie dzia³ania wojenne opieraj¹ siê na podstêpie. Moi rodzice kochali swój kraj. Ale nie znosili ludzi którzy nim rz¹dzili, uwa¿ali, ¿e lepsza bêdzie demokracja. Oni nie widzieli tego jako zdradê Chin - a jedynie pracowali przeciwko rz¹dowi, który uwa¿ali za niew³aœciwy dla tego kraju.}
@@ -117,20 +117,20 @@
 {352}{}{Nie mog³aœ wiedzieæ. Poza tym, by³y inne konflikty miêdzy mocarstwami. Wysadzili by siê nawzajem wczeœniej czy póŸniej. To by³a tylko kwestia czasu.}
 {353}{kit57}{Ludzie s¹ najgorsi.}
 {354}{}{Nie mam o sobie a¿ tak z³ego mniemania.}
-{355}{}{Natura stara³a siê nas pozbyæ od tysiêcy lat. Wszystkie te nowe zarazy, naturalne katastrofy. Byliœmy jakimœ b³êdem ewolucji. Mo¿e pojawiliœmy siê za wczeœnie, a mo¿e mia³o nas w ogóle nie byæ. Wyrz¹dziliœmy wiêksze szkody tej planecie ni¿ cokolwiek innego, ¿ywego czy martwego.}
+{355}{kit58}{Natura stara³a siê nas pozbyæ od tysiêcy lat. Wszystkie te nowe zarazy, naturalne katastrofy. Byliœmy jakimœ b³êdem ewolucji. Mo¿e pojawiliœmy siê za wczeœnie, a mo¿e mia³o nas w ogóle nie byæ. Wyrz¹dziliœmy wiêksze szkody tej planecie ni¿ cokolwiek innego, ¿ywego czy martwego.}
 {356}{}{Ale mo¿emy za to odpokutowaæ. Dziêki temu jesteœmy wyj¹tkowi.}
 {357}{kit59}{Masz strasznie mi³y sposób ujmowania tego. Dziêkujê za wys³uchanie mnie. Niemal poczu³am, ¿e mogê ruszaæ dalej.}
 {360}{}{Tak siê zastanawiam, skoro by³aœ szpiegiem, to musisz byæ wyszkolona w dzia³aniu z ukrycia. Mog³a byœ mnie czegoœ nauczyæ?}
-{361}{}{Tak, mam ca³kiem sporo praktyki w skradaniu, otwieraniu zamków, a nawet w kradzie¿y. Choæ poka¿ê ci parê rzeczy, których nie nauczysz siê z ksi¹¿ek.}
+{361}{kit60}{Tak, mam ca³kiem sporo praktyki w skradaniu, otwieraniu zamków, a nawet w kradzie¿y. Choæ poka¿ê ci parê rzeczy, których nie nauczysz siê z ksi¹¿ek.}
 {362}{kit61}{Teraz ju¿ wiesz jak to siê robi. Pamiêtaj, praktyka czyni mistrza.}
 {363}{}{Hej, dziêki. Myœlê, ¿e ju¿ czas ruszaæ.}
 {370}{}{Co do twoich oczu...}
 {371}{kit62}{Co z nimi?}
 {372}{}{S¹ ró¿nego koloru.}
 {373}{}{Jaki jest termin na to... heterochromia? Coœ takiego masz?}
-{374}{}{U mnie to nie jest pochodzenia naturalnego. Lewe nie jest moje. Swoje straci³am w wypadku. I nigdy tego nie docenia³am, a¿ do dziœ.}
+{374}{kit63}{U mnie to nie jest pochodzenia naturalnego. Lewe nie jest moje. Swoje straci³am w wypadku. I nigdy tego nie docenia³am, a¿ do dziœ.}
 {375}{}{Co to znaczy?}
-{376}{}{Od czasu transplantacji mam wra¿enie jakbym widzia³a przesz³oœ jednym okiem, a teraŸniejszoœæ drugim. Teraz nawet bardziej ni¿ kiedykolwiek. Pomaga mi trwaæ dalej.}
+{376}{kit64}{Od czasu transplantacji mam wra¿enie jakbym widzia³a przesz³oœ jednym okiem, a teraŸniejszoœæ drugim. Teraz nawet bardziej ni¿ kiedykolwiek. Pomaga mi trwaæ dalej.}
 {377}{}{Wszyscy mamy swoje sposoby, by trwaæ.}
 {410}{kit65}{Co chcesz wiedzieæ?}
 {411}{kit66}{Mam czarny pas w sanshou. Mogê zasztyletowaæ cz³owieka je¿eli sytuacja tego wymaga. Pistolety, strzelby i tym podobne te¿ nie s¹ mi obce.}

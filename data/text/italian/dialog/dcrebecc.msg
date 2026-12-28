@@ -1,6 +1,6 @@
 {100}{}{Vedi una giovane donna molto attraente.}
 {101}{}{Vedi Rebecca.}
-{150}{}{Vedi Rebecca, la proprietaria del Becky's Casino Bar.}
+{150}{}{Vedi Rebecca, la proprietaria del Casino' Bar di Becky.}
 {200}{rbcca1}{Ehila', io sono Rebecca. Posso prepararti qualcosa da bere? Sicuramente sarai assetato, dopo aver viaggiato nelle Lande.}
 {201}{rbcca2}{Ehi! Vuoi da bere o sei tornato solo per salutare?}
 {202}{rbcca3}{Ciao! Sono felice che tu sia tornato. Hai delle domande da farmi o sei qui per un po' di buon whiskey?}
@@ -17,7 +17,7 @@
 {213}{rbcca14}{Cosa desideri oggi? Che ne dici di un drink?}
 {214}{rbcca15}{Cosa vuoi che ti serva oggi? Un drink, o preferisci qualcos'altro?}
 {215}{rbcca16}{Come posso servirti?}
-{216}{rbcca17}{Benvenuto. Cosa posso servirti?}
+{216}{rbcca17}{Salve. Cosa posso servirti?}
 {217}{rbcca18}{Ti serve qualcosa?}
 {218}{rbcca19}{E' bello rivederti. Come posso aiutarti?}
 {219}{rbcca20}{Cosa?}
@@ -32,7 +32,7 @@
 {241}{rbcca29}{Cosa vorresti sapere?}
 {242}{rbcca30}{Ne sarei felice.}
 {243}{rbcca31}{Ma certamente.}
-{244}{rbcca32}{Bene.}
+{244}{rbcca32}{Certo.}
 {245}{rbcca33}{Non c'e' problema.}
 {246}{rbcca34}{Ti aiutero', se posso.}
 {247}{rbcca35}{Certamente, non fare lo stupido.}
@@ -48,12 +48,12 @@
 {257}{rbcca45}{No, mi dispiace.}
 {258}{rbcca46}{Non adesso.}
 {270}{}{Vorrei qualcosa da bere.}
-{271}{}{Sto cercando un mercante che vende apparecchiature provenienti dal Vault.}
+{271}{}{Sto cercando un mercante che vende apparecchiature provenienti da un Vault.}
 {272}{}{Sto cercando un mercante di nome Vic.}
 {273}{}{Hai del lavoro?}
 {274}{}{A proposito di quel lavoro...}
 {275}{}{Hai altri lavori per me?}
-{276}{}{Nulla. Arrivederci.}
+{276}{}{Nulla. Ciao.}
 {277}{}{Wekee.}
 {278}{}{Ruh ruh?}
 {279}{}{Iho shasha.}
@@ -66,14 +66,14 @@
 {304}{}{Come mai i tuoi drink sono cosi' a buon mercato?}
 {305}{}{Dyer?}
 {306}{}{Posso farti una domanda?}
-{307}{}{Addio.}
+{307}{}{Ciao.}
 {308}{}{Wekee}
 {309}{}{Urka.}
-{320}{rbcca50}{Oh, e' il nome della mia famiglia. I Dyer sono nel giro della ristorazione da molto tempo - da prima della guerra, addirittura.}
+{320}{rbcca50}{Oh, e' il nome della mia famiglia. I Dyer sono nel giro dei bar da molto tempo - da prima della guerra, naturalmente.}
 {321}{rbcca51}{Come ho gia' detto, e' il nome della mia famiglia. Una volta c'erano locali Dyer un po' in tutto il mondo.}
 {322}{}{Prendero' qualcosa da bere.}
 {323}{}{Posso farti un'altra domanda?}
-{324}{}{Addio.}
+{324}{}{Ciao.}
 {330}{rbcca52}{Beh, dal momento che sei un cosi' buon cliente, ti faro' parte di un piccolo segreto. E' molto semplice, davvero - ho un distillatore. Un amico di una citta' qui vicino mi ha insegnato come costruirne uno. Allora, che ne dici di un altro goccetto?}
 {331}{rbcca53}{Mi spiace, e' un segreto. In piu', non ti conosco poi cosi' bene. Non vorrei che Frankie lo scoprisse. Mi da' gia' abbastanza problemi anche adesso. Vuoi un altro bicchiere? Il mio whiskey e' proprio buono, vero?}
 {332}{}{Certo. Ne prendo un altro bicchiere.}
@@ -83,7 +83,7 @@
 {341}{}{Grazie. Posso farti una domanda?}
 {342}{}{Okay, grazie.}
 {343}{}{Graie miie.}
-{344}{}{Come scusa?}
+{344}{}{Domanda?}
 {350}{rbcca55}{Mi spiace. Credo proprio di no.}
 {351}{rbcca56}{Fred mi deve 200$. Se riuscirai a recuperarli in qualche modo, ci potremo mettere d'accordo.}
 {352}{rbcca57}{Ho ancora quel debito da recuperare.}
@@ -92,16 +92,16 @@
 {355}{}{Dove sta l'inghippo?}
 {356}{}{Continua.}
 {357}{}{Posso farti una domanda?}
-{358}{}{Addio.}
+{358}{}{Ciao.}
 {370}{rbcca60}{Inghippo? Oh, beh, se tu conoscessi Fred capiresti. Mi deve quei soldi da un bel po', ormai. Li avevo gia' dati per persi, ma se tu riuscissi a recuperarli, ne sarei davvero meravigliata... e riconoscente. Si trova da qualche parte qui in citta', sono sicura.}
 {371}{rbcca61}{Il libro si intitola "Il Fiore di Lavanda". Derek dovrebbe trovarsi nelle vicinanze del ristorante di Mama, nella zona est.}
 {372}{}{Vedro' di fare il possibile.}
 {373}{}{Sembra davvero un lavoretto da nulla.}
 {374}{}{L'ho gia' trovato.}
-{375}{}{Tornero' presto.}
+{375}{}{Ti faro' sapere.}
 {385}{rbcca62}{Dimmi la verita': non sei riuscito a recuperare quei soldi, vero? Mi stupirei del contrario.}
 {386}{rbcca63}{Oh, hai ritrovato il mio libro? Sara' meglio per Derek che non sia rovinato.}
-{387}{}{Si', l'ho fatto.}
+{387}{}{Si', invece.}
 {388}{}{Mi spiace. E' morto.}
 {389}{}{Mi spiace, ma anche Derek e' morto.}
 {390}{}{Mi dispiace, ma e' morto.}
@@ -112,7 +112,7 @@
 {402}{}{Di nulla.}
 {410}{rbcca66}{Non riesco a credere che siano entrambi morti. Mi dispiace molto. Grazie per avermelo detto. Se adesso vuoi scusarmi...}
 {411}{rbcca67}{Non posso credere che sia morto... dopo tutti questi anni...}
-{412}{}{Bene.}
+{412}{}{Certo.}
 {413}{}{...}
 {420}{rbcca68}{Certo, so di chi si tratta. E' Vic - il tipo che Metzger tiene prigioniero.}
 {421}{rbcca69}{Certo, conosco Vic. Metzger lo tiene prigioniero. Non saprei dirti il motivo preciso, pero'.}
@@ -123,23 +123,23 @@
 {431}{}{Ho un'altra domanda.}
 {432}{}{Grazie.}
 {440}{rbcca85}{Assassino!}
-{441}{rbcca86}{Uccisore di bambini!}
-{442}{rbcca87}{Sei pregato di andartene.}
+{441}{rbcca86}{Assassino di bambini!}
+{442}{rbcca87}{Per favore, vattene.}
 {443}{rbcca88}{Non faccio affari con gente come te.}
 {444}{rbcca89}{Non mi arrendero' senza combattere!}
 {450}{rbcca71}{Buffy! Sei tu! Come va? Sara' passato un secolo!}
 {451}{}{Eh?}
 {452}{}{Eh?}
-{460}{rbcca72}{Dave ti manda i suoi saluti e avrebbe voluto essere qui per abbracciarti, ma doveva scappare.}
-{461}{}{Dove?}
+{460}{rbcca72}{Dave ti manda i suoi saluti e avrebbe voluto essere qui per salutarti, ma doveva scappare.}
+{461}{}{Dove andiamo?}
 {470}{rbcca73}{Ha detto qualcosa riguardo ad un commando... o che stava inseguendo un commando. Non ne sono sicura. Una cosa del genere.}
 {471}{}{Oh.}
 {480}{rbcca74}{Oh, mi ha detto di darti questo. E' un regalo da parte della famiglia Hendee. Dovrebbe esserti d'aiuto.}
-{481}{}{Cosa?}
+{481}{}{Cos'e'?}
 {490}{rbcca75}{Oh, e' solo un piccolo pensiero per te. Ecco. [Becky ti da' 1000$, 5 Stimpak, un'Armatura di Metallo, un Uzi, 5 caricatori, una Granata al Plasma, e un fiore]}
 {491}{}{Grazie!}
 {500}{rbcca76}{Di nulla. Non ho fatto altro che tenerli da parte per te. Beh, sara' meglio che torni al lavoro.}
-{501}{}{Grazie, arrivederci.}
+{501}{}{Grazie, ciao.}
 {510}{rbcca77}{Hai sentito?! E' morto! Oh, so che non dovrei essere felice, ma si trattava di un uomo davvero malvagio.}
 {511}{}{E' stato un degno avversario.}
 {512}{}{Ho una domanda.}
@@ -152,14 +152,12 @@
 {531}{}{Tieni pure i soldi, Rebecca.}
 {532}{}{Grazie mille.}
 {533}{}{Grassie!}
-{534}{}{Ug! Signora gentile.}
-{540}{}{You are a wonderful man. Even though I don't condone your actions. You did the
- world a great service.}
-{541}{}{You are a wonderful woman. Even though I don't condone your actions. You did the
- world a great service.}
+{534}{}{Ug! Bella signora.}
+{540}{rbcca80}{Sei un uomo meraviglioso. Sebbene non possa giustificare le tue azioni, hai reso un grande servizio al mondo.}
+{541}{rbcca81}{Sei una donna splendida. Sebbene non possa giustificare le tue azioni, hai reso un grande servizio al mondo.}
 {542}{}{Grazie.}
 {550}{rbcca90}{Non sei il benvenuto qui. Sei pregato di andartene.}
-{551}{rbcca91}{Sei pregato di andartene.}
+{551}{rbcca91}{Per favore, vattene.}
 {560}{rbcca82}{Perche' hai distrutto il mio distillatore? Cosa ti ho fatto di male?}
 {561}{}{Mi hanno pagato per farlo.}
 {562}{}{Non devo dare risposte a nessuno, io.}
@@ -172,3 +170,8 @@
 {573}{}{Non mi sorprenderebbe.}
 {580}{rbcca84}{Allora sei anche un codardo? C'era da immaginarlo.}
 {581}{}{...}
+{1230}{rbcca92}{Allontanati da li' immediatamente.}
+{1231}{rbcca93}{Non toccarla piu'.}
+{1232}{rbcca94}{Indietro!}
+{1233}{rbcca95}{Lasciala stare.}
+{1234}{rbcca96}{Cosa credi di fare?}

@@ -1,22 +1,22 @@
-{100}{}{Vedi un uomo che indossa una Power-Armot Ver.II. Non sembra molto amichevole.}
-{101}{}{Vedi Kaga in una Power Armor Ver.II.}
+{100}{}{Vedi un uomo che indossa una Power-Armor Avanzata Ver.II. Non sembra molto amichevole.}
+{101}{}{Vedi Kaga in Power-Armor Avanzata Ver.II.}
 {102}{}{Un grosso blocco di metallo con braccia e armi.}
 {103}{kaga41}{Sono stanco di inseguirti. Facciamola finita.}
 {104}{kaga42}{Questa e' l'ultima volta che incontrerai Kaga.}
 {105}{kaga43}{Sei un moscerino al confronto di Kaga.}
 {106}{kaga44}{Non vedo l'ora di spedirti alla tua prossima vita.}
 {107}{kaga45}{Sei stato un nemico valoroso.}
-{108}{kaga46}{Questa parte delle lande non ha bisogno di un benefattore come te.}
-{109}{kaga47}{Dopo che ti avro' ucciso, io saro' la persona piu' temuta di questa parte delle lande.}
+{108}{kaga46}{Questa parte delle Lande non ha bisogno di un'anima buona come te.}
+{109}{kaga47}{Dopo che ti avro' ucciso, io saro' la persona piu' temuta di questa parte delle Lande.}
 {110}{kaga48}{Non vedo l'ora di tornare al villaggio, ad Arroyo - per ridurlo in cenere.}
 {111}{kaga49}{Kaga sara' famoso per averti ucciso.}
 {120}{}{Kagaaaaaaaa!}
-{150}{kaga1}{[A tall and powerfully built warrior stands before you, his eyes blaze with hatred as he looks you over.] So, they cast out Kaga, then deem YOU the Chosen One? Ha! You think being the grandchild of the Vault Dweller makes you special?! You think you are better than I, Kaga the Great?!}
-{151}{}{Well, I AM the Chosen One, aren't I?}
-{152}{}{Hey now, hold on a second. I never said I was better than you.}
-{160}{kaga2}{That title will mean nothing when Kaga rips the head from your shoulders!}
-{161}{kaga3}{No words can save your hide. With your death, Kaga's honor shall be restored. Kaga will now take his vengeance!}
+{150}{kaga1}{[Un guerriero alto e possente ti sta davanti, i suoi occhi bruciano d'odio mentre ti osserva.] Quindi hanno scacciato Kaga, e poi hanno scelto TE come Prescelto? Ha! Pensi che essere il nipote dell'Abitante del Vault ti renda speciale?! Pensi di essere migliore di me, Kaga il Grande?!}
+{151}{}{Beh, SONO il Prescelto, no?}
+{152}{}{Ehi, aspetta un attimo. Non ho mai detto di essere migliore di te.}
+{160}{kaga2}{Quel titolo non significhera' nulla quando Kaga ti strappera' la testa dalle spalle!}
+{161}{kaga3}{Nessuna parola salvera' la tua pelle. Con la tua morte, l'onore di Kaga sara' restaurato. Ora Kaga avra' la sua vendetta!}
 {200}{}{Ooglie?}
-{201}{kaga4}{What!? They picked *you* to be the Chosen One? Oh my, they've become desperate.}
-{202}{}{Me no likie. U lookie bad.}
-{203}{kaga5}{Kaga won't even bother speaking with you further. Prepare to die at the hands of Kaga!}
+{201}{kaga4}{Cosa!? Hanno scelto *te* come Prescelto? Oh cielo, devono essere disperati.}
+{202}{}{A me no piace. Tu brutto.}
+{203}{kaga5}{Kaga non si degnera' nemmeno di parlarti oltre. Preparati a morire per mano di Kaga!}

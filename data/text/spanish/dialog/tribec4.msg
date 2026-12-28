@@ -52,8 +52,8 @@
 {410}{SHAM4}{Ah! Maldita sea! Fuera de aquí! Vaya!}
 {411}{}{Eh-eh! Bu-bye!}
 {420}{}{Ya te lo dije antes, Simple, vaya y me deje ser.}
-{500}{}{Usted me ha dado el coraje que necesitan para servir a este pueblo. No puedo agradecerles lo suficiente.}
-{501}{}{Siempre estaré en deuda con ustedes.}
+{500}{sham25}{Usted me ha dado el coraje que necesitan para servir a este pueblo. No puedo agradecerles lo suficiente.}
+{501}{sham26}{Siempre estaré en deuda con ustedes.}
 {600}{SHAM16}{Gracias por ayudarnos a rescatar a Serin. Me dio un poco de hierbas para ayudar a él descansar y aliviar su dolor. Él debe estar de regreso y después de un par de días.}
 {601}{}{Que bueno escuchar. Otra cosa que puedo hacer?}
 {602}{}{Me alegro de que Serin va a hacer. Cuidado de la toma.}
@@ -62,7 +62,7 @@
 {612}{}{Parece que hoy es tu día de suerte. Ya tengo lo que usted está buscando aquí. Tomar em, son tuyas.}
 {613}{}{Lo siento, pero estoy demasiado ocupado para ir lanza a la aventura por el bosque, recogiendo hierbas para usted.}
 {614}{}{Qué tal una cantidad exacta?}
-{620}{}{Porque, estoy muy... particular acerca de las cosas. Todo es cuestión de equilibrio, ciertos números... [Él frunce el ceño.] Mira, Yo
+{620}{SHAM18}{Porque, estoy muy... particular acerca de las cosas. Todo es cuestión de equilibrio, ciertos números... [Él frunce el ceño.] Mira, Yo
  no espere usted a entender, pero eso es sólo la forma en que estoy. Necesito cinco Xander Raíces y tres Broc Flores, no más,
  no menos. Me vas a ayudar?}
 {630}{SHAM19}{Se han obtenido los elementos que necesito?}
@@ -72,5 +72,5 @@
 {641}{}{Gracias. Adiós.}
 {1000}{}{Aliviar el Chamán de la Tribu de sus problemas.}
 {2000}{}{Entregar las hierbas para el Chamán.}
-{3000}{}{Sabía que era un gran héroe, a lo largo de todos... Los espíritus me lo dijo.}
-{3001}{}{Me alegro de que mi curación polvos protegido desde el Enclave.}
+{3000}{sham27}{Sabía que era un gran héroe, a lo largo de todos... Los espíritus me lo dijo.}
+{3001}{sham28}{Me alegro de que mi curación polvos protegido desde el Enclave.}

@@ -5,7 +5,7 @@
 {201}{bgjes2}{Ceci ne... t'appartient pas.}
 {202}{bgjes3}{Touche ça encore une fois et tu... mourras à Golgotha.}
 {210}{bgjes4}{::Respiration bruyante::}
-{211}{bgjes5}{::Toux:: ::Toux::}
+{211}{bgjes5}{*Tousse* *Tousse*}
 {212}{}{::Il essuie la sueur qui perle sur son front::}
 {220}{bgjes6}{Tu es le... [Tousse...] plus précieux de mes hommes.}
 {221}{bgjes7}{Les gens de Reno se montrent-ils bien... [Tousse...] respectueux à ton égard ?}
@@ -233,3 +233,6 @@
 {1291}{}{Très bien. Souhaites-tu acheter des esclaves ?}
 {1621}{}{Bien... d'accord. Je vais le faire.}
 {5268}{}{?!! Alors VIENS LA, ESPECE DE GROS PORC !}
+
+{1335}{bgjes19}{[Il t'étudie.] Je... ne te connais pas, mais je vais... t'écouter. [Il essuie la sueur qui coule sur son front.] Tu as des esclaves à vendre ?}
+{1680}{bgjes68}{J'ai bien entendu. [Il hoche respectueusement la tête.] Tu as... réussi. Je ne suis pas déçu de t'avoir fait confiance. Voici... ton paiement. Cinq cent... jetons. Et... une armure et une arme qui pourraient t'être... utiles.}

@@ -7,12 +7,12 @@
 {106}{}{In questo angolo, lo sfidante. Per un peso di }
 {107}{}{E in quest'angolo... per un peso di }
 {108}{annc7}{Percio', senza perdere altro tempo...}
-{109}{annc8}{State proooooonti per UN VERO SCONTRO!}
+{109}{annc8}{Preeeeeparatevi a SPACCARE QUALCHE CULO!}
 {123}{annc9}{...Birra Gamma Gulp!}
 {124}{annc10}{Quando alla vostra pelle manca quell'"alone speciale"...}
 {125}{annc11}{Scegliete la Birra Gamma Gulp!}
 {143}{annc12}{...il Cat's Paw!}
-{144}{annc13}{When you got that itch that you NEED to scratch...}
+{144}{annc13}{Quando avete dei pruriti che DOVETE farvi passare...}
 {145}{annc14}{Andate al Cat's Paw!}
 {163}{annc15}{...New Reno Arms!}
 {164}{annc16}{Quando avete bisogno di uccidere qualcuno da una distanza di sicurezza...}
@@ -25,7 +25,7 @@
 {205}{}{ a }
 {206}{}{...}
 {210}{}{!!!}
-{1106}{}{ libbre, direttamente dalle lande e appena giunto a New Reno, }
+{1106}{}{ libbre, direttamente dalle Lande e appena giunto a New Reno, }
 {1107}{}{ libbre... lo CONOSCETE, lo AMATE... }
 {2106}{}{!}
 {2107}{}{!}

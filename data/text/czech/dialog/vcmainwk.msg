@@ -40,7 +40,7 @@
 {139}{VCVAL5}{Vypadni odsud, nebo zavolám stráe a ty tì DONUTÍ vypadnout.}
 {140}{}{To si mùeš zkusit.}
 {141}{}{Tak dobøe, odcházím.}
-{142}{}{Tohle je Centrum údrby Vault City. Nebo snad NEVIDÍŠ tu obrovskou ceduli na zdi budovy?}
+{142}{VCVAL6}{Tohle je Centrum údrby Vault City. Nebo snad NEVIDÍŠ tu obrovskou ceduli na zdi budovy?}
 {143}{}{Ne, promiò. Zdálo se mi, e je to nìjakı obchod.}
 {144}{}{Zapomeò na to. Promiò, e ruším.}
 {145}{VCVAL7}{To s tím "nìjakı obchod" máš pravdu. Poslyš, potøebuješ nìco opravit, nebo se mì chceš jenom zeptat na nìjakı blbı otázky?}
@@ -78,7 +78,7 @@
 {177}{}{Díky. Poslyš, chci se ještì na nìco zeptat...}
 {178}{}{Moná bys díky tomu náøadí mohla nìco udìlat s tím tvım chováním.}
 {179}{}{ádnı problém. Rádo se stalo.}
-{180}{}{Jasnì, jasnì... podívej, mám nìjakou práci. Vra se zítra nebo pozítøí, jasnı? Pak budu mít èas na pokec.}
+{180}{VCVAL17}{Jasnì, jasnì... podívej, mám nìjakou práci. Vra se zítra nebo pozítøí, jasnı? Pak budu mít èas na pokec.}
 {181}{}{Uvidíme se tedy zítra.}
 {182}{}{Eh, tak dobøe. Vrátím se zítra nebo pozítøí. Sbohem.}
 {183}{VCVAL18}{Tomu nebudeš vìøit. Ani ne DEN po tom, co jsem od tebe dostala to náøadí, mi pøišlo to moje dávno objednanı super náøadí. Ale ne jedno, poslali mi jich hned PÌT. Co se do hajzlu dìje s tou objednávkovou kanceláøí?!}
@@ -165,11 +165,11 @@
 {264}{vic214}{Valerie?! Zlato, jsi to ty?}
 {265}{}{2 vteøiny}
 {266}{vcval52}{Kde jsi sakra byl?! Poøád se couráš pustinou a prodáváš lesklı cetky divochùm?}
-{267}{}{-- 2 vteøiny --}
+{267}{}{-- 4 vteøiny --}
 {268}{vic215}{Eh, hehe... neber ji vánì, šéfe, ona neví, co mluví... Val, zlato... víš, zapletl jsem se s otrokáøi a...}
-{269}{}{-- 2 vteøiny --}
+{269}{}{-- 4 vteøiny --}
 {270}{vcval53}{Nech tìch kecù, tati. Ještì POØÁD všem øíkáš "šéfe?" To jsem na tobì vdycky nesnášela.}
-{271}{}{-- 2 vteøiny --}
+{271}{}{-- 4 vteøiny --}
 {272}{vic216}{Valerie, zlato, prosím... vysvìtlím ti to... víš...}
 {273}{}{-- 2 sekundy a hovor se ztrácí...}
 {274}{vic217}{... a tak jsme opustili Den.}
@@ -191,7 +191,7 @@
 {290}{vic221}{Co...?!}
 {291}{}{2 vteøiny}
 {292}{vcval58}{Ve skuteènosti zemøela na otravu radiací. Lokla si pár douškù nepøefiltrovanı vody ze studny na Pøedmìstí.}
-{293}{}{-- 2 vteøiny --}
+{293}{}{-- 4 vteøiny --}
 {294}{vic222}{Co... coe?!}
 {295}{}{2 vteøiny}
 {296}{vcval59}{Ty za to nemùeš. Mìla v sobì moc radiace, take jí doktor Troy u nedokázal zachránit. Záøila jako lampièka.}
@@ -209,7 +209,7 @@
 {308}{vcval62}{Proè ne? Byla to pravda. Byla to pìkná dìvka, kdy chtìla.}
 {309}{}{-- 3 vteøiny --}
 {310}{vic226}{Eh... vidím, e se máš celkem dobøe. Zdá se, e jsi podìdila otcovu schopnost opravovat rùzné vìci.}
-{311}{}{-- 2 vteøiny --}
+{311}{}{-- 4 vteøiny --}
 {312}{vcval63}{Tati... ty si sotva zaváeš tkanièky, nato abys opravil nìco, co má pohyblivı souèástky.}
 {313}{}{-- 3 vteøiny --}
 {314}{vic227}{C...?! Co to k sakru povídáš!}
@@ -259,3 +259,11 @@
 {358}{}{}
 {359}{}{Ahoj, mám to náøadí, co jsi chtìla.}
 {360}{VCVAL31}{Vypadá to, e nemáš nic, s èím bych si mohla pohrát. Dìlám vìtšinou pistole, pušky a podobnı hraèky.}
+
+{7700}{VCVAL1}{Jestlipak to není "šéf" mıho táty. CHCEŠ nìco, nebo tam budeš stát jako blbec?}
+{7701}{VCVAL2}{Ano?! CHCEŠ nìco, nebo tam budeš stát jako blbec?}
+{7702}{VCVAL26}{Hehe. Máš pìknì jízlivej tón. To se mi líbí. A co se tıèe starıho "táty"... no... hmmm. Zkusím bejt zdvoøilejší. Aspoò na chvíli. Eh... dohlídni, aby se nedostal do maléru, ano?}
+{7703}{VCVAL32}{Mohla bych na tvùj Magnum namontovat urychlovaè nabíjení za $800. Hmmmm. Ten tvùj Desert Eagle... mohla bych mu namontovat rozšíøenı zásobník, jestli chceš. Stojí $1000.}
+{7704}{VCVAL35}{Ta tvoje útoèná puška... mohla bych na ní namontovat rozšíøenı zásobník za $1500. Hmmmm. Mám jeden infrahled. Mùu ho namontovat na tvoji FN FAL za $3500.}
+{7705}{VCVAL44}{Ahoj! Jsem ráda, e jsi zpìt. Naposled jsem o tobì slyšela, e cestuješ daleko na jih, nièíš starı tankery a vyhazuješ ropnı plošiny do vzduchu. Vrátil ses, abys našel trochu klidu a míru, pane velkı hrdino?}
+{7706}{VCVAL45}{Ahoj! Jsem ráda, e jsi zpìt. Naposled jsem o tobì slyšela, e cestuješ daleko na jih, nièíš starı tankery a vyhazuješ ropnı plošiny do vzduchu. Vrátila ses, abys našla trochu klidu a míru, paní velká hrdinko?}

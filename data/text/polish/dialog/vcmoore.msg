@@ -143,3 +143,5 @@
 {242}{moore38}{Trzeba otworzyæ bramy Kryptopolis i przyj¹æ tych z zewn¹trz!}
 {243}{moore39}{Czemu¿ nie podzielimy siê naszym bogactwem?! }
 {244}{moore40}{Czy¿ nie s³yszysz p³aczu tych, którzy cierpi¹ za murami?!}
+
+{2116}{moore3}{Tak! Nadszed³ CZAS us³yszeæ naszych braci, czekaj¹cych za murami i wpuœciæ ich! Jesteœmy w stanie ich wy¿ywiæ i utrzymaæ... Nie wolno nam siê bogaciæ, gdy jest tylu BIEDNYCH.}

@@ -72,7 +72,7 @@
 {204}{wong20}{Co!? S³uchaj, ten przedmiot zosta³ skradziony z naszego laboratorium. Jest nasz¹ prawowit¹ w³asnoœci¹.}
 {205}{}{To mi³o, ale to ja go mam, jeœli chcecie go odzyskaæ, to musicie zap³aciæ.}
 {206}{wong21}{Nie mam na to czasu... Stra¿!}
-{207}{}{[Mê¿czyzna wygl¹da jakby mia³ zamiar krzyczeæ, ale uspokaja siê.] Dobrze. Masz tu 500 dolarów. To i tak wiêcej ni¿ powinienem ci daæ za rzecz, która od zawsze nale¿a³a do nas. A teraz odejdŸ, jestem zapracowanym cz³owiekiem.}
+{207}{wong22}{[Mê¿czyzna wygl¹da jakby mia³ zamiar krzyczeæ, ale uspokaja siê.] Dobrze. Masz tu 500 dolarów. To i tak wiêcej ni¿ powinienem ci daæ za rzecz, która od zawsze nale¿a³a do nas. A teraz odejdŸ, jestem zapracowanym cz³owiekiem.}
 {208}{}{Interesy z tob¹ to przyjemnoœæ. Czeœæ.}
 {209}{}{O, cholera!}
 {210}{}{Dawaj, zobaczymy na co was staæ!}
@@ -164,3 +164,6 @@
 {600}{}{Wyeliminowa³eœ Dr. Sheng'a dla Shi.}
 {601}{}{Dostarczy³eœ próbki roœlin dla dr Wong'a.}
 {602}{}{Wyeliminowa³eœ dr Wong'a.}
+
+{1151}{wong13}{To jest ludzka œledziona? Lao Chou nic mi o tym nie mówi³! Pomimo to, z powodu bezczelnoœci pos³añca, s¹dzê, ¿e dalej bêdê trzyma³ siê ca³oœci umowy. Bêdê na niej eksperymentowa³.}
+{1152}{wong14}{To jest ludzka œledziona? Lao Chou nic mi o tym nie mówi³! Powiedz swojemu przyjacielowi, ¿eby przyszed³ tu w ci¹gu nastêpnego dnia, a ja z chêci¹ mu j¹ zwrócê. Mam tylko nadziejê, ¿e znajdziesz jakiœ sposób na w³o¿enie mu jej z powrotem na czas.}

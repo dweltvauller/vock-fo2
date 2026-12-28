@@ -118,3 +118,12 @@
 {1221}{}{?}
 {1222}{}{. Jak leci?}
 {1246}{}{? Wszystko w porz¹dku? Potrzebujesz czegoœ?}
+
+{1301}{cw2}{Niez³a jazda! Rz¹dzisz!}
+{1302}{cw3}{Dobra robota!}
+{1303}{cw8}{Sie ma. Co siê z tob¹ dzia³o?}
+{1304}{cw9}{Straszny upa³, co nie?}
+{1305}{cw10}{Sie ma. Jak leci?}
+{1306}{cw16}{Hej! Co s³ychaæ? Wszystko w porz¹dku? Potrzebujesz czegoœ?}
+{1307}{cw17}{Hej, dziêki za odkrycie kto zabi³ Richarda. Jestem twoim d³u¿nikiem, a Wrightowie zawsze sp³acaj¹ d³ugi. Mogê coœ dla ciebie zrobiæ?}
+{1308}{cw24}{(M³ody mê¿czyzna, ogl¹da ciê uwa¿nie) No proszê. (Parska, spluwa ci pod nogi.) Przydaj siê na coœ i wyli¿ to, ty kupo gówna?}

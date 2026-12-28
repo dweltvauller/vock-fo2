@@ -15,7 +15,7 @@
 {114}{bhead11}{Estoy seguro de que esas hormigas devoradoras de piedra llegarán en cualquier momento para comerme.}
 {115}{bhead12}{"¡Sé una cabeza de piedra gigante! ¡Observa el mundo!". Qué tonterías.}
 {116}{bhead13}{Es un misterio para mí el cómo acabé aquí, en el desierto.}
-{117}{}{Sigo sin entender por qué tengo que estar aquí en el desierto, mientras que la otra cabeza está en la aldea.}
+{117}{bhead14}{Sigo sin entender por qué tengo que estar aquí en el desierto, mientras que la otra cabeza está en la aldea.}
 {118}{bhead15}{Quiero decir, a él le adoran y le limpian y le rezan... todo lo que yo tengo es arena, todo el día arena.}
 {119}{bhead16}{He oído que esos tíos de la Isla de Pascua se lo han montado bien.}
 {120}{bhead17}{Estoy seguro de que Stonehenge recibe más visitantes que yo.}
@@ -36,9 +36,9 @@
 {135}{bhead29}{NO, NO LO ERES.}
 {136}{}{Sí, lo soy.}
 {137}{bhead30}{UH-UH.}
-{138}{}{Uh-huh.}
+{138}{}{Ah-Vale.}
 {139}{bhead31}{UH-UH.}
-{140}{}{Uh-huh.}
+{140}{}{Ah-Vale.}
 {141}{bhead32}{UH...UH...}
 {142}{}{Uh...huh...}
 {143}{bhead33}{UH...¡BASTA YA!}
@@ -59,7 +59,7 @@
 {1129}{}{Soy Elegido.}
 {1134}{}{Sí soy.}
 {1136}{}{¡Sí soy!}
-{1138}{}{Uh-huh.}
-{1140}{}{Uh-huh.}
+{1138}{}{Ah-Vale.}
+{1140}{}{Ah-Vale.}
 {1142}{}{Uh...huh...}
 {1148}{}{¡AAciaaaas!}

@@ -32,12 +32,12 @@
 {261}{}{Hö? Jet? Égbe? Hol?}
 {263}{}{Jet, mi? Én csak kérdezni aka...}
 {264}{}{Figyu, én nem aka...}
-{270}{}{És pilóta barátom, ha Jetrõl van szó, Csipkés Jimmy J. a TE embered. Nálam kapható a legjobb anyag New Renóban, tiszta Jet, nem kamu Jet, a legbiztonságosabb Jet.}
+{270}{jimmy4}{És pilóta barátom, ha Jetrõl van szó, Csipkés Jimmy J. a TE embered. Nálam kapható a legjobb anyag New Renóban, tiszta Jet, nem kamu Jet, a legbiztonságosabb Jet.}
 {271}{}{Én nem tanul pilóta nem ért hozzá}
 {272}{}{Én kell menni...}
 {273}{}{Csipkés Jimmy J.? Hát volna egy két kérdé...}
 {274}{}{Nézd, engem nem érde...}
-{280}{}{A TÖBBI díler tojik a minõségre, de én... én szeretem megtartani a kuncsaftjaimat és szeretem, ha elégedettek. Én errõl vagyok híres... ez a Jimmy J. módszer.}
+{280}{jimmy5}{A TÖBBI díler tojik a minõségre, de én... én szeretem megtartani a kuncsaftjaimat és szeretem, ha elégedettek. Én errõl vagyok híres... ez a Jimmy J. módszer.}
 {281}{}{Én nem lenni elcse-szett pilóta te hazudol }
 {282}{}{ÉN MEGY ÉN MEGY HAGGYÁ MEN...}
 {283}{}{Hé, a... ööö... "Jimmy J. módszer" faszán hangzik, meg minden, viszont éppen errõl szeretnék feltenni né...}
@@ -71,7 +71,7 @@
 {342}{}{Nem, nem hiszem, Jimmy. Most akkor üzletelünk, vagy sem?}
 {343}{}{Nem, nem hiszem. Ide figyelj, akartam valamit kérdezni...}
 {344}{}{Nem, most mennem kell. Késõbb még összefutunk, Jimmy.}
-{360}{}{Ez az! Tudtam, hogy már láttalak valahol! A fenébe, miért nem ezzel kezdted? Jimmy mindjárt képben lett volna... Na, a jó életbe, mit tehetek érted?}
+{360}{jimmy13}{Ez az! Tudtam, hogy már láttalak valahol! A fenébe, miért nem ezzel kezdted? Jimmy mindjárt képben lett volna... Na, a jó életbe, mit tehetek érted?}
 {361}{}{Ööö... én elfelejte. Menek.}
 {363}{}{Ööö, egy kis Jetet szeretnék...}
 {364}{}{Hey, I wanted something else...}
@@ -85,16 +85,16 @@
 {388}{}{Ez aztán a NAGY DUMA! Na, Jimmy barátom, inkább kérdeznék még egy-két dolgot...}
 {389}{}{Jó duma. Na, figyelj... ha van egy kis Jeted, nekem van hozzá lovettám... akarsz üzletet?}
 {390}{}{Jó duma, viszont most mennem kell, Jimmy.}
-{400}{}{(A sebhelyére mutat.) Akkor szereztem, amikor egy NAGY darab brutálpedál fasz nekiesett a csajomnak, mert nem úgy nyúlt hozzá, ahogy õ elviseli.}
+{400}{jimmy15}{(A sebhelyére mutat.) Akkor szereztem, amikor egy NAGY darab brutálpedál fasz nekiesett a csajomnak, mert nem úgy nyúlt hozzá, ahogy õ elviseli.}
 {401}{}{Tényleg? Mi történt pontosan?}
 {402}{}{Komolyan? Ember, akik nõket vernek, megérdemlik, hogy lenyomják õket, mint a bélyeget!}
-{415}{}{(Verekedõ állást vesz fel.) Szóval felpakoltunk, erre elkezdett szurkálni a KÉSÉVEL! Nem volt nálam semmi, csak a puszta kezem. Aztán egy szerencsés vágást küldött, mielõtt... *PAFF* Levertem, mint vak a poharat!}
+{415}{jimmy16}{(Verekedõ állást vesz fel.) Szóval felpakoltunk, erre elkezdett szurkálni a KÉSÉVEL! Nem volt nálam semmi, csak a puszta kezem. Aztán egy szerencsés vágást küldött, mielõtt... *PAFF* Levertem, mint vak a poharat!}
 {416}{}{Csakugyan? Jules ezt úgy mesélte, hogy miközben jól belõtted magad, vadászkéssel akartál borotválkozni.}
 {417}{}{Komoly? Nem hiszem, hogy lett volna vér a pucámban úgy felpakolni, mint te. Ember, az a fazon meg is ÖLHETETT volna!}
 {418}{}{Ez aztán TÖRTÉNET a javából! Kérdezhetek még mást?...}
 {419}{}{Igen... na figyi, van egy kis fölös pénzem... nem akarsz bizniszelni?}
 {420}{}{Jó duma ez... olyan jó, hogy most mennem is kell.}
-{430}{}{Micsoda? Na, Jules szépen kinyalhatja a kis seggecskémet, és az is biztos, hogy az lenne az utolsó segg, amit még nem nyalt ki ebben a városban. Az a fickó szart se tud semmirõl! Még ahhoz sincs mersze, hogy egyenesen a pofámba mondja a hülyeségét. Majd te eldöntöd, kinek van igaza.}
+{430}{jimmy17}{Micsoda? Na, Jules szépen kinyalhatja a kis seggecskémet, és az is biztos, hogy az lenne az utolsó segg, amit még nem nyalt ki ebben a városban. Az a fickó szart se tud semmirõl! Még ahhoz sincs mersze, hogy egyenesen a pofámba mondja a hülyeségét. Majd te eldöntöd, kinek van igaza.}
 {431}{}{Igen, igen... na figyelj rám, neked van Jeted, nekem van dohányom... nem akarsz üzletelni?}
 {432}{}{Igen, igen... na figyelj, Jimmy, kérdeznék még ezt-azt...}
 {433}{}{Figyelj rám, Nagydumás, üzletelünk vagy egész nap a szószátyárkodásodat fogjuk hallgatni?}
@@ -104,7 +104,7 @@
 {446}{}{Egyszerûen csak azt tetted, ami jött belõled, nem igaz?}
 {447}{}{Ööö... inkább kérdeznék valami mást...}
 {448}{}{Mennem kell. Késõbb még találkozunk, Jimmy.}
-{455}{}{Igen... igen... láttam, hogy valami nem stimmel, és egyszerûen kellett csinálnom VALAMIT, érted? Nem tudtam volna karbatett kézzel ülni és nézni, mi történik...}
+{455}{jimmy19}{Igen... igen... láttam, hogy valami nem stimmel, és egyszerûen kellett csinálnom VALAMIT, érted? Nem tudtam volna karbatett kézzel ülni és nézni, mi történik...}
 {456}{}{Tökös gyerek vagy, Jimmy! A legtöbb ember leszegte volna a fejét, és eloldalgott volna.}
 {457}{}{Értem. Válaszolsz még egy-két kérdésemre?}
 {465}{jimmy20}{Én SZERETEM az embereket, azt viszont nem szeretem, ha valaki csak úgy brahiból kötözködik másokkal. Az parasztság.}
@@ -112,36 +112,36 @@
 {467}{}{Igazad van. Viszont hadd kérdezzek még egy s mást...}
 {475}{jimmy21}{A francba, pilóta! Tetszel nekem, nehogy már arra a vacak drótos, elektroncsöves ÜZLET képernyõre klikkelgess itt nekem!}
 {476}{}{Öö... oké... most akkor üzletelünk, vagy mi lesz?}
-{480}{}{Figyelj, ez egyáltalán nem tesz jót nekem, meg minden, nehogy már körbejárj és elmondd mindenkinek! Csak úgy barátilag hadd adjak neked egy kis Jetet. Amúgy pénzbe kerülne, de ez most Csipkés Jimmy J. ajándéka, oké?}
+{480}{jimmy22}{Figyelj, ez egyáltalán nem tesz jót nekem, meg minden, nehogy már körbejárj és elmondd mindenkinek! Csak úgy barátilag hadd adjak neked egy kis Jetet. Amúgy pénzbe kerülne, de ez most Csipkés Jimmy J. ajándéka, oké?}
 {481}{}{Köszi, Jimmy. Ránézhetek az árudra? Érdekelne, mid van még.}
 {482}{}{Köszi szépen. Viszont még feltennék néhány kérdést...}
 {483}{}{Akkor jó. Köszi, Jimmy.}
-{490}{}{Örülök, hogy megkérdezted, pilóta barátom, örülök. Nézz körül a többi díler háza táján, mindegyik másodkézbõl szerzi az anyagát, felvizezik meg össze-vissza szennyezik mindenféle szarral.}
+{490}{jimmy23}{Örülök, hogy megkérdezted, pilóta barátom, örülök. Nézz körül a többi díler háza táján, mindegyik másodkézbõl szerzi az anyagát, felvizezik meg össze-vissza szennyezik mindenféle szarral.}
 {491}{}{Viszont itt van a te általad árusított Jet...}
 {492}{}{Tulképpen jobb, ha elfelejted, amit kérdeztem. Térjünk át valami másra...}
-{500}{}{Régen egyenesen az istentõl, Myrontól szereztem, de a fickó lelépett... vagy megnyúvadt. Mostanában egyenesen a Mordino családtól szerzem be.}
-{501}{}{Hát RÉGEBBEN a jó öreg Myrontól szereztem, de a fickónak tele lett a töke és kiszállt az üzletbõl... nem igaz, Myron? Hah! Mostanában fõleg a Mordino családhoz rohangászok anyagért.}
+{500}{jimmy24}{Régen egyenesen az istentõl, Myrontól szereztem, de a fickó lelépett... vagy megnyúvadt. Mostanában egyenesen a Mordino családtól szerzem be.}
+{501}{jimmy25}{Hát RÉGEBBEN a jó öreg Myrontól szereztem, de a fickónak tele lett a töke és kiszállt az üzletbõl... nem igaz, Myron? Hah! Mostanában fõleg a Mordino családhoz rohangászok anyagért.}
 {502}{}{Érdekes. Inkább kérdezek mást...}
-{510}{}{Nekem kapcsolatom van a KÉSZÍTÕVEL, pilóta barátom. A Jetet egyenesen a vegyianyagok élõ istenétõl, az agytröszt Myrontól szerzem.}
+{510}{jimmy26}{Nekem kapcsolatom van a KÉSZÍTÕVEL, pilóta barátom. A Jetet egyenesen a vegyianyagok élõ istenétõl, az agytröszt Myrontól szerzem.}
 {511}{}{Ki az a Myron?}
 {512}{}{Érdekes. Inkább kérdezek mást...}
 {513}{}{Myron? Lehet találkozni ezzel a... földre szállt istennel?}
 {514}{}{Valóban? Akkor késõbb még biztos beugrom, és veszek tõled. Kösz, Jimmy.}
-{520}{}{Õ a Mordino család aranyifja. Õ KÉSZÍTETTE a Jetet. Ha valaki Csipkés Jimmytõl vásárol, olyan, mintha magától Myrontól venné. Ezért létezik az, hogy J-J-nek tiszta anyaga van. A LEGJOBB a városban.}
+{520}{jimmy27}{Õ a Mordino család aranyifja. Õ KÉSZÍTETTE a Jetet. Ha valaki Csipkés Jimmytõl vásárol, olyan, mintha magától Myrontól venné. Ezért létezik az, hogy J-J-nek tiszta anyaga van. A LEGJOBB a városban.}
 {521}{}{Jól hangzik, vásárolnék belõle.}
 {523}{}{Szerinted összefuthatnék ezzel a Myronnal?}
-{530}{}{Francokat! Mordinóék jobban lelakatolták a gyereket, mint egy New Reno-i szüzet. Nem létezik, hogy bárkit is a közelébe engedjenek, hallod-e!}
+{530}{jimmy28}{Francokat! Mordinóék jobban lelakatolták a gyereket, mint egy New Reno-i szüzet. Nem létezik, hogy bárkit is a közelébe engedjenek, hallod-e!}
 {531}{}{Veszem az adást. Szóval milyen biztonsági rendszer veszi körül ezt a srácot?}
 {532}{}{Tegyük azért hozzá, hogy azt hallottam, Myronnak van egy csomó prostituált... barátja. Hogyan lehetséges ez, ha annyira el van zárva?}
 {533}{}{Megértettem. Na, akkor most kérdezek valami mást...}
 {534}{}{Érdekes. Kösz az információt, Jimmy.}
-{540}{}{Õrök, õrök mindenütt. Még a soknál is több õr vigyáz rá. Ezenkívül a legszigorúbb renói elektronikus védelem veszi körül. Annyira jól õrzik, hogy még annak is örülhetsz, ha hallasz valakirõl, aki látta õt.}
+{540}{jimmy29}{Õrök, õrök mindenütt. Még a soknál is több õr vigyáz rá. Ezenkívül a legszigorúbb renói elektronikus védelem veszi körül. Annyira jól õrzik, hogy még annak is örülhetsz, ha hallasz valakirõl, aki látta õt.}
 {541}{}{Szóval jól õrzik a fickót... Mégis pontosan hol?}
 {543}{}{I see. Say, I had some other questions...}
-{550}{}{Egy bizonyos "Istálló"-ban tartják, észak felé, a város határain túl. Csak egyszer voltam ott, mégsem engedtek be a kapun, hiába dolgozom a családnak.}
+{550}{jimmy30}{Egy bizonyos "Istálló"-ban tartják, észak felé, a város határain túl. Csak egyszer voltam ott, mégsem engedtek be a kapun, hiába dolgozom a családnak.}
 {551}{}{Ugyan már, biztos van valami mód, hogy találkozzam vele!}
 {554}{}{Szóval Istálló? Észak felé a városon kívül... (gyorsan feljegyzem a PipBoyba a biztonság kedvéért) ...kösz a fülest, Jimmy.}
-{560}{}{A szart is kiüti belõlem, barátom. A srácnak árulok, és kb. száz évenként egyszer vagy kétszer látom. Nagy Jesus Mordino senkit nem enged a közelébe, aki nem családtag.}
+{560}{jimmy31}{A szart is kiüti belõlem, barátom. A srácnak árulok, és kb. száz évenként egyszer vagy kétszer látom. Nagy Jesus Mordino senkit nem enged a közelébe, aki nem családtag.}
 {561}{}{Rendben van, akkor hozzunk össze valami bizniszt.}
 {564}{}{Akkor rendben van... Köszönöm, Jimmy, most mennem kell.}
 {570}{jimmy32}{Hát ez... egy teljesen... más történet, pilóta barátom. Bizony ám.}
@@ -152,21 +152,21 @@
 {581}{}{Úgy érted, amiatt...?}
 {582}{}{Prostituáltakra gondolsz, nemde? Csak úgy puszta kiváncsiságból kérdezem, a Mordino család honnan szerzi be a prostijait és milyen alapon válogatja õket?}
 {584}{}{Értem. Kösz, Jimmy. Most lépnem kell.}
-{590}{}{Mordinóék személyesen szállítják a kurvákat az Istállóba, aztán õk is hozzák õket vissza onnan. Hehe... Myron még éppen csak tizenkilenc éves, de vagy húsz... igen, vagy húsz férfi hormonja szorult belé.}
+{590}{jimmy34}{Mordinóék személyesen szállítják a kurvákat az Istállóba, aztán õk is hozzák õket vissza onnan. Hehe... Myron még éppen csak tizenkilenc éves, de vagy húsz... igen, vagy húsz férfi hormonja szorult belé.}
 {592}{}{Érdekes dolgok ezek... Csak úgy puszta kiváncsiságból kérdezem, a Mordino család honnan szerzi be a prostijait és milyen alapon válogatja õket?}
-{600}{}{(Vállat von.) Úgy hallottam, az egyik Mordino gyerek rendszeresen jár a Cat's Paw szalonba, és mindig kiválaszt egyet Kitty kisasszony árujából Myron számára... (Jimmy hirtelen abbahagyja a beszédet. Rádsandít és összevonja a szemöldökét.) Na, várjunk csak...}
+{600}{jimmy35}{(Vállat von.) Úgy hallottam, az egyik Mordino gyerek rendszeresen jár a Cat's Paw szalonba, és mindig kiválaszt egyet Kitty kisasszony árujából Myron számára... (Jimmy hirtelen abbahagyja a beszédet. Rádsandít és összevonja a szemöldökét.) Na, várjunk csak...}
 {601}{}{Mi a gond?}
 {602}{}{Uh... nevermind. Say, I had some other questions...}
 {603}{}{Öö, hát köszi az információt, Jimmy.}
-{610}{}{Mi a francnak akarsz te ilyen baromságokat tudni? Van Jetem, ennyit éppen elég tudnod. Ne érdekeljen téged Myron, ne érdekeljen, mit vacsizik, vagy kit nyom meg, mielõtt ágyba bújik!}
-{611}{}{Miért akarsz te ilyen baromságokat tudni... (Megáll, aztán elmosolyogja magát és végigmér.) Aha, már értem a dörgést. Te egyenesen a Jet forrásához akarsz jutni, nem igaz, húgi?}
+{610}{jimmy36}{Mi a francnak akarsz te ilyen baromságokat tudni? Van Jetem, ennyit éppen elég tudnod. Ne érdekeljen téged Myron, ne érdekeljen, mit vacsizik, vagy kit nyom meg, mielõtt ágyba bújik!}
+{611}{jimmy37}{Miért akarsz te ilyen baromságokat tudni... (Megáll, aztán elmosolyogja magát és végigmér.) Aha, már értem a dörgést. Te egyenesen a Jet forrásához akarsz jutni, nem igaz, húgi?}
 {612}{}{Jelen pillanatban nem. Na, nézzük, mid van, Jimmy!}
 {613}{}{Felejtsd el akkor! Térjünk rá az üzletre...}
 {614}{}{Nevermind then. I had some other questions...}
 {615}{}{Akár... viszont kérdeznék még valami mást...}
 {616}{}{Nem, csak kiváncsiskodtam. Köszi, Jimmy, most dolgom van.}
 {617}{}{Akkor jó. Késõbb találkozunk, Jimmy, most indulnom kell.}
-{625}{}{Francba, én annyit mondok, hogy Jimmy szereti a vásárlóit boldognak és ÉLÕNEK látni. Vondd le a magad következtetését, pilóta barátom! Vajon fontosabb-e a levegõvétel, minthogy a következõ Jet vásárlóról legombolj néhány vasat?}
+{625}{jimmy38}{Francba, én annyit mondok, hogy Jimmy szereti a vásárlóit boldognak és ÉLÕNEK látni. Vondd le a magad következtetését, pilóta barátom! Vajon fontosabb-e a levegõvétel, minthogy a következõ Jet vásárlóról legombolj néhány vasat?}
 {626}{}{Megértettem. Jöhet az üzlet?}
 {627}{}{Tudsz valamit errõl az üres Jet-ampulláról?}
 {628}{}{Nem hinném, hogy a kölyök túllõtte volna magát. Szerintem megmérgezték.}
@@ -176,23 +176,23 @@
 {637}{}{Rendben, vedd úgy, mintha nem is mondtam volna. Akarsz üzletelni?}
 {638}{}{Figyelj, volna még néhány kérdésem hozzád...}
 {639}{}{Kösz a tippet, Jimmy. Most jobb, ha megyek...}
-{645}{}{BASZÓDJ MEG! Én TISZTA anyagot árulok! Ha tudni akarod, ki mérgezte meg a Wright gyereket, mész és kikérdezed szépen Renescót, vagy azt a pofátlan Jules-t, és majd megnézheted, mit mondanak!}
+{645}{jimmy40}{BASZÓDJ MEG! Én TISZTA anyagot árulok! Ha tudni akarod, ki mérgezte meg a Wright gyereket, mész és kikérdezed szépen Renescót, vagy azt a pofátlan Jules-t, és majd megnézheted, mit mondanak!}
 {646}{}{Oké, oké. Nyugi...}
 {648}{}{Rendben, rendben. Figyelj csak, volna még néhány kérdé...}
-{655}{}{Na, figyelj rám, de nagyon jól! Ha még egyszer meghallom, hogy kapcsolatba hozol a Wright kölyök halálával, én magam fogok róla gondoskodni, hogy megfelelõ nyughelyed legyen mellette a Golgotán.}
+{655}{jimmy41}{Na, figyelj rám, de nagyon jól! Ha még egyszer meghallom, hogy kapcsolatba hozol a Wright kölyök halálával, én magam fogok róla gondoskodni, hogy megfelelõ nyughelyed legyen mellette a Golgotán.}
 {656}{}{Renesco azt állította, hogy arzénnal dúsított Jetet árulsz.}
 {659}{}{Nem probléma. Figyelj csak, volna még egy-két futó kérdésem...}
 {660}{}{Szóval halott... Mint Richard?}
 {661}{}{Te ne fenyegess engem, fasszopó! Csak baszakodj még egy kicsit, és annyiszor megöllek, hogy Lázárnak hiszed majd magad!}
 {662}{}{Nyugi, Jimmy. Nem lesz nagydobra verve.}
 {663}{}{Nem jár el a szám, Jimmy. Most mennem kell, oké? Szépen elmegyek...}
-{675}{}{(Elveszi az ampullát és megtanulmányozza.) Nem, én... (megszagolja az üveg száját, és összevonja a szemöldökét.) A francbaaa! Ebbe a Jetbe radskorpió mérget raktak. Bárki is szippantott bele, nem hiszem, hogy sokáig élt utána... (Visszaadja az ampullát.)}
+{675}{jimmy42}{(Elveszi az ampullát és megtanulmányozza.) Nem, én... (megszagolja az üveg száját, és összevonja a szemöldökét.) A francbaaa! Ebbe a Jetbe radskorpió mérget raktak. Bárki is szippantott bele, nem hiszem, hogy sokáig élt utána... (Visszaadja az ampullát.)}
 {676}{}{Szóval mérgezett?}
 {677}{}{Feltehetnék még egy kérdést?}
 {678}{}{Értem. Köszi.}
 {685}{jimmy43}{Olyan mérgezett ez, mint a picsa! Ebben a városban vigyázni kell az ilyen szarral... Jimmy nem gyõzi eleget hangoztatni...}
 {686}{}{Van valami dunsztod róla, honnan származhat ez a vacak?}
-{695}{}{Nincs... idehallgass, nehogy elkezd terjeszteni, hogy ez az enyém... a helyedben én rákérdeznék erre Jules-nél és Renescónál... persze nem tõlem hallottad, oksa?}
+{695}{jimmy44}{Nincs... idehallgass, nehogy elkezd terjeszteni, hogy ez az enyém... a helyedben én rákérdeznék erre Jules-nél és Renescónál... persze nem tõlem hallottad, oksa?}
 {696}{}{Rendben. Lenne pár kérdésem.}
 {697}{}{Renesco és Jules? Rákérdezek náluk. Kösz a tippet.}
 {705}{jimmy45}{Hát nem kicsinkét lepõdtem meg rajta.}
@@ -201,7 +201,7 @@
 {708}{}{Értem, viszlát!}
 {715}{jimmy46}{Persze, hogy azt mondaná, mivel mindent tud a dologról!}
 {716}{}{Ezt hogy érted?}
-{725}{}{Fejtsem ki? Hát kifejtem... Jimmy szereti, ha a vásárlói elégedettek és ÉLNEK. Renesco nem tesz különbséget két ember közt, szóval... majd te levonod magadnak a saját következtetésedet.}
+{725}{jimmy47}{Fejtsem ki? Hát kifejtem... Jimmy szereti, ha a vásárlói elégedettek és ÉLNEK. Renesco nem tesz különbséget két ember közt, szóval... majd te levonod magadnak a saját következtetésedet.}
 {727}{}{Kösz a tippért, Jimmy. Most jobb, ha megyek.}
 {800}{}{Rájöttél, hogy Richard Wrightot megmérgezték.}
 {5200}{}{! Gyere akassz le J-J-rõl egy kis ajándék Jetet...}
@@ -211,3 +211,6 @@
 {5340}{}{ barátoddal?}
 {5341}{}{ családhoz.}
 {6281}{}{ fülébe mer' én nem lenni pilóta!}
+
+{2200}{jimmy62}{Hé! Gyere akassz le J-J-rõl egy kis ajándék Jetet...}
+{2201}{jimmy63}{Hé! Ha ünnepelni szeretnél egy kis Jettel, gyere válts szót Jimmy J-vel...}

@@ -31,10 +31,10 @@
 {248}{}{Nichts. Ich seh mich nur um.}
 {250}{STUL5}{(Scheucht dich mit der Hand weg.) Hau ab, du Sackgesicht. Verschwendest hier meine Zeit.}
 {251}{}{Bzzzzzzz-bzzzzzz}
-{260}{}{(Seufzt, sieht aus, als wolle er etwas sagen und schaut dich dann von oben bis unten an.) Kämpfst du eigentlich? Siehst ziemlich fit aus.}
+{260}{STUL6}{(Seufzt, sieht aus, als wolle er etwas sagen und schaut dich dann von oben bis unten an.) Kämpfst du eigentlich? Siehst ziemlich fit aus.}
 {261}{}{VIEL kämpfen. Gegen dich?}
 {262}{}{Ich nix hübsch. Männer mögen? Ich gern}
-{270}{}{Nein, nein...im RING meine ich! Du weißt, was ein Ring ist? (Zeigt auf den Boxring und macht Schlagbewegungen in die Luft.) Könnte dich sowas interessieren?}
+{270}{STUL7}{Nein, nein...im RING meine ich! Du weißt, was ein Ring ist? (Zeigt auf den Boxring und macht Schlagbewegungen in die Luft.) Könnte dich sowas interessieren?}
 {271}{}{(Hau dem Kleinen ins Gesicht und nimm ihm sein Geld fürs Mittagessen weg)}
 {272}{}{Mh-hmm}
 {273}{}{Krieg ich ein Eis, wenn ich kämpfe?}
@@ -43,16 +43,16 @@
 {280}{STUL8}{(Springt zurück.) He Mann, spar dir das für den Ring auf. Also was jetzt: Bist du drinnen oder draußen?}
 {281}{}{drinnen}
 {283}{}{draußen}
-{290}{}{(Lächelt.) Alles klar, wir sind im Geschäft. Ich heiß Stuart und die meisten Leute nennen mich Stuart Little, aber das ist nur, weil...ach was, DU musst nur wissen, dass ich in den wichtigen Dingen ganz groß bin. Haste den Namen verstanden, Idiot?}
+{290}{STUL9}{(Lächelt.) Alles klar, wir sind im Geschäft. Ich heiß Stuart und die meisten Leute nennen mich Stuart Little, aber das ist nur, weil...ach was, DU musst nur wissen, dass ich in den wichtigen Dingen ganz groß bin. Haste den Namen verstanden, Idiot?}
 {291}{}{Ich }
 {292}{}{Ich... äh... ich...}
 {293}{}{Ich Big Stu}
 {296}{}{[Wandere weiter auf der Suche nach Abenteuern]}
 {300}{STUL10}{Mei-äh-mi, hm? "Miami..." TOLL. FIND ICH TOLL. OK, dann wollen wir mal was kaputtschlagen.}
-{301}{}{(Runzelt die Stirn.) Klugscheißer, was? Hmmpf...in dieser Stadt kriegt man einfach keinen Respekt. (Zuckt die Achseln.) OK, dann wollen wir mal was kaputtschlagen.}
+{301}{STUL11}{(Runzelt die Stirn.) Klugscheißer, was? Hmmpf...in dieser Stadt kriegt man einfach keinen Respekt. (Zuckt die Achseln.) OK, dann wollen wir mal was kaputtschlagen.}
 {302}{}{, hm? Alles klar, }
 {305}{}{[Lauf weg und versteck dich]}
-{310}{}{(Bläst sich verärgert auf.) Jetzt hör mal zu: Nur weil ich nicht der "Durchschnittsgröße" entspreche, muss ich ja nicht alles nur aus zweiter Hand erleben.}
+{310}{STUL13}{(Bläst sich verärgert auf.) Jetzt hör mal zu: Nur weil ich nicht der "Durchschnittsgröße" entspreche, muss ich ja nicht alles nur aus zweiter Hand erleben.}
 {311}{}{Tatsächlich?}
 {320}{}{Geh mir bloß aus den Augen, Mistkerl. Keine Chance für dich in dieser Stadt. Jetzt hau ab!}
 {321}{}{Ich hätt's NIE mit dir riskieren sollen, so eine Riesenenttäuschung. Hau ab! Weg mit dir!}
@@ -95,7 +95,7 @@
 {374}{}{OK}
 {375}{}{Wollen erst ausruhen.}
 {376}{}{Nee}
-{380}{}{Also, ich will dich ja nicht zwingen, aber es hätte ein Superdeal werden können, direkt Richtung Himmel mit Jackpot in den Wolken...kannst ja wiederkommen, wenn du's dir anders überlegst. Du bist Gold wert, Kleiner.}
+{380}{STUL24}{Also, ich will dich ja nicht zwingen, aber es hätte ein Superdeal werden können, direkt Richtung Himmel mit Jackpot in den Wolken...kannst ja wiederkommen, wenn du's dir anders überlegst. Du bist Gold wert, Kleiner.}
 {390}{STUL25}{Alles klar! Dann mal los!}
 {391}{}{Folge ihm.}
 {400}{}{Was...du hast noch NIE von mir GEHÖRT? Stuart, Stuart Little! Wichtigster Manager in ganz Reno! }
@@ -122,34 +122,34 @@
 {435}{}{Ich bin beeeee-reit.}
 {436}{}{Gib mir noch 'ne Chance, Stuart. Ich KANN durchhalten! Los, komm...}
 {437}{}{Nichts. Seh mich nur um.}
-{440}{}{Du willst BOXEN? Tja...OK, ich will mal ganz offen sein, Kleiner. Du siehst mir nicht danach aus, als hättest du den richtigen Körperbau.}
-{441}{}{Du willst BOXEN? OK, jetzt hab ich dann auch wirklich alles gehört. Tja, die meisten Arbeitsplätze für Frauen in Reno sind eher...hmmm. Aber so wie's aussieht, wär das vielleicht auch nichts für dich.}
-{442}{}{Du willst BOXEN? OK, jetzt hab ich dann auch wirklich alles gehört. Also, ohne jetzt gemein sein zu wollen, Boxen ist so ein HÄSSLICHER Sport...und die Leute werden dabei auch immer hässlicher. Das wär in deinem Fall eine verdammte Schande.}
+{440}{STUL36}{Du willst BOXEN? Tja...OK, ich will mal ganz offen sein, Kleiner. Du siehst mir nicht danach aus, als hättest du den richtigen Körperbau.}
+{441}{STUL37}{Du willst BOXEN? OK, jetzt hab ich dann auch wirklich alles gehört. Tja, die meisten Arbeitsplätze für Frauen in Reno sind eher...hmmm. Aber so wie's aussieht, wär das vielleicht auch nichts für dich.}
+{442}{STUL38}{Du willst BOXEN? OK, jetzt hab ich dann auch wirklich alles gehört. Also, ohne jetzt gemein sein zu wollen, Boxen ist so ein HÄSSLICHER Sport...und die Leute werden dabei auch immer hässlicher. Das wär in deinem Fall eine verdammte Schande.}
 {444}{}{Gib mir nur eine Chance, dann vergesse ich auch den KLEINEN Lapsus von gerade eben.}
 {445}{}{Gib mir nur eine Chance, Stuart.}
 {446}{}{Ach was, vergiss doch diese Brahmin-Kacke. Ich hau ab.}
-{450}{}{Tut mir leid, Süße, das Risiko ist zu groß...wahrscheinlich würden sie dich nicht mal kämpfen lassen. Jetzt geh schön nach Hause, ja?}
+{450}{STUL39}{Tut mir leid, Süße, das Risiko ist zu groß...wahrscheinlich würden sie dich nicht mal kämpfen lassen. Jetzt geh schön nach Hause, ja?}
 {451}{STUL40}{Tut mir leid, Kleiner, das Risiko ist zu groß...das gäb ja ein Massaker. Jetzt geh schön nach Hause, ja?}
 {452}{}{Es gibt nicht viele Frauen im Boxring, Stuart und darauf will ich ja gerade hinaus. Du wärst der erste Manager, der eine Boxerin unter Vertrag hat. Die Leute würden in SCHAREN kommen, um sich das anzusehen.}
 {453}{}{Das ist es ja gerade, Stu...Ich darf doch Stu zu dir sagen?...Es wär wirklich ein MASSAKER. Überleg doch mal, wieviel Aufmerksamkeit das auf sich ziehen würde! Das ist doch, als ginge man zu einer Hinrichtung!}
 {454}{}{Ach, ist doch alles Brahmin-Mist. Ich hau ab.}
-{460}{}{Tut mir leid, Süße, das Risiko ist zu groß...wahrscheinlich würden sie dich nicht mal kämpfen lassen. Jetzt geh schön nach Hause, ja?}
+{460}{STUL39}{Tut mir leid, Süße, das Risiko ist zu groß...wahrscheinlich würden sie dich nicht mal kämpfen lassen. Jetzt geh schön nach Hause, ja?}
 {461}{STUL42}{Nee, tut mir leid, Kleiner. Das wär ja noch nicht mal ein spannendes Massaker. Und jetzt geh schön nach Hause, ja?}
 {462}{}{Klar ist das ein Risiko...aber weißt du, Stuart, ich könnte ja LEICHT BEKLEIDET in den Ring gehen. Da kämen vielleicht sogar mehr Leute als sonst...}
 {463}{}{Ach, ist doch alles Brahmin-Mist. Ich hau ab.}
-{470}{}{Hmmmmm...na gut, ich geb dir 'ne Chance...aber ich kann dir nichts versprechen. Wenn das schlecht fürs Geschäft ist, auch nur ein bisschen, dann fliegste raus. (Stemmt die Hände in die Hüften.) Mein Anteil ist die Hälfte der Gewinne und keine Streitereien.}
-{471}{}{Hmmmmm...na gut, ich geb dir 'ne Chance...aber ich kann dir nichts versprechen. Ich tu dir damit nämlich 'nen Gefallen, dass ich jemand völlig Unbekanntes manage. Mein Anteil ist die Hälfte der Gewinne und keine Streitereien.}
+{470}{STUL43}{Hmmmmm...na gut, ich geb dir 'ne Chance...aber ich kann dir nichts versprechen. Wenn das schlecht fürs Geschäft ist, auch nur ein bisschen, dann fliegste raus. (Stemmt die Hände in die Hüften.) Mein Anteil ist die Hälfte der Gewinne und keine Streitereien.}
+{471}{STUL44}{Hmmmmm...na gut, ich geb dir 'ne Chance...aber ich kann dir nichts versprechen. Ich tu dir damit nämlich 'nen Gefallen, dass ich jemand völlig Unbekanntes manage. Mein Anteil ist die Hälfte der Gewinne und keine Streitereien.}
 {472}{}{Fertig.}
 {473}{}{Fahr deinen Anteil auf 25% runter, dann sind wir im Geschäft.}
 {474}{}{Ach, ist doch alles Brahmin-Mist. Ich hau ab.}
-{480}{}{(Stuart legt die Stirn in noch tiefere Falten. Er sieht aus, als wolle er widersprechen, schüttelt dann aber mit einem fiesen Grinsen den Kopf.) Ist ja schon gut! Und da du mir jetzt noch meinen Lebensunterhalt zusammenstreichst, können wir ja mal übers Management reden.}
+{480}{STUL45}{(Stuart legt die Stirn in noch tiefere Falten. Er sieht aus, als wolle er widersprechen, schüttelt dann aber mit einem fiesen Grinsen den Kopf.) Ist ja schon gut! Und da du mir jetzt noch meinen Lebensunterhalt zusammenstreichst, können wir ja mal übers Management reden.}
 {481}{}{OK...}
 {490}{}{Na gut... (Stuart mustert dich.) Jetzt brauchste noch 'nen Namen, weißt schon, was Klangvolles. Muss sich hart anhören. Gemein. Wie z. B.}
 {500}{STUL46}{(Der Zwerg runzelt die Stirn.) Ist der nicht im Kampf gegen diesen Russen gestorben, schon lange her? Na wenn schon. Soll'n wir mal in den Ring?}
-{501}{}{(Der Zwerg grinst.) Sieht aus, als würdest du dich blendend mit dem "Beißer" verstehen. Beiß nur nicht zu viele Ohren ab. Also dann...soll'n wir mal in den Ring?}
+{501}{STUL47}{(Der Zwerg grinst.) Sieht aus, als würdest du dich blendend mit dem "Beißer" verstehen. Beiß nur nicht zu viele Ohren ab. Also dann...soll'n wir mal in den Ring?}
 {502}{STUL48}{(Der Zwerg grinst.) Siehst aber gar nicht russisch aus. Aber wenn du willst...soll'n wir mal in den Ring?}
 {503}{STUL49}{(Der Zwerg grinst.) "Schade drum", was? Na wenn schon...so lange DEINE Karriere sich weiterentwickelt. Soll'n wir dann mal in den Ring?}
-{504}{}{(Der Zwerg grinst.) Tigerauge, was? ...Heh-heh. Gefällt mir...da sitzt ganz schön was hinter. Soll'n wir mal in den Ring?}
+{504}{STUL50}{(Der Zwerg grinst.) Tigerauge, was? ...Heh-heh. Gefällt mir...da sitzt ganz schön was hinter. Soll'n wir mal in den Ring?}
 {505}{}{(Der Zwerg nickt.) }
 {506}{}{Na, dann los.}
 {510}{STUL52}{Gehandelt wird nicht. Fifty-fifty oder GAR NICHTS. Wenn dir das nicht passt, kannste ja gehen.}
@@ -164,21 +164,21 @@
 {531}{}{Äh...och, ziemlich viele Leute hier aus New Reno benehmen sich, als wären sie aus dem Zirkus und da dachte ich...}
 {540}{STUL56}{DU hast gedacht, weil ich von kleinem Wuchs bin, läg meine einzige Karrieremöglichkeit auf den "Brettern, die die Welt bedeuten".}
 {541}{}{Äh... nun, also...}
-{550}{}{Du hat mich nur EINMAL kurz angeschaut und wolltest gleich mein ganzes Leben beurteilen können. Du wärst nie darauf gekommen, dass jemand mit meiner Größe sich einen Namen im *Boxmanagement* machen könnte.}
+{550}{STUL57}{Du hat mich nur EINMAL kurz angeschaut und wolltest gleich mein ganzes Leben beurteilen können. Du wärst nie darauf gekommen, dass jemand mit meiner Größe sich einen Namen im *Boxmanagement* machen könnte.}
 {551}{}{Tut mir leid, ich wollte dich nicht beleidigen.}
-{560}{}{Warum sollte ich beleidigt sein? Nur weil jeder in diesem Spiel gewohnheitsmäßig Blitzurteile über andere Nicht-Spieler-Figuren zu fällen scheint, die sich nur auf deren äußere Erscheinung stützen?}
+{560}{STUL58}{Warum sollte ich beleidigt sein? Nur weil jeder in diesem Spiel gewohnheitsmäßig Blitzurteile über andere Nicht-Spieler-Figuren zu fällen scheint, die sich nur auf deren äußere Erscheinung stützen?}
 {561}{}{Na, also ich weiß nicht, was daran ein BLITZURTEIL war...}
 {570}{STUL59}{Na, das hab ich ja mit dir zum Beispiel auch gemacht.}
 {571}{}{Ach?}
-{580}{}{(Sieht dich mitleidig an.) Aber siehst du denn nicht die TRAGÖDIE dahinter? Ich habe dich soeben fälschlich auf eine stereotype Karikatur reduziert, auf ein allgemeines Fallout-Modell, anstatt dich als einzigartige Spielfigur anzuerkennen.}
+{580}{STUL60}{(Sieht dich mitleidig an.) Aber siehst du denn nicht die TRAGÖDIE dahinter? Ich habe dich soeben fälschlich auf eine stereotype Karikatur reduziert, auf ein allgemeines Fallout-Modell, anstatt dich als einzigartige Spielfigur anzuerkennen.}
 {581}{}{Äh, aber Stuart, Ich BIN eine typische Heldenfigur. Ich bin sogar die Spielerfigur in diesem Spiel.}
-{590}{}{Nicht alle Frauen stehen auf breitschultrige und übertrainierte männliche Charaktervorbilder. Du wärst überrascht, wie viele Frauen meine Größe verdammt VERLOCKEND finden.}
+{590}{STUL61}{Nicht alle Frauen stehen auf breitschultrige und übertrainierte männliche Charaktervorbilder. Du wärst überrascht, wie viele Frauen meine Größe verdammt VERLOCKEND finden.}
 {591}{}{Und du wärst überrascht, für wie viele Männer das ebenfalls gilt.}
-{600}{}{Ich hab jetzt deine lächerlich überdimensionierten Muskelpakete, deine äußerst wagemutige Möchtegern-Mad-Maxx-Show und deine einfallslose Punkteverteilung lange genug beobachtet, um dich als größenwahnsinnigen Wicht einstufen zu können.}
-{601}{}{Ich hab jetzt deine übermäßig getunten Brüste, dein lächerliches Gehüpfe beim Gehen und deine einfallslose Punkteverteilung lange genug beobachtet, um dich als größenwahnsinniges Laura-Kroft-Imitat einzustufen.}
+{600}{STUL62}{Ich hab jetzt deine lächerlich überdimensionierten Muskelpakete, deine äußerst wagemutige Möchtegern-Mad-Maxx-Show und deine einfallslose Punkteverteilung lange genug beobachtet, um dich als größenwahnsinnigen Wicht einstufen zu können.}
+{601}{STUL63}{Ich hab jetzt deine übermäßig getunten Brüste, dein lächerliches Gehüpfe beim Gehen und deine einfallslose Punkteverteilung lange genug beobachtet, um dich als größenwahnsinniges Laura-Kroft-Imitat einzustufen.}
 {602}{}{Ich...}
-{610}{}{Du bist doch nichts weiter als eine typische 'männliche RPG-Heldenfigur', eine von VIELEN dieser Art, die diese Welt zu bevölkern scheinen.}
-{611}{}{Du bist doch nichts weiter als eine typische 'weibliche RPG-Heldinnenfigur,' eine von VIELEN dieser Art, die diese Welt zu bevölkern scheinen.}
+{610}{STUL64}{Du bist doch nichts weiter als eine typische 'männliche RPG-Heldenfigur', eine von VIELEN dieser Art, die diese Welt zu bevölkern scheinen.}
+{611}{STUL65}{Du bist doch nichts weiter als eine typische 'weibliche RPG-Heldinnenfigur,' eine von VIELEN dieser Art, die diese Welt zu bevölkern scheinen.}
 {612}{}{Also...}
 {1302}{}{ dann wollen wir mal was kaputtschlagen.}
 {1322}{}{ NIX SCHEISSTYP TÖTEN DICH TÖTEN DICH TÖ--}
@@ -193,3 +193,18 @@
 {2490}{}{ der Schläger, sowas, weißte.}
 {2505}{}{...nicht schlecht, gar nicht schlecht. Passt gut. (Nickt zum Ring hin.) Soll'n wir dann mal in den Ring? Bereit?}
 {3422}{}{. }
+
+{7700}{STUL1}{Na gut... (Stuart mustert dich.) Jetzt brauchste noch 'nen Namen, weißt schon, was Klangvolles. Muss sich hart anhören. Gemein. Wie z. B. der Hurrikan, der Schläger, sowas, weißte.}
+{7701}{STUL2}{(Der Zwerg beobachtet dich, während du auf ihn zugehst, und nimmt den Zahnstocher aus dem Mund.) Heh, was willst DU denn, Kerl?}
+{7702}{STUL3}{(Der Zwerg beobachtet dich, während du auf ihn zugehst, und nimmt den Zahnstocher aus dem Mund.) Was kann ich für dich tun, Süße?}
+{7703}{STUL4}{(Der Zwerg beobachtet dich, während du auf ihn zugehst, und nimmt den Zahnstocher aus dem Mund.) He, hallo du Held. Was kann ich für dich tun?}
+{7705}{STUL14}{(Stuart sieht dich angeekelt an, als du aus dem Ring getragen wirst.) Geh mir bloß aus den Augen, Mistkerl. Keine Chance für dich in dieser Stadt. Jetzt hau ab!}
+{7706}{STUL15}{(Stuart sieht dich angeekelt an, als du aus dem Ring getragen wirst.) Ich hätt's NIE mit dir riskieren sollen, so eine Riesenenttäuschung. Hau ab! Weg mit dir!}
+{7707}{STUL16}{(Wird rot.) Was, der Beißer hat dir die Ohren abgebissen, Junge?! Ich hab gesagt, du sollst abhauen! Jetzt mach schon!}
+{7708}{STUL17}{(Wird rot.) Was, der Beißer hat dir die Ohren abgebissen, Kleine?! Ich hab gesagt, du sollst abhauen! Jetzt mach schon!}
+{7709}{STUL18}{Stuart wird rot, sieht aus, als wolle er losschreien und wird dann ganz ruhig.) Ach, OK. (Noch eine Chance. Ich krieg 75% und darüber wird nicht verhandelt. Bau noch mal Mist und du bist raus hier.}
+{7710}{STUL19}{Stuart wird rot, sieht aus, als wolle er losschreien und wird dann ganz ruhig.) Ach, OK. (Noch eine Chance. Ich krieg immer noch 75% und darüber wird nicht verhandelt. Bau noch mal Mist und du bist raus hier.}
+{7712}{STUL22}{(Der Zwerg lächelt unbehaglich.) Also, ich kann dir schon was Leckeres besorgen, Mann...aber das wär dann eher was wie Dirnen oder Jet...mehr läuft leider nicht. Was ist, willst du jetzt kämpfen oder nicht?}
+{7713}{STUL23}{(Der Zwerg lächelt unbehaglich.) Also, ich kann dir schon was Leckeres besorgen, Kleine...aber das wär dann eher was wie Callboys oder Jet...mehr läuft leider nicht. Was ist, willst du jetzt kämpfen oder nicht?}
+{7714}{STUL26}{Was...du hast noch NIE von mir GEHÖRT? Stuart, Stuart Little! Wichtigster Manager in ganz Reno! Da war aber jemand nicht nett zu dir, dass er dir nicht von mir erzählt hat, Mann. (Steckt den Zahnstocher wieder in den Mund und kaut darauf herum.) Hast du auch 'n Namen?}
+{7717}{STUL29}{Was...du hast noch NIE von mir GEHÖRT? Stuart, Stuart Little! Wichtigster Manager in ganz Reno! Da war aber jemand nicht nett zu dir, dass er dir nicht von mir erzählt hat, Süße. (Sieht dich von oben bis unten an.) Haste auch 'n Namen zu diesen Beinen da?}

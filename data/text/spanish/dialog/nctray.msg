@@ -64,7 +64,7 @@
 {331}{}{El tiempo hace tic tac, tic tac, tic tac… hacia el futuuuuro}
 {333}{}{Se supone que si puedes capturar perros, puedes hacer lo que quieras con ellos. Adiós.}
 {334}{}{El hecho de que practiques sexo con perros no me sorprende. Adiós.}
-{340}{}{¿El Highwayman de fuera? Es ADECUADO de cojones que te guste su aspecto. Es una preciosa máquina, una reciente ac-quisición… estamos a punto
+{340}{tray10}{¿El Highwayman de fuera? Es ADECUADO de cojones que te guste su aspecto. Es una preciosa máquina, una reciente ac-quisición… estamos a punto
  de arreglarlo, hacerle algunos ajustes, y vendérselo al viejo Bishop.}
 {341}{}{¿"Ajustes?" ¿Qué tipo de ajustes?}
 {342}{}{¿Vendérselo a BISHOP? Oye, idiota...Bishop está mu... er, quiero decir, puedo igualar la oferta de Bishop.}
@@ -72,14 +72,14 @@
 {344}{}{Qué coincidencia. Soy el lugarteniente de Bishop, }
 {346}{}{En realidad, no le vas a vender ese coche a nadie. Es mío.}
 {347}{}{Parece un buen trato. Nos vemos más tarde.}
-{360}{}{Darle vidilla al motor, limpiar el interior, poner una cuerda metálica alrededor de la placa de matrícula... y mandar a hacer puñetas algo de porquería
+{360}{tray11}{Darle vidilla al motor, limpiar el interior, poner una cuerda metálica alrededor de la placa de matrícula... y mandar a hacer puñetas algo de porquería
  del maletero, para hacer espacio. Al acabar, será digno de un buen montón de fichas del señor Bishop.}
 {361}{}{¿Vendérselo a Bishop? Diablos, puedo igualar la oferta de Bishop e incluso superarla un poco.}
 {362}{}{Qué coincidencia. Soy uno de los lugartenientes de Bishop. }
 {365}{}{Suena bien. Entonces nos vemos más tarde.}
-{375}{}{¿Vas a igualar la oferta de BISHOP? Eso es un montón de pasta, amigo. Un MONTÓN de fichas. Además, él es uno de los hombres más importantes de
+{375}{tray12}{¿Vas a igualar la oferta de BISHOP? Eso es un montón de pasta, amigo. Un MONTÓN de fichas. Además, él es uno de los hombres más importantes de
  Reno, ¿sabes? Le entregaré esta máquina, y habrá… beneficios ALTERNATIVOS.}
-{376}{}{¿Vas a igualar la oferta de BISHOP? Eso es un montón de pasta, chica. Un MONTÓN de fichas. Además, él es uno de los hombres más importantes de
+{376}{tray13}{¿Vas a igualar la oferta de BISHOP? Eso es un montón de pasta, chica. Un MONTÓN de fichas. Además, él es uno de los hombres más importantes de
  Reno, y¿sabes? Le entregaré esta máquina, y habrá… beneficios ALTERNATIVOS.}
 {377}{tray14}{Estoy escuchando...}
 {378}{}{¿1.000 fichas te harán cambiar de opinión?}
@@ -96,7 +96,7 @@
 {399}{}{Verás, no puedo hacerte una oferta ahora mismo, pero en cuanto reúna las fichas…}
 {401}{}{No, pero tu vida lo es. Te dejaré de una pieza si me devuelves MI coche ahora mismo.}
 {402}{}{Ahora mismo no tengo tiempo para esto. Adiós.}
-{420}{}{No, ya tengo un perro al que darle un hueso, y no quiero tener una perrera. A juzgar por tu pinta, no
+{420}{tray17}{No, ya tengo un perro al que darle un hueso, y no quiero tener una perrera. A juzgar por tu pinta, no
  tienes nada que merezca mi tiempo.}
 {421}{}{Tú te lo pierdes. Veamos entonces lo que tienes a la venta.}
 {422}{}{¿Sabes qué? Estoy HARTO de escucharte a ti y a tus gilipolleces. Voy a cortarte en tantos pedazos que vas a poder
@@ -111,7 +111,7 @@
 {457}{}{Que le jodan a la negociación entonces. Devuélveme MI coche, ahora mismo. O si no...}
 {458}{}{He cambiado de opinión. Creo que en vez de eso, me limitaré a matarte.}
 {459}{}{Olvídalo. Me marcho.}
-{470}{}{Oye, ¿por qué me haces perder el tiempo? Si no tienes las fichas, entonces no tienes nada que negociar aquí. Tengo mejores
+{470}{tray20}{Oye, ¿por qué me haces perder el tiempo? Si no tienes las fichas, entonces no tienes nada que negociar aquí. Tengo mejores
  cosas que hacer que hablar con tu arruinado trasero.}
 {471}{}{Lo único que está arruinada aquí es tu vida. Te dejaré de una pieza si me devuelves MI coche ahora mismo.}
 {472}{}{Verás, esa fue tu última oportunidad. Ahora voy a tener que MATARTE.}
@@ -135,19 +135,19 @@
 {520}{tray25}{Sí, eso es lo que PENSABA. Será mejor que te largues antes de que tu mamá se preocupe por ti.}
 {521}{}{No, en realidad es TU mamá la que se preocupa si no estoy yo para satisfacerla.}
 {522}{}{Lo dejas correr y te vas en silencio.}
-{530}{}{Muy bien entonces. Cerramos el trato. (Comprueba el dinero con rapidez, y se lo guarda en el bolsillo). El Highwayman es todo tuyo. La batería está
+{530}{tray26}{Muy bien entonces. Cerramos el trato. (Comprueba el dinero con rapidez, y se lo guarda en el bolsillo). El Highwayman es todo tuyo. La batería está
  seca, desde luego, y no tiene ninguno de los serv-vicios que le iba a añadir…}
 {531}{}{¿De qué servicios estás hablando?}
 {532}{}{Estoy cansado de darle vueltas a esta gilipollez. Traga plomo, chatarrero...}
 {533}{}{Oh, pero ya me has dado TANTO… me largo de aquí.}
-{540}{}{(T-Ray se seca el sudor del cuerpo). Maldición, mujer. De acuerdo entonces, el Highwayman es todo tuyo. No tendrá ninguno
+{540}{tray27}{(T-Ray se seca el sudor del cuerpo). Maldición, mujer. De acuerdo entonces, el Highwayman es todo tuyo. No tendrá ninguno
  de los ser-vicios especiales que le iba a añadir…}
 {541}{}{*Huff-huff* ¿De qué servicios…*huff-huff*… estás hablando?}
 {542}{}{Estoy cansada de estas… *huff-*huff*… gilipolleces. Traga… *wheeze*… plomo, chatarrero...}
 {543}{}{Yo…*huff-huff*… he recuperado mi coche, y no…*huff-huff*… quiero que me vuelvas a tocar. Me… largo de aquí.}
-{550}{}{Desde luego. Puedo mejorar el cargador de baterías, darle vidilla al motor, limpiar un poco el interior, pulirlo, poner
+{550}{tray28}{Desde luego. Puedo mejorar el cargador de baterías, darle vidilla al motor, limpiar un poco el interior, pulirlo, poner
  una cuerda metálica alrededor de la placa de matrícula... y mandar a hacer puñetas algo de porquería del maletero, para hacer espacio. 500 fichas.}
-{551}{}{Ya sabes, mejorar el cargador de baterías, darle vidilla al motor, limpiar un poco el interior, pulirlo, poner una cuerda
+{551}{tray29}{Ya sabes, mejorar el cargador de baterías, darle vidilla al motor, limpiar un poco el interior, pulirlo, poner una cuerda
  metálica alrededor de la placa de matrícula... y mandar a hacer puñetas algo de porquería del maletero, para hacer espacio. ¿Algo de eso te interesa?
  Sólo 500 fichas.}
 {552}{}{Por supuesto. Aquí están las 500 fichas.}
@@ -165,7 +165,7 @@
 {616}{}{En realidad, ahora mismo necesito unas baterías.}
 {617}{}{Podría tener unas baterías, ¿pero sabes qué? No me apetece pagarlas con fichas… ¿estarías interesado en… OTRA COSA?}
 {619}{}{De acuerdo entonces. Nos vemos más tarde.}
-{630}{}{(Se encoge de hombros). Los siento, ahora mismo no nos quedan… vuelve en una o dos semanas, quizá hayamos conseguido alguna.
+{630}{tray33}{(Se encoge de hombros). Los siento, ahora mismo no nos quedan… vuelve en una o dos semanas, quizá hayamos conseguido alguna.
  Aunque, por supuesto… podríamos hacer 'negocios' DE TODOS MODOS…}
 {631}{}{De acuerdo.}
 {632}{}{Lo siento, sólo cuando se TRATE de negocios. Nos vemos, T-Ray.}
@@ -173,11 +173,11 @@
 {641}{tray35}{Espera...}
 {642}{}{Venga, necesito una carga, y sólo TU dulce amor me la va a dar.}
 {643}{}{Entonces no importa. Tú en tu línea.}
-{650}{}{No, ya tengo un perro al que darle un hueso, y no quiero tener una perrera. A juzgar por tu pinta, no tienes
+{650}{tray36}{No, ya tengo un perro al que darle un hueso, y no quiero tener una perrera. A juzgar por tu pinta, no tienes
  nada que merezca mi tiempo. 500 fichas es lo que te va a costar poner a punto el Highwayman.}
 {651}{}{Está bien. Aquí están las 500 fichas.}
 {653}{}{¿Sabes qué? Estoy HARTO de escuchar tus gilipolleces. Te voy a sacrificar.}
-{660}{}{(Te detiene antes de que te alejes). Espera un momento, mujer. No he dicho que no TENGA un poco de dulce amor para ti.
+{660}{tray37}{(Te detiene antes de que te alejes). Espera un momento, mujer. No he dicho que no TENGA un poco de dulce amor para ti.
  Pongamos manos a la obra.}
 {661}{tray38}{(Te mira de arriba abajo). Un hombre hace lo que tiene que hacer. Pongamos manos a la obra.}
 {662}{}{Pongamos manos a la "obra".}
@@ -191,13 +191,13 @@
 {691}{tray44}{¿Quieres hacerlo OTRA VEZ? ¡Maldición, mujer! ¿Tus piernas NUNCA cierran?}
 {692}{tray45}{Bueno...}
 {693}{}{Venga, necesito una reparación, y sólo TU dulce amor me la va a proporcionar.}
-{710}{}{(Te estudia con el ceño fruncido). Ya, claro que sí. Conozco a TODOS los lugartenientes de Bishop, y tú no eres uno de ellos.
+{710}{tray46}{(Te estudia con el ceño fruncido). Ya, claro que sí. Conozco a TODOS los lugartenientes de Bishop, y tú no eres uno de ellos.
  (Señala la puerta). Lárgate de aquí antes de que me cabree.}
 {711}{}{SOY uno de los lugartenientes de Bishop. ¿Hacemos un trato o qué?}
 {712}{}{Ya me voy, ya me voy...}
 {720}{tray47}{(Se burla). Sí, vamos a negociar pero bien. Espero que no tengas una familia que te vaya a echar de menos…}
 {721}{}{Espero por tu bien que tengas una familia que pueda juntar todos tus restos.}
-{730}{}{(Te estudia). ¡¿Eres uno de los lugartenientes de Bishop?! Venga ya… si así fuera, serías un poco más alto, un poco
+{730}{tray48}{(Te estudia). ¡¿Eres uno de los lugartenientes de Bishop?! Venga ya… si así fuera, serías un poco más alto, un poco
  más… (parece escéptico)… duro.}
 {731}{}{(Te estudia) ¡¿Eres }
 {732}{}{Estoy diciendo la verdad. ¿Me estás cuestionando?}
@@ -207,13 +207,13 @@
 {745}{tray50}{(Levanta las manos como si se rindiera). No, no, sólo jugaba contigo.}
 {746}{}{Hablemos acerca del coche del señor Bishop.}
 {747}{}{Será mejor que la próxima vez tengas cuidado. Me largo de aquí.}
-{755}{}{Vale, vaaaale… este es el trato: puedo instalarle todas las mejoras, engalanarlo, y entregárselo al señor Bishop pronto.
+{755}{tray51}{Vale, vaaaale… este es el trato: puedo instalarle todas las mejoras, engalanarlo, y entregárselo al señor Bishop pronto.
  El precio… (se encoge de hombros y sonríe)… la pregunta es: ¿cómo PUEDE uno ponerle precio a un Highwayman como este?}
 {756}{}{Continúa.}
 {757}{}{No tengo TIEMPO para tus gilipolleces. ¿Cuál es el resumen?}
 {758}{}{Tienes razón. No puedes. Me llevaré el coche conmigo, y el señor Bishop te permitirá seguir con tus operaciones aquí.}
 {759}{}{No tengo tiempo para esto. Me largo de aquí.}
-{770}{}{En mi opinión, este Highwayman… muy probablemente el último de su clase que siga operativo… vale AL MENOS 3.000 fichas… ¿pero
+{770}{tray52}{En mi opinión, este Highwayman… muy probablemente el último de su clase que siga operativo… vale AL MENOS 3.000 fichas… ¿pero
  sabes qué? (guiña un ojo). Estoy dispuesto a desprenderme de esta hermosa máquina por 2.700 fichas considerando la situación. Por supuesto, tendríamos que
  hablar de beneficios COLATERALES: privilegios en el club, admisión gratuita a la ca-casa…}
 {771}{}{¿2.700? Hecho. Aquí están.}
@@ -221,7 +221,7 @@
 {773}{}{¿2.700? No, no… el señor Bishop se lo quedará por 900 fichas.}
 {774}{}{Tengo una contraoferta. Me llevaré el coche sin pagar, y el señor Bishop te permitirá continuar operando aquí.}
 {775}{}{Hablaré con el señor Bishop y le daré tu contestación.}
-{780}{}{(T-Ray parpadea, y luego sonríe ampliamente cuando le entregas las fichas). Bien, me encantan los tratos que terminan rápida y
+{780}{tray53}{(T-Ray parpadea, y luego sonríe ampliamente cuando le entregas las fichas). Bien, me encantan los tratos que terminan rápida y
  fácilmente; ha sido un placer negociar contigo, un placer sin duda… y ahora, acerca de esos beneficios colaterales…?}
 {781}{}{Tendrás que discutirlo con el señor Bishop. Quien tiene una última petición: baterías gratis de tu tienda.
  Yo seré el mensajero de esos pedidos.}
@@ -250,7 +250,7 @@
 {834}{}{Se lo llevaré al señor Bishop. Oh… él tiene una última petición: querría baterías gratuitas de tu tienda.
  Yo seré el mensajero de esos pedidos.}
 {835}{}{Estoy seguro de que algo has hecho. A él no le gustas mucho. Un placer hacer negocios contigo.}
-{845}{}{¡No, no, nada de eso…! El señor Bishop y yo tenemos el mismo punto de vista sobre esto, no hay problema. Él me ha tratado bien, y tú
+{845}{tray60}{¡No, no, nada de eso…! El señor Bishop y yo tenemos el mismo punto de vista sobre esto, no hay problema. Él me ha tratado bien, y tú
  le dirás eso, ¿verdad? Pero… eh… ¿qué pasa con esos beneficios colaterales que he mencionado…?}
 {846}{}{Tendrás que discutirlo con el señor Bishop. Quien tiene una última petición: baterías gratis de tu
  tienda. Yo seré el mensajero de esos pedidos.}
@@ -270,7 +270,7 @@
 {906}{}{¿Podría echar un vistazo a tu mercancía?}
 {907}{}{Bien, realmente querría una, pero no puedo pagarla. ¿Hay… alguna otra cosa con la que pudiera pagarte?}
 {909}{}{Sólo lo comprobaba. Ya nos veremos.}
-{915}{}{¡Placas gravitatorias! Estas bellezas te permitirán VOLAR por el Yermo, y tienen un chip de energía reciclable, así que
+{915}{tray66}{¡Placas gravitatorias! Estas bellezas te permitirán VOLAR por el Yermo, y tienen un chip de energía reciclable, así que
  apenas gastan nada. ¿Cómo lo ves? ¿Las quieres?}
 {916}{}{Lo veo me lo llevo.}
 {918}{}{Suena bien. Me las llevaré.}
@@ -295,3 +295,18 @@
 {5731}{}{?! Había oído que }
 {5733}{}{. ¿Me estás cuestionando?}
 {6731}{}{ era un poco más alto, un poco más… (parece escéptico)… duro.}
+
+{2020}{tray15}{Amigo, esa cantidad no sirve ni para propinas, así que mucho menos para que cambie de opinión. Debes creer que los coches son baratos.}
+{2021}{tray16}{Chica, esa cantidad no sirve ni para propinas, así que mucho menos para que cambie de opinión. Debes creer que los coches son baratos.}
+{2022}{tray21}{¿TU coche? Amigo, ni siquiera sabes de qué demonios estás hablando. Ese Highwayman era chatarra, estaba por ahí tirado, ¿y sabes qué? Ahora es nuestro. Por supuesto, si tienes un PROBLEMA con eso, podríamos resolverlo aquí y ahora}
+{2023}{tray22}{¿TU coche? Mujer, ni siquiera sabes de qué demonios estás hablando. Ese Highwayman era chatarra, estaba por ahí tirado, ¿y sabes qué? Ahora es nuestro. Por supuesto, si tienes un PROBLEMA con eso, podríamos resolverlo aquí y ahora}
+{2024}{tray23}{¡Eh, espera un momento! *¿Montón de mierda? ¿Huele como un gecko*? Amigo, ¿qué clase de Jet te has tomado? Esto es un HIGHWAYMAN. No sólo corre, sino que cuando acabe de arreglarlo, va a ronronear como una mujer debajo de mí.}
+{2025}{tray24}{¡Eh, espera un momento! *¿Montón de mierda? ¿Huele como un gecko*? Mujer, ¿qué clase de Jet te has tomado? Esto es un HIGHWAYMAN. No sólo corre, sino que cuando acabe de arreglarlo, va a ronronear como una mujer debajo de mí.}
+{2026}{tray40}{¡Caramba! ¡El gran héroe vuelve por los dominios de T-Ray! Bienvenido, bienvenido Oye tengo algo que te podría interesar para el coche SI aún lo tienes.}
+{2027}{tray42}{Oye, corazón. ¿Vuelves a relajarte con Ray después de haberle pateado el culo al mundo? Oye tengo algo que te podría interesar para el coche SI aún lo tienes.}
+{2029}{tray54}{Hombre, esa cantidad no sirve ni para propinas! ¡¿Qué pasa, que Bishop se cree que los coches son BARATOS?!}
+{2030}{tray55}{Mujer, esa cantidad no sirve ni para propinas! ¡¿Qué pasa, que Bishop se cree que los coches son BARATOS?!}
+{2031}{tray56}{Novecien amigo, ¡¿estás de broma?! ¡Déjate de gilipolleces! Esto es un HIGHWAYMAN. No se fabricarán en ninguna parte NUNCA MÁS, ¿vale? Hay OTRAS Familias que estarán dispuestas a pagar por él si ese tacaño bastardo de Bishop no quiere}
+{2032}{tray57}{Novecien mujer, ¡¿estás de broma?! ¡Déjate de gilipolleces! Esto es un HIGHWAYMAN. No se fabricarán en ninguna parte NUNCA MÁS, ¿vale? Hay OTRAS Familias que estarán dispuestas a pagar por él si ese tacaño bastardo de Bishop no quiere}
+{2033}{tray58}{(T-Ray se queda helado. Por un segundo te parece que va a atacarte, pero luego se relaja). Amigo, ese es un trato injusto. ¿Qué le he hecho a Bishop para merecer esto? ¿Eh?}
+{2034}{tray59}{(T-Ray se queda helado. Por un segundo te parece que va a atacarte, pero luego se relaja). Chica, ese es un trato injusto. ¿Qué le he hecho a Bishop para merecer esto? ¿Eh?}

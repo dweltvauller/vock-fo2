@@ -1,6 +1,6 @@
 {100}{}{Vedi un uomo che indossa un'armatura di metallo.}
 {101}{}{Vedi Kaga.}
-{102}{}{Gia'... e' Kaga il non-cosi-Grande. Ha un'armatura di metallo e vuole ammazzarti.}
+{102}{}{Gia'... e' Kaga il non-cosi'-Grande. Ha un'armatura di metallo e vuole ammazzarti.}
 {103}{kaga24}{Ancora tu!}
 {104}{kaga25}{Mi sto stufando dei nostri continui incontri.}
 {105}{kaga26}{Prescelto - hmph!}
@@ -10,13 +10,13 @@
 {109}{kaga30}{Inizia a diventare una brutta abitudine.}
 {110}{kaga31}{Kaga ha bisogno di allenarsi un po' di piu'.}
 {111}{kaga32}{Kaga tornera'.}
-{120}{}{So we meet again, Kaga.}
-{150}{kaga1}{[A tall and powerfully built warrior stands before you, his eyes blaze with hatred as he looks you over.] So, they cast out Kaga, then deem YOU the Chosen One? Ha! You think being the grandchild of the Vault Dweller makes you special?! You think you are better than I, Kaga the Great?!}
-{151}{}{Well, I AM the Chosen One, aren't I?}
-{152}{}{Hey now, hold on a second. I never said I was better than you.}
-{160}{kaga2}{That title will mean nothing when Kaga rips the head from your shoulders!}
-{161}{kaga3}{No words can save your hide. With your death, Kaga's honor shall be restored. Kaga will now take his vengeance!}
+{120}{}{Ci incontriamo di nuovo, Kaga.}
+{150}{kaga1}{[Un guerriero alto e possente ti sta davanti, i suoi occhi bruciano d'odio mentre ti osserva.] Quindi hanno scacciato Kaga, e poi hanno scelto TE come Prescelto? Ha! Pensi che essere il nipote dell'Abitante del Vault ti renda speciale?! Pensi di essere migliore di me, Kaga il Grande?!}
+{151}{}{Beh, SONO il Prescelto, no?}
+{152}{}{Ehi, aspetta un attimo. Non ho mai detto di essere migliore di te.}
+{160}{kaga2}{Quel titolo non significhera' nulla quando Kaga ti strappera' la testa dalle spalle!}
+{161}{kaga3}{Nessuna parola salvera' la tua pelle. Con la tua morte, l'onore di Kaga sara' restaurato. Ora Kaga avra' la sua vendetta!}
 {200}{}{Ooglie?}
-{201}{kaga4}{What!? They picked *you* to be the Chosen One? Oh my, they've become desperate.}
-{202}{}{Me no likie. U lookie bad.}
-{203}{kaga5}{Kaga won't even bother speaking with you further. Prepare to die at the hands of Kaga!}
+{201}{kaga4}{Cosa!? Hanno scelto *te* come Prescelto? Oh cielo, devono essere disperati.}
+{202}{}{A me no piace. Tu brutto.}
+{203}{kaga5}{Kaga non si degnera' nemmeno di parlarti oltre. Preparati a morire per mano di Kaga!}

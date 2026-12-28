@@ -77,3 +77,8 @@
 {1220}{}{. Co jest?}
 {1252}{}{Wszyscy ciê dobrze traktuj¹? Mogê ci w czymœ pomóc?}
 {1253}{}{. Mamy u ciebie d³ug, a Wrightowie zawsze sp³acaj¹ swoje d³ugi. W czym mogê ci pomóc?}
+
+{1350}{keith3}{Hej. Co jest?}
+{1352}{keith9}{Dziêki za odkrycie zabójcy Richarda. Mamy u ciebie d³ug, a Wrightowie zawsze sp³acaj¹ swoje d³ugi. W czym mogê ci pomóc?}
+{1355}{keith18}{Nia... nie zatrudniamy miêœniaków jak inne rodziny, przynajmniej na razie. Lepiej spadaj.}
+{1356}{keith19}{Nia... nie zadajemy siê z ³owcami niewolników jak inne rodziny. Lepiej spadaj.}

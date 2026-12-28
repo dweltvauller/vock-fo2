@@ -5,7 +5,7 @@
 {201}{eld44}{::Fegyverével a levegõbe lõ, és örömében nagyokat ordít:: Az Enklávénak ANNYI! ANNYI! ANNYI! Jihíjj!}
 {202}{eld45}{::Bimm-bamm, az Enklávé kész, az Enklévé kész...::}
 {203}{eld46}{Az Enklávé tökéletesen jó okot szolgáltat arra, hogy az átlagemberek fegyvert viseljenek.}
-{204}{}{Ha legközelebb az Enklávéhoz mész, ne felejts el beugrani hozzám... Én majd gondoskodom róla, hogy legyen tûzerõ a háznál!}
+{204}{eld47}{Ha legközelebb az Enklávéhoz mész, ne felejts el beugrani hozzám... Én majd gondoskodom róla, hogy legyen tûzerõ a háznál!}
 {210}{eld48}{Szent gatyamadzag! Ez egy Energia Páncél!}
 {211}{eld49}{Aztaaaa. ::Megdörzsöli a szemét:: Jól látok, az egy Energia Páncél?}
 {212}{eld50}{Valaki csípjen már meg! Az tényleg egy Energia Páncél?}
@@ -26,7 +26,7 @@
 {232}{eld65}{Le kéne mosni a polcokat...}
 {233}{eld66}{Alig bírom kivárni a jövõ hetet. Megyünk rossz fiúkat vadászni...}
 {234}{eld67}{Van géppisztolyom, pisztolyom, dinamitom, gránátom... az emberek mégis kardokat meg számszeríjakat akarnak.}
-{240}{}{Üdv, hõsöm! Rohadt kemény munkát végeztél az Enklávéval... megmentetted az irhánkat, bizony, én pedig hálával tartozom. A nevem Eldridge. Azért jöttél, hogy telepakold a fegyvertokodat valami jó kis "vassal"?}
+{240}{eld1}{Üdv, hõsöm! Rohadt kemény munkát végeztél az Enklávéval... megmentetted az irhánkat, bizony, én pedig hálával tartozom. A nevem Eldridge. Azért jöttél, hogy telepakold a fegyvertokodat valami jó kis "vassal"?}
 {241}{eld2}{Üdv, fiatalúr... Eldridge-nek hívnak. Azért jöttél, hogy telepakold a fegyvertokodat valami jó kis "vassal"?}
 {242}{eld3}{Üdvözlet, utazó... Eldridge-nek hívnak. Azért jöttél, hogy telepakold a fegyvertokodat valami jó kis "vassal"?}
 {243}{}{Örhhhh? Tökködet?}
@@ -62,7 +62,7 @@
 {310}{}{Nocsak, Jules küldött hozzám? }
 {311}{}{Itt az ideje, hogy az a lusta disznó megcsinálja a munkáját... szóval mit tehetek érted, miszter?}
 {312}{}{Itt az ideje, hogy az a lusta disznó megcsinálja a munkáját... szóval mit tehetek érted, kisasszony?}
-{330}{}{Nem, nem... régen benne voltunk az ilyesmiben, de... (Fájdalmas arcot vág.) ...hát, történt egy kis baleset... és nem akarjuk, hogy újra megessen. Valami egyebet adhatok?}
+{330}{eld13}{Nem, nem... régen benne voltunk az ilyesmiben, de... (Fájdalmas arcot vág.) ...hát, történt egy kis baleset... és nem akarjuk, hogy újra megessen. Valami egyebet adhatok?}
 {331}{}{Rendben van. Valami más érdekelne...}
 {340}{eld14}{Hogy a francba ne tudnék? Mit akarsz kikupálni?}
 {341}{}{Tudsz valamit csinálni ezekkel a pisztolyokkal?}
@@ -87,17 +87,17 @@
 {371}{}{Jöhet az éjjellátó az FN FAL-ra.}
 {385}{eld21}{Szeretnéd egy kicsit feldobni az ösztökédet? Mit szólnál egy túltöltõhöz. Az ára }
 {386}{}{Persze.}
-{395}{}{(Eldridge átveszi a fegyvert, és kritikus szemmel megvizsgálja.) Oké... várnod kell egy kicsit, megnézem, mit tehetek. (Eltûnik a hátsó helyiségben.)}
+{395}{eld22}{(Eldridge átveszi a fegyvert, és kritikus szemmel megvizsgálja.) Oké... várnod kell egy kicsit, megnézem, mit tehetek. (Eltûnik a hátsó helyiségben.)}
 {396}{}{Oké.}
 {400}{eld23}{(Vársz...)}
 {401}{}{Folytasd!}
 {405}{eld24}{(És még mindig vársz...)}
 {406}{}{Düm dü düm dü düm...}
-{410}{}{(Már éppen le akarsz lépni, amikor hirtelenjében Eldridge visszatér.) Bocs a várakozásért... tessék. Ez egy kicsit megdobja az esélyeidet, ha egy faszkalap elédlépne a sötétben.}
+{410}{eld25}{(Már éppen le akarsz lépni, amikor hirtelenjében Eldridge visszatér.) Bocs a várakozásért... tessék. Ez egy kicsit megdobja az esélyeidet, ha egy faszkalap elédlépne a sötétben.}
 {411}{}{Köszönöm. Esetleg más fegyveremre is ránéznél?}
 {412}{}{Köszi. Térjünk akkor másra...}
 {413}{}{Köszi. Megyek és kipróbálom.}
-{420}{}{Óh... szóval egy válogatós kuncsafthoz van szerencsénk, mi? Hát van rá eset, hogy egy-egy jobb darab is becsusszan a városba.. vegyük ezt itt például. (Valami nagyon furcsát tart eléd.) Hamisítatlan háború elõtti technológia. Na, mit szólassssz? }
+{420}{eld26}{Óh... szóval egy válogatós kuncsafthoz van szerencsénk, mi? Hát van rá eset, hogy egy-egy jobb darab is becsusszan a városba.. vegyük ezt itt például. (Valami nagyon furcsát tart eléd.) Hamisítatlan háború elõtti technológia. Na, mit szólassssz? }
 {423}{}{Öö... mi ez az izé? Megnézhetem közelebbrõl?}
 {424}{}{Hát hogyismondjam... Asszem, valami más érdekelne...}
 {425}{}{Nem dobogtatja meg a szívem. Amúgy kösz.}
@@ -129,11 +129,11 @@
 {482}{}{Másvalamit?}
 {485}{}{Igen-igen, nézzünk valami egyebet...}
 {486}{}{Ma már nem, kösz...}
-{495}{}{(Meglepetten pislog, aztán elneveti magát.) Hah! Nem, nem... azok a fegyverek azért más tészta, hidd el! Persze hazudnék, ha azt mondanám, hogy nem fogadnék el egy olyat... megnézném a hatótávját, az erejét, a tûzgyorsaságát... (Elnéz a semmibe és nagyot sóhajt.)}
+{495}{eld35}{(Meglepetten pislog, aztán elneveti magát.) Hah! Nem, nem... azok a fegyverek azért más tészta, hidd el! Persze hazudnék, ha azt mondanám, hogy nem fogadnék el egy olyat... megnézném a hatótávját, az erejét, a tûzgyorsaságát... (Elnéz a semmibe és nagyot sóhajt.)}
 {496}{}{Mi lenne, ha szereznék egyet?}
 {497}{}{Hát tényleg jó lenne szerválni egyet. Na, térjünk valami másra...}
 {498}{}{Hát... mindenképp meg akartam kérdezni. Kösz, Eldridge.}
-{505}{}{(Rádkacsint, mintha nem tudná eldönteni, bízhat-e benned, vagy sem.) Nem mondanék nemet... ha fû alatt szereznél egyet. Fizetnék a fáradságodért... (Összevonja a szemöldökét.) ...feltéve ha nem sántikálsz rosszban.}
+{505}{eld36}{(Rádkacsint, mintha nem tudná eldönteni, bízhat-e benned, vagy sem.) Nem mondanék nemet... ha fû alatt szereznél egyet. Fizetnék a fáradságodért... (Összevonja a szemöldökét.) ...feltéve ha nem sántikálsz rosszban.}
 {506}{}{Nem fáradság ez nekem... itt van egy nálam. Tessék.}
 {507}{}{Rendben, hozok egyet, de mielõtt mennék, valamit akarok még...}
 {508}{}{Vedd úgy, hogy nem is említettem. Talán tudsz nekem segíteni valami másban...}
@@ -144,7 +144,7 @@
 {522}{}{(Átveszi a pisztolyt, és ad egy rakás pénzt.) A fenébe... nagyon furán néz ki ez itten... (Megvizsgálja a csövét.) Hmmm...}
 {523}{}{Valami mást akartam inkább...}
 {524}{}{Öröm veled üzletelni, Eldridge. Leld benne örömöd!}
-{530}{}{(Eldridge végigmér, és a hangja azonnal tisztelettudóbbá válik.) Hogyne, persze. Hadd mutassam meg a különlegességeimet... persze diszkontáron adom õket.}
+{530}{eld39}{(Eldridge végigmér, és a hangja azonnal tisztelettudóbbá válik.) Hogyne, persze. Hadd mutassam meg a különlegességeimet... persze diszkontáron adom õket.}
 {532}{}{Tulajdonképpen egész más érdekel...}
 {533}{}{Hagyjuk. Majd máskor visszajövök.}
 {545}{eld68}{Ti kutyák most azonnal befogjátok a pofátokat, he!?}
@@ -171,8 +171,18 @@
 {800}{}{Szereztél egy lézerpisztolyt Eldridge számára.}
 {801}{eld40}{Hey, do I look like some magician to you? You are gonna need the gun if you wanna upgrade it. Now get out of here and go find one I can upgrade... Sheesh!}
 {802}{eld41}{Come back when you got the money.}
-{1340}{}{Hogy a francba ne tudnék? (Ránéz a cuccaidra.) Az a baj, hogy nincs nálad semmi, amit megbütykölhetnék. Ha hozol valami szûz... illetve... "közönséges" pisztolyt vagy puskát, akkor talán segíthetek.}
+{1340}{eld42}{Hogy a francba ne tudnék? (Ránéz a cuccaidra.) Az a baj, hogy nincs nálad semmi, amit megbütykölhetnék. Ha hozol valami szûz... illetve... "közönséges" pisztolyt vagy puskát, akkor talán segíthetek.}
 {1345}{}{Rendben. Térjünk valami másra...}
 {1346}{}{Úgy lesz. Na, üdv...}
 {5256}{}{ ...azt mondta, hogy nézzek be, és hogy majd te "egyenesbe hozol engem".}
 {5500}{}{ dollár.}
+
+{245}{eld4}{Üdv nálunk újra, hõsöm! Rohadt kemény munkát végeztél az Enklávéval... megmentetted az irhánkat... bizony... én pedig hálával tartozom. Ha valami megtetszene, csak szólj, és kitalálunk valami *speciális* árengedményt a számodra, rendbe'?}
+{313}{eld11}{Nocsak, Jules küldött hozzám? Itt az ideje, hogy az a lusta disznó megcsinálja a munkáját... szóval mit tehetek érted, miszter?}
+{314}{eld12}{Nocsak, Jules küldött hozzám? Itt az ideje, hogy az a lusta disznó megcsinálja a munkáját... szóval mit tehetek érted, kisasszony?}
+{483}{eld33}{(Mosolyog, és miközben leperkálod a pénzt, a kezét dörzsölgeti.) Tessék, a tied. Másvalamit?}
+{484}{eld34}{(Gondolkodik egy kicsit, fürkészõen néz rád, aztán bólint.) Legyen... egy igazi rabló vagy, de nem számít. (Átnyújtja a modult, és bezsebeli a pénzét.) Másvalamit?}
+{525}{eld37}{Heh, most már az én farkammal is verheted a csalánt! (Átveszi a pisztolyt, és ad egy rakás pénzt.) A fenébe... nagyon furán néz ki ez itten... (Megvizsgálja a csövét.) Hmmm...}
+{526}{eld38}{Azt a büdös mindenségit! Állom a szavam, fogadd el ezt a fáradságodért. (Átveszi a pisztolyt, és ad egy rakás pénzt.) A fenébe... nagyon furán néz ki ez itten... (Megvizsgálja a csövét.) Hmmm...}
+{602}{eld83}{Zárva vagyunk, haver... Felajánlom, hogy addig húzz onnan kifelé, amíg szarrá nem lõlek.}
+{603}{eld84}{Zárva vagyunk, kisasszony... Felajánlom, hogy addig húzz onnan kifelé, amíg szarrá nem lõlek.}

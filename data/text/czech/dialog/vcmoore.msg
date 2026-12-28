@@ -143,3 +143,5 @@
 {242}{moore38}{Musíme otevøít brány Vault City a pøijmout okolní svìt!}
 {243}{moore39}{Proè nemùžeme sdílet naše bohatství?! }
 {244}{moore40}{Copak neslyšíte náøky tìch, jež trpí za našimi branami?!}
+
+{2116}{moore3}{Ano! Je NAÈASE vyslyšet naøíkání našich druhù za zdí a pustit je dovnitø! Máme víc než dost k nasycení a ubytování našich bratrù... nepotøebujeme být bohatí zatímco je na svìtì TOLIK chudých.}

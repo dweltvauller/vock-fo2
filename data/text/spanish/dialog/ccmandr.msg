@@ -24,7 +24,7 @@
 {123}{}{Vete a la mierda.}
 {124}{cmdr7}{Deja mi casillero tranquilo o te daré una buena paliza.}
 {125}{cmdr11}{Hora de morir.}
-{200}{}{Muy bien, vamos a terminar con esto--no me gusta muties apestando mi oficina, y me tienes nada que hacer. ¿Trabajas
+{200}{cmdr12}{Muy bien, vamos a terminar con esto--no me gusta muties apestando mi oficina, y me tienes nada que hacer. ¿Trabajas
  para los Salvatores? }
 {201}{}{Nada que te incumba, Imbécil.}
 {202}{}{No trabajo para nadie.}
@@ -56,3 +56,5 @@
 {310}{cmdr23}{Aquí está Navarro, nuestra base secreta en tierra firme. Estamos sentados en la costa de California y el océano Pacífico. ¿Próxima pregunta?}
 {320}{cmdr24}{Tomándolo de mi cadáver. Buena suerte con eso, muti. ¿Próxima pregunta?}
 {330}{cmdr25}{Bien, porque estoy muy cansado de perder el aliento con un mutante. De hecho, todo esto es una pérdida de tiempo, porque no me importa una mierda lo que tienes que decirme. ¡Guardias! Maten a este muti!}
+
+{2100}{cmdr11}{Hora de morir.}

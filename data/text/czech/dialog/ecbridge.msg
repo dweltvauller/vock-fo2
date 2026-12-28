@@ -79,3 +79,5 @@
 {178}{brige16}{Slyel jsem, e se na tom dב dnes pלknל vydלlat.}
 {200}{brige17}{ֱבבבבבבבבבבבבבבבבבבבב!}
 {1171}{}{Eh, jב radi uloit hra na novב pozice.}
+
+{2200}{}{ֱבבבבבבבבבבבבבבבבבבבב!}

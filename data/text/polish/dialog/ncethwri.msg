@@ -17,7 +17,7 @@
 {214}{}{Ty nie mama... Mama? Maaama...?! Mama! Moja poszuka mama.}
 {215}{}{Kim jesteœ?}
 {216}{}{Mam nadziejê, ¿e pani nie przeszkadzam. Piêkn¹ mamy dziœ pogodê, prawda?}
-{217}{}{Przepraszam. Wydawa³o mi siê, ¿e to inna osoba.}
+{217}{female_addressee}{Przepraszam. Wydawa³o mi siê, ¿e to inna osoba.}
 {220}{}{(Przygl¹da ci siê ze zdziwieniem) }
 {222}{}{(Przez moment przeszukuje kieszenie, poczym wyci¹ga z nich kilka drobiazgów i podaje ci je.) Proszê bardzo, skarbie. WeŸ je sobie. }
 {223}{}{Dzienks.}
@@ -36,7 +36,7 @@
 {251}{}{Jestem }
 {252}{}{Podró¿nikiem, który ma kilka pytañ odnoœcie Nowego Reno...}
 {254}{}{Mi³o siê z pani¹ gawêdzi, ale niestety muszê ju¿ iœæ.}
-{260}{}{Ojej! Jesteœ DZIKUSEM, prawda? Twój akcent ciê zdradzi³! (Podnosi g³os i zaczyna mówiæ wolniej) CÓ¯ - POZWÓL, ¯E POWITAM CIÊ W NASZYM MIEŒCIE!}
+{260}{ew9}{Ojej! Jesteœ DZIKUSEM, prawda? Twój akcent ciê zdradzi³! (Podnosi g³os i zaczyna mówiæ wolniej) CÓ¯ - POZWÓL, ¯E POWITAM CIÊ W NASZYM MIEŒCIE!}
 {261}{}{Co twoja mówi? Moja prosta dzikus. Nie rozumie twoja.}
 {262}{}{Kobieto, nie uskar¿am siê ani na g³uchotê ani na g³upotê. Rozumiem ciê DOSKONALE, nawet kiedy nie WRZESZCZYSZ!!!}
 {263}{}{Hmmm, dziêkujê pani. Mam kilka pytañ odnoœnie Nowego Reno...}
@@ -45,30 +45,30 @@
 {272}{}{Czy zbroja, któr¹ noszê wygl¹da ci na odzienie têpego mieszkañca pustyni? Daruj sobie tê 'dzikusow¹' gadkê, dobra?}
 {273}{}{Czy spluwa, któr¹ noszê wygl¹da ci na prymitywn¹ broñ têpego dzikusaw? Daruj sobie tê 'dzikusow¹' gadkê, dobra?}
 {274}{}{LEPIEJ SOBIE PÓJDÊ, ZANIM STRACÊ CIERPLIWOŒÆ.}
-{280}{}{Och! Przepraszam najmocniej! (Zdaje siê byæ zmieszana) Wybacz! Ja tylko myœla³am... có¿... niewa¿ne, zapomnijmy o ca³ej sprawie. Co mogê dla ciebie zrobiæ?}
+{280}{ew11}{Och! Przepraszam najmocniej! (Zdaje siê byæ zmieszana) Wybacz! Ja tylko myœla³am... có¿... niewa¿ne, zapomnijmy o ca³ej sprawie. Co mogê dla ciebie zrobiæ?}
 {281}{}{Mam parê pytañ odnoœnie Nowego Reno...}
 {282}{}{Niewa¿ne. Muszê ju¿ iœæ.}
 {290}{ew12}{(Zezuje na ciebie, wzrusza ramionami) Przykro mi, Generator... czego? Nie, niestety nie mogê ci pomóc.}
 {291}{}{Mam kilka innych pytañ...}
 {292}{}{W takim razie trudno, muszê ju¿ iœæ.}
-{300}{}{Krypta 13? (Zastanawia siê) Niestety nie, nigdy nie... zaraz, czekaj. To nieprawda. Na pó³nocny wschód st¹d jest Kryptopolis. Mo¿e tego szukasz?}
+{300}{ew13}{Krypta 13? (Zastanawia siê) Niestety nie, nigdy nie... zaraz, czekaj. To nieprawda. Na pó³nocny wschód st¹d jest Kryptopolis. Mo¿e tego szukasz?}
 {301}{}{Nie, niestety. Ale mo¿e odpowie pani na jeszcze jedno pytanie...}
 {302}{}{Mo¿liwe. Mogê pani¹ jeszcze o coœ zapytaæ...?}
 {303}{}{To mo¿liwe. Do widzenia... i dziêkujê za informacje.}
-{310}{}{Ale¿ tak! (Grozi ci palcem) Nowe Reno to piêkne miasto, ale jest tu równie¿ GRZECH - wywodz¹cy siê g³ównie ze z³a drzemi¹cego w alkoholu... albo, jak mawiaj¹ proœci mieszkañcy Pustkowi... (Robi dramatyczn¹ pauzê) ...WODZIE OGNISTEJ!}
+{310}{ew14}{Ale¿ tak! (Grozi ci palcem) Nowe Reno to piêkne miasto, ale jest tu równie¿ GRZECH - wywodz¹cy siê g³ównie ze z³a drzemi¹cego w alkoholu... albo, jak mawiaj¹ proœci mieszkañcy Pustkowi... (Robi dramatyczn¹ pauzê) ...WODZIE OGNISTEJ!}
 {311}{}{Prawdê mówi¹c, my - proœci mieszkañcy Pustkowi - te¿ mówimy na to alkohol.}
 {312}{}{No tak, ale co z Uni¹ WstrzemiêŸliwoœci?}
 {313}{}{Muszê ju¿ iœæ. S³yszê zew moich dzikich pobratymców.}
 {315}{}{(Ci¹gnie dalej.) }
-{316}{}{Unia WstrzemiêŸliwoœci powsta³a, aby pomóc ludziom uwolniæ siê od drzemi¹cej w alkoholu trucizny i odkryæ owoce jakie niesie ze sob¹ ciê¿ka, uczciwa praca.}
+{316}{ew16}{Unia WstrzemiêŸliwoœci powsta³a, aby pomóc ludziom uwolniæ siê od drzemi¹cej w alkoholu trucizny i odkryæ owoce jakie niesie ze sob¹ ciê¿ka, uczciwa praca.}
 {317}{}{Och. Ale co z...}
 {318}{}{Czyli co konkret...}
-{320}{}{(Zdaje siê byæ wstrz¹œniêta.) Mylisz siê straszliwie. Z pewnoœci¹ nawet taki prymitywny dzikus jak ty nie uwa¿a, ¿e... }
+{320}{ew17}{(Zdaje siê byæ wstrz¹œniêta.) Mylisz siê straszliwie. Z pewnoœci¹ nawet taki prymitywny dzikus jak ty nie uwa¿a, ¿e... }
 {321}{}{Nie ma to jak p³atna mi³oœæ, trochê hazardu i butelka bimbru przed snem. To przecie¿ najwiêksze zalety ¿ycia na Pustkowiach!}
 {322}{}{Nie ma to jak p³atna mi³oœæ, trochê hazardu i butelka bimbru przed snem. To przecie¿ najwiêksze zalety ¿ycia na Pustkowiach!}
 {323}{}{Pozostawiam to twojej wyobraŸni. S¹dz¹c po twojej wczeœniejszej wypowiedzi, tak bêdzie lepiej.}
 {324}{}{Na klejnoty duchów wiatru, tak! Osobiœcie z upodobaniem oddajê siê wszystkim tym grzechom. }
-{325}{}{Na Richarda Millhouse'a Nixona i jego matkê! Nie wiem jakim praktykom oddajecie siê w swych prymitywnych norach rozpusty, ale w Nowym Reno sprawy maj¹ siê ku lepszemu! Jesteœmy CYWILIZOWANYMI ludŸmi!}
+{325}{ew18}{Na Richarda Millhouse'a Nixona i jego matkê! Nie wiem jakim praktykom oddajecie siê w swych prymitywnych norach rozpusty, ale w Nowym Reno sprawy maj¹ siê ku lepszemu! Jesteœmy CYWILIZOWANYMI ludŸmi!}
 {326}{}{¯aden z grzechów, o których mówisz nie ma wstêpu do naszej wioski. "Cywilizowanie" ludzie mogliby siê od nas wiele nauczyæ.}
 {327}{}{Kto wchodzi w sk³ad waszej organizacji?}
 {328}{}{Czym zajmuje siê wasza organizacja?}
@@ -78,12 +78,12 @@
 {332}{}{Hmmm, ojciec Tully konsumowa³ 'wodê ognist¹' czêœciej, ni¿ pani mineraln¹. W jego pobli¿u cz³owiekowi krêci³o siê w g³owie od samych oparów.}
 {333}{}{Ojciec Tully?}
 {335}{}{Ojej, jest ju¿ strasznie póŸno. Muszê iœæ.}
-{340}{}{S³uchaj no. (Marszczy brwi) Nie bêdê tolerowa³a takiego oczerniania! Ojciec Tully mia³ swoje problemy, ale dziêki Unii zwalczy³ w sobie pokusê i ocali³ duszê przed ogniem piekielnym!}
+{340}{ew21}{S³uchaj no. (Marszczy brwi) Nie bêdê tolerowa³a takiego oczerniania! Ojciec Tully mia³ swoje problemy, ale dziêki Unii zwalczy³ w sobie pokusê i ocali³ duszê przed ogniem piekielnym!}
 {341}{}{Dam sobie g³owê uci¹æ, ¿e nasz dobry ojczulo pêdem goni do ka¿dej budy z gorza³¹, jak¹ zobaczy... o ile nie oœlep³ jeszcze od picia taniego bimbru.}
 {342}{}{To nie jest oczernianie. Po prostu duchowy przywódca waszego miasta idealnie pasuje do... ducha waszego miasta! }
 {343}{}{Dobrze. Nie chcê siê sprzeczaæ. Ale czym zajmuje siê Unia?}
 {344}{}{Mi³o mi to s³yszeæ. Lepiej ju¿ sobie pójdê.}
-{345}{}{O tak, to duchowy przywódca Nowego Reno. Prowadzi jedyn¹ œwi¹tyniê w ca³ym mieœcie. Po prostu MUSISZ z nim porozmawiaæ. To niesamowity, inspiruj¹cy cz³owiek!}
+{345}{ew22}{O tak, to duchowy przywódca Nowego Reno. Prowadzi jedyn¹ œwi¹tyniê w ca³ym mieœcie. Po prostu MUSISZ z nim porozmawiaæ. To niesamowity, inspiruj¹cy cz³owiek!}
 {346}{}{Có¿, mo¿e tak zrobiê. Ale czym zajmuje siê Unia WstrzemiêŸliwoœci?}
 {347}{}{Mo¿e od razu go poszukam? Do widzenia.}
 {350}{ew23}{Hmmf! Có¿ za niezwyk³a nieuprzejmoœæ! Od dziœ mo¿esz mi siê nie k³aniaæ.}
@@ -103,7 +103,7 @@
 {366}{}{Pani m¹¿ jest g³ow¹ rodziny Wrightów, prawda?}
 {368}{}{Nic wa¿nego. Muszê ju¿ iœæ.}
 {369}{}{Przykro mi, chwilowo nie mam czasu na rozmowê. Do widzenia.}
-{375}{}{(Marszczy brwi.) A có¿ ty za bzdury wygadujesz? "Dystrybucja alkoholu w Nowym Reno"? Znam mojego mê¿a - ma sk³onnoœæ do alkoholu, ale walczy z na³ogiem...}
+{375}{ew28}{(Marszczy brwi.) A có¿ ty za bzdury wygadujesz? "Dystrybucja alkoholu w Nowym Reno"? Znam mojego mê¿a - ma sk³onnoœæ do alkoholu, ale walczy z na³ogiem...}
 {376}{}{Aha, walczy te¿ z ka¿dym, kto stanie na drodze jego alkoholowemu imperium.}
 {377}{}{Ethyl, jeœli jeszcze nie zauwa¿y³aœ, twój m¹¿ jest szefem rodziny mafijnej, która handluje alkoholem w ca³ym Nowym Reno. Wypicie sobie od czasu do czasu to najmniejsza z jego zbrodni.}
 {378}{}{Och, w takim razie to musi byæ inny pan Wright. Przepraszam. Do widzenia.}
@@ -112,10 +112,10 @@
 {382}{}{To s¹ BARDZO powa¿ne oskar¿enia, m³oda damo.}
 {383}{}{Wiem o tym, ale...}
 {384}{}{Niech mnie pani pos³ucha: mo¿e...}
-{385}{}{Nie, to ty pos³uchaj! To ¿aden sekret, ¿e - w PRZESZ£OŒCI - mój m¹¿ mia³ prywatny aparat destylacyjny. Tak czy inaczej PRZYRZEK£ mi, ¿e to tylko na jego w³asny u¿ytek, i NA MOJ¥ PROŒBÊ rozmontowa³ go!}
+{385}{ew31}{Nie, to ty pos³uchaj! To ¿aden sekret, ¿e - w PRZESZ£OŒCI - mój m¹¿ mia³ prywatny aparat destylacyjny. Tak czy inaczej PRZYRZEK£ mi, ¿e to tylko na jego w³asny u¿ytek, i NA MOJ¥ PROŒBÊ rozmontowa³ go!}
 {386}{}{Naprawdê? Mo¿e powinna pani...}
 {387}{}{Niech mnie pani pos³ucha: on...}
-{390}{}{(Marszczy brwi, k³adzie rêce na biodrach.) Przyjrzê siê temu, mo¿esz na to liczyæ! Ale jeœli oka¿e siê, ¿e nie masz racji, lepiej nie pokazuj siê wiêcej w tym mieœcie! Spotkajmy siê jutro rano w koœciele. Wtedy porozmawiamy.}
+{390}{ew32}{(Marszczy brwi, k³adzie rêce na biodrach.) Przyjrzê siê temu, mo¿esz na to liczyæ! Ale jeœli oka¿e siê, ¿e nie masz racji, lepiej nie pokazuj siê wiêcej w tym mieœcie! Spotkajmy siê jutro rano w koœciele. Wtedy porozmawiamy.}
 {392}{}{W porz¹dku. Do zobaczenia.}
 {395}{ew33}{(Uœmiech znika z jej twarzy.) Tak, mój syn, Richard... on... tak, Odszed³ w m³odym wieku. Ja... hmmm. Tak. (Patrzy na swoje rêce) Ja...}
 {396}{}{Ludzie mówi¹, ¿e przedawkowa³ Jet... czy to prawda?}
@@ -123,10 +123,10 @@
 {398}{}{Niewa¿ne. Muszê ju¿ iœæ.}
 {400}{ew34}{(Zaciska zêby.) Ta przeklêta trucizna! Myœla³am, ¿e nauczy³am go, ¿eby trzyma³ siê od niej z daleka, a on...}
 {401}{}{Wie pani sk¹d Richard móg³ wzi¹æ narkotyki?}
-{405}{}{Nie wiem! (Zaciska piêœci.) Sprzedaj¹ to œwiñstwo na ka¿dym rogu w Nowym Reno! GDZIEKOLWIEK pójdziesz, zawsze znajdzie siê jakiœ dealer...!}
+{405}{ew35}{Nie wiem! (Zaciska piêœci.) Sprzedaj¹ to œwiñstwo na ka¿dym rogu w Nowym Reno! GDZIEKOLWIEK pójdziesz, zawsze znajdzie siê jakiœ dealer...!}
 {406}{}{Czy zna pani jakiegoœ dealera?}
 {407}{}{Niewa¿ne. Mam jeszcze kilka pytañ...}
-{410}{}{Nie z imienia. Nauczyli siê ju¿ uciekaæ na sam mój widok... Ale najwiêcej krêci siê ko³o Alei Dziewic i przed kasynami.}
+{410}{ew36}{Nie z imienia. Nauczyli siê ju¿ uciekaæ na sam mój widok... Ale najwiêcej krêci siê ko³o Alei Dziewic i przed kasynami.}
 {411}{}{Rozumiem. Mam kilka innych pytañ...}
 {415}{}{Trzymaj siê zdala ode mnie, demonie rozpusty! Cudzo³o¿yæ przed kamerami ku zepsuciu mas!}
 {416}{}{A niech mnie! Masz tupet... przychodziæ tu znowu! Cudzo³o¿yæ przed kamerami ku uciesze zboczeñców i zwyrodnialców, fuj!}
@@ -156,11 +156,11 @@
 {452}{}{No i... czego siê pani dowiedzia³a?}
 {453}{}{Aha! I kto mia³ racjê?!}
 {454}{}{Przykro mi. Wrócê póŸniej.}
-{460}{}{Wszystko to prawda... wszystko co us³ysza³am od ciebie to szczera prawda. (Wzdycha.) Aparatura wcale nie zosta³a rozebrana. Nie zosta³a! (Marszczy brwi.) Ufa³am temu cz³owiekowi, ale alkohol by³ silniejszy - zrobi³ z niego k³amcê! *Oszukiwa³ w³asn¹ ¿onê!*}
+{460}{ew46}{Wszystko to prawda... wszystko co us³ysza³am od ciebie to szczera prawda. (Wzdycha.) Aparatura wcale nie zosta³a rozebrana. Nie zosta³a! (Marszczy brwi.) Ufa³am temu cz³owiekowi, ale alkohol by³ silniejszy - zrobi³ z niego k³amcê! *Oszukiwa³ w³asn¹ ¿onê!*}
 {461}{}{::Pozwól jej siê wygadaæ.::}
 {462}{}{To prawda Ethyl... kolejny dowód na diab³a czaj¹cego siê w alkoholu. To on kusi ludzi do z³ego. Zw³aszcza, kiedy palce w ca³ej sprawie maczaj¹ te¿ z³e duchy w³adzy i pieniêdzy.}
 {463}{}{Pewnie chcesz teraz byæ sama... Wrócê póŸniej.}
-{470}{}{(Wzbiera w niej gniew.) ZMUSZÊ go, ¿eby dotrzyma³ danej mi obietnicy, nawet, gdybym musia³a zniszczyæ tê aparaturê w³asnymi rêkami. A potem Orville i ja porozmawiamy sobie. Zobaczymy, co ten ma³y oszust ma do powiedzenia!}
+{470}{ew47}{(Wzbiera w niej gniew.) ZMUSZÊ go, ¿eby dotrzyma³ danej mi obietnicy, nawet, gdybym musia³a zniszczyæ tê aparaturê w³asnymi rêkami. A potem Orville i ja porozmawiamy sobie. Zobaczymy, co ten ma³y oszust ma do powiedzenia!}
 {471}{}{Proszê siê tym nie przejmowaæ, pani Wright. Dziêki mnie aparatura ju¿ nie dzia³a.}
 {472}{}{Gdzie jest ta aparatura? Mogê j¹ dla pani zniszczyæ.}
 {473}{}{Nie, ja siê tym zajmê. Jest pod stacj¹ kolejow¹, prawda? Ju¿ moja w tym g³owa, ¿eby j¹ zniszczyæ.}
@@ -169,7 +169,7 @@
 {480}{}{... Jest w podziemiach starej stacji kolejowej, za naszym domem!}
 {481}{}{Zniszcz j¹! Rozerwij na strzêpy! Niech NIC z niej nie zostanie!}
 {482}{}{W porz¹dku...}
-{490}{}{Tak w³aœnie zrobiê! (Podwija rêkawy. Ku twojemu ogromnemu zdziwieniu ma bicepsy jak drwal.) Dziêkujê za otwarcie mi oczu. Sprowadzê mojego mê¿a na prost¹ drogê, nawet, gdyby mia³o go to ZABIÆ.}
+{490}{ew50}{Tak w³aœnie zrobiê! (Podwija rêkawy. Ku twojemu ogromnemu zdziwieniu ma bicepsy jak drwal.) Dziêkujê za otwarcie mi oczu. Sprowadzê mojego mê¿a na prost¹ drogê, nawet, gdyby mia³o go to ZABIÆ.}
 {491}{}{Có¿, mi³ej zabawy przy szturmowaniu zamku.}
 {500}{ew51}{(Widzisz Ethyl. Widz¹c ciê unosi brwi) Czy ju¿...?}
 {501}{}{Rozwalona na strzêpy. Nic z niej nie zosta³o. Sprawa za³atwiona.}
@@ -177,27 +177,27 @@
 {503}{}{Nie, aparatura jeszcze nie zosta³a zniszczona. Wrócê, kiedy bêdzie po wszystkim.}
 {510}{ew52}{Jest w podziemiach stacji kolejowej, w pobli¿u naszego domu! Zniszcz j¹! Rozerwij na strzêpy! Niech NIC z niej nie zostanie!}
 {512}{}{Wrócê, kiedy bêdzie po wszystkim.}
-{515}{}{(£za sp³ywa jej po policzku.) Dziêkujê ci. Uda³o ci siê poskromiæ straszliwe z³o, czaj¹ce siê w Nowym Reno. Nie wiem, jak mam ci dziêkowaæ...}
+{515}{ew53}{(£za sp³ywa jej po policzku.) Dziêkujê ci. Uda³o ci siê poskromiæ straszliwe z³o, czaj¹ce siê w Nowym Reno. Nie wiem, jak mam ci dziêkowaæ...}
 {516}{}{Nie ma o czym mówiæ. Do zobaczenia, pani Wright.}
 {517}{}{Trochê u mnie cienko z gotówk¹...}
 {520}{ew54}{Na to mo¿emy ³atwo zaradziæ. ChodŸ za mn¹.}
 {521}{}{(IdŸ za ni¹.)}
 {522}{}{Prawdê mówi¹c, to nie musi mi siê pani odwdziêczaæ. Do zobaczenia, pani Wright.}
-{525}{}{Proszê bardzo. Wszystko, co znajduje siê w tej szafce jest twoje. Pieni¹dze na podró¿... i porêczne narzêdzie, które s³u¿y³o mi do wbijania rozumu w niektóre szczególnie zakute pa³y. Dziêkujê ci za wszystko.}
+{525}{ew55}{Proszê bardzo. Wszystko, co znajduje siê w tej szafce jest twoje. Pieni¹dze na podró¿... i porêczne narzêdzie, które s³u¿y³o mi do wbijania rozumu w niektóre szczególnie zakute pa³y. Dziêkujê ci za wszystko.}
 {526}{}{To ja pani dziêkujê, pani Wright.}
 {530}{}{Dziêkujê za pomoc, }
-{535}{}{Nowe Reno nie mo¿e istnieæ wy³¹cznie dziêki zyskom z hazardu, alkoholu i prostytucji! Co to, to nie! Nie, dopóki Ethyl Wright tu rz¹dzi! Ha!}
+{535}{ew56}{Nowe Reno nie mo¿e istnieæ wy³¹cznie dziêki zyskom z hazardu, alkoholu i prostytucji! Co to, to nie! Nie, dopóki Ethyl Wright tu rz¹dzi! Ha!}
 {536}{}{Ale ludzie LUBI¥ hazard, gorza³ê i dziwki. Popatrz choæby na mnie...}
 {539}{}{Przykro mi, ale mam jeszcze kilka pilnych spraw do za³atwienia.}
-{540}{}{(Nadyma siê.) Mo¿e publiczne oczernianie obcych ludzi jest standartow¹ praktyk¹ w twoim plemieniu, ale w Nowym Reno trzeba mieæ nie lada tupet, ¿eby szkalowaæ przy mnie mojego mê¿a!}
+{540}{ew57}{(Nadyma siê.) Mo¿e publiczne oczernianie obcych ludzi jest standartow¹ praktyk¹ w twoim plemieniu, ale w Nowym Reno trzeba mieæ nie lada tupet, ¿eby szkalowaæ przy mnie mojego mê¿a!}
 {541}{}{S³uchaj, ja tylko twierdzê...}
 {542}{}{Prawda kole w oczy. Widzê, ¿e nie bêdzie ci ³atwo. Do widzenia.}
 {543}{}{Jak sobie chcesz. ¯egnam.}
-{545}{}{Co wiêcej, mój m¹¿ zobowi¹za³ siê pomóc mi w sprowadzaniu na dobr¹ drogê wszystkich zb³¹kanych owieczek. Jak ci nie wstyd! Podejrzewaæ mojego mê¿a o sprzedawanie alkoholu innym ludziom to...}
+{545}{ew58}{Co wiêcej, mój m¹¿ zobowi¹za³ siê pomóc mi w sprowadzaniu na dobr¹ drogê wszystkich zb³¹kanych owieczek. Jak ci nie wstyd! Podejrzewaæ mojego mê¿a o sprzedawanie alkoholu innym ludziom to...}
 {546}{}{To prawda, pani Wright. Pani m¹¿ handluje alkoholem w Nowym Reno. Nie jest chlub¹, tylko zaka³¹ tego miasta. Nich mi pani pomo¿e, a wspólnie po³o¿ymy kres temu paskudnemu procederowi.}
 {547}{}{Jeœli mi pani nie wierzy, proszê zajrzeæ na stacjê kolejow¹. Przekona siê pani na w³asne oczy.}
 {548}{}{Widzê, ¿e nie mamy chwilowo o czym rozmawiaæ. Udowodniê pani, ¿e mówiê prawdê.}
-{550}{}{Ale nie chcê, ¿eby moim dzieciom sta³a siê krzywda. ¯adnego wymachiwania broni¹! To nie s¹ Ÿli ludzie, po prostu dali siê... oszukaæ. Zrobiê wszystko, ¿eby to zmieniæ...}
+{550}{ew59}{Ale nie chcê, ¿eby moim dzieciom sta³a siê krzywda. ¯adnego wymachiwania broni¹! To nie s¹ Ÿli ludzie, po prostu dali siê... oszukaæ. Zrobiê wszystko, ¿eby to zmieniæ...}
 {551}{}{Dobrze, proszê siê nie obawiaæ... nikomu nie stanie siê krzywda.}
 {552}{}{Wrócê, kiedy bêdzie po wszystkim. Muszê najpierw za³atwiæ kilka pilnych spraw.}
 {553}{}{Niestety, nie mogê pani tego obiecaæ... Mo¿e powinna pani poszukaæ sobie kogoœ innego do pomocy.}
@@ -207,3 +207,18 @@
 {1431}{}{(Obrzuca ciê szybkim spojrzeniem, jej twarz natychmiast zastyga w niemi³ym grymasie.) }
 {1480}{}{Naprawdê? Ja... có¿, dobrze... (Znowu siê rozkrêca) }
 {1530}{}{. Dopilujê, ¿eby rodzina Wrightów nigdy ju¿ nie zesz³a z prostej œcie¿ki.}
+
+{1600}{ew3}{(Przygl¹da ci siê ze zdziwieniem) (Biedactwo! Za du¿o przebywasz na s³oñcu... (Przez moment przeszukuje kieszenie, poczym wyci¹ga z nich kilka drobiazgów i podaje ci je.) Proszê bardzo, skarbie. WeŸ je sobie.}
+{1601}{ew4}{(Przygl¹da ci siê ze zdziwieniem) (Biedactwo! Za du¿o przebywasz na s³oñcu... (Przez moment przeszukuje kieszenie) Szkoda, ¿e nie mam dla ciebie jedzenia, albo wody.}
+{1602}{ew5}{(Przygl¹da ci siê ze zdziwieniem) Och, biedactwo... nie masz domu? (Przez moment przeszukuje kieszenie, poczym wyci¹ga z nich kilka drobiazgów i podaje ci je.) Proszê bardzo, skarbie. WeŸ je sobie.}
+{1603}{ew6}{(Przygl¹da ci siê ze zdziwieniem) Och, biedactwo... nie masz domu? (Przez moment przeszukuje kieszenie) Szkoda, ¿e nie mam dla ciebie jedzenia, albo wody.}
+{1604}{ew15}{(Ci¹gnie dalej.) Unia WstrzemiêŸliwoœci powsta³a, aby pomóc ludziom uwolniæ siê od drzemi¹cej w alkoholu trucizny i odkryæ owoce jakie niesie ze sob¹ ciê¿ka, uczciwa praca.}
+{1605}{ew29}{Och... dobry Bo¿e! Co za tupet! (Bierze g³êboki wdech) To s¹ BARDZO powa¿ne oskar¿enia, drogi panie.}
+{1606}{ew30}{Och... dobry Bo¿e! Co za tupet! (Bierze g³êboki wdech) To s¹ BARDZO powa¿ne oskar¿enia, m³oda damo.}
+{1607}{ew37}{(Podskakuje.) Ojej! (Zezuje na ciebie, wydyma usta.) A niech mnie...! Trzymaj siê zdala ode mnie, demonie rozpusty! Cudzo³o¿yæ przed kamerami ku zepsuciu mas!}
+{1608}{ew38}{(Podskakuje.) Ojej! (Zezuje na ciebie, wydyma usta.) A niech mnie...! A niech mnie! Masz tupet... przychodziæ tu znowu! Cudzo³o¿yæ przed kamerami ku uciesze zboczeñców i zwyrodnialców, fuj!}
+{1609}{ew40}{(Podskakuje.) Ojej! (Zezuje na ciebie, jej wzrok wêdruje w kierunku twojego tatua¿u. Jej g³os natychmiast staje siê osch³y.) Tak?}
+{1610}{ew41}{(Podskakuje.) Ojej! (Obrzuca ciê szybkim spojrzeniem, jej twarz natychmiast zastyga w niemi³ym grymasie.) Tak?}
+{1611}{ew42}{(Podskakuje.) Ojej! (Obrzuca ciê szybkim spojrzeniem, jej twarz natychmiast zastyga w niemi³ym grymasie.) Znowu ty. Nie mamy o czym rozmawiaæ.}
+{1612}{ew48}{Naprawdê? Ja... có¿, dobrze... (Znowu siê rozkrêca) Zniszcz j¹! Rozerwij na strzêpy! Niech NIC z niej nie zostanie!}
+{1613}{ew49}{Naprawdê? Ja... có¿, dobrze... (Znowu siê rozkrêca)... Jest w podziemiach starej stacji kolejowej, za naszym domem! Zniszcz j¹! Rozerwij na strzêpy! Niech NIC z niej nie zostanie!}

@@ -31,11 +31,11 @@
 {130}{plant9}{Wspaa-niale! Jestem bardzo, bardzo zadowolony. ZnajdŸ tylko ³opatê i wróæ z powrotem. Gdy ju¿ skoñczysz, byæ mo¿e zdradzê ci pewien sekret. Mam nadziejê, ¿e nadal bêdziesz rozkwitaæ.}
 {131}{}{Ee, tak. Na razie.}
 {132}{}{Raczej nie.}
-{133}{}{A tak, Profesor. Wyhodowa³ mnie z malutkiego zarodnika... ale jeszcze w m³odym wieku zrozumia³em, ¿e jeœli bêdê zachowywaæ siê tak m¹drze, jak naprawdê by³em, to potnie mnie na kawa³eczki do badañ. Wiêc udawa³em g³upka i zasadzono mnie tutaj. Mi³o tu... ale chcia³bym siê rozga³êziæ. Wiesz, mo¿e zmieniæ miejsce na inne...}
+{133}{plant10}{A tak, Profesor. Wyhodowa³ mnie z malutkiego zarodnika... ale jeszcze w m³odym wieku zrozumia³em, ¿e jeœli bêdê zachowywaæ siê tak m¹drze, jak naprawdê by³em, to potnie mnie na kawa³eczki do badañ. Wiêc udawa³em g³upka i zasadzono mnie tutaj. Mi³o tu... ale chcia³bym siê rozga³êziæ. Wiesz, mo¿e zmieniæ miejsce na inne...}
 {134}{}{"Rozga³êziæ". No tak.}
 {135}{}{Tak. Czego chcesz?}
 {136}{}{A... cha. Muszê ju¿ iœæ. Na razie.}
-{137}{}{A wiêc nadal ma tego skorpiona? Ta rzecz to bezlitosny gracz szachowy... pokazuje kleszcze i potrafi nieŸle uk¹siæ, jeœli wiesz, o czym mówiê... ale ja wiem, jak go pokonaæ. Je¿eli wyœwiadczysz mi przys³ugê, powiem ci jak.}
+{137}{plant11}{A wiêc nadal ma tego skorpiona? Ta rzecz to bezlitosny gracz szachowy... pokazuje kleszcze i potrafi nieŸle uk¹siæ, jeœli wiesz, o czym mówiê... ale ja wiem, jak go pokonaæ. Je¿eli wyœwiadczysz mi przys³ugê, powiem ci jak.}
 {138}{}{Naprawdê? Jak?}
 {139}{}{Fascynuj¹ce. Roœlina graj¹ca w szachy. Jakie¿ to prozaiczne. Na razie.}
 {140}{plant12}{Je¿eli przesadzisz mnie w pobli¿e tego domu ghulów, o tam, to z przyjemnoœci¹ podzielê siê z tob¹ moj¹ g³êboko zakorzenion¹ wiedz¹ szachow¹.}
@@ -45,7 +45,7 @@
 {144}{}{Szacha?}
 {145}{}{Wspomina³eœ coœ o szachach?}
 {146}{}{Bywaj.}
-{147}{}{Có¿, chodzi³o o to, jak pokonaæ skorpiona profesora w szachach. Jest to genialne w swej prostocie. Atak Lataj¹cej W¹troby jest jak lep na tego szkodnika - wchodzi prosto do œrodka i nie mo¿e siê ju¿ z tego wypl¹taæ. Gwarantujê ci sukces.}
+{147}{plant14}{Có¿, chodzi³o o to, jak pokonaæ skorpiona profesora w szachach. Jest to genialne w swej prostocie. Atak Lataj¹cej W¹troby jest jak lep na tego szkodnika - wchodzi prosto do œrodka i nie mo¿e siê ju¿ z tego wypl¹taæ. Gwarantujê ci sukces.}
 {148}{}{'êki! Pa pa!}
 {149}{}{Dziêkujê za informacjê! Do zobaczenia!}
 {150}{plant15}{Czy s³onko dobrze ci przyœwieca³o? Jak rozkwita ci dzieñ? Czy mo¿emy ju¿ zrobiæ przeprowadzkê? Nie mogê siê doczekaæ!}
@@ -55,13 +55,13 @@
 {154}{}{Jednak nie chcê ci pomóc.}
 {155}{plant16}{Jestem tak podniecony, ¿e móg³bym wypuœciæ chmurê zarodników wokó³ siebie! Zaczynajmy!}
 {156}{}{[dalej]}
-{157}{}{Wielka szkoda, wielka szkoda. Mam nadziejê, ¿e jednak kiedyœ zmienisz zdanie. Byæ mo¿e py³ek twojego niezdecydowania znowu kiedyœ zapyli moj¹ przeprowadzkê. Mi³ego dnia.}
+{157}{plant17}{Wielka szkoda, wielka szkoda. Mam nadziejê, ¿e jednak kiedyœ zmienisz zdanie. Byæ mo¿e py³ek twojego niezdecydowania znowu kiedyœ zapyli moj¹ przeprowadzkê. Mi³ego dnia.}
 {158}{}{Uch.}
 {159}{}{I tobie mi³ego dnia.}
-{160}{}{Oooch... tê ziemiê czujê... inaczej. Jakoœ czyœciej. Byæ mo¿e dlatego, ¿e nie muszê jej dzieliæ z innymi roœlinami. Aaach. A tak! Je¿eli kiedykolwiek natkniesz siê na Profesora i na jego skorpiona, to zapamiêtaj ten gambit szachowy: nazywa siê Atak Lataj¹cej W¹troby, skorpion nie potrafi siê przed nim wybroniæ.}
+{160}{plant18}{Oooch... tê ziemiê czujê... inaczej. Jakoœ czyœciej. Byæ mo¿e dlatego, ¿e nie muszê jej dzieliæ z innymi roœlinami. Aaach. A tak! Je¿eli kiedykolwiek natkniesz siê na Profesora i na jego skorpiona, to zapamiêtaj ten gambit szachowy: nazywa siê Atak Lataj¹cej W¹troby, skorpion nie potrafi siê przed nim wybroniæ.}
 {161}{}{'êki!}
 {162}{}{Dziêki. Wypróbujê go. Na razie!}
-{163}{}{Chcia³bym ci te¿ szepn¹æ, ¿e ghul Typhon ze œrodka tego budynku zna lokalizacjê ukrytego skarbu. Byæ mo¿e któregoœ dnia ci siê to przyda.}
+{163}{plant19}{Chcia³bym ci te¿ szepn¹æ, ¿e ghul Typhon ze œrodka tego budynku zna lokalizacjê ukrytego skarbu. Byæ mo¿e któregoœ dnia ci siê to przyda.}
 {164}{}{'êki! Pa pa!}
 {165}{plant20}{Czy mo¿e jednak chcesz mi pomóc?}
 {166}{}{'ak!}

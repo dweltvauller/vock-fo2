@@ -4,11 +4,11 @@
 {103}{}{Tu vois une femme mince aux cheveux noirs qui a l'air difficile à cerner.}
 {104}{}{Elle a un visage apaisant et un regard envoûtant.}
 {150}{}{C'est pas bien de mater...}
-{200}{}{Tu remarques un coffre avec de l'eau glacée s'écoulant lentement à travers un long et sinueux tuyau. A l'intérieur, une femme nue de la tête aux pieds gît, grelottante. En parcourant rapidement les alentours du regard, tu remarques un tas de vêtements abandonnés et tu couvres la pauvre femme avec en réponse à ses frissons.}
+{200}{kit1}{Tu remarques un coffre avec de l'eau glacée s'écoulant lentement à travers un long et sinueux tuyau. A l'intérieur, une femme nue de la tête aux pieds gît, grelottante. En parcourant rapidement les alentours du regard, tu remarques un tas de vêtements abandonnés et tu couvres la pauvre femme avec en réponse à ses frissons.}
 {201}{}{Whoa. Ca a dû être un sacré voyage. Ca va aller ?}
 {202}{kit2}{O-oui, le p-p-préservateur a r-restauré la t-t-température d-de mon c-corps.}
 {203}{}{Pas tout à fait, on dirait.}
-{204}{}{[Tu lui laisses un peu de temps pour qu'elle arrête de claquer des dents. Elle se rétablit plus vite que tu t'y attendais et te regarde avec un soudain air grave.] C'est... terminé ?}
+{204}{kit3}{[Tu lui laisses un peu de temps pour qu'elle arrête de claquer des dents. Elle se rétablit plus vite que tu t'y attendais et te regarde avec un soudain air grave.] C'est... terminé ?}
 {205}{}{Qu'est-ce qui est terminé ?}
 {206}{}{Tu parles de la guerre ?}
 {207}{kit4}{La guerre. Toutes ces bombes.}
@@ -31,7 +31,7 @@
 {224}{}{J'ai la salle habitude de toucher tout ce que je rencontre. Une chose en mène à une autre.}
 {225}{kit13}{Tu as dit que tu ne travaillais même pas ici ?}
 {226}{}{C'est ce que j'ai dit.}
-{227}{}{Alors si t'étais pas venu, je serais resté coincée dans ce truc plus longtemps. Peut-être même pour toujours. [Elle enfile un des T-shirts avec lesquels tu l'as couverte.] A quoi ça ressemble maintenant, à l'extérieur ? Tu disais que 90% de la planète était détruite ?}
+{227}{kit14}{Alors si t'étais pas venu, je serais resté coincée dans ce truc plus longtemps. Peut-être même pour toujours. [Elle enfile un des T-shirts avec lesquels tu l'as couverte.] A quoi ça ressemble maintenant, à l'extérieur ? Tu disais que 90% de la planète était détruite ?}
 {228}{}{Tout est dévasté. A dire vrai, ça pourrait bien prendre des siècles avant que ça redevienne un tant soit peu ce que tu as connu.}
 {229}{kit15}{Je l'avais deviné avant que tu ne le dises, mais... je voulais pas entendre quelqu'un le confirmer. Ca peut pas être pire que ce que j'imagine. [Elle ne paraît pas convaincu par les mots qui sortent de sa bouche.]}
 {230}{}{Ca n'a rien avoir avec l'Amérique de 2077, ça c'est sûr.}
@@ -42,7 +42,7 @@
 {235}{}{Kitsune, que faisais-tu cryogénisée dans ce coffre ?}
 {236}{kit18}{J'en suis pas vraiment sûre. Ils savaient qu'une guerre se préparait, alors ils m'ont mise dans un préservateur comme les autres.}
 {237}{}{T'as une idée de ce qu'est cet endroit ?}
-{238}{}{D'après ce que je sais, c'est une agence de Protection Environnementale des Etats-Unis. J'étais en Arizona quand la guerre s'est déclenchée. J'ai été transférée ici immédiatement.}
+{238}{kit19}{D'après ce que je sais, c'est une agence de Protection Environnementale des Etats-Unis. J'étais en Arizona quand la guerre s'est déclenchée. J'ai été transférée ici immédiatement.}
 {239}{}{Que faisais-tu avant la guerre, Kitsune ?}
 {240}{kit20}{J'étais femme au foyer, mariée à un conseiller municipal. Avant ça, j'écrivais des articles de presse. C'est pas vraiment ce que l'on appellerait une vie trépidante.}
 {241}{}{Qu'est-il arrivé à ton mari ?}
@@ -51,10 +51,10 @@
 {246}{kit22}{[Elle te regarde sans un mot.]}
 {247}{}{Oh, je veux dire, bien-sûr je vais t'aider. [Tu l'aides à se relever.]}
 {250}{}{Que comptes-tu faire maintenant ?}
-{251}{}{Je ne sais pas. Que fait-on quand on vient d'hiberner plus d'un siècle ? Même les ours ne dorment pas aussi longtemps. Le monde dehors n'est pas celui que j'ai connu. Je ne sais pas si je peux supporter de voir ce qu'il est devenu.}
+{251}{kit23}{Je ne sais pas. Que fait-on quand on vient d'hiberner plus d'un siècle ? Même les ours ne dorment pas aussi longtemps. Le monde dehors n'est pas celui que j'ai connu. Je ne sais pas si je peux supporter de voir ce qu'il est devenu.}
 {252}{}{Je sais que c'est un désert dehors, mais t'as encore la vie devant toi. T'étais en train de la gâcher dans ce coffre. Viens avec moi et peut-être qu'on pourra en faire quelque chose de passionnant.}
 {253}{}{Visiblement, tu n'as pas beaucoup d'options. Soit tu restes ici à pourrir, ou alors tu pourrais venir avec moi. Ca dépend de toi.}
-{260}{}{Tu sais, t'as raison. Je pourrais repartir me congeler et dormir pour 100 autres années, mais ça, ça serait la solution de facilité. J'ai besoin de voir par moi-même ce que le monde est devenu, et contribuer à sa restauration.}
+{260}{kit24}{Tu sais, t'as raison. Je pourrais repartir me congeler et dormir pour 100 autres années, mais ça, ça serait la solution de facilité. J'ai besoin de voir par moi-même ce que le monde est devenu, et contribuer à sa restauration.}
 {261}{}{Allez viens. Commençons par prendre un steak de Brahmine.}
 {262}{kit97}{Ne me le fais pas le regretter.}
 {270}{kit25}{Oublie ça. Ca a été comme ça pendant plus d'un siècle. Qu'est-ce qui te fait penser qu'on pourrait y changer quelque chose ?}
@@ -87,7 +87,7 @@
 {319}{}{Ca ne pouvait pas se passer si bien.}
 {320}{kit42}{A vrai dire, ça ne s'est pas si mal passé. Tu vois, l'assistant en question partageait les mêmes opinions que mon père, et après quelques mois, ils se sont retrouvés mariés.}
 {321}{}{Y'en a qui ont de la chance.}
-{322}{}{Ils m'ont eu un an plus tard. J'ai été élevé en Chine, sous le visage d'une patriote. A l'école, j'écrivais sur la force de la Chine unifiée, et nous devions continuer à promouvoir l'équité sociale. Quand j'étais plus âgée, j'ai écrit pour des journaux nationalistes et participé à des débats soutenant le parti.}
+{322}{kit43}{Ils m'ont eu un an plus tard. J'ai été élevé en Chine, sous le visage d'une patriote. A l'école, j'écrivais sur la force de la Chine unifiée, et nous devions continuer à promouvoir l'équité sociale. Quand j'étais plus âgée, j'ai écrit pour des journaux nationalistes et participé à des débats soutenant le parti.}
 {323}{}{Wow, tout ça me passe au-dessus de la tête. Mais si je comprends bien, tu dis que toi et tes parents trompaient les chinois en leur faisant croire que vous étiez fidèles. Je vois.}
 {324}{}{Tes parents se sont donné du mal pour cacher la véritable allégeance de ta famille.}
 {325}{kit44}{Toutes les guerres sont basées sur une tromperie. Mes parents aimaient leur pays. Ils haïssaient seulement les gens qui le dirigeaient et pensaient qu'il se porterait mieux en démocratie. De leur point de vue, ils ne trahissaient pas la Chine, ils travaillaient contre un gouvernement qu'ils ne considéraient pas bon pour le pays.}
@@ -117,20 +117,20 @@
 {352}{}{Tu pouvais pas savoir. En plus, il y avait d'autres conflits entre les deux puissances. Ils se seraient fait exploser l'un et l'autre tôt ou tard. C'était juste une question de temps.}
 {353}{kit57}{Les humains sont la perte de l'humanité.}
 {354}{}{Les humains ne sont pas tous mauvais...}
-{355}{}{La nature a tenté de nous exterminer depuis un millénaire. Toutes ces nouvelles maladies, catastrophes naturelles. Nous étions une sorte d'erreur de l'évolution. Peut-être que nous sommes apparus trop tôt ou alors nous n'étions même pas sensés apparaître du tout. Nous avons fait plus de dommages à cette planète que n'importe quelle autre espèce existante ou disparue.}
+{355}{kit58}{La nature a tenté de nous exterminer depuis un millénaire. Toutes ces nouvelles maladies, catastrophes naturelles. Nous étions une sorte d'erreur de l'évolution. Peut-être que nous sommes apparus trop tôt ou alors nous n'étions même pas sensés apparaître du tout. Nous avons fait plus de dommages à cette planète que n'importe quelle autre espèce existante ou disparue.}
 {356}{}{Mais nous pouvons expier notre faute. Et ça c'est notre particularité.}
 {357}{kit59}{Tu as une terriblement belle façon de voir les choses. Merci de m'avoir écoutée. J'ai presque l'impression de pouvoir passer à autre chose.}
 {360}{}{Dis, vu que tu es une espionne, je suis sûr que tu dois être très discrète. T'as quelque chose à m'apprendre ?}
-{361}{}{Ouais, j'ai pas mal de pratique dans la filature, le crochetage de serrure, et le vol. Maintenant, laisse-moi t'apprendre les trucs que l'on de dit pas dans les bouquins.}
+{361}{kit60}{Ouais, j'ai pas mal de pratique dans la filature, le crochetage de serrure, et le vol. Maintenant, laisse-moi t'apprendre les trucs que l'on de dit pas dans les bouquins.}
 {362}{kit61}{Ca y est, tu y es. Rappelle-toi bien, plus tu pratiqueras plus tu seras efficace.}
 {363}{}{Hé, merci. Je crois qu'il est temps d'y aller.}
 {370}{}{Tes yeux...}
 {371}{kit62}{Qu'est-ce qu'ils ont ? }
 {372}{}{Ils sont d'une couleur différente.}
 {373}{}{C'est quoi le mot déjà... Vairons ? C'est ça ? Comme ces chats aux yeux bizarres ?}
-{374}{}{Les miens ne sont pas tous les deux naturels. Celui de gauche n'est pas le mien. J'ai perdu un oeil dans un accident. Et je n'ai jamais réussi à m'y faire.}
+{374}{kit63}{Les miens ne sont pas tous les deux naturels. Celui de gauche n'est pas le mien. J'ai perdu un oeil dans un accident. Et je n'ai jamais réussi à m'y faire.}
 {375}{}{Que veux-tu dire ?}
-{376}{}{Depuis que j'ai subit cette transplantation, j'ai toujours eu l'impression de voir le passé d'un oeil et le présent de l'autre. Et maintenant plus que jamais. Et ça me donne la force d'avancer.}
+{376}{kit64}{Depuis que j'ai subit cette transplantation, j'ai toujours eu l'impression de voir le passé d'un oeil et le présent de l'autre. Et maintenant plus que jamais. Et ça me donne la force d'avancer.}
 {377}{}{On a tous notre manière de copier.}
 {410}{kit65}{Que veux-tu savoir ?}
 {411}{kit66}{Je suis ceinture noire de sanshou. Je peux poignarder n'importe qui si la situation se présente. Je suis également relativement douée dans le maniement des pistolets et fusils.}

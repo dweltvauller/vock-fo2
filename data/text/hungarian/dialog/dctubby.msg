@@ -32,7 +32,7 @@
 {179}{}{Sziaszia.}
 {180}{tubby8}{Attól tartok, senki. Rejtek olyan hely, ahol anarchia uralkodik és egyfajta darwini kiválasztódás érvényesül. Itt csak a legerõsebb, a leggyorsabb vagy a legokosabb marad életben.}
 {181}{}{Öm, köszi.}
-{182}{}{Oké. A drogok képezik a város gazdaságának alapját épp úgy ahogy más városok esetében a gabona vagy arany.
+{182}{tubby9}{Oké. A drogok képezik a város gazdaságának alapját épp úgy ahogy más városok esetében a gabona vagy arany.
 Redding egy másik kiváló példa egy város drogoktól hajtva.
  Azok a kibaszott bányászok mindig inkább be vannak állva mintsem bármi hasznos munkát végezzenek.
  Én magam sosem jártam ott, de csak néhány nap járásra van inenn dél-kelet felé ha meg akarnád nézni magad.}

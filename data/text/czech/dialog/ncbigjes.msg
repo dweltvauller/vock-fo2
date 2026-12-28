@@ -233,3 +233,6 @@
 {1291}{}{No dobøe. Nechcete aspoò koupit nìjaké otroky?}
 {1621}{}{No... tak dobøe. Udìlám to.}
 {5268}{}{?!! Tak POJÏ, TY JEDEN TLUSTEJ ZKURVYSY...}
+
+{1335}{bgjes19}{(Prohlíží si tì.) Sice tì... neznám, ale... poslouchám. (Utøe si pot z èela.) Ty máš otroky na prodej?}
+{1680}{bgjes68}{Slyšel jsem. (Uctivì pøikývne.) Odvedl jsi dobrou... práci. Moje dùvìra v tebe nebyla pošetilá. Tady je... tvoje výplata. Pìt set... babek. A... zbroj a zbraò, která by se ti mohla... hodit.}

@@ -79,3 +79,5 @@
 {178}{brige16}{Úgy hallom, abban van manapság a nagy pénz.}
 {200}{brige17}{AAAAAAAHHHHHHHHhhhhhh!}
 {1171}{}{Valami rejtélyes oknál fogva az az érzésem, hogy kéne mentenem egy állást. Mégpedig egy új helyre...}
+
+{2200}{}{AAAAAAAHHHHHHHHhhhhhh!}

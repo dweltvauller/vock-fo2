@@ -30,7 +30,7 @@
 {190}{}{Csitt. Minkettõnkét elrontod. Csak dõlj hátra és élvezd.}
 {191}{}{Itt valami félreértés lesz. Én csak fel akartam tenni néhány kérdést.}
 {192}{}{Kösz az ajánlatot, de inkább ne. Uhhh... mennék is, ha lehet...}
-{193}{}{Oh god! Take me! Take me now! [He rips off his clothes, then your clothes... then... Use your
+{193}{davin19}{Oh god! Take me! Take me now! [He rips off his clothes, then your clothes... then... Use your
  imagination.]}
 {194}{davin20}{[Kuncog] Akkor én leszek a "dugattyú"! Legközelebb te lehetsz.}
 {195}{}{[Két órával késõbb: A földgolyó fordult egyet, és ez az ágy sem lesz már a régi.]}

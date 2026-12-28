@@ -10,7 +10,7 @@
 {109}{TYPHN2}{Noch so ein Wüsten-Baby, he? Hey, Kid, willst du ein Geheimnis wissen?}
 {110}{}{Ja!}
 {111}{}{Nö.}
-{112}{}{Damals, in meinen Lauf-Zeiten, hab ich ein paar Rennen gewonnen, hab ne ganze Stange Geld verdient. Lange her, hab die ganze Knete nicht weit von hier verbuddelt. Wenn mir jemand den einen oder anderen Gefallen tut, würde ich vielleicht verraten, wo meine Reichtümer verborgen sind.}
+{112}{TYPHN3}{Damals, in meinen Lauf-Zeiten, hab ich ein paar Rennen gewonnen, hab ne ganze Stange Geld verdient. Lange her, hab die ganze Knete nicht weit von hier verbuddelt. Wenn mir jemand den einen oder anderen Gefallen tut, würde ich vielleicht verraten, wo meine Reichtümer verborgen sind.}
 {113}{}{Schieß los!}
 {114}{}{Kein Bedarf.}
 {115}{}{Was für Reichtümer?}
@@ -113,7 +113,7 @@
 {212}{}{Ha ha. Sehr lustig. Ich habe ein paar Fragen.}
 {213}{}{Vergiss es.}
 {214}{}{Puh! Tschüss.}
-{215}{}{Was, benutzt man denn Deckel heutzutage nicht mehr als Zahlungsmittel? Willst du damit sagen, dass ich diesen ganzen Aufwand und die ganzen Sorgen darüber, dass jemand meinen Schatz finden könnte, umsonst gemacht habe? Verdammter Mist! Tut mir echt leid, Kid, dass ich dich umsonst habe herumhetzen lassen. Wenn ich das gewusst hätte...}
+{215}{TYPHN28}{Was, benutzt man denn Deckel heutzutage nicht mehr als Zahlungsmittel? Willst du damit sagen, dass ich diesen ganzen Aufwand und die ganzen Sorgen darüber, dass jemand meinen Schatz finden könnte, umsonst gemacht habe? Verdammter Mist! Tut mir echt leid, Kid, dass ich dich umsonst habe herumhetzen lassen. Wenn ich das gewusst hätte...}
 {216}{}{Schon okay. Tschüss!}
 {217}{}{Tja, das war dann wohl dein letzter Fehler, alter Ghul. Zeit zu sterben.}
 {218}{}{Kann ja jedem mal passieren. Ich habe ein paar Fragen.}
@@ -121,7 +121,7 @@
 {220}{}{Schätze, dass war keine böse Absicht. Tschüss.}
 {221}{}{Gut, wo ist die Kohle?}
 {222}{}{Mann, Typhon. Du bist so rücksichtsvoll. Also, wo ist die Kohle?}
-{223}{}{In Ordnung. Ich erinnere mich, dass ich das Geld irgendwo in der Stadt verbuddelt hab. Das liegt aber schon viele Jahre zurück und in der Zwischenzeit sind die Häuser dort so oft auf- und abgebaut worden, dass ich nicht mehr genau weiß, wo der Platz ist. Falls es dir irgendwie hilft, ich weiß noch, wie ich damals versucht hab, einen Ort zu finden, der weder abgerissen noch umgepflügt werden kann. Sozusagen ein unzerstörbarer Platz, weißt du? Also, viel Glück für dich.}
+{223}{TYPHN24}{In Ordnung. Ich erinnere mich, dass ich das Geld irgendwo in der Stadt verbuddelt hab. Das liegt aber schon viele Jahre zurück und in der Zwischenzeit sind die Häuser dort so oft auf- und abgebaut worden, dass ich nicht mehr genau weiß, wo der Platz ist. Falls es dir irgendwie hilft, ich weiß noch, wie ich damals versucht hab, einen Ort zu finden, der weder abgerissen noch umgepflügt werden kann. Sozusagen ein unzerstörbarer Platz, weißt du? Also, viel Glück für dich.}
 {224}{}{Du hast Typhon endlich soweit bekommen, mehr Infos über die versteckte Beute auszuspucken.}
 {300}{plant28}{Aber Hegels Dialektik zieht nicht in Betracht, dass...}
 {301}{typhn29}{Hegel, Hegel, Hegel! Was hast du bloß mit deinem Hegel!}

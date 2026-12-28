@@ -15,7 +15,7 @@
 {114}{bhead11}{Biztos vagyok benne, hogy a kõevõ hangyák minden pillanatban megjöhetnek, hogy elnyeljenek.}
 {115}{bhead12}{"Légy egy nagy kõfej! Láss világot!" Micsoda marhaság!}
 {116}{bhead13}{Kész rejtély, miképp köthettem ki itt a sivatagban.}
-{117}{}{Még mindig nem látom be, miért kell nekem itt rohadni a sivatagban, míg a másik fej jól érzi magát a faluban.}
+{117}{bhead14}{Még mindig nem látom be, miért kell nekem itt rohadni a sivatagban, míg a másik fej jól érzi magát a faluban.}
 {118}{bhead15}{Úgy értem, õhozzá jönnek imádók, letakarítják, imádkoznak hozzá... nekem meg marad a homok.}
 {119}{bhead16}{Úgy hallottam, a Húsvét szigeteki srácok jól elvannak.}
 {120}{bhead17}{Fogadjunk, hogy a Stonehenge-nek több látogatója van.}

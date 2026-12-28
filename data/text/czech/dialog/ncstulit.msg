@@ -31,10 +31,10 @@
 {248}{}{Nic, jenom se tak dívám.}
 {250}{STUL5}{(Mávne rukou.) Vyfiè, retarde. Nemám na tebe èas.}
 {251}{}{Fíííí-fííííí.}
-{260}{}{(Povzdechne si. Vypadá, jako by chtìl nìco øíct, ale pak si to rozmyslí a zaène si prohlíet tvoji postavu.) Umíš bojovat? Vypadáš docela dobøe.}
+{260}{STUL6}{(Povzdechne si. Vypadá, jako by chtìl nìco øíct, ale pak si to rozmyslí a zaène si prohlíet tvoji postavu.) Umíš bojovat? Vypadáš docela dobøe.}
 {261}{}{Já bojovat MOC. Já bojovat ty?}
 {262}{}{Já nebıt hezkej. Ty rád chlapa? Já ochotnı.}
-{270}{}{Ne, ne... bojovat v RINGU! Víš, co je to ring? (Ukáe na boxerskı ring a druhou rukou pøedvede nìkolik rychlıch boxerskıch úderù.) Zajímalo by tì nìco takovıho?}
+{270}{STUL7}{Ne, ne... bojovat v RINGU! Víš, co je to ring? (Ukáe na boxerskı ring a druhou rukou pøedvede nìkolik rychlıch boxerskıch úderù.) Zajímalo by tì nìco takovıho?}
 {271}{}{[Bouchnout malıho chlápka do oblièeje a vzít mu obsah jeho kapes]}
 {272}{}{E-he.}
 {273}{}{Mùu já dostat zmrzlina kdy bojovat?}
@@ -43,16 +43,16 @@
 {280}{STUL8}{(Uskoèí.) Uklidni se, blbeèku! Šetøi si to do ringu. A teï na rovinu - chceš jít do toho, nebo ne?}
 {281}{}{Já jít do toho.}
 {283}{}{Já jít pryè.}
-{290}{}{(Usmìje se.) Tak fajn, domluveno. Jmenuju se Stuart, ale vìtšina lidí mi øíká Stuart Malej, protoe... no to je jedno. TY potøebuješ vìdìt jenom to, e jsem dùleitej v mnoha vìcech. Máš nìjakı jméno, blbeèku?}
+{290}{STUL9}{(Usmìje se.) Tak fajn, domluveno. Jmenuju se Stuart, ale vìtšina lidí mi øíká Stuart Malej, protoe... no to je jedno. TY potøebuješ vìdìt jenom to, e jsem dùleitej v mnoha vìcech. Máš nìjakı jméno, blbeèku?}
 {291}{}{Já }
 {292}{}{Já ... ehmm ... já ... }
 {293}{}{Já Velkej Stu.}
 {296}{}{[Odejít hledat dobrodruství nìkam jinam]}
 {300}{STUL10}{Coe? mì-já-mi? "Mìjámi... jo MIAMI!" TO SE MI LÍBÍ. Tak fajn, pojïme nakopat pár zadkù.}
-{301}{}{(Zamraèí se.) Hraješ si na chytráka, co? Hmmf... v tomhle mìstì u mì nikdo nerespektuje. (Pokrèí rameny.) Tak fajn, pojïme nakopat pár zadkù.}
+{301}{STUL11}{(Zamraèí se.) Hraješ si na chytráka, co? Hmmf... v tomhle mìstì u mì nikdo nerespektuje. (Pokrèí rameny.) Tak fajn, pojïme nakopat pár zadkù.}
 {302}{}{, jo? Tak fajn, }
 {305}{}{[Utéct a schovat se]}
-{310}{}{(Rozhoøèenì zafuní.) Hele, jenom proto, e svou vıškou nesplòuju poadavky armády pro odvod, neznamená, e si ivot neuívám naplno.}
+{310}{STUL13}{(Rozhoøèenì zafuní.) Hele, jenom proto, e svou vıškou nesplòuju poadavky armády pro odvod, neznamená, e si ivot neuívám naplno.}
 {311}{}{Opravdu?}
 {320}{}{Kliï se mi z oèí, blbeèku. V tomhle mìstì u další šanci nedostaneš. A teï vypadni!}
 {321}{}{Nikdy, NIKDY jsem nemìl riskovat a vìøit ti. Takovı zklamání. A teï vypadni, blbeèku! Zmiz!}
@@ -95,7 +95,7 @@
 {374}{}{Dobøe.}
 {375}{}{Já chtít chrápat chvilinku.}
 {376}{}{Ne-e.}
-{380}{}{No, nutit tì do toho nebudu, ale zahazuješ skvìlou kariéru. Mùeš mít co chceš, sex, drogy, raknról... pokud si to rozmyslíš, tak se vra. Jseš zlatej, dítì.}
+{380}{STUL24}{No, nutit tì do toho nebudu, ale zahazuješ skvìlou kariéru. Mùeš mít co chceš, sex, drogy, raknról... pokud si to rozmyslíš, tak se vra. Jseš zlatej, dítì.}
 {390}{STUL25}{Tak fajn! Pøedstavení zaèíná!}
 {391}{}{[Jít do ringu]}
 {400}{}{Coe... ty jsi o mì nikdy NESLYŠEL? Stuart, Stuart Malej? Nejvìtší agent v celım Renu? }
@@ -122,34 +122,34 @@
 {435}{}{Chci BOXOVAT!}
 {436}{}{Dej mi další šanci, Stuarte. Já vím, e to DOKÁU! No ták...}
 {437}{}{Nic, jenom se tak dívám.}
-{440}{}{Chceš BOXOVAT? Eh... no dobøe, nìco ti øeknu, dítì. Vypadá to, e na to nemáš postavu.}
-{441}{}{TY chceš BOXOVAT? No to si snad dìláš srandu! Víš, vìtšina enskejch v Renu pracuje jako... hmmm. No, ale jak se tak na tebe dívám, tak taková práce pro tebe asi není.}
-{442}{}{TY chceš BOXOVAT? No to si snad dìláš srandu! Hele, bez uráky, ale box je TVRDEJ sport a... lidi v nìm jsou HNUSNÍ a to by v tvım pøípadì byla fakt škoda.}
+{440}{STUL36}{Chceš BOXOVAT? Eh... no dobøe, nìco ti øeknu, dítì. Vypadá to, e na to nemáš postavu.}
+{441}{STUL37}{TY chceš BOXOVAT? No to si snad dìláš srandu! Víš, vìtšina enskejch v Renu pracuje jako... hmmm. No, ale jak se tak na tebe dívám, tak taková práce pro tebe asi není.}
+{442}{STUL38}{TY chceš BOXOVAT? No to si snad dìláš srandu! Hele, bez uráky, ale box je TVRDEJ sport a... lidi v nìm jsou HNUSNÍ a to by v tvım pøípadì byla fakt škoda.}
 {444}{}{Dej mi šanci a já zapomenu na ten MALEJ vtípek, co jsi právì øekl.}
 {445}{}{Dej mi šanci, Stuarte.}
 {446}{}{Jdi do háje s takovıma kecama. Jdu pryè.}
-{450}{}{Ne, promiò, zlato, moc velkı riziko... stejnì by tì nejspíš nenechali zápasit. A teï se vra domù, ano?}
+{450}{STUL39}{Ne, promiò, zlato, moc velkı riziko... stejnì by tì nejspíš nenechali zápasit. A teï se vra domù, ano?}
 {451}{STUL40}{Ne, promiò, kámo, moc velkı riziko... byl by to masakr. A teï se vra domù, ano?}
 {452}{}{ádné eny-boxerky neexistují a o to mi pøesnì jde, Stuarte. Budeš první agent, kterı sponzoruje enu-boxerku. Lidi se budou chodit dívat v DAVECH.}
 {453}{}{Ale o to právì jde, Stu... mùu ti øíkat, Stu, e jo? ...BUDE to masakr. A víš kolik pozornosti to pøitáhne? Bude to jako poprava v pøímém pøenosu!}
 {454}{}{Jdi do háje s takovıma kecama. Jdu pryè.}
-{460}{}{Ne, promiò, zlato, moc velkı riziko... stejnì by tì nejspíš nenechali zápasit. A teï se vra domù, ano?}
+{460}{STUL39}{Ne, promiò, zlato, moc velkı riziko... stejnì by tì nejspíš nenechali zápasit. A teï se vra domù, ano?}
 {461}{STUL42}{Ne, promiò, kámo, to by ani nebylo moc zábavnı, jak by tì strašnì zmasakrovali. A teï se vra domù, ano?}
 {462}{}{Je to riziko, jistì... ale, víš, Stuarte, mohla bych se v ringu trochu *svléct*. To by mohlo pøitáhnout mnohem víc lidí...}
 {463}{}{Jdi do háje s takovıma kecama. Jdu pryè.}
-{470}{}{Hmmmmm... dobøe, dám ti šanci... ale nic neslibuju. Jestli to uškodí kšeftùm, tøeba jenom trošièku, letíš. (Dá si ruce v bok.) A beru pùlku vıhry, a ádnı smlouvání.}
-{471}{}{Hmmmmm... dám ti šanci... ale nic neslibuju. Dìlám ti laskavost, e tì beru pod svı køídla. A beru pùlku vıhry, a ádnı smlouvání.}
+{470}{STUL43}{Hmmmmm... dobøe, dám ti šanci... ale nic neslibuju. Jestli to uškodí kšeftùm, tøeba jenom trošièku, letíš. (Dá si ruce v bok.) A beru pùlku vıhry, a ádnı smlouvání.}
+{471}{STUL44}{Hmmmmm... dám ti šanci... ale nic neslibuju. Dìlám ti laskavost, e tì beru pod svı køídla. A beru pùlku vıhry, a ádnı smlouvání.}
 {472}{}{Beru.}
 {473}{}{Sni to na 25% a plácneme si.}
 {474}{}{Jdi do háje s takovıma kecama. Jdu pryè.}
-{480}{}{(Stuart se zamraèí ještì víc. Vypadá to, e chce protestovat, ale poté se ušklíbne a zatøese hlavou.) Tak fajn! A teï si promluvme o managementu.}
+{480}{STUL45}{(Stuart se zamraèí ještì víc. Vypadá to, e chce protestovat, ale poté se ušklíbne a zatøese hlavou.) Tak fajn! A teï si promluvme o managementu.}
 {481}{}{Dobøe...}
 {490}{}{Fajn... (Stuart si tì prohlédne.) Budeš potøebovat jméno, umìleckı jméno. Nìco, co zní drsnì. Zle. Jako tøeba }
 {500}{STUL46}{(Liliput se zamraèí.) Nezabil ho tenkrát ten Rusák? No to je jedno. Chceš jít teï do ringu?}
-{501}{}{(Liliput se ušklíbne.) Hmm, myslím, e ty a "dímaèka" spolu budete vycházet, jenom proboha obèas nìkomu nechejte aspoò jedno ucho. Take... chceš jít teï do ringu?}
+{501}{STUL47}{(Liliput se ušklíbne.) Hmm, myslím, e ty a "dímaèka" spolu budete vycházet, jenom proboha obèas nìkomu nechejte aspoò jedno ucho. Take... chceš jít teï do ringu?}
 {502}{STUL48}{(Liliput se ušklíbne.) Nevypadáš na Rusáka, ale kdy se ti to líbí... chceš jít teï do ringu?}
 {503}{STUL49}{(Liliput se ušklíbne.) "Pity the fo", jo? No, uvidíme... tøeba bude aspoò TVOJE kariéra trochu úspìšná. Chceš jít teï do ringu?}
-{504}{}{(Liliput se ušklíbne.) Oko Tygra, jo? Hehe. "Aaajdrijan," "Aaajdrijan..." Hehe. To se mi líbí... má to fakt váhu. Take, chceš jít teï do ringu?}
+{504}{STUL50}{(Liliput se ušklíbne.) Oko Tygra, jo? Hehe. "Aaajdrijan," "Aaajdrijan..." Hehe. To se mi líbí... má to fakt váhu. Take, chceš jít teï do ringu?}
 {505}{}{(Liliput pøikıvne.) }
 {506}{}{Pojïme na to.}
 {510}{STUL52}{Ne ne. Fifty-fifty nebo NIC. Jestli se ti to nelíbí, tak támhle jsou dveøe.}
@@ -164,21 +164,21 @@
 {531}{}{Eh... no, spousta lidí v New Renu se chová, jako by byli z cirkusu, take...}
 {540}{STUL56}{Take si myslíš, e díky mı malı postavì je cirkus jedinı místo, kde bych se dokázal prosadit.}
 {541}{}{Hmm... no...}
-{550}{}{Staèil JEDINEJ ZBÌNEJ pohled a hned si myslíš, e znáš celou moji kariéru. Nikdy by tì nenapadlo, e osoba mojí vıšky by mohla mít vynikající kariéru tøeba v *Boxerskım Managementu*, co?}
+{550}{STUL57}{Staèil JEDINEJ ZBÌNEJ pohled a hned si myslíš, e znáš celou moji kariéru. Nikdy by tì nenapadlo, e osoba mojí vıšky by mohla mít vynikající kariéru tøeba v *Boxerskım Managementu*, co?}
 {551}{}{Promiò, nemìla to bıt uráka.}
-{560}{}{Proè bych se mìl uráet? Jenom proto, e si kadej zvyknul odhadovat kadou NPC v tıhle høe podle toho, jak vypadá?}
+{560}{STUL58}{Proè bych se mìl uráet? Jenom proto, e si kadej zvyknul odhadovat kadou NPC v tıhle høe podle toho, jak vypadá?}
 {561}{}{No, já myslím, e to nebyl a tak ZBÌNİ POHLED...}
 {570}{STUL59}{Víš, já ti napøíklad udìlal to samı.}
 {571}{}{Coe?}
-{580}{}{(Smutnì se na tebe podívá.) Copak to nechápeš? Omylem jsem tì zaøadil do stereotypní karikatury bìného Falloutovského modelu, místo toho, abych tì povaoval za specifickou, unikátní postavu.}
+{580}{STUL60}{(Smutnì se na tebe podívá.) Copak to nechápeš? Omylem jsem tì zaøadil do stereotypní karikatury bìného Falloutovského modelu, místo toho, abych tì povaoval za specifickou, unikátní postavu.}
 {581}{}{Eh, ale Stuarte, JÁ JSEM typickı model hrdiny. Ve skuteènosti jsem hráè téhle hry.}
-{590}{}{Ne všechny eny pøitahují chlapi s obrovskımi hrudníky a vypracovanımi svaly. Moná by tì pøekvapilo, kolik en povauje moji velikost za neuvìøitelnì PØITALIVOU.}
+{590}{STUL61}{Ne všechny eny pøitahují chlapi s obrovskımi hrudníky a vypracovanımi svaly. Moná by tì pøekvapilo, kolik en povauje moji velikost za neuvìøitelnì PØITALIVOU.}
 {591}{}{A moná by tì i pøekvapilo kolik muù.}
-{600}{}{Vzal jsem v úvahu tvou pøeplácanou fyzièku, tvı chování typu Já-chci-bıt-Mad-Maxx, tvoje nesmyslnı rozdìlení schopností a došel jsem k názoru, e jseš prostì jen obyèejnej nafoukanej moula.}
-{601}{}{Vzal jsme v úvahu tvı pøepixelovanı prsa, ten pitomej zpùsob, kterım chodíš, tvoje nesmyslnı rozdìlení schopností a došel jsem k závìru, e jseš prostì nìkdo, kdo chce vypadat líp ne Laura Kroft.}
+{600}{STUL62}{Vzal jsem v úvahu tvou pøeplácanou fyzièku, tvı chování typu Já-chci-bıt-Mad-Maxx, tvoje nesmyslnı rozdìlení schopností a došel jsem k názoru, e jseš prostì jen obyèejnej nafoukanej moula.}
+{601}{STUL63}{Vzal jsme v úvahu tvı pøepixelovanı prsa, ten pitomej zpùsob, kterım chodíš, tvoje nesmyslnı rozdìlení schopností a došel jsem k závìru, e jseš prostì nìkdo, kdo chce vypadat líp ne Laura Kroft.}
 {602}{}{já...}
-{610}{}{Nejseš nic víc ne typickı 'muskı model RPG hrdiny,' jeden z MNOHA stejnıch modelù, kterı zaplòují tenhle svìt.}
-{611}{}{Nejseš nic víc ne typickı 'enskı model RPG hrdinky,' jeden z MNOHA stejnıch modelù, kterı zaplòují tenhle svìt.}
+{610}{STUL64}{Nejseš nic víc ne typickı 'muskı model RPG hrdiny,' jeden z MNOHA stejnıch modelù, kterı zaplòují tenhle svìt.}
+{611}{STUL65}{Nejseš nic víc ne typickı 'enskı model RPG hrdinky,' jeden z MNOHA stejnıch modelù, kterı zaplòují tenhle svìt.}
 {612}{}{No...}
 {1302}{}{ pojïme nakopat pár zadkù.}
 {1322}{}{ NE BLBEC JÁ ZABÍT TY ZABÍT TY ZABÍT TY...}
@@ -193,3 +193,18 @@
 {2490}{}{ Velkej Bijec... a tak podobnì.}
 {2505}{}{ ...to není špatnı. Hodí se k tobì. (Kıvne smìrem k ringu.) Take, chceš jít teï do ringu?}
 {3422}{}{. }
+
+{7700}{STUL1}{Fajn... (Stuart si tì prohlédne.) Budeš potøebovat jméno, umìleckı jméno. Nìco, co zní drsnì. Zle. Jako tøeba Hurikán, Velkej Bijec... a tak podobnì.}
+{7701}{STUL2}{(Liliput si prohlíí tvoji postavu. Kdy k nìmu pøijdeš, vyndá si rozvıkané párátko z úst.) Jo? Co chceš, chlapáku?}
+{7702}{STUL3}{(Liliput si prohlíí tvoji postavu. Kdy k nìmu pøijdeš, vyndá si rozvıkané párátko z úst.) Co pro tebe mùu udìlat, zlato?}
+{7703}{STUL4}{(Liliput si prohlíí tvoji postavu. Kdy k nìmu pøijdeš, vyndá si rozvıkané párátko z úst.) Nazdar hrdino. Co pro tebe mùu udìlat?}
+{7705}{STUL14}{(Stuart je znechucenı, kdy vidí, jak tì vytahují z ringu.) Kliï se mi z oèí, blbeèku. V tomhle mìstì u další šanci nedostaneš. A teï vypadni!}
+{7706}{STUL15}{(Stuart je znechucenı, kdy vidí, jak tì vytahují z ringu.) Nikdy, NIKDY jsem nemìl riskovat a vìøit ti. Takovı zklamání. A teï vypadni, blbeèku! Zmiz!}
+{7707}{STUL16}{(Zrudne.) Coe, dímaèka ti ukousl obì uši, chlape?! Øekl jsem VYPADNI! ZMIZ!}
+{7708}{STUL17}{(Zrudne.) Coe, dímaèka ti ukousl obì uši, holka?! Øekl jsem VYPADNI! ZMIZ!}
+{7709}{STUL18}{(Stuart zrudne a vypadá, jako by chtìl zaèít øvát, ale pak se uklidní.) Dobøe. (Poslední šance. A dostanu 75%, a ádnı smlouvání. Podìlej to ještì jednou a skonèíš tady.}
+{7710}{STUL19}{(Stuart zrudne a vypadá, jako by chtìl zaèít øvát, ale pak se uklidní.) Dobøe. (Poslední šance. A navíc dostanu 75%, a ádnı smlouvání. Podìlej to ještì jednou a skonèíš tady.}
+{7712}{STUL22}{(Liliput se nejistì usmìje.) No, mùu ti sehnat nìco na ten zpùsob, kámo... spoustu kurev, drog nebo chlastu... ale to je asi tak všechno. Budeš u teda bojovat, nebo ne?}
+{7713}{STUL23}{(Liliput se nejistì usmìje.) No, mùu ti sehnat nìco na ten zpùsob, zlato... nìjakıho toho gigola nebo drogy... ale to je asi tak všechno. Budeš u teda bojovat, nebo ne?}
+{7714}{STUL26}{Coe... ty jsi o mì nikdy NESLYŠEL? Stuart, Stuart Malej? Nejvìtší agent v celım Renu? Nìkdo ti fakt ukøivdil, kdy se o mnì nezmínil, kámo. (Dá si párátko zpìt do pusy a kouše ho.) Máš nìjakı jméno?}
+{7717}{STUL29}{Coe... ty jsi o mì nikdy NESLYŠEL? Stuart, Stuart Malej? Nejvìtší agent v celım Renu? Nìkdo ti fakt ukøivdil, kdy se o mnì nezmínil, zlato. (Prohlédne si tì od hlavy k patì.) Mají tyhle krásnı nohy nìjakı jméno?}

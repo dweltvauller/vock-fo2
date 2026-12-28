@@ -23,12 +23,12 @@
 {227}{}{Egy 13-as Menedék nevû helyet keresek. Hallott róla?}
 {228}{}{Gondoltam, esetleg tudna még adni nekem egy kis munkát...}
 {229}{}{Bocsánat... másik szobába jöttem...}
-{240}{}{(Végigmér.) Még ez a ruha sem tudja feledtetni, hogy csak közönséges vadember vagy... (Horkant egyet.) A fiúk szerint hoztál nekem egy aktatáskát az egyik közös "ismerõsünktõl". Hadd lássuk!}
+{240}{bishp5}{(Végigmér.) Még ez a ruha sem tudja feledtetni, hogy csak közönséges vadember vagy... (Horkant egyet.) A fiúk szerint hoztál nekem egy aktatáskát az egyik közös "ismerõsünktõl". Hadd lássuk!}
 {241}{}{Tessék.}
 {242}{}{Öö... mókás... úgy tûnik, mire ideértem az ajtótól, elhagytam valahol.}
 {243}{}{Igazából nem akarok tõle megválni. A közeljövõben vissza akarom vinni.}
-{250}{}{(Kinyitja az aktatáskát, átnézi a tartalmát, aztán becsukja.) Ez tényleg Moore-tól van. Persze van egy kis cetli benne, miszerint annyira se bízzunk benned, mint egy darab szarban. Te aztán tényleg rossz szobába jöttél, vadember!}
-{251}{}{(Kinyitja az aktatáskát, átnézi a tartalmát, aztán becsukja.) Ez tényleg Moore-tól van. Aszondom, jobb, ha vigyázol, vadember. Szerencsés vagy... (Mosolyog.) ...ismeretlenül jöttél ide, és egy menyországi utat kockáztatsz.}
+{250}{bishp6}{(Kinyitja az aktatáskát, átnézi a tartalmát, aztán becsukja.) Ez tényleg Moore-tól van. Persze van egy kis cetli benne, miszerint annyira se bízzunk benned, mint egy darab szarban. Te aztán tényleg rossz szobába jöttél, vadember!}
+{251}{bishp7}{(Kinyitja az aktatáskát, átnézi a tartalmát, aztán becsukja.) Ez tényleg Moore-tól van. Aszondom, jobb, ha vigyázol, vadember. Szerencsés vagy... (Mosolyog.) ...ismeretlenül jöttél ide, és egy menyországi utat kockáztatsz.}
 {252}{}{Maybe so, but I'm going to be the only one walking out.}
 {253}{}{Célba juttattam Moore táskáját... most jöhet a fizetség...}
 {254}{}{Kiváncsi ember vagyok. Mi van az aktatáskában?}
@@ -38,15 +38,15 @@
 {267}{}{(Végigtanulmányoz.) Tehát... HONNAN is ismered Moore-t? Most épp megpróbál politizálni a nép egyszerû fiai között? Ha! A srácnak mindig máson jár az esze, mint amihez ért.}
 {268}{}{Menedékvárosban találkoztunk, épp az igét terjesztette. Felajánlottam, hogy eljuttatom magának az aktatáskáját.}
 {269}{}{Véletlenül belebotlottam az utazásaim során. Felajánlottam, hogy eljuttatom magának az aktatáskáját.}
-{275}{}{Heh... damn human of you... for all his preaching, ol' Tomcat Moore can't seem to step off his soapbox long enough to actually
+{275}{bishp10}{Heh... damn human of you... for all his preaching, ol' Tomcat Moore can't seem to step off his soapbox long enough to actually
  do any legwork. Heh... still, that don't make him any different than any other NCR boy.}
 {276}{}{Valóban sokat prédikál, viszont elég értelmeseket tud mondani.}
 {277}{}{Hát van egy sajátos... beszédstílusa.}
 {278}{}{Igen, de valakinek a kétkezi munkát is el kell végezni, és akkor lépek én a képbe... itt van például ez az aktatáska dolog.}
-{285}{}{(Magában mormog.) Ha politikára adod a fejed, a tömeg fanatizálása nem rossz tulajdonság... (Gyanakodva vizsgálgat.) Te nem vagy ÚKK-s, jól sejtem? Jelen pillanatban Tomcat az egyetlen közülük, akit el bírok viselni.}
+{285}{bishp11}{(Magában mormog.) Ha politikára adod a fejed, a tömeg fanatizálása nem rossz tulajdonság... (Gyanakodva vizsgálgat.) Te nem vagy ÚKK-s, jól sejtem? Jelen pillanatban Tomcat az egyetlen közülük, akit el bírok viselni.}
 {286}{}{De, én ÚKK-s vagyok. Nem a legjobb, de el lehet tengõdni. Mondhatjuk, hogy szabadúszó vagyok.}
 {287}{}{Nem, én csak egy sima utazó vagyok. Munkára volt szükségem, ezért mentem bele Moore ajánlatába.}
-{295}{}{(A táska felé biccent.) Hát ez az aktatáska megérte. Egy szelet Menedékváros rejtõzik benne, néhány értékesebb technológia, amitõl az a frigid szajha Lynette az istennek sem akart megválni... na de ilyet, vadember! Még ki sem fizettelek. Itt a jussod.}
+{295}{bishp12}{(A táska felé biccent.) Hát ez az aktatáska megérte. Egy szelet Menedékváros rejtõzik benne, néhány értékesebb technológia, amitõl az a frigid szajha Lynette az istennek sem akart megválni... na de ilyet, vadember! Még ki sem fizettelek. Itt a jussod.}
 {296}{}{Az a nagy helyzet, hogy most nincs semmilyen munkám. Nem tudna megbízni valamivel?}
 {297}{}{Igen... köszönöm. Most azonban mennem kell.}
 {305}{}{Nem... nincs több megbízatásom a számodra... de azért köszönöm, amit értünk tettél. }
@@ -55,28 +55,28 @@
 {308}{}{Elhozom magának azt a francos aktatáskát egyenesen Menedékvárosból, erre megpróbál lerázni? Legyen! A fizetségem hátralékát a széfjébõl fogom kivenni.}
 {309}{}{Nem hinném, hogy idõ elõtt itthagynám magát. Van még némi elintéznivalónk... Hulla úr!}
 {310}{}{Jól van akkor, már itt sem vagyok.}
-{315}{}{Várjunk egy pillanatot, vadember... (Mosolyog és megérinti a táskát.) A vén Tomcat azt mondja, hogy te csapatban szeretsz játszani. Szükségem van ilyen emberekre. Ha érdekel, volna egy megbízatásom a számodra.}
+{315}{bishp15}{Várjunk egy pillanatot, vadember... (Mosolyog és megérinti a táskát.) A vén Tomcat azt mondja, hogy te csapatban szeretsz játszani. Szükségem van ilyen emberekre. Ha érdekel, volna egy megbízatásom a számodra.}
 {316}{}{Hallgatom.}
 {317}{}{Nem, nekem most tényleg mennem kell.}
 {325}{}{(Végigmér egy pillanatra, aztán bólint.) Jó... volna számodra egy munkám. }
-{326}{}{Van egy kis... "problémás ügyem" délen az ÚKK-ban. Egy Westin nevû pasasnak nagyon nagy szája van, és le kéne lakatolni... örökre. Egy rongy felét tudom ajánlani, könnyû kereset.}
+{326}{bishp17}{Van egy kis... "problémás ügyem" délen az ÚKK-ban. Egy Westin nevû pasasnak nagyon nagy szája van, és le kéne lakatolni... örökre. Egy rongy felét tudom ajánlani, könnyû kereset.}
 {327}{}{Mi sem könnyebb ennél. Tekintse halottnak azt a Westint.}
 {328}{}{Nem érdekel ez a munka. Találjon rá valaki mást!}
 {335}{bishp18}{Csigavér! Még NEM fejeztem be. Annak ellenére, hogy holtan akarom látni, el kell kerülnöd a gyilkosság látszatát! Ne lõdd fejbe, ne szúrd hátba, semmi olyasmit ne tegyél, amirõl ordít, hogy gyilkosság volt!}
 {336}{}{Micsoda? Hogy a...}
 {337}{}{Ez egy kissé többe fog ker...}
 {338}{}{Merthogy...?}
-{345}{}{Így kell csinálni, és KÉSZ! Ha valaki gyanút fog, ha valaki megneszeli, hogy egy FIKARCNYI közöm is van a rohadék kinyiffanásához, garantálom, hogy az életben se azonosítsák a hulládat.}
+{345}{bishp19}{Így kell csinálni, és KÉSZ! Ha valaki gyanút fog, ha valaki megneszeli, hogy egy FIKARCNYI közöm is van a rohadék kinyiffanásához, garantálom, hogy az életben se azonosítsák a hulládat.}
 {346}{}{Hogy a francba nyomjak le valakit úgy, hogy ne látszódjon gyilkosságnak?}
 {347}{}{Felejtse el... ez nem az én stílusom. Találjon valaki mást! Már itt sem vagyok...}
-{355}{}{Ez már a TE problémád, vadember, nem az enyém. Csinálj valami hókusz-pókuszt, keverj össze néhány mérgezõ nyövényt, dobd bele az italába, fojtsd meg álmában vagy dobd le egy tetõrõl! Mittudomén! A lényeg, hogy ne tûnjön szándékosnak.}
-{356}{}{Rendben... még egyszer elmondanám, ha nem lettem volna KRISTÁLY tisztán érthetõ: Balesetnek kell látszódnia, különben nem ér semmit.}
+{355}{bishp20}{Ez már a TE problémád, vadember, nem az enyém. Csinálj valami hókusz-pókuszt, keverj össze néhány mérgezõ nyövényt, dobd bele az italába, fojtsd meg álmában vagy dobd le egy tetõrõl! Mittudomén! A lényeg, hogy ne tûnjön szándékosnak.}
+{356}{bishp21}{Rendben... még egyszer elmondanám, ha nem lettem volna KRISTÁLY tisztán érthetõ: Balesetnek kell látszódnia, különben nem ér semmit.}
 {357}{}{Legyen. Visszajövök, ha Westint utolérte a "baleset".}
 {358}{}{HALLOTTAM, amit hallanom kell. Amint Westin "balesetet" szenvedett, visszajövök.}
 {359}{}{Ha azt akarja, hogy ne röpítsek golyót az agyába, akkor ez megdrágítja a dolgot.}
 {360}{}{Szóval azt akarja, hogy balesetnek látszódjon? Akkor tudnom kell még egy-két háttérinformációt Westinnel kapcsolatban.}
 {361}{}{Ez a munka nem nekem való. Felejtse el!}
-{370}{}{Jól van. Reméljük, hamarosan hallunk felõled. Ne feledd, vadember, te nem ismersz engem, és sosem beszélgettünk. Ha kiderül ez a kis eset, véged.}
+{370}{bishp22}{Jól van. Reméljük, hamarosan hallunk felõled. Ne feledd, vadember, te nem ismersz engem, és sosem beszélgettünk. Ha kiderül ez a kis eset, véged.}
 {371}{}{Maga csak NE aggódjon, Bishop! A legjobb, amit tehet, hogy mire visszajövök, elõkészíti a pénzecskét!}
 {372}{}{Ez nem okozhat gondot. Hamarosan újra látjuk egymást.}
 {380}{bishp23}{Máris többet ígértem, mint amennyit az egész ÉLETED ér, vadember. Ne akadékoskodj!}
@@ -88,7 +88,7 @@
 {390}{bishp24}{MIT AKARSZ TE ITT? Te senkiházi, máris szerencsésnek mondhatod magad azzal, amit ígértem.}
 {391}{}{Nézze, utoljára megismétlem: 500 dollárnál többet kell fizetnie.}
 {393}{}{Akkor hagyjuk az egészet! Találjon magának mást, aki megcsinálja. Léptem.}
-{400}{}{Hát legyen! Jó lesz, ha nem sülsz fel, vadember! Ha mégis átversz, vagy elcseszed, vagy bárki neszét veszi az egyezségünknek, minden egyes dollárért cserébe egy-egy sebet fogok ejteni rajtad a késemmel!}
+{400}{bishp25}{Hát legyen! Jó lesz, ha nem sülsz fel, vadember! Ha mégis átversz, vagy elcseszed, vagy bárki neszét veszi az egyezségünknek, minden egyes dollárért cserébe egy-egy sebet fogok ejteni rajtad a késemmel!}
 {401}{}{Nincs itt semmi gond. Vegye úgy, hogy Westin már meg is halt!}
 {402}{}{Csakugyan? Akkor találjon magának mást, aki megoldja a problémáit. Már itt sem vagyok...}
 {410}{bishp26}{Hmmmm. Rendben, elég méltányos ez így... mit akarsz tudni?}
@@ -104,17 +104,17 @@
 {435}{bishp29}{Legjobb tudomásom szerint nincs gyereke, nincs felesége, nincs családja. Néhány csicskása minden bizonnyal akad, de azok nem fognak sok fejtörést okozni.}
 {437}{}{Várjunk egy percet... "csicskása?" Fel vannak vajon fegyverezve? Mennyit takar az a NÉHÁNY?}
 {438}{}{Rendben, ennyi épp elég a boldoguláshoz. Westin már szinte meg is halt.}
-{445}{}{Valószínûleg van náluk fegyver... viszont, hogy hányan vannak... fogalmam sincs. Tudom, hogy vannak munkásai is, nyilván épp elég. Az, hogy mit csinálsz velük, a TE dolgod, vadember.}
+{445}{bishp30}{Valószínûleg van náluk fegyver... viszont, hogy hányan vannak... fogalmam sincs. Tudom, hogy vannak munkásai is, nyilván épp elég. Az, hogy mit csinálsz velük, a TE dolgod, vadember.}
 {446}{}{Nagyszerû, ez sokat segített. Viszont volna még egy-két kérdésem Westint illetõen...}
 {447}{}{Ennyi épp elég, hogy belevághassak. Westin akár kezdhet is imádkozni.}
-{455}{}{Hát... a pletykák szerint nem sokat jár a szabadba. Azt hiszem, hallottam valamit arról, hogy rossz a szíve, ezért nem nagyon erõltetheti meg magát. (Horkant egyet.) Vagy ez a baja, vagy nem mehet a napra. Mittudomén.}
+{455}{bishp31}{Hát... a pletykák szerint nem sokat jár a szabadba. Azt hiszem, hallottam valamit arról, hogy rossz a szíve, ezért nem nagyon erõltetheti meg magát. (Horkant egyet.) Vagy ez a baja, vagy nem mehet a napra. Mittudomén.}
 {456}{}{Hmmmm. Hadd kérdezzek még Westinrõl...}
 {457}{}{Szívpanaszai vannak? Van orvosa? Szokott valami gyógyszert szedni rá?}
-{465}{}{(Mosolyog.) Tetszik a gondolkodásmódod, vadember... nos, nem tudom, hogy szed-e valamit a szívére, de abban eléggé körültekintõnek kell lennie, hogy mit SZEDETT rá régebben.}
+{465}{bishp32}{(Mosolyog.) Tetszik a gondolkodásmódod, vadember... nos, nem tudom, hogy szed-e valamit a szívére, de abban eléggé körültekintõnek kell lennie, hogy mit SZEDETT rá régebben.}
 {475}{bishp33}{(A homlokát ráncolja.) Az az ember brahmintenyésztõ. Állatfarm tulajdonos. Egyéb?}
 {476}{}{Jól van. Kéne még ezt-azt tudnom Westinrõl...}
 {477}{}{Nem, ez az ember nyilván NAGYOBB HAL. Különben most nem volna mirõl beszélnünk.}
-{485}{}{(Rádbámul.) Ezenkívül õ az ÚKK kongresszus egyik küldötte is. Csak nem berezeltél tõle, vadember? Ne tedd! Csináld csak a munkád, és nem kell mitõl aggódnod. Viszont ha elbaszod, Westin lesz a legkisebb problémád.}
+{485}{bishp34}{(Rádbámul.) Ezenkívül õ az ÚKK kongresszus egyik küldötte is. Csak nem berezeltél tõle, vadember? Ne tedd! Csináld csak a munkád, és nem kell mitõl aggódnod. Viszont ha elbaszod, Westin lesz a legkisebb problémád.}
 {488}{}{ Szóval az ÚKK kongresszus egyik küldötte. Még jó, hogy mondja! Keressen valaki mást erre... olyat aki épp meszet evett.}
 {495}{bishp35}{Na, jól van. Isten áljdon akkor... olyanoknak mindig van munkám, akik eredményt produkálnak.}
 {496}{}{Észben fogom tartni. Viszlát!}
@@ -138,15 +138,15 @@
 {547}{}{Nem, köszönöm. Egyáltalán nem érdekel.}
 {550}{}{(Egy pillanatra megnéz magának, aztán rábólint.) }
 {551}{}{Hogyne... van munka a számodra. }
-{552}{}{Van egy másik... "problémám" lent az ÚKK-ban. Csak nyomd le az egyiket, jön helyette másik. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. }
+{552}{bishp53}{Van egy másik... "problémám" lent az ÚKK-ban. Csak nyomd le az egyiket, jön helyette másik. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. }
 {553}{bishp54}{Van egy másik... "problémám" lent délen az ÚKK-ban. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. }
 {554}{}{Intézd el nekem és 500 dollár üti a markod!}
 {555}{}{Ez semmiség. Az a Carlson máris hullának érezheti magát.}
 {556}{}{ÚJABB gyilkosság?}
-{565}{}{Nem gyilkosság. Az olyan csúnya szó. Ez üzlet. Politika, ha úgy tetszik. Mindkettõ igen tiszteletreméltó intézmény. Na, akkor kell a munka vagy mi lesz?}
-{575}{}{Még egy dolog: Tõlem Carlsont akár simán le is puffogtathatod. A Westin ügy után nyilván jól beásta magát, szóval nem kell vele sokat lacafacázni. Egyszerûen csak CSINÁLD KI, capiche?}
-{576}{}{Még egy dolog: Tõlem Carlsont akár simán le is puffogtathatod. Nyilván jól beásta magát a házába, szóval nem kell vele sokat lacafacázni. Egyszerûen csak CSINÁLD KI, capiche?}
-{577}{}{Akkor még egyszer, ha nem lettem volna elég kristálytiszta: Nem érdekel, hogy nyomd le azt a gyökeret, ha meghal és úgy is marad.}
+{565}{bishp57}{Nem gyilkosság. Az olyan csúnya szó. Ez üzlet. Politika, ha úgy tetszik. Mindkettõ igen tiszteletreméltó intézmény. Na, akkor kell a munka vagy mi lesz?}
+{575}{bishp58}{Még egy dolog: Tõlem Carlsont akár simán le is puffogtathatod. A Westin ügy után nyilván jól beásta magát, szóval nem kell vele sokat lacafacázni. Egyszerûen csak CSINÁLD KI, capiche?}
+{576}{bishp59}{Még egy dolog: Tõlem Carlsont akár simán le is puffogtathatod. Nyilván jól beásta magát a házába, szóval nem kell vele sokat lacafacázni. Egyszerûen csak CSINÁLD KI, capiche?}
+{577}{bishp60}{Akkor még egyszer, ha nem lettem volna elég kristálytiszta: Nem érdekel, hogy nyomd le azt a gyökeret, ha meghal és úgy is marad.}
 {578}{}{Megértettem. Rajta vagyok a problémán.}
 {579}{}{RENDBEN... már elsõre megértettem. Rajta vagyok a problémán.}
 {580}{}{Ha így kell lenni, hát így kell lenni... akkor beszéljünk az árról!}
@@ -158,7 +158,7 @@
 {592}{}{1000 dolcsi. Ennyi az ára, hogy Carlson idõ elõtt menjen nyugdíjba.}
 {593}{}{Legyen akkor 500. Carlson akár kezdhet is imádkozni.}
 {594}{}{Akkor felejtse el, keressen valaki mást!}
-{600}{}{Rendben... legyen ezer dolcsi. És nem több. Nem akarok több szarakodást. A következõ, amit a szádra veszel az "Igen, Mr. Bishop, megcsinálom." lesz.}
+{600}{bishp62}{Rendben... legyen ezer dolcsi. És nem több. Nem akarok több szarakodást. A következõ, amit a szádra veszel az "Igen, Mr. Bishop, megcsinálom." lesz.}
 {601}{}{Igen, Mr. Bishop, megcsinálom.}
 {602}{}{BELEMEGYEK 1000 dollárba. Ezegyszer.}
 {603}{}{1000 dolcsi? Maga viccel? 1500-nál alább nem adom.}
@@ -170,13 +170,13 @@
 {630}{bishp65}{Az ÚKK-ban lévõ elnöki kúriába fészkelte be magát. Nem lehet eltéveszteni. Az, hogy hogyan jutsz be, és hogyan nyírod ki, a te dolgod.}
 {631}{}{Hadd kérdezzek még Carlsonról...}
 {632}{}{Rendben, ez már elég a boldoguláshoz. Carlson máris halottnak érezheti magát.}
-{640}{}{A felesége meghalt, de van egy fia. Valami hét vagy nyolc éves, és vele él a kúriában... (Gondolkodóba esik.) ...a helyet egyébként nyilván õrzik, szóval vigyázz a biztonságiakkal!}
+{640}{bishp66}{A felesége meghalt, de van egy fia. Valami hét vagy nyolc éves, és vele él a kúriában... (Gondolkodóba esik.) ...a helyet egyébként nyilván õrzik, szóval vigyázz a biztonságiakkal!}
 {642}{}{Várjunk egy picit... hány õre lehet?}
-{650}{}{Nem tudom. Én felderíteném a helyszínt és kipuhatolóznám az õrök számát a helyedben. Persze az elintézésük már teljesen a te magánügyed, vadember.}
+{650}{bishp67}{Nem tudom. Én felderíteném a helyszínt és kipuhatolóznám az õrök számát a helyedben. Persze az elintézésük már teljesen a te magánügyed, vadember.}
 {651}{}{Nagyszerû, ez sokat segített. Azért volna még néhány kérdésem Carlsonnal kapcsolatban...}
 {652}{}{Hát ez már elég, hogy boldoguljak. Carlson kezdhet imádkozni.}
-{660}{}{Nem, semmi ilyesmi... amirõl tudomásom lenne. Az az ember egy paranoiás barom, annyi szent, de nem hinném, hogy beteg lenne, vagy ilyesmi. (A homlokát ráncolja.) A lényeg a lényeg, már éppen elég öreg, így csak hálni jár belé a lélek.}
-{670}{}{(Rádmered.) Õ az ÚKK alelnöke. De ez ne zavarjon... egy szép lövés, és már mehet is a koporsóba. Csak arra ügyelj, hogy az az egyetlen jó lövés célba találjon.}
+{660}{bishp68}{Nem, semmi ilyesmi... amirõl tudomásom lenne. Az az ember egy paranoiás barom, annyi szent, de nem hinném, hogy beteg lenne, vagy ilyesmi. (A homlokát ráncolja.) A lényeg a lényeg, már éppen elég öreg, így csak hálni jár belé a lélek.}
+{670}{bishp69}{(Rádmered.) Õ az ÚKK alelnöke. De ez ne zavarjon... egy szép lövés, és már mehet is a koporsóba. Csak arra ügyelj, hogy az az egyetlen jó lövés célba találjon.}
 {671}{}{Rendben van. Még kérdeznék Carlsonnal kapcsolatban, ha nem gond...}
 {673}{}{Az ÚKK alelnöke? Basszus, errõl nem volt szó! Keressen valaki mást... valakit, aki megunta az életét!}
 {680}{bishp70}{Lenyomtad Carlsont?}
@@ -184,11 +184,11 @@
 {682}{bishp72}{A türelmem véges, vadember! Megölted Carlsont, vagy sem?}
 {683}{}{Épp most pakolják a koporsóba. Már ami maradt belõle.}
 {695}{bishp42}{(Mosolyog.) Helyes, vadember. Le vagyok nyûgözve... engem bizony nem könnyû lenyûgözni. }
-{705}{}{Nem egészen... (Mosolyog.) Volna egy IGAZI ajánlatom. Mit szólnál, ha a családunk tagja lennél? Nagy terveim vannak, és a hasznodat tudnám venni. Lehet rád számítani, és megoldod a rádbízott feladatokat. Ilyen katonákra van nekem szükségem.}
+{705}{bishp73}{Nem egészen... (Mosolyog.) Volna egy IGAZI ajánlatom. Mit szólnál, ha a családunk tagja lennél? Nagy terveim vannak, és a hasznodat tudnám venni. Lehet rád számítani, és megoldod a rádbízott feladatokat. Ilyen katonákra van nekem szükségem.}
 {706}{}{Felkeltette az érdeklõdésemet. Mi esik le nekem ebbõl?}
 {707}{}{Köszönöm, de nem kötöm le magam sehova... a falum és a népem számít rám.}
-{715}{}{Megállj... remélem, nem gondoltad komolyan, hogy csak úgy kisétálhatsz azzal az információval, amit te tudsz? Heh. Ugyan... Az ügy lezárása elõtt el kell varrni néhány szálat. Nagyon rossz döntés lenne, ha... hagynálak csak úgy szabadon járni-kelni.}
-{716}{}{Megállj... remélem, nem gondoltad komolyan, hogy a kettõnk ügye le van rendezve? Heh. Ugyan... ami téged illet, sokmindenért kell neked még megfizetni. Ráadásul nem engedhetem, hogy csak úgy elmenj innen azzal, amit te tudsz... rossz döntés lenne.}
+{715}{bishp74}{Megállj... remélem, nem gondoltad komolyan, hogy csak úgy kisétálhatsz azzal az információval, amit te tudsz? Heh. Ugyan... Az ügy lezárása elõtt el kell varrni néhány szálat. Nagyon rossz döntés lenne, ha... hagynálak csak úgy szabadon járni-kelni.}
+{716}{bishp75}{Megállj... remélem, nem gondoltad komolyan, hogy a kettõnk ügye le van rendezve? Heh. Ugyan... ami téged illet, sokmindenért kell neked még megfizetni. Ráadásul nem engedhetem, hogy csak úgy elmenj innen azzal, amit te tudsz... rossz döntés lenne.}
 {717}{}{Ne beszéljen hülyeségeket, Bishop! Engedjen el, különben a koszos kis kaszinóját pokollá változtatom. "Capiche?"}
 {718}{}{Van benne valami. Hadd mutassam be magának az én 9 mm-es döntéshozómat.}
 {719}{}{"Rossz döntés?" MAJD MEGMUTATOM, HOGY MI A JÓ DÖNTÉS, A KU...}
@@ -196,11 +196,11 @@
 {726}{}{Kedveled a nõket? Biztosítani fogom, hogy SOHA többé ne érezd magad egyedül. Esetleg ha nem csípnéd a szajhákat, szerezhetek fiúkákat is, akikbe tömködheted a lõcsödet.}
 {727}{}{Van valami ifjú csõdöröd, aki boldoggá tesz? Ha bármelyik csinifiú megtetszene, én megszerzem neked. Esetleg a másik oldalra vágysz? Nem gond. Biztosíthatom, hogy a hét minden napjára jusson egy partner.}
 {728}{}{Folytassa!}
-{735}{}{Repülni akarsz? El akarsz szállni? Be akarod lõni magad? Megoldjuk. Fegyvert, felszerelést, jobb cuccokat akarsz? Minden vackot megkapsz. Abban az esetben... (Felemeli a mutatóujját.) ...HA csatlakozol a családunkhoz.}
+{735}{bishp78}{Repülni akarsz? El akarsz szállni? Be akarod lõni magad? Megoldjuk. Fegyvert, felszerelést, jobb cuccokat akarsz? Minden vackot megkapsz. Abban az esetben... (Felemeli a mutatóujját.) ...HA csatlakozol a családunkhoz.}
 {736}{}{Jól hangzik. Elfogadom az ajánlatot... fõnök.}
 {740}{bishp79}{Jól van akkor...! Van valami neved, amit szívesen használnál?}
 {741}{}{Ó...}
-{745}{}{...Tetszik, tetszik. Most pedig, ha egybõl ki szeretnéd próbálni a hírnevedet, ugorj le a bárba, vagy menj a Szûz Utca végén lévõ Cat's Paw-ba! Ha valami fegyvert akarsz, menj egyenesen New Reno-i Fegyverboltba!}
+{745}{bishp80}{...Tetszik, tetszik. Most pedig, ha egybõl ki szeretnéd próbálni a hírnevedet, ugorj le a bárba, vagy menj a Szûz Utca végén lévõ Cat's Paw-ba! Ha valami fegyvert akarsz, menj egyenesen New Reno-i Fegyverboltba!}
 {746}{}{Megnézem... fõnök.}
 {750}{}{Hé...}
 {751}{}{. Mindenki jól bánik veled?}
@@ -221,14 +221,14 @@
 {773}{}{Akkor HÚZZON bele, Bishop!}
 {774}{}{Akkor HÚZZON bele, Bishop! Nincs idõm a kamu féltékenységi jelenetéhez, oké?}
 {775}{}{Mi lenne, ha most tennék egy szívességet az egész családnak, és kinyírnám magát?}
-{785}{}{Az asszonyom az ENYÉM. Bárki, aki hozzányúl az asszonyomhoz, szintén az ENYÉM. Választhatsz, vadember. Vagy bosszút állok, vagy elfogadod a munkát, és kvittek vagyunk.}
-{786}{}{Az asszonyom az ENYÉM. Bárki, aki megdugja az asszonyomat, szintén az ENYÉM. Választhatsz, vadember. Vagy bosszút állok, vagy elfogadod a munkát, és kvittek vagyunk.}
-{787}{}{A lányom az ENYÉM. Bárki, aki megdugja a lányomat, szintén az ENYÉM. Választhatsz, vadember. Vagy bosszút állok, vagy elfogadod a munkát, és kvittek vagyunk.}
+{785}{bishp86}{Az asszonyom az ENYÉM. Bárki, aki hozzányúl az asszonyomhoz, szintén az ENYÉM. Választhatsz, vadember. Vagy bosszút állok, vagy elfogadod a munkát, és kvittek vagyunk.}
+{786}{bishp87}{Az asszonyom az ENYÉM. Bárki, aki megdugja az asszonyomat, szintén az ENYÉM. Választhatsz, vadember. Vagy bosszút állok, vagy elfogadod a munkát, és kvittek vagyunk.}
+{787}{bishp88}{A lányom az ENYÉM. Bárki, aki megdugja a lányomat, szintén az ENYÉM. Választhatsz, vadember. Vagy bosszút állok, vagy elfogadod a munkát, és kvittek vagyunk.}
 {788}{}{Álljon csak bosszút... próba cseresznye!}
 {789}{}{All right then. I'll do it...}
 {790}{}{NEM ÉR annyit a felesége...}
 {791}{}{NEM ÉR annyit a lánya...}
-{800}{}{Hé, mielõtt elmennél... Rá akarok nézni a fegyvereidre, vadember... eszembe juttat egy szóbeszédet, ami a közelmúltban kapott lábra.}
+{800}{bishp89}{Hé, mielõtt elmennél... Rá akarok nézni a fegyvereidre, vadember... eszembe juttat egy szóbeszédet, ami a közelmúltban kapott lábra.}
 {801}{}{Szóbeszédet?}
 {805}{}{Igen... a pusztában az a szóbeszéd járja, hogy egy hozzád hasonló egyén kiirtotta a Menedékvárostól délre tanyázó fosztogatókat. }
 {806}{}{Vele volt egy bazi nagy mutáns, akinek egy satut szereltek a vállára. }
@@ -257,7 +257,42 @@
 {950}{}{Eltetted Carlsont láb alól.}
 {975}{}{A Bishop család tagja lettél.}
 {1805}{}{Yeah... rumor in the wastes is somebody that matches your description helped put a stop to the raiders south of Vault City. }
-{1820}{}{Well, you must be one sly motherfucker to convince their guide to stop leading them through the mountains.
+{1820}{bishp101}{Well, you must be one sly motherfucker to convince their guide to stop leading them through the mountains.
  And it could be I don't LIKE what you did down there.}
 {1836}{bishp107}{Way I see it, you OWE me big, tribal. I don't like people messing with affairs that aren't theirs. }
 {1840}{}{I don't owe you anything, and I'm not going to do your dirty work. Understand?}
+
+{2000}{bishp1}{Látom, van bõr a képeden, hogy idejössz. Miért nem raktál ki a mellkasodra egy cédulát, hogy "hülye fasszopó vagyok"? Egyél ólmot, -bérenc.}
+{2001}{bishp2}{Látom, van bõr a képeden. Miért nem raktál ki a mellkasodra egy cédulát, hogy "hülye fasszopó vagyok"? Egyél ólmot, hülye gyökérfajzat!}
+{2002}{bishp3}{Látom, van bõr a képeden. Miért nem raktál ki a mellkasodra egy cédulát, hogy "hülye fasszopó vagyok"? Egyél ólmot, ribanc!}
+{2003}{bishp8}{Csituljál, vadember... hol van itt még a fizetség... (Végigtanulmányoz.) Tehát... HONNAN is ismered Moore-t? Most épp megpróbál politizálni a nép egyszerû fiai között? Ha! A srácnak mindig máson jár az esze, mint amihez ért.}
+{2004}{bishp9}{Csituljál, vadember... elõbb kérdezni szeretnék egy s mást. (Végigtanulmányoz.) Tehát... HONNAN is ismered Moore-t? Most épp megpróbál politizálni a nép egyszerû fiai között? Ha! A srácnak mindig máson jár az esze, mint amihez ért.}
+{2005}{bishp13}{Nem... nincs több megbízatásom a számodra... de azért köszönöm, amit értünk tettél. (A kijárat felé biccent.) Na, akkor most jött el az ideje, hogy távozz. Van még néhány fontos dolgom.}
+{2006}{bishp14}{Nem tudok semmilyen megbízatást adni. Az a sok ÚKK-s haláleset mondjuk valamelyest megkönnyítette az életemet... amúgy kösz a kézbesítésért. (A kijárat felé biccent.) Na, akkor most jött el az ideje, hogy távozz. Van még néhány fontos dolgom.}
+{2007}{bishp39}{Te idióta féreg... látom, van bõr a képeden, hogy idejössz azután, hogy elbasztad a dolgokat az ÚKK-ban. Miért nem akasztottál egy cédulát Westinre, hogy "Bérgyilkosság áldozata lettem"? Hát sokáig fogsz szenvedni, annyi szent...}
+{2008}{bishp40}{Te ostoba ringyó... látom, van bõr a képeden, hogy idejössz azután, hogy elbasztad a dolgokat az ÚKK-ban. Miért nem akasztottál egy cédulát Westinre, hogy "Bérgyilkosság áldozata lettem"? Hát sokáig fogsz szenvedni, annyi szent...}
+{2009}{bishp43}{(Mosolyog.) Helyes, vadember. Le vagyok nyûgözve... engem bizony nem könnyû lenyûgözni. Itt a fizetséged.}
+{2010}{bishp45}{(Végigmér egy pillanatra, aztán bólint.) Jó... volna számodra egy munkám. Van egy másik... "problémám" lent az ÚKK-ban. Csak nyomd le az egyiket, jön helyette másik. A hullajelölt neve Carlson. Még nem tudja, mi vár rá.}
+{2011}{bishp46}{(Végigmér egy pillanatra, aztán bólint.) Jó... volna számodra egy munkám. Van egy másik... "problémám" lent az ÚKK-ban. Csak nyomd le az egyiket, jön helyette másik. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. Intézd el nekem és 500 dollár üti a markod!}
+{2012}{bishp47}{(Végigmér egy pillanatra, aztán bólint.) Jó... volna számodra egy munkám. Van egy másik... "problémám" lent délen az ÚKK-ban. A hullajelölt neve Carlson. Még nem tudja, mi vár rá.}
+{2013}{bishp48}{(Végigmér egy pillanatra, aztán bólint.) Jó... volna számodra egy munkám. Van egy másik... "problémám" lent délen az ÚKK-ban. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. Intézd el nekem és 500 dollár üti a markod!}
+{2014}{bishp45}{Hogyne... van munka a számodra. Van egy másik... "problémám" lent az ÚKK-ban. Csak nyomd le az egyiket, jön helyette másik. A hullajelölt neve Carlson. Még nem tudja, mi vár rá.}
+{2015}{bishp46}{Hogyne... van munka a számodra. Van egy másik... "problémám" lent az ÚKK-ban. Csak nyomd le az egyiket, jön helyette másik. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. Intézd el nekem és 500 dollár üti a markod!}
+{2016}{bishp47}{Hogyne... van munka a számodra. Van egy másik... "problémám" lent délen az ÚKK-ban. A hullajelölt neve Carlson. Még nem tudja, mi vár rá.}
+{2017}{bishp48}{Hogyne... van munka a számodra. Van egy másik... "problémám" lent délen az ÚKK-ban. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. Intézd el nekem és 500 dollár üti a markod!}
+{2018}{bishp55}{Van egy másik... "problémám" lent az ÚKK-ban. Csak nyomd le az egyiket, jön helyette másik. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. Intézd el nekem és 500 dollár üti a markod!}
+{2019}{bishp56}{Van egy másik... "problémám" lent délen az ÚKK-ban. A hullajelölt neve Carlson. Még nem tudja, mi vár rá. Intézd el nekem és 500 dollár üti a markod!}
+{2020}{bishp76}{Jól van, mellesleg megjegyzem: Kedveled a nõket? Biztosítani fogom, hogy SOHA többé ne érezd magad egyedül. Esetleg ha nem csípnéd a szajhákat, szerezhetek fiúkákat is, akikbe tömködheted a lõcsödet.}
+{2021}{bishp77}{Jól van, mellesleg megjegyzem: Van valami ifjú csõdöröd, aki boldoggá tesz? Ha bármelyik csinifiú megtetszene, én megszerzem neked. Esetleg a másik oldalra vágysz? Nem gond. Biztosíthatom, hogy a hét minden napjára jusson egy partner.}
+{2023}{bishp82}{Várj csak! Mielõtt elmennél... nem akarsz újra benézni a feleségemhez, vadember? Egy kis pow-wow van készülõben? Mi? (Bishop mosolyog, de egy cseppnyi humor sincs benne.)}
+{2024}{bishp83}{Várj csak! Mielõtt elmennél... nem akarsz újra benézni a lányomhoz, vadember? Együtt elszállhatnátok... Egy kis pow-wow van készülõben? Mi? (Bishop mosolyog, de egy cseppnyi humor sincs benne.)}
+{2025}{bishp90}{Igen... a pusztában az a szóbeszéd járja, hogy egy hozzád hasonló egyén kiirtotta a Menedékvárostól délre tanyázó fosztogatókat. Van valami hozzáfûznivalód ehhez?}
+{2026}{bishp91}{Igen... a pusztában az a szóbeszéd járja, hogy egy hozzád hasonló egyén kiirtotta a Menedékvárostól délre tanyázó fosztogatókat. Vele volt egy bazi nagy mutáns, akinek egy satut szereltek a vállára. Van valami hozzáfûznivalód ehhez?}
+{2027}{bishp92}{Igen... a pusztában az a szóbeszéd járja, hogy egy hozzád hasonló egyén kiirtotta a Menedékvárostól délre tanyázó fosztogatókat. Vele volt egy ungabunga, akinek csont volt az orrában. Van valami hozzáfûznivalód ehhez?}
+{2028}{bishp93}{Igen... a pusztában az a szóbeszéd járja, hogy egy hozzád hasonló egyén kiirtotta a Menedékvárostól délre tanyázó fosztogatókat. Vele volt egy robot, ami az agyát egy rekeszben hordta. Van valami hozzáfûznivalód ehhez?}
+{2033}{bishp102}{Csakugyan? Szerintem te voltál ott, te tetted! Ahogy elnézem, sokkal tartozol nekem, vadember. Ha vissza akarod fizetni ezt a tartozást, húsz ember munkáját kell elvégezned.}
+{2034}{bishp103}{Csakugyan? Szerintem te voltál ott, te tetted! Ahogy elnézem, sokkal tartozol nekem, vadember. Ha vissza akarod fizetni ezt a tartozást, húsz ember munkáját kell elvégezned. Akkor fogadd el a munkát... esetleg így... kvittek lehetünk.}
+{2037}{bishp108}{Ahogy elnézem, sokkal tartozol nekem, vadember. Ha vissza akarod fizetni ezt a tartozást, húsz ember munkáját kell elvégezned. Akkor fogadd el a munkát... esetleg így... kvittek lehetünk.}
+{2039}{bishp16}{(Végigmér egy pillanatra, aztán bólint.) Jó... volna számodra egy munkám. Van egy kis... "problémás ügyem" délen az ÚKK-ban. Egy Westin nevû pasasnak nagyon nagy szája van, és le kéne lakatolni... örökre. Egy rongy felét tudom ajánlani, könnyû kereset.}
+{2040}{bishp98}{Hát akkor lehet, hogy valami tökös farokrágó vagy, aki egymagában nyírta ki az összes fickót. Lehet, hogy NEM TETSZIK, amit ott mûveltél. LEHET, hogy esetleg a legjobb embereimet vesztettem el ott.}
+{2041}{bishp99}{Hát akkor lehet, hogy valami tökös ribanc vagy, aki egymagában nyírta ki az összes fickót. Lehet, hogy NEM TETSZIK, amit ott mûveltél. LEHET, hogy esetleg a legjobb embereimet vesztettem el ott.}

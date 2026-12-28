@@ -66,7 +66,7 @@
 {213}{}{(ir on) Sí, y entonces le conté mi historia de la vida sobre el Arroyo...}
 {214}{chad18}{Escucha, yo no doy un vuelo a la mierda acerca de cualquiera de sus disquisiciones mierda. Tú eres el que ha sido snooping alrededor, haciendo preguntas acerca de la falta de la caravana de dinero.}
 {215}{}{Eso es correcto. Y estoy aquí para recoger la pieza final de la prueba que necesito para poner distancia.}
-{216}{}{Ah, sí? Déjame ayudarte. Los documentos que buscas están en un maletín que se encuentra bloqueada en el cajón de abajo
+{216}{chad19}{Ah, sí? Déjame ayudarte. Los documentos que buscas están en un maletín que se encuentra bloqueada en el cajón de abajo
  de que el peluquero de allí. Pero nunca vamos a tocar, porque me voy a matar a usted, usted fuckin' bienhechora. Si
  no eran para ti, yo coulda mantenido quitando la caravana se ejecuta durante un par de meses. Pero no, había que ir a un'
  inmiscuirse en asuntos que no son de su fuckin' preocupación. Así que ahora tengo que huir de la ciudad, pero al menos voy a tener el placer
@@ -79,6 +79,8 @@
 {222}{}{Bien, no se mueven. Iré a buscar a Marcus.}
 {300}{}{Que permiten a Chad para saltar de la ciudad.}
 {400}{chad34}{Déjame tranquilo.}
-{2040}{}{Ah maldita sea yo sabía que esto no duraría para siempre. (Mira a su alrededor y baja su voz.) Bien escuchar. Mantenga su
+{2040}{chad23}{Ah maldita sea yo sabía que esto no duraría para siempre. (Mira a su alrededor y baja su voz.) Bien escuchar. Mantenga su
  boca cerrada acerca de este tema. Aquí de $1000 para mantenerlos callados. [Él te entrega el dinero y la mano de él en su maletín.]
  Ahora si me disculpan tengo que ir.}
+
+{2200}{chad21}{Oh ¿de verdad?...Pensé que reconoció usted. Ah, sí? Déjame ayudarte. Los documentos que buscas están en un maletín que se encuentra bloqueada en el cajón de abajo de que el peluquero de allí. Pero nunca vamos a tocar, porque me voy a matar a usted, usted fuckin' bienhechora. Si no eran para ti, yo coulda mantenido quitando la caravana se ejecuta durante un par de meses. Pero no, había que ir a un' inmiscuirse en asuntos que no son de su fuckin' preocupación. Así que ahora tengo que huir de la ciudad, pero al menos voy a tener el placer de salir de su cadáver detrás.}

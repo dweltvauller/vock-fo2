@@ -52,8 +52,8 @@
 {292}{}{J'y vais.}
 {293}{}{Que veux-tu d --}
 {294}{}{C'est exactement ma pensée. Il est temps pour toi de mourir.}
-{300}{}{Sans BLAGUE ? [Ricanements.] Eh bien, ravi de faire ta connaissance, *globe-trotter*. Chouette idée que tu as eu là de faire une halte parmi nous. [Le ricanement fait place à un froncement de sourcils lorsqu'il te lorgne.] Ca t'intéresse de travailler pour la famille Wright, hein ?}
-{301}{}{Sans BLAGUE ? [Ricanements.] Ravi de faire ta connaissance, ESCLAVAGISTE. Chouette idée que tu as eu là de faire une halte parmi nous. [Le ricanement fait place à une grimace.] Mais on ne fait pas d'affaires avec des gens de ton espèce, compris ? Maintenant, du vent !}
+{300}{write7}{Sans BLAGUE ? [Ricanements.] Eh bien, ravi de faire ta connaissance, *globe-trotter*. Chouette idée que tu as eu là de faire une halte parmi nous. [Le ricanement fait place à un froncement de sourcils lorsqu'il te lorgne.] Ca t'intéresse de travailler pour la famille Wright, hein ?}
+{301}{write8}{Sans BLAGUE ? [Ricanements.] Ravi de faire ta connaissance, ESCLAVAGISTE. Chouette idée que tu as eu là de faire une halte parmi nous. [Le ricanement fait place à une grimace.] Mais on ne fait pas d'affaires avec des gens de ton espèce, compris ? Maintenant, du vent !}
 {302}{}{Oui, je --}
 {303}{}{En fait, j'ai dû me tromper de pièce. Veuillez m'excuser.}
 {304}{}{Attends un instant, j'ai pas encore FINI avec toi. Je --}
@@ -71,20 +71,20 @@
 {340}{write13}{L'un de mes fils... Mon fils, Richard, est mort récemment. Une overdose. Le Jet.}
 {341}{}{Que puis-je faire ?}
 {342}{}{Uhm... Je ne vois vraiment pas comment je peux --}
-{350}{}{Je veux connaître le nom du revendeur qui lui a donné cette MERDE et qui l'a forcé à en prendre. Chaque fois que j'envoie mes garçons glaner des renseignements, ils reviennent bredouilles. Peut-être que quelqu'un d'extérieur à la famille Wright aura plus de chance.}
+{350}{write14}{Je veux connaître le nom du revendeur qui lui a donné cette MERDE et qui l'a forcé à en prendre. Chaque fois que j'envoie mes garçons glaner des renseignements, ils reviennent bredouilles. Peut-être que quelqu'un d'extérieur à la famille Wright aura plus de chance.}
 {351}{}{Uhm, *forcé à en prendre* ?}
 {352}{}{J'accepte le boulot.}
 {353}{}{Non, ce n'est pas un travail pour moi. Il vaut mieux que j'y aille.}
-{360}{}{[Le visage devenant tout rouge.] Mes garçons n'ont rien à se reprocher et savent se tenir à l'écart de cette merde, sinon je les descends. Et SUBITEMENT, voilà Richie qui fait une overdose. Quelqu'un lui a refilé tellement de Jet qu'il en avait les narines qui fumaient.}
+{360}{write15}{[Le visage devenant tout rouge.] Mes garçons n'ont rien à se reprocher et savent se tenir à l'écart de cette merde, sinon je les descends. Et SUBITEMENT, voilà Richie qui fait une overdose. Quelqu'un lui a refilé tellement de Jet qu'il en avait les narines qui fumaient.}
 {361}{}{Eh bien... Ca ne veut pas obligatoirement dire qu'il y a un responsable. Ton fils peut très bien en avoir pris trop. Le Jet entraîne rapidement une forte dépendance.}
 {362}{}{Hum. J'accepte le travail.}
-{370}{}{[Il hoche la tête.] Alors, d'accord. Maintenant écoute, trouve le fils de pute qui a tué mon fils mais ne le touche pas... Reviens simplement et DONNE-moi le nom de cet homme mort. [Les yeux brillants de colère.] Ensuite, je m'occuperai personnellement de lui.}
+{370}{write16}{[Il hoche la tête.] Alors, d'accord. Maintenant écoute, trouve le fils de pute qui a tué mon fils mais ne le touche pas... Reviens simplement et DONNE-moi le nom de cet homme mort. [Les yeux brillants de colère.] Ensuite, je m'occuperai personnellement de lui.}
 {371}{}{On n'a pas parlé de la récompense.}
 {372}{}{Une piste ?}
 {373}{}{Trouve la personne qui lui a refilé le Jet, ne la touche pas, et reviens me voir. Compris.}
-{380}{}{Tu as raison, on n'a pas encore parlé de la récompense, pour la bonne raison que tu n'as encore rien fait à PART parler. Montre-moi d'abord ce que tu sais faire. Fais ton travail, et tu n'auras pas à te soucier de l'argent. Je t'en donne ma parole, foi de Wright.}
+{380}{write17}{Tu as raison, on n'a pas encore parlé de la récompense, pour la bonne raison que tu n'as encore rien fait à PART parler. Montre-moi d'abord ce que tu sais faire. Fais ton travail, et tu n'auras pas à te soucier de l'argent. Je t'en donne ma parole, foi de Wright.}
 {383}{}{Oublie cela, alors. Seuls les idiots travaillent pour rien. Je m'en vais.}
-{390}{}{[Les yeux brillants.] Non... Les gens ont trop peur de parler... à un Wright, de toute façon. Si j'étais toi, je *questionnerais* quelques-uns des revendeurs de Reno, histoire de voir ce qu'ils savent. Ce Jet vient bien de QUELQUE PART.}
+{390}{write18}{[Les yeux brillants.] Non... Les gens ont trop peur de parler... à un Wright, de toute façon. Si j'étais toi, je *questionnerais* quelques-uns des revendeurs de Reno, histoire de voir ce qu'ils savent. Ce Jet vient bien de QUELQUE PART.}
 {391}{}{A quels revendeurs penses-tu ?}
 {393}{}{Ecoute, ce boulot c'est vraiment pas pour moi. Il vaut mieux que j'y aille.}
 {400}{write19}{Déjà de retour. Tu as trouvé qui a tué mon fils ?}
@@ -94,7 +94,7 @@
 {404}{}{Ce vieux schnock, Renesco l'homme fusée.}
 {405}{}{Petit Jésus Mordino. Il vend du Jet.}
 {406}{}{Ton fils n'est pas mort d'une overdose. Il a été empoisonné.}
-{415}{}{Et alors ? Le fait est que ce salaud est DEJA mort, mais je ne t'apprends rien. Je t'avais pourtant dit de ne pas le toucher. Tu as tout foutu en l'air. Maintenant, TU VAS payer.}
+{415}{write20}{Et alors ? Le fait est que ce salaud est DEJA mort, mais je ne t'apprends rien. Je t'avais pourtant dit de ne pas le toucher. Tu as tout foutu en l'air. Maintenant, TU VAS payer.}
 {416}{}{Attends --}
 {417}{}{Oh, ouais, bon --}
 {425}{write21}{Ce salaud peut commencer à compter les minutes qu'il lui reste à vivre. Demain, il sera mort. Mais, son agonie sera LENTE... }
@@ -106,8 +106,8 @@
 {437}{}{Voici un peu d'argent pour le dérangement, plus quelques munitions, de l'alcool de ma réserve personnelle... et un autre travail pour toi, si ça t'intéresse.}
 {438}{}{Ca m'intéresse.}
 {439}{}{Non merci. On se reverra à l'occasion.}
-{445}{}{Si tu reviens par ici bredouille, je te ferai pendre à Golgotha, tribal. PERSONNE ne me fait perdre mon temps impunément. Compris ? }
-{446}{}{Si tu penses pouvoir me faire croire n'importe quoi, tribal, tu te mets le doigt dans l'oeil. J'en ai MARRE de tes salades. [En hurlant.] Les garçons ! Venez ici ! }
+{445}{write24}{Si tu reviens par ici bredouille, je te ferai pendre à Golgotha, tribal. PERSONNE ne me fait perdre mon temps impunément. Compris ? }
+{446}{write25}{Si tu penses pouvoir me faire croire n'importe quoi, tribal, tu te mets le doigt dans l'oeil. J'en ai MARRE de tes salades. [En hurlant.] Les garçons ! Venez ici ! }
 {447}{}{Compris.}
 {448}{}{Je ne suis pas la personne qu'il faut pour ce travail, M.Wright. Trouve quelqu'un d'autre.}
 {449}{}{Je me fous de ce travail, de ton junkie de fils et de toi. Je me tire.}
@@ -121,13 +121,13 @@
 {470}{}{Aucun intérêt pour moi, merci. Au revoir.}
 {471}{}{J'ai déjà trouvé un moyen pour pénétrer à l'intérieur de la base. Il y a beaucoup de vieilles armes et de matériel militaire là-bas, il suffit de se servir.}
 {472}{}{J'ai déjà trouvé un moyen pour pénétrer à l'intérieur de la base. Le problème, c'est qu'il y a eu un... accident... la base est contaminée.}
-{480}{}{[Le visage de M.Wright se crispe pendant un instant puis il éclate de rire.] Hé. Pas exactement. Les types qui m'ont donné cette carte sont morts. C'était une bande de durs à cuire, mais ils se sont tous fait dégommer en tentant de pénétrer dans la base. }
+{480}{write27}{[Le visage de M.Wright se crispe pendant un instant puis il éclate de rire.] Hé. Pas exactement. Les types qui m'ont donné cette carte sont morts. C'était une bande de durs à cuire, mais ils se sont tous fait dégommer en tentant de pénétrer dans la base. }
 {481}{}{Ils n'ont même pas réussi à pénétrer à l'INTERIEUR ?}
-{485}{}{Ouais, l'unique survivant a dit, peu avant de mourir, qu'il y avait des sortes de tourelles super-armées qui gardaient l'entrée. Elles ont dégommé la plupart de ses gars. }
+{485}{write28}{Ouais, l'unique survivant a dit, peu avant de mourir, qu'il y avait des sortes de tourelles super-armées qui gardaient l'entrée. Elles ont dégommé la plupart de ses gars. }
 {486}{}{Qu'est-il arrivé au survivant ?}
 {487}{}{Hum. Il faudra que je fasse attention alors. J'accepte le travail.}
 {488}{}{Laisse tomber. Personne ne m'avait dit que ça serait aussi dangereux.}
-{495}{}{Oh, l'vieux Sam Pritchard ? Triste histoire. Un soir qu'il était saoul, il a dit à mon fils Keith qu'il avait trouvé cette base et comme tu le sais, il m'a dessiné une carte, puis il est mort. Il dort à Golgotha maintenant.}
+{495}{write29}{Oh, l'vieux Sam Pritchard ? Triste histoire. Un soir qu'il était saoul, il a dit à mon fils Keith qu'il avait trouvé cette base et comme tu le sais, il m'a dessiné une carte, puis il est mort. Il dort à Golgotha maintenant.}
 {496}{}{On dirait qu'il y a plein d'histoires tristes à Reno ces temps-ci. J'accepte le travail.}
 {497}{}{Tu sais, ce sont des histoires comme celle-ci qui me font dire que je ne peux vraiment pas accepter ce travail. A plus tard, Wright.}
 {505}{write30}{[Secouant la tête.] Vraiment dommage. Viens me voir si tu changes d'avis.}
@@ -135,7 +135,7 @@
 {515}{write31}{[Wright sourit lorsqu'il te voit.] Tu as changé d'avis au sujet de ma proposition ?}
 {516}{}{Quelle était cette proposition déjà ?}
 {517}{}{Non, j'étais juste de passage dans le coin. Je repars maintenant.}
-{525}{}{[Acquiescements, sourires.] Bon d'accord. Reviens me voir quand tu auras trouvé un moyen de rentrer à l'intérieur et je veillerai à ce que tu aies une belle récompense. Maintenant, en ce qui concerne l'emplacement de la base... Va vers le Nord, puis... [Il te donne les coordonnées de la base militaire.]}
+{525}{write32}{[Acquiescements, sourires.] Bon d'accord. Reviens me voir quand tu auras trouvé un moyen de rentrer à l'intérieur et je veillerai à ce que tu aies une belle récompense. Maintenant, en ce qui concerne l'emplacement de la base... Va vers le Nord, puis... [Il te donne les coordonnées de la base militaire.]}
 {526}{}{D'accord. Je vais aller voir tout ça. Dès que j'aurai trouvé le moyen de rentrer à l'intérieur, je reviendrai.}
 {535}{write33}{Ah, c'est toi. Tu as de bonnes nouvelles pour moi ? Tu as trouvé comment pénétrer dans la base militaire ?}
 {536}{write34}{Si tu es de retour sans ce que j'ai demandé, dis-toi bien que tu vas passer un sale quart d'heure.}
@@ -144,10 +144,10 @@
 {539}{}{J'ai pénétré à l'intérieur de la base, mais il y a eu un... accident... La base est contaminée.}
 {540}{}{Je m'excuse. Je reviendrai quand j'aurai réussi à pénétrer dans la base militaire.}
 {541}{}{Rien à foutre de ce travail et de toi. Je me tire d'ici.}
-{550}{}{Si tu n'as pas fait ce que je t'ai demandé, alors que fous-tu ici ? J'ai besoin que tu rentres dans cette base, alors ne reviens pas sans avoir réussi !}
+{550}{write35}{Si tu n'as pas fait ce que je t'ai demandé, alors que fous-tu ici ? J'ai besoin que tu rentres dans cette base, alors ne reviens pas sans avoir réussi !}
 {551}{}{D'accord. Je ne reviendrai que lorsque j'aurai réussi à entrer à l'intérieur de la base militaire.}
-{560}{}{Si tu reviens ici bredouille, je te ferai pendre à Golgotha, tribal. PERSONNE ne me fait perdre mon temps. Compris ? }
-{561}{}{Des excuses ? DES EXCUSES ?! Ca ne marche pas cette fois-ci, tribal. Si tu crois pouvoir me faire perdre mon temps, tu as tort. Tu n'es pas irremplaçable. [Hurlant vers la porte.] Les garçons ! Venez ici ! }
+{560}{write36}{Si tu reviens ici bredouille, je te ferai pendre à Golgotha, tribal. PERSONNE ne me fait perdre mon temps. Compris ? }
+{561}{write37}{Des excuses ? DES EXCUSES ?! Ca ne marche pas cette fois-ci, tribal. Si tu crois pouvoir me faire perdre mon temps, tu as tort. Tu n'es pas irremplaçable. [Hurlant vers la porte.] Les garçons ! Venez ici ! }
 {562}{}{Compris. Je ne reviendrai qu'une fois le travail accompli.}
 {575}{}{. J'aime ça, j'aime ça. Ca a de la classe. Maintenant, va au Cat's Paw et à l'armurerie de New Reno, ils s'occuperont de toi. Tu veux de l'alcool pour pas cher, va près de la gare, aussi. Je m'occuperai de toi.}
 {576}{}{Merci. Je vais faire ça.}
@@ -163,15 +163,15 @@
 {601}{}{Je comprends. Eh bien, je passais simplement dans les parages, M.Wright. Salutations.}
 {610}{write44}{Furieux ? Par tous les saints, bien sûr que oui, ma femme vient de se déchaîner sur l'un de mes alambics. Je sais pas comment elle l'a su, mais... }
 {611}{write45}{Furieux ? Par tous les saints, bien sûr qu'oui, un fils de pute a bousillé l'un de mes alambics. Je sais pas comment il a été mis au courant... }
-{612}{}{Furieux ? Par tous les saints, bien sûr qu'oui, mes clients tombent comme des mouches... littéralement. Il y a quelque chose qui cloche avec cet alcool et je crois que ça les tue. Je me demande si le procédé de fermentation n'est pas dangereux... }
+{612}{write46}{Furieux ? Par tous les saints, bien sûr qu'oui, mes clients tombent comme des mouches... littéralement. Il y a quelque chose qui cloche avec cet alcool et je crois que ça les tue. Je me demande si le procédé de fermentation n'est pas dangereux... }
 {613}{}{Elle est probablement tombée dessus par hasard. C'est une coïncidence, y'a pas de doute ! Je ne pense pas que quelqu'un le lui ait dit. C'est peu probable.}
 {614}{}{Eh bien, ces vieilles machines sont toujours en panne ! Je ne crois pas que quelqu'un l'ait fait intentionnellement. C'est peu probable.}
 {615}{}{Eh bien, ça n'a sûrement rien à voir avec la queue de radscorpion sectionnée qui est tombée dans les cuves et dont le venin s'est répandu. C'est sûr, il faut chercher ailleurs.}
-{620}{}{Bizarre que tu demandes ça. Mon fils avait réussi à trouver une arme, je sais pas comment... Je pense que c'est l'une des autres familles, pour le pousser à se suicider ou à tirer sur son vieux papa. Quand j'aurai attrapé le salaud...}
+{620}{write47}{Bizarre que tu demandes ça. Mon fils avait réussi à trouver une arme, je sais pas comment... Je pense que c'est l'une des autres familles, pour le pousser à se suicider ou à tirer sur son vieux papa. Quand j'aurai attrapé le salaud...}
 {621}{}{Uhm, une arme ? Vraiment ? Tu as raison, c'est probablement l'une de ces familles qui lui a remis. Mais, ça va pas être facile de retrouver celui qui a fait le coup. Je pense qu'il faut chercher une autre piste.}
 {625}{write48}{[Il acquiesce.] Certainement rien du tout. Ah, eh bien...}
 {626}{}{Certainement. Oh, eh bien, je passais juste dans le coin, M.Wright. Salutations.}
-{630}{}{[Froncements de sourcils.] A mon avis, c'était probablement un revendeur des Mordino... Cette foutue famille détient le quasi-monopole du marché du Jet à Reno. Je vais aller au Desperado, pour savoir quels sont les revendeurs du coin.}
+{630}{write49}{[Froncements de sourcils.] A mon avis, c'était probablement un revendeur des Mordino... Cette foutue famille détient le quasi-monopole du marché du Jet à Reno. Je vais aller au Desperado, pour savoir quels sont les revendeurs du coin.}
 {640}{write50}{Quoi ? *Empoisonné* ? Mais qu'es-tu en train de me dire ?}
 {641}{}{J'ai inspecté la dépouille de ton fils. Ce n'est pas le Jet qui l'a tué... Son corps présente encore des traces de venin provenant d'un radscorpion.}
 {642}{}{J'ai trouvé le tube de Jet utilisé par Richard... Euh, qu'on a utilisé pour Richard. Il y avait des traces de venin de radscorpion dans la cartouche.}
@@ -187,20 +187,20 @@
 {663}{}{Minute ! On ne peut vraiment pas en discuter ? Ton fils a été tué par...}
 {664}{}{Il va falloir un peu plus que des couteaux pour m'avoir...}
 {665}{}{[Sauve-toi]}
-{670}{}{Admettons que je crois à ce que je viens d'entendre... Je n'ai pas dit que j'y croyais... Mais alors qui a EMPOISONNE mon fils ? Et pourquoi se seraient-ils compliqué la vie en lui refilant du Jet ?}
+{670}{write54}{Admettons que je crois à ce que je viens d'entendre... Je n'ai pas dit que j'y croyais... Mais alors qui a EMPOISONNE mon fils ? Et pourquoi se seraient-ils compliqué la vie en lui refilant du Jet ?}
 {671}{}{Ce sont les Salvatore qui ont fait le coup. Ils ont mélangé du venin de radscorpion dans le Jet, puis lui ont administré. Ensuite, ils l'ont placé en évidence pour que tu le trouves.}
 {672}{}{Je ne sais pas lequel des Salvatore a fait le coup. Renesco leur a procuré du Jet, il ne savait pas qu'ils l'utiliseraient pour empoisonner ton fils.}
 {673}{}{Je n'sais pas.}
 {680}{write55}{Mais pourquoi auraient-ils fait ça ?}
 {681}{}{Moi, mon point de vue, c'est que les Mordino ayant le monopole du Jet à Reno, tu les aurais naturellement accusés de l'overdose de ton fils... et ça aurait débouché sur une guerre. SI vous n'aviez pas réussi à vous éliminer mutuellement, cette guerre aurait au moins eu le mérite de t'affaiblir. Ca aurait rendu la vie plus facile aux Salvatore... Ensuite ils n'auraient plus eu qu'à s'occuper des Bishop.}
 {682}{}{Je ne sais pas. Tu devrais peut-être leur demander.}
-{690}{}{[Te fixant pendant un long moment, puis un petit rire sec s'échappant de ses lèvres.] Tu me donnes une réponse et je ne peux rien faire. Les Salvatore... Nom de dieu. [Prenant une profonde inspiration.]}
+{690}{write56}{[Te fixant pendant un long moment, puis un petit rire sec s'échappant de ses lèvres.] Tu me donnes une réponse et je ne peux rien faire. Les Salvatore... Nom de dieu. [Prenant une profonde inspiration.]}
 {691}{}{Qu'est-ce qui ne va pas ?}
 {692}{}{« Tu ne peux rien faire ? » Qu'est-ce ça veut dire ?}
-{700}{}{Tu sais avec quoi ces salauds de Salvatore sont ARMES ? Des foutus pisto-lasers. Il suffit d'UN SEUL Salvatore équipé de ce truc pour anéantir tous les membres de ma famille en un clin d'oeil. Pour les vaincre, j'aurais besoin de...}
+{700}{write57}{Tu sais avec quoi ces salauds de Salvatore sont ARMES ? Des foutus pisto-lasers. Il suffit d'UN SEUL Salvatore équipé de ce truc pour anéantir tous les membres de ma famille en un clin d'oeil. Pour les vaincre, j'aurais besoin de...}
 {701}{}{Quoi ?}
 {702}{}{T'inquiète pas pour les Salvadore, je leur ai déjà réglé leur compte.}
-{710}{}{Ha ! Ceux de Reno peut-être, mais il te reste encore beaucoup de choses à apprendre sur les familles... Il y a toujours des Salvatore qui traînent ailleurs qu'à Reno, et même s'il n'en reste qu'un, ça pose problème. Pour les vaincre, j'aurais besoin de....}
+{710}{write58}{Ha ! Ceux de Reno peut-être, mais il te reste encore beaucoup de choses à apprendre sur les familles... Il y a toujours des Salvatore qui traînent ailleurs qu'à Reno, et même s'il n'en reste qu'un, ça pose problème. Pour les vaincre, j'aurais besoin de....}
 {720}{write59}{[En accentuant le froncement de ses sourcils.] Ca m'a l'air d'être un énorme tissu de conneries...}
 {721}{}{Tu ne me crois pas ? Ecoute, j'ai inspecté la dépouille de ton fils et ça EMPESTE le venin de radscorpion.}
 {722}{}{Ecoute, fais-moi confiance... Ton fils a été EMPOISONNE. Je ne sais pas par qui, mais cette personne s'est vraiment donné beaucoup de mal pour camoufler ce meurtre en overdose de Jet.}
@@ -216,3 +216,14 @@
 {5580}{}{. Va au Cat's Paw et à l'armurerie de New Reno... Dis-leur que tu viens de ma part et ils s'occuperont de toi. Tu fais partie de la famille maintenant... et tout Reno doit le savoir.}
 {5590}{}{... les gens prennent bien soin de toi ? Pas de problème ?}
 {6467}{}{ casser tout !}
+
+{1241}{write1}{[Des rides sillonnent le visage du vieil homme... la mine renfrognée semble être la seule qu'il connaisse. Seules quelques mèches châtain apparaissent dans ses cheveux gris.] Parle, tribal. Qui es-tu et que veux-tu ?}
+{1242}{write2}{[Des rides sillonnent le visage du vieil homme... la mine renfrognée semble être la seule qu'il connaisse. Seules quelques mèches châtain apparaissent dans ses cheveux gris.] Parle, esclavagiste. Qui es-tu et que veux-tu ?}
+{1275}{write4}{[Quand il te voit, le visage de M.Wright se remplit de hargne, puis il se met à hurler.] Les garçons ! Nous avons de la visite, une personne qui cherche un lopin de terre à Golgotha ! Venez ici !}
+{1276}{write4}{[Le visage de M.Wright se remplit de hargne, puis il se met à hurler.] Les garçons ! Nous avons de la visite, une personne qui cherche un lopin de terre à Golgotha ! Venez ici !}
+{1321}{write10}{Il s'avère que MA famille EST la famille Wright. Les liens du sang sont plus forts que tout. [Grimace.] Qu'est-ce qui te fait croire que je vais vouloir qu'un sale tribal comme toi fasse partie de ma famille ? J'ai déjà tous les tueurs qu'il me faut.}
+{1322}{write11}{Il s'avère que MA famille EST la famille Wright. Les liens du sang sont plus forts que tout. [Grimace.] Qu'est-ce qui te fait croire que j'ai besoin d'une petite morveuse de tribale comme toi dans ma famille ? J'ai déjà assez de putes pour arroser toute la Californie du Nord.}
+{1435}{write22}{Je te dois... Je te dois... Voici un peu d'argent pour le dérangement, plus quelques munitions, de l'alcool de ma réserve personnelle... et un autre travail pour toi, si ça t'intéresse.}
+{1436}{write23}{Avant d'entrer dans les détails, faisons d'abord les comptes... Voici un peu d'argent pour le dérangement, plus quelques munitions, de l'alcool de ma réserve personnelle... et un autre travail pour toi, si ça t'intéresse.}
+{1660}{write52}{Espèce d'enfoiré de Goule... Tu viens de GAGNER ton ticket pour Golgotha. S'ILS arrivent à rassembler tous les morceaux. [En hurlant.] Les garçons ! Venez ici ! Apportez vos couteaux !}
+{1661}{write53}{Espèce de saloperie de Goule... Tu viens de GAGNER ton ticket pour Golgotha. S'ILS arrivent à rassembler tous les morceaux. [En hurlant.] Les garçons ! Venez ici ! Apportez vos couteaux !}

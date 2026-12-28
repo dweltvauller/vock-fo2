@@ -7,7 +7,7 @@
 {106}{}{Que, emm... podrías tener un pedernal.}
 {107}{mor3}{Lo tengo. Lo quieres, ¿no es eso?}
 {108}{}{Bueno, sí.}
-{109}{}{Bien... quiero tres dosis de polvos curativos. Se acercan malos tiempos
+{109}{mor4}{Bien... quiero tres dosis de polvos curativos. Se acercan malos tiempos
  y debo estar preparada. Traémelos y te daré el pedernal.
  ¡Ahora ve a conseguirlos!}
 {110}{}{¡Si, señora!}
@@ -16,7 +16,7 @@
 {113}{}{Emm... me temo que no.}
 {114}{mor6}{Aquí está el pedernal. ¡Ahora lárgate! No tengo tiempo para estar de cháchara.}
 {115}{}{Gracias, Tía Morlis.}
-{116}{}{Otra vez me haces perder el tiempo, ¡sobrino inútil! ¿Cómo es posible
+{116}{mor7}{Otra vez me haces perder el tiempo, ¡sobrino inútil! ¿Cómo es posible
  que te escogieran a ti como el Elegido?}
 {117}{}{Si, tía Morlis.}
 {118}{}{Eh, tía Morlis, aquí tengo los tres.}
@@ -24,7 +24,7 @@
  Mis posibilidades de supervivencia aumentarían mucho si me quedara con
  los polvos curativos y me dieras el pedernal. ¿No crees?}
 {151}{mor8}{¿Qué crees que estás haciendo, chiquilla? Esa no es manera de actuar para una Elegida. ¡Ahora desaparece de mi vista!}
-{152}{}{Si este pedernal es tan importante que estás dispuesto a deshonrar el nombre del Elegido, tenlo.
+{152}{mor9}{Si este pedernal es tan importante que estás dispuesto a deshonrar el nombre del Elegido, tenlo.
  Toma el pedernal y desaparece de mi vista.}
 {153}{}{Si, tía Morlis.}
 {154}{mor10}{Bien... Oh, bien. Aquí está el pedernal. Te deseo un buen viaje, hija.}
@@ -49,7 +49,7 @@
 {216}{}{Si, tía Morlis.}
 {300}{mor22}{Bien, parece que he extraviado el pedernal. Oh bien, al menos tengo mis polvos. ¡Ahora lárgate! No tengo tiempo para estar de cháchara.}
 {301}{mor21}{¿Por qué me molestas, sobrina? ¿No ves que estoy ocupada?}
-{302}{mor23}{Bien, no puedo encontrar la pedernal. Pero estoy seguro de que me la quitaste cuando no estaba mirando. Te cogí antes. ¡Ahora fuera con usted! No tengo tiempo para chismear.}
+{302}{mor23}{Bien, no puedo encontrar el pedernal. Pero estoy seguro de que me la quitaste cuando no estaba mirando. Te cogí antes. ¡Ahora vete! No tengo tiempo para cotillear.}
 {303}{mor24}{Bien... Oh, lo siento, pero parece que he extraviado el pedernal. Sin embargo te deseo un buen viaje, hija.}
 {304}{mor25}{Ya te di el pedernal, estúpida. Ahora deja de hacerme perder el tiempo y ¡lárgate de aquí!}
 {305}{mor26}{Ya te di el pedernal, estúpida. Oh bien, al menos tengo mis polvos. ¡Ahora lárgate! No tengo tiempo para estar de cháchara.}

@@ -125,6 +125,6 @@
 {353}{frank31}{Byla jsi, ehhh... to je jedno, vypadni.}
 {354}{frank32}{Horší jsem ještì nezažil.}
 {400}{frank25}{Víš, koèko, jseš fakt kus a tak, ale máš se ještì hodnì co uèit.}
-{410}{}{Koèko, mám ještì nìjakou práci, víš? Myslíš, že celej den jen stojím na místì a nic nedìlám?
+{410}{frank26}{Koèko, mám ještì nìjakou práci, víš? Myslíš, že celej den jen stojím na místì a nic nedìlám?
  No dobøe, a co když jo? Od toho jsem pøece tady.}
 {420}{frank27}{Poslyš, chtìl jsem jen znièit ten její destilátor. A teï padej.}

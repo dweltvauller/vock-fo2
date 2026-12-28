@@ -138,7 +138,7 @@
 {1160}{grish88}{Dobrze siê opiekuj moj¹ bratanic¹.}
 {1161}{grish89}{Dobrze siê opiekuj moim bratankiem.}
 {1228}{grish49}{Ch³opcze, nawet nie próbuj tego wyjaœniæ. Nie chcê tego s³yszeæ. Idê po kaznodziejê, za³atwimy to zgodnie z prawem, a potem wyjedziesz i zabierzesz ze sob¹ mojego bratanka.}
-{1229}{grish50}{Nie mogê powiedzieæ, ¿e nie jestem tym wkurzony, ale muszê zrobiæ to co zrobi³by Grisham. Musicie siê hajtn¹æ i wyjechaæ.}
+{1229}{grish50}{Nie powiem, ¿eby mnie to trochê nie krêci³o, ale muszê zrobiæ to, czego chcia³by Grisham. Musicie siê hajtn¹æ i wyjechaæ.}
 {1230}{grish51}{Mo¿esz mi wyjaœniæ, co robisz z moj¹ bratanic¹?}
 {1231}{grish52}{Mo¿esz mi wyjaœniæ, co robisz z moim bratankiem?}
 {1232}{}{Pozwól wyjaœniæ mi to delikatnie, wuju Biffie. S¹ ptaszki i pszczó³ki i widzisz one }
@@ -151,3 +151,10 @@
 {1413}{}{syna mojego brata.}
 {1600}{}{. Mam nadziejê, ¿e dobrze opiekujesz siê moj¹ córk¹, Miri¹. Ona jest dla mnie œwiate³kiem rozjaœniaj¹cym moje ¿ycie. Pêk³o by mi serce, gdyby coœ mia³o siê jej staæ. Gdzie ona jest, tak przy okazji? Mia³em nadziejê, ¿e znowu siê z ni¹ zobaczê.}
 {1601}{}{. Jak tam ci siê ¿yje w ma³¿eñstwie? Widzê, ¿e mój syn, Davin, nie podró¿uje z tob¹. Bardzo mi go brak. Mo¿e kiedy tu wpadniesz nastêpnym razem, to i on móg³by tu przyjœæ razem z tob¹? Staruszek ucieszy³by siê, gdyby móg³ znowu zobaczyæ swojego syna.}
+
+{470}{grish71}{Cholera jasna! Wiedzia³em, ¿e Miria jest trochê nie tego, ale jest tylko jedna metoda, aby to wszystko wyprostowaæ!}
+{471}{grish72}{Cholera jasna! Wiedzia³em, ¿e Davin jest trochê nie tego, ale jest tylko jedna metoda, aby to wszystko wyprostowaæ!}
+{472}{grish73}{Jak mo¿na by³o tak zhañbiæ moje dziecko! Miria ! Wiesz, ¿e jest tylko jedna metoda, aby to naprawiæ!}
+{473}{grish74}{Jak mo¿na by³o tak zhañbiæ moje dziecko! Davin ! Wiesz, ¿e jest tylko jedna metoda, aby to naprawiæ!}
+{476}{grish78}{Nie zmuszaj mnie, aby Miria sta³a siê wdow¹.}
+{477}{grish79}{Nie zmuszaj mnie, aby Davin sta³ siê wdowcem.}

@@ -121,3 +121,5 @@
 {220}{}{Nem-nem. Én menni innen.}
 {221}{}{Fenébe! Én tenni meg.}
 {222}{}{Oké. Menj csak!}
+
+{1110}{MAT3}{Mit tehetek érted?}

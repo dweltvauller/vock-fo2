@@ -6,7 +6,7 @@
 {203}{}{Jestem w trakcie misji odnalezienia œwiêtego GECKa. Czy wiesz coœ na ten temat?}
 {204}{}{Brat Samuel powiedzia³, ¿e mo¿esz coœ wiedzieæ na temat naruszania grobów. Powiedzia³, ¿e s³ysza³eœ jakieœ ha³asy dochodz¹ce od strony twoich pól.}
 {205}{}{Niewa¿ne, muszê ju¿ iœæ.}
-{300}{}{Razem z ¿on¹ przyjechaliœmy tu z karawan¹ kilka lat temu. Tak nam siê tu spodoba³o, ¿e postanowiliœmy zostaæ i za³o¿yæ
+{300}{pet3}{Razem z ¿on¹ przyjechaliœmy tu z karawan¹ kilka lat temu. Tak nam siê tu spodoba³o, ¿e postanowiliœmy zostaæ i za³o¿yæ
  nasz¹ ma³¹ farmê. Pozwól, ¿e coœ ci powiem, Opactwo mo¿e nie b³yszczy jak Nowe Reno, ani nie jest tak zaawansowane jak Kryptopolis, ale
  wed³ug mnie, to najlepsze miejsce jakie Pustkowie ma do zaoferowania. Mieszkañcy s¹ uczciwi, ludzie dbaj¹ o siebie na wzajem. Jasne, niektóre miasta oferuj¹ lepsz¹ ochronê, ale kosztem swobód obywatelskich. Nie dziêkujê.}
 {301}{}{Przybyliœcie tu z karawan¹? Czy czêsto têdy przeje¿d¿aj¹?}
@@ -17,7 +17,7 @@
 {400}{pet5}{Co jeszcze chcia³byœ wiedzieæ?}
 {401}{}{Co mo¿esz powiedzieæ mi o Opactwie?}
 {402}{}{Wiesz coœ mo¿e o Generatorze Ekosystemu Cudownej Krainy?}
-{500}{}{Przepraszam, ale nigdy o nim nie s³ysza³em. Je¿eli ma to coœ wspólnego z przedwojenn¹ technik¹, to za³o¿ê siê, ¿e znajdziesz coœ na ten temat
+{500}{pet6}{Przepraszam, ale nigdy o nim nie s³ysza³em. Je¿eli ma to coœ wspólnego z przedwojenn¹ technik¹, to za³o¿ê siê, ¿e znajdziesz coœ na ten temat
  w komputerach klasztoru. Na twoje nieszczêœcie, ci mnisi naprawdê ich strzeg¹—boj¹ siê,
  ¿e wybuchnie kolejna wojna, je¿eli ludzie naucz¹ siê zbyt wiele. Mimo to, mo¿e warto tam rozpytaæ.}
 {501}{}{Dziêki, pójdê to sprawdziæ. Ale najpierw mam jeszcze kilka pytañ.}
@@ -28,7 +28,7 @@
 {603}{}{Mów dalej.}
 {604}{}{S³uchaj, naprawdê muszê ju¿ iœæ.}
 {605}{pet9}{Có¿, kolejnej nocy nic nie s³yszeliœmy. Ale nastêpnej nocy znowu us³yszeliœmy dziwne szelesty na polu. Tym razem podszed³em do okna, zamiast wybiegaæ na zewn¹trz. I zobaczy³em migotliwe œwiat³o, jak ze starej latarni czy czegoœ podobnego, jak przedziera siê przez pole. Po kilku minutach œwiat³o zbli¿y³o siê do cmentarza.}
-{606}{}{Chcia³em wyjœæ zobaczyæ kto lub co to by³o, ale ¿ona przekona³a mnie ¿eby zostaæ w œrodku i sprawdziæ co siê sta³o rano. 
+{606}{pet10}{Chcia³em wyjœæ zobaczyæ kto lub co to by³o, ale ¿ona przekona³a mnie ¿eby zostaæ w œrodku i sprawdziæ co siê sta³o rano. 
  Nastêpnego dnia poszed³em sprawdziæ uprawy i zobaczy³em, ¿e ktoœ objad³ mi grz¹dki oraz zauwa¿y³em œwie¿e œlady stóp wszêdzie naoko³o. Nie mam nic przeciwko ¿eby pomóc biednemu, ale nie traktujê zbyt ³askawie z³odziei.}
 {607}{}{Spróbujê z³apaæ tego osobnika. Mo¿e poczekam do pó³nocy i zobaczê co siê stanie, mo¿e uda mi siê czegoœ dowiedzieæ w ten sposób. Có¿, dziêki za informacje. Trzymaj siê.}
 {608}{}{Zobaczê co mogê z tym zrobiæ. Ale zanim pójdê mam jeszcze kilka pytañ.}

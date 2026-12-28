@@ -55,3 +55,5 @@
 {310}{cmdr23}{Ici c'est Navarro, notre base secrète principale. Elle est juste entre la cote Ouest de la Californie et l'océan pacifique. Autre question ?}
 {320}{cmdr24}{Uniquement si tu me passes sur le corps. Bonne chance avec ça, l'mutant. Autre question ?}
 {330}{cmdr25}{Tant mieux, parce que je suis fatigué de te parler. En fait, tout ça n'est qu'une grosse perte de temps, je ne crois pas un mot de ce que tu racontes. Gardes ! Tuez ce mutant !}
+
+{2100}{cmdr11}{Je t'avais prévenu !}

@@ -17,32 +17,32 @@
 {116}{lydia46}{On est fermé. Je termine l'inventaire du stock et je ferme boutique.}
 {117}{lydia1}{Hé, là, l'Etre Elu ! On parlait justement de ton aventure... Tu veux quelque chose à boire ?}
 {118}{}{Glouglou-glouglou, coup de bambou.}
-{119}{}{Dégage !}
+{119}{}{[S'en aller en traînant les pieds]}
 {120}{}{Qu'est-ce que t'as en pression ?}
 {121}{}{Je cherchais des renseignements.}
 {122}{}{J'ai reçu cette livraison d'alcool que tu attendais.}
 {123}{}{Rien pour aujourd'hui, merci.}
 {124}{lydia2}{Heu... C'est ce que je sens. Hum, merci encore d'avoir sauvé le monde et tout.}
 {125}{}{Coucou loulou, tout-fou tout-fou.}
-{126}{}{Dégage !}
+{126}{}{[S'en aller en traînant les pieds]}
 {127}{lydia3}{Ecoute, tu as peut-être sauvé le monde et tout, mais t'es loin d'être poète. Alors, ferme-la.}
 {128}{}{Poutou-poutou gouzi-gouzi.}
-{129}{}{Dégage !}
+{129}{}{[S'en aller en traînant les pieds]}
 {130}{lydia4}{Bon, tu prends ça et tu fiches le camp, d'accord ? Ca devrait t'occuper la bouche pendant un moment.}
 {131}{}{Ngolo-ngolo tout solo-solo.}
-{132}{}{Dégage !}
+{132}{}{[S'en aller en traînant les pieds]}
 {133}{lydia5}{Heu... Que puis-je faire pour vous, Capitaine ?}
 {134}{lydia6}{Que puis-je faire pour toi, citoyen ?}
 {135}{lydia7}{Oui, puis-je vous être utile ?}
 {136}{}{Toi ? Toua ? Toua ? Touuuaaa. Tou-a, c'est c'que disent les autres quand y me voient.}
-{137}{}{Dégage !}
+{137}{}{[S'en aller en traînant les pieds]}
 {138}{}{Qu'est-ce que t'as en pression ?}
 {139}{}{Je cherchais des renseignements.}
 {140}{}{J'ai reçu cette livraison d'alcool que tu attendais.}
 {141}{}{Rien pour aujourd'hui, merci.}
 {142}{lydia8}{C'est sans doute la chose la plus passionnante que j'aie jamais entendue. Attends un peu... Je voudrais bien que les gardes entendent ça, eux aussi.}
 {143}{}{Trop ? Trohooo. Troooo. Trooooo sseexy pour mes zabiiiits.}
-{144}{}{Dégage !}
+{144}{}{[S'en aller en traînant les pieds]}
 {145}{lydia9}{On a de la bière et de l'alcool de synthèse... Vodka-H, dérivés de tequila W et W2. Oh, et de l'eau. Et du lait de Brahmine. La bière ou l'alcool, c'est dix dollars, l'eau ou le lait : trois dollars.}
 {146}{lydia10}{C'est-à-dire... ?}
 {147}{}{Euh, vous avez de vrais alcools ?}
@@ -155,5 +155,5 @@
 {254}{}{Je vois. Merci en tout cas.}
 {255}{lydia33}{Je... vois. Bon, euh, bonne continuation. D'accord ?}
 {256}{}{Ngolo-ngolo tout solo-solo.}
-{257}{}{Dégage !}
+{257}{}{[S'en aller en traînant les pieds]}
 {258}{lydia47}{Zzzzzzz.}

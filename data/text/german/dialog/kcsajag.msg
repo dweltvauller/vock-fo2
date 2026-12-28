@@ -114,3 +114,5 @@
 {2903}{}{einen wandelnden Geist}
 {2904}{}{einen verschwundenen Fallensteller}
 {2905}{}{. Klamath ist in letzter Zeit zu einem richtigen Anziehungspunkt geworden.}
+
+{2915}{sajag42}{Klamath ist in letzter Zeit zu einem richtigen Anziehungspunkt geworden.}

@@ -1,42 +1,41 @@
-{100}{}{You see one of two very similar looking men -- they could be twins.
- Both are heavily muscled and have beetling brows.}
+{100}{}{Vedi uno di due uomini molto simili d'aspetto -- potrebbero essere gemelli. Sono entrambi molto muscolosi e hanno la fronte sporgente.}
 {101}{}{Vedi Chuck... o forse Buck... Dunton; si assomigliano talmente tanto che distinguerli e' impossibile.}
 {102}{}{Vedi un uomo alto e molto muscoloso. La sua faccia, sotto una fronte sporgente, e' perennemente deformata da una smorfia da bullo sorridente. E' identico a suo fratello.}
 {110}{buck1}{Faresti meglio a smammare, oppure io e mio fratello ti ridurremo in poltiglia.}
 {111}{}{Ehi, calma. Facevo solo un po' lo stupido. Mi dispiace veramente. Non picchiatemi, vi prego. Devo solo farvi delle domande.}
 {112}{}{Uh, mi dispiace, signor Dunton, signore. Me ne vado subito.}
 {113}{}{Mi servono delle informazioni... e fareste meglio a dirmi tutto quello che voglio sapere.}
-{114}{}{Tu e tuo fratello? Hai paura ad affrontarmi da solo? Coniglio!}
-{120}{buck2}{Vattene, prima che ti facciamo a fette e ti trasformiamo in carne in scatola.}
+{114}{}{Tu e tuo fratello? Hai paura ad affrontarmi da solo? (Coccode', coccode')}
+{120}{buck2}{Vattene, prima che ti facciamo a fette e ti trasformiamo in carne secca.}
 {121}{}{Ehi, mi dispiace veramente. Non volevo farvi arrabbiare. Sono solo uno stupido. Tornero' piu' tardi, quando vi dara' meno fastidio vedermi.}
 {122}{}{Oh, okay, scusate. Non picchiatemi. Vi prego.}
 {123}{}{Almeno non vedro' piu' le vostre orribili facce da culo.}
 {130}{buck3}{Cosa vuoi sapere da noi?}
-{131}{buck4}{Non credo che abbiamo qualcosa da dirti. Cosa diavolo vuoi?}
-{132}{buck5}{Vabbe'... cosa può mai volere da noi una mammoletta come te?}
+{131}{buck4}{Non credo che ti dobbiamo dire niente. Cosa diavolo vuoi?}
+{132}{buck5}{Vabbe'... cosa puo' mai volere da noi una mammoletta come te?}
 {133}{}{Uno di voi due ha mai sentito parlare di una cosa chiamata Kit di Creazione del Giardino dell'Eden?}
 {134}{}{Vorrei barattare.}
 {135}{}{Ci sono lavori da fare da queste parti?}
 {136}{}{Uh, tu quale Dunton sei?}
 {137}{}{Sapete qualcosa a proposito delle mutilazioni di brahmin avvenute da queste parti?}
-{138}{}{Sapete... non credo di aver davvero bisogno di farvi delle domande. Arrivederci.}
+{138}{}{Pensandoci bene, non mi serve niente. Arrivederci.}
 {140}{buck6}{Hai superato il limite. Credo che faresti meglio ad andartene prima che ti diamo una lezione.}
 {141}{}{Mi spiace, e' solo che mi sono emozionato tantissimo all'idea di lavorare con voi. Adesso me ne vado. Arrivederci.}
 {142}{}{Limite? Ma quale limite? E' stata una vostra idea.}
 {143}{}{Voi due siete troppo fifoni per fare quello che va fatto.}
-{150}{buck7}{Beh, qui abbiamo una bella scorta della famosissima Carne Secca Dunton. Deliziosa e saporita - perche' non ne compri un po'?}
-{151}{}{Uh, buono a sapersi.}
+{150}{buck7}{Beh, abbiamo una bella scorta della famosissima Carne Secca Dunton. Deliziosa e saporita -- e fa anche bene.}
+{151}{}{Uh, buono a sapersi. }
 {152}{}{Carne secca? Non sembra essere cio' di cui ho bisogno. Parliamo di qualcos'altro.}
 {153}{}{Non credo di aver davvero bisogno di barattare. Arrivederci.}
-{160}{buck8}{Hai avuto la tua chance, amico. }
-{161}{buck9}{Non penso che ci sia del lavoro per te. }
+{160}{buck8}{Hai avuto la tua chance, amico.}
+{161}{buck9}{Non penso che ci sia del lavoro per te.}
 {162}{buck10}{Beh, ci sarebbe una cosa per la quale ci farebbe comodo un po' di aiuto. (Heh, heh, heh)}
 {163}{}{Di che cosa si tratta, Chuck?}
 {164}{}{Di che cosa si tratta, Buck?}
 {165}{}{Uh, di che cosa si tratta?}
 {166}{}{Oh, capisco. Beh, allora parliamo di qualcos'altro.}
 {167}{}{Ehi, aspettate - vorrei davvero aiutarvi. Parlatemi ancora di quel lavoro.}
-{168}{}{Beh, immagino di averla sprecata. Me ne vado. Arrivederci.}
+{168}{}{Beh, immagino di essermela persa. Me ne vado. Arrivederci.}
 {169}{}{Okay. Ciao.}
 {170}{buck11}{Inutile sacco di merda di gecko! Cosa diavolo ci fai di nuovo qui?}
 {171}{}{Volevo solo porgervi le mie scuse. Non volevo mandare tutto all'aria. Non sono bravo come voi a fare il ladro di bestiame. A parte questo, ho bisogno di qualcosa da voi.}
@@ -50,15 +49,15 @@
 {185}{}{Credo di non aver bisogno di nulla in questo momento. Arrivederci.}
 {190}{buck14}{OK - ecco i 50$ e un piccolo extra per te. Un po' di Carne Secca Dunton. Grazie ancora, socio.}
 {191}{}{Grazie. Ehi, ci sono delle altre cose che vorrei sapere.}
-{192}{}{Questi soldi mi faranno comodo. Mmm, (assaggi) e anche la carne non e' male. Grazie. Addio.}
+{192}{}{Questi soldi mi faranno comodo. Mmm, (assaggi) e anche la carne non e' male. Grazie. Ciao.}
 {198}{buck15}{OK, ecco il piano. Abbiamo bisogno che qualcuno ci aiuti a... ehm... liberare alcuni brahmin da quell'idiota di Torr. Non dovresti aver problemi a farlo. Raccontagli un paio di balle e sei a posto. Che ne dici?}
 {199}{}{Ora ricordo. Grazie. }
-{200}{buck79}{Raggiungici al pascolo dei brahmin, subito a est del paese, alle 6:00 PM di stasera.}
-{201}{buck80}{Raggiungici al pascolo dei brahmin, subito a est del paese, alle 6:00 PM di domani sera.}
+{200}{buck79}{Raggiungici al pascolo dei brahmin, subito a est del paese, alle sei di stasera.}
+{201}{buck80}{Raggiungici al pascolo dei brahmin, subito a est del paese, alle sei di domani sera.}
 {202}{}{OK, io mi occupero' di Torr. }
 {203}{}{OK, trovero' Torr al pascolo e mi occupero' di lui per voi. }
-{204}{}{Dopotutto non credo di volerlo fare. }
-{205}{}{OK, ci saro'. A dopo. }
+{204}{}{Dopotutto non credo di volerlo fare.}
+{205}{}{Va bene, ci saro'. Arrivederci.}
 {206}{}{Nel frattempo, pero', c'e' qualcosa che vorrei sapere.}
 {207}{}{Arrivederci.}
 {208}{buck17}{Io sono Chuck Dunton. Cosa sei? Stupido?}
@@ -67,10 +66,10 @@
 {211}{buck20}{Ti sembro per caso cosi' brutto? Io sono Buck Dunton.}
 {212}{buck21}{Sei duro di comprendonio? Io sono Chuck Dunton.}
 {213}{buck22}{Sei duro di comprendonio? Io sono Buck Dunton.}
-{214}{buck23}{Non lo vuoi proprio capire... Dannati selvaggi senza cervello. Io sono Chuck, imbecille.}
-{215}{buck24}{Non lo vuoi proprio capire... Dannati selvaggi senza cervello. Io sono Buck, imbecille.}
-{216}{buck25}{Sono Sally "Nasona" Dunton. Ti piace il mio vestito? Io sono Chuck Dunton, stupido selvaggio.}
-{217}{buck26}{Sono Sally "Nasona" Dunton. Ti piace il mio vestito? Io sono Buck Dunton, stupido selvaggio.}
+{214}{buck23}{Non lo vuoi proprio capire... Dannati tribali senza cervello. Io sono Chuck, imbecille.}
+{215}{buck24}{Non lo vuoi proprio capire... Dannati tribali senza cervello. Io sono Buck, imbecille.}
+{216}{buck25}{Sono Sally "Nasona" Dunton. Ti piace il mio vestito? Io sono Chuck Dunton, stupido tribale.}
+{217}{buck26}{Sono Sally "Nasona" Dunton. Ti piace il mio vestito? Io sono Buck Dunton, stupido tribale.}
 {218}{}{Uh, okay. Certo... credo. Scusa.}
 {219}{}{Non preoccuparti. Adesso ho capito. Avrei bisogno di sapere qualcosa da te... ehm... signor Dunton.}
 {220}{}{Fa lo stesso. Senti, dimmi semplicemente quello che voglio sapere.}
@@ -89,11 +88,11 @@
 {251}{}{Uh, ci ho ripensato. Non credo di volervi aiutare.}
 {252}{}{Certo, ci saro'. Devo chiederti qualcosa, pero'.}
 {253}{}{Ci saro' sicuramente. A dopo.}
-{259}{buck30}{Guarda un po' chi c'e': il nostro corpulento amico. }
-{260}{buck31}{Ehila'. Come va il braccio? Sei pronto per un'altra sfida? }
-{261}{buck32}{Ehi tu, pidocchietto. Che cosa ci fai nel nostro bar? Per poter rimanere qui dentro devi prima dimostrare il tuo valore sfidandomi a braccio di ferro. (ah ah ah) }
-{262}{buck33}{Non sembri poi cosi' forte. Perche' non mi affronti a braccio di ferro, Chuck Dunton? E come premio mettiamo in palio il diritto a bere nel vostro bar, eh?}
-{263}{buck34}{Non sembri poi cosi' forte. Perche' non mi affronti a braccio di ferro, Buck Dunton? E come premio mettiamo in palio il diritto a bere nel vostro bar, eh?}
+{259}{buck30}{Guarda un po' chi c'e': il nostro corpulento amico.}
+{260}{buck31}{Ehila'. Come va il braccio? Sei pronto per un'altra sfida?}
+{261}{buck32}{Ehi tu, pidocchietto. Che cosa ci fai nel nostro bar? Per poter rimanere qui dentro devi prima dimostrare il tuo valore sfidandomi a braccio di ferro. (ah ah ah)}
+{262}{buck33}{Non sembri poi cosi' forte. Perche' non mi affronti a braccio di ferro, Chuck Dunton? E come premio mettiamo in palio il diritto a bere nel nostro bar, eh?}
+{263}{buck34}{Non sembri poi cosi' forte. Perche' non mi affronti a braccio di ferro, Buck Dunton? E come premio mettiamo in palio il diritto a bere nel nostro bar, eh?}
 {264}{buck35}{Ehila', santerellino. Se vuoi rimanere nel nostro bar, prima devi guadagnarti il nostro rispetto. Devi sfidare me, Chuck Dunton, a braccio di ferro.}
 {265}{buck36}{Ehila', santerellino. Se vuoi rimanere nel nostro bar, prima devi guadagnarti il nostro rispetto. Devi sfidare me, Buck Dunton, a braccio di ferro.}
 {266}{buck37}{Ehi, sembra proprio che abbiamo trovato uno sfidante. Devi fare a braccio di ferro con me, Chuck Dunton, se vuoi bere in questo locale.}
@@ -134,15 +133,15 @@
 {341}{}{Quello che voglio dire e' che alcuni sembrano avere un marchio diverso, sul quale qualcuno ne ha goffamente sovrapposto un altro.}
 {342}{}{Oh, capisco. Heh-heh, devo essermi sbagliato. Adesso devo proprio andare. Addio.}
 {343}{}{Beh, penso di non saperne molto, sui brahmin. Deve essere il loro colore o qualcosa del genere. Avete proprio dei bei brahmin.}
-{350}{buck48}{La nostra carne secca e' un'incredibile mistura di undici erbe e spezie. Lascia che te lo dica: e' cosi' buona da leccarsi le dita. Anche gli animali la adorano. Ti seguiranno dappertutto per averne un po'. Dev'essere quell'odore di rancido... }
-{351}{buck49}{Non c'e' nulla di simile al mondo. Da nessuna parte. E' uuuuuu-nica. E la maggior parte delle persone e' felice che sia cosi'. }
-{352}{buck50}{E' fatta con pezzi di carne UMANA! Hyuk, hyuk, hyuk, volevo solo vedere che faccia avresti fatto. Diamine, quello e' soltanto uno dei tanti ingredienti. Hyuk, hyuk. }
+{350}{buck48}{La nostra carne secca e' un'incredibile mistura di undici erbe e spezie. Lascia che te lo dica: e' cosi' buona da leccarsi le dita. Anche gli animali la adorano. Ti seguiranno dappertutto per averne un po'. Dev'essere quell'odore di rancido...}
+{351}{buck49}{Non c'e' nulla di simile al mondo. Da nessuna parte. E' uuuuuu-nica. E la maggior parte delle persone e' felice che sia cosi'.}
+{352}{buck50}{E' fatta con pezzi di carne UMANA! Hyuk, hyuk, hyuk, volevo solo vedere che faccia avresti fatto. Diamine, quello e' soltanto uno dei tanti ingredienti. Hyuk, hyuk.}
 {353}{buck51}{Non assomiglia ad alcun cibo tradizionale. E' diversa. Non migliore. Diversa.}
-{354}{buck52}{Nessun animale viene ucciso per preparare la nostra carne secca. E' tutta carne che troviamo in giro. A volte ci vuole un po' di tempo per trovarla, ma di solito riusciamo a individuarla dalla puzza. }
-{355}{buck53}{Dopo una lunga giornata di lavoro nel recinto dei brahmin, sotto gli stivali troviamo sempre degli ingredienti speciali per dare un sapore speciale alla nostra carne. }
+{354}{buck52}{Nessun animale viene ucciso per preparare la nostra carne secca. E' tutta carne che troviamo in giro. A volte ci vuole un po' di tempo per trovarla, ma di solito riusciamo a individuarla dalla puzza.}
+{355}{buck53}{Dopo una lunga giornata di lavoro nel recinto dei brahmin, sotto gli stivali troviamo sempre degli ingredienti speciali per dare un sapore speciale alla nostra carne.}
 {356}{buck54}{Beh, abbiamo scoperto che una salsa prodotta personalmente da noi, se capisci cosa intendo, gli da' quel gusto da cucina casalinga cosi' particolare. }
-{357}{buck55}{E' fatta con carne di manzo invecchiata per sei mesi e resa piu' tenera dall'aggiunta delle migliori larve di mosca cavallina. }
-{358}{}{Incredibile. Sembra quasi che abbiate davvero mangiato la vostra carne secca. Ehm, cioe', voglio dire: chi non lo farebbe? Yum-yum.}
+{357}{buck55}{E' fatta con carne di manzo invecchiata per sei mesi e resa piu' tenera dall'aggiunta delle migliori larve di mosca cavallina.}
+{358}{}{Incredibile. Sembra quasi che mangiate davvero la vostra carne secca. Ehm, cioe', voglio dire: chi non lo farebbe? Yum-yum.}
 {359}{}{Davvero? Affascinante. Ditemi di piu'.}
 {360}{}{Credo sia tutto, per ora. Arrivederci.}
 {361}{}{Anche se stessi morendo di fame, preferirei strapparmi un braccio e mangiarmelo piuttosto che assaggiare la vostra dannata carne secca.}
@@ -159,7 +158,7 @@
 {390}{buck59}{Chele d'insetto? Umm, err, ah, non sappiamo niente a proposito di chele d'insetto. Di cosa stai parlando?}
 {391}{}{Beh, ho trovato delle enormi chele d'insetto con cinghie e fibbie che le fanno sembrare parti di un costume. Erano sul pavimento.}
 {392}{}{Uh, dimenticate quel che ho detto. Ci vediamo.}
-{400}{}{E' molto semplice. Devi far allontanare Torr}
+{400}{}{E' molto semplice. Devi far allontanare Torr.}
 {401}{}{Molto bene, lo faro'.}
 {402}{}{Neanche per sogno; io mi chiamo fuori, Dunton. Addio.}
 {403}{}{Siete pazzi? Ci sono addosso. Sono qui per dirvi che forse e' meglio non procedere con il piano. Scommetto che ci stanno osservando anche in questo momento.}
@@ -180,7 +179,7 @@
 {442}{}{Scusate. Lo faro'. Addio.}
 {443}{}{Si', bene, adesso sparisco. Addio.}
 {444}{}{Ho un'idea migliore. Perche' non tieni tappata la TUA di bocca, tanto per cambiare? Sono stufo di sentirti biascicare con quei denti marci.}
-{449}{}{Ehila', selvaggio. }
+{449}{}{Ehila', tribale. }
 {450}{}{Io sono Chuck Dunton.}
 {451}{}{Io sono Buck Dunton.}
 {452}{}{Uomi butti.}
@@ -200,18 +199,25 @@
 {520}{}{Ok.}
 {530}{buck71}{Fuori dai piedi. Qualcuno qui ha del lavoro da fare.}
 {531}{}{Oh, OK. Andro' via, allora. Cavoli, certa gente e' cosi' irritabile. Addio.}
-{532}{}{Torr porta a pascolare i suoi Brahmin a nord del paese. }
+{532}{}{Torr porta a pascolare i suoi brahmin a nord del paese.}
 {533}{}{Quando quell'idiota di Torr arriva, farai meglio a occuparti di lui.}
 {600}{buck77}{Persino quell'idiota di Torr ha piu' cervello di te, ladro!}
 {601}{}{ Sei pronto ad andare?}
 {700}{}{Hai rubato i brahmin con successo.}
-{702}{}{No, I'll tell you what you have these for. You dress up as "Bug Men" and scare poor old Torr out of his Brahmin, don't you -- don't you?! It all makes sense now. You're just a couple of no good ruffians.}
-{703}{buck72}{[The Dunton brothers' eyes get really wide and the two men begin to fidget uncomfortably.] Yy..yyy... yeah so... what's it to you, tribal? Everyone needs a little extra cash now and then. What's it to you anyway? What are you gonna do about it, huh?}
-{704}{}{I'll tell you what. If you stop stealing brahmin and bothering Torr, then I won't turn you in. All I need is your word, since if it happens again, there won't be any of you left to steal another brahmin. Got it?!}
-{705}{buck73}{[hyuk, hyuk, hyuk] Yeah right, tribal. I think it's about time we teach you what happens to nosy tribals 'round here.}
-{706}{buck74}{Alright Tribal, you win this time. We'll stop, now just leave us alone.}
-{707}{}{You scare the Dunton brothers into never bothering Torr again.}
+{702}{}{No, ti dico io a cosa vi servono. Vi travestite da "Uomini Insetto" e spaventate il povero Torr lontano dai suoi brahmin, vero? Vero?! Ora tutto ha senso. Siete solo due teppisti da quattro soldi.}
+{703}{buck72}{[Gli occhi dei fratelli Dunton si spalancano e iniziano a muoversi nervosamente.] S-s-si... e allora...? Che te ne importa, tribale? A tutti serve qualche soldo extra ogni tanto. Che ti importa, eh? Che pensi di fare, eh?}
+{704}{}{Ti dico questo. Se smettete di rubare brahmin e di tormentare Torr, non vi denuncero'. Mi basta la vostra parola, perche' se succede di nuovo, non restera' abbastanza di voi per rubare un altro brahmin. Chiaro?!}
+{705}{buck73}{[hyuk, hyuk, hyuk] Si', come no, tribale. Credo sia ora di insegnarti cosa succede ai tribali ficcanaso da queste parti.}
+{706}{buck74}{Va bene, tribale, hai vinto stavolta. Smetteremo, ora lasciaci in pace.}
+{707}{}{Spaventi i fratelli Dunton al punto che non daranno piu' fastidio a Torr.}
 {708}{}{[FATTO]}
-{709}{buck78}{Just leave us alone.}
-{710}{buck75}{Yeah, whatever tribal. Just mind your own business.}
-{800}{}{I found a pile of bug parts in the cabin over at the grazing area. Do you know what they are?}
+{709}{buck78}{Lasciaci in pace.}
+{710}{buck75}{Si', come vuoi, tribale. Fatti gli affari tuoi.}
+{800}{}{Ho trovato un mucchio di parti di insetto nel capanno vicino al pascolo. Sapete cosa sono?}
+
+{2200}{buck16}{OK, ecco il piano. Abbiamo bisogno che qualcuno ci aiuti a... ehm... liberare alcuni brahmin da quell'idiota di Torr. Non dovresti aver problemi a farlo. Raccontagli un paio di balle e sei a posto. Che ne dici? Sei pronto ad andare?}
+{2202}{buck61}{Quando Torr si fa vivo, vogliamo che tu lo allontani da qui per un po'. Puoi parlare con lui o metterlo al tappeto. Ma non ucciderlo o farai infuriare gli abitanti del paese. Mentre tu ti occupi di questo, noi prenderemo i brahmin. Vieni domani al nostro negozio per avere la tua ricompensa.}
+{2203}{buck63}{Nessuno ci sta osservando. Stiamo sempre molto attenti. Tu ti stai soltanto cagando sotto, non e' vero? Dannato codardo. Adesso va' a fare quello che devi e occupati di quell'idiota di Torr!}
+{2204}{buck64}{Nessuno ci sta osservando. Stiamo sempre molto attenti. Tu ti stai soltanto cagando sotto, non e' vero? Dannato codardo. Quando quell'idiota di Torr arriva, farai meglio a occuparti di lui.}
+{2205}{buck67}{Ehila', tribale. Io sono Chuck Dunton.}
+{2206}{buck68}{Ehila', tribale. Io sono Buck Dunton.}

@@ -38,15 +38,15 @@
 {137}{phl5}{Heu... humm. Ecoute-moi encore, attentivement : TOI - ALLER - CHEZ - MARTIN.}
 {138}{}{CHEF MARTIN.}
 {139}{}{J'ai... aïe... <Snifff> ... MAL !}
-{140}{}{Dégage !}
+{140}{}{[S'en aller en traînant les pieds]}
 {141}{phl6}{OUI, MARTIN. VA - NIVEAU - INFERIEUR.}
 {142}{}{OUI, MAR-TIN. VA A NIVEAU INFERIEUR.}
 {143}{}{J'ai... aïe... <Snifff> ... MAL !}
-{144}{}{Dégage !}
+{144}{}{[S'en aller en traînant les pieds]}
 {145}{phl7}{VA - NIVEAU - INFERIEUR. NIVEAU - TROIS. MAINTENANT.}
 {146}{}{MOI ALLER NIVEAU INFERIEUR TROIS MAINTENANT}
 {147}{}{J'ai... aïe... <Snifff> ... MAL !}
-{148}{}{Dégage !}
+{148}{}{[S'en aller en traînant les pieds]}
 {149}{phl64}{Nos domestiques souffrent peut-être d'une sorte de syndrome de déficience mentale...}
 {150}{}{Oh ! Eh bien, bienvenue à la Cité de l'Abri, Capitaine.}
 {151}{}{Eh bien, bienvenue à la Cité de l'Abri, compatriote citoyen.}
@@ -196,3 +196,6 @@
 {295}{}{Tu as convaincu Phyllis d'aller voir le monde extérieur.}
 {296}{}{Tu as vite compris que Phyllis était plutôt ennuyeuse et égocentrique. Tu as décidé de ne plus jamais sortir avec quelqu'un comme elle.}
 {297}{}{A propos d'octo-génériques-heu, de personnes âgées, j'ai remarqué qu'il n'y a pas d'enfants à la Cité de l'Abri.}
+
+{298}{phl43}{Oh ! Eh bien, bienvenue à la Cité de l'Abri, Capitaine. Nous ne voyons pas beaucoup de nouvelles têtes par ici. Je suis Phyllis. Comment t'appelles-tu ?}
+{299}{phl44}{Eh bien, bienvenue à la Cité de l'Abri, compatriote citoyen. Nous ne voyons pas beaucoup de nouvelles têtes par ici. Je suis Phyllis. Comment t'appelles-tu ?}

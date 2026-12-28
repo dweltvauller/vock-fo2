@@ -24,9 +24,9 @@
 {229}{}{Tu sais, j'ai trouvé des magazines intitulés « Cat's Paw » dans le désert, et je ne sais pas ce que c'est. J'en ai un ici.}
 {230}{}{Voici la collection de magazines Cat's Paw demandée.}
 {231}{}{Rien pour aujourd'hui, merci.}
-{240}{}{ [La jolie dame met la paume de sa main sur ton front.] Oh... Pauvre de toi... Tu peux rester ici un moment pour t'abriter de la chaleur, mais pas longtemps, d'accord ? Promets-le-moi.}
+{240}{KITTY17}{ [La jolie dame met la paume de sa main sur ton front.] Oh... Pauvre de toi... Tu peux rester ici un moment pour t'abriter de la chaleur, mais pas longtemps, d'accord ? Promets-le-moi.}
 {241}{}{D'accord cholie madame merfi.}
-{245}{}{[Elle sourit et te fait un clin d'oeil.] Ah bon ? Dans ce cas, tu es au bon endroit. Quel que soit le genre de plaisir que tu cherches, on te le donnera... Ne sois pas timide, on a l'habitude. Qu'aimerais-tu ?}
+{245}{KITTY18}{[Elle sourit et te fait un clin d'oeil.] Ah bon ? Dans ce cas, tu es au bon endroit. Quel que soit le genre de plaisir que tu cherches, on te le donnera... Ne sois pas timide, on a l'habitude. Qu'aimerais-tu ?}
 {246}{}{Pardon de poser des questions aussi directes, mais j'aimerais mieux TE connaître. A quelle heure tu tires ? Euh, à quelle heure tu te tires d'ici, je veux dire.}
 {247}{}{Ca dépend... Qu'y a-t-il au menu ?}
 {248}{}{Mon ami ici présent aimerait quelque chose de spécial.}
@@ -39,10 +39,10 @@
 {258}{}{Hé, ne t'en fais pas... J'enlèverai la SuperArmure, d'accord ?}
 {259}{}{D'accord. J'aimerais te poser quelques questions...}
 {260}{}{Je regrette, je m'en voudrais d'insister. Au revoir.}
-{265}{}{(Elle jette un regard alentour, puis se penche vers toi.) Ecoute, reviens quand tu auras sauvé ton peuple, et on aura une petite discussion, d'accord ?}
+{265}{KITTY20}{(Elle jette un regard alentour, puis se penche vers toi.) Ecoute, reviens quand tu auras sauvé ton peuple, et on aura une petite discussion, d'accord ?}
 {266}{}{Bon, très bien. J'avais encore deux ou trois questions...}
 {267}{}{C'est noté. Au revoir, alors.}
-{275}{}{Eh bien... [Elle énumère le menu sur ses doigts.] On a l'amour au miel, la fille-trempette, toutes sortes de sucettes, et diverses autres spécialités. [Elle sourit.] De quoi as-tu envie, TOI ?}
+{275}{KITTY21}{Eh bien... [Elle énumère le menu sur ses doigts.] On a l'amour au miel, la fille-trempette, toutes sortes de sucettes, et diverses autres spécialités. [Elle sourit.] De quoi as-tu envie, TOI ?}
 {276}{}{J'aimerais un truc plutôt... oral.}
 {277}{}{Une bonne coucherie bien sale serait parfaite.}
 {278}{}{Je voudrais la totale.}
@@ -106,13 +106,13 @@
 {426}{}{Peut-être plus tard... Bon, j'avais d'autres questions.}
 {427}{}{Hum. Peut-être une autre fois, quand j'aurai assez d'argent.}
 {428}{}{En fait, j'ai changé d'avis. Au revoir.}
-{440}{}{[Elle a l'air étonnée.] Voyons voir. [Elle jette un coup d'oeil sur le magazine.] Eh bien... Tu sais, j'avais entendu dire que, avant la guerre, le Cat's Paw était une maison d'édition... de livres pornographiques.}
+{440}{KITTY37}{[Elle a l'air étonnée.] Voyons voir. [Elle jette un coup d'oeil sur le magazine.] Eh bien... Tu sais, j'avais entendu dire que, avant la guerre, le Cat's Paw était une maison d'édition... de livres pornographiques.}
 {441}{}{De livres pornogru... pornagri... pornu... euh, une maison d'édition, tu disais ?}
 {442}{}{Cet endroit était une maison d'édition ?}
-{450}{}{Oui, on filmait des mannequins du monde entier ici, dans les chambres. [Elle paraît fascinée par la revue.] C'est une vraie pièce de musée que tu as là.}
+{450}{KITTY38}{Oui, on filmait des mannequins du monde entier ici, dans les chambres. [Elle paraît fascinée par la revue.] C'est une vraie pièce de musée que tu as là.}
 {451}{}{Oh, tu sais, je ne lis que les articles.}
 {452}{}{Ca me fait plaisir de savoir ce qu'est ce satané truc. C'est agaçant de l'examiner et de recevoir sans cesse le même message. Bon, ma curiosité est satisfaite, mais je vais sans doute le garder quand même.}
-{460}{}{Tu sais, si tu m'apportais une série complète... dix numéros, disons... je te les achèterais. Ils iraient bien pour un étalage, ils pourraient attirer le chaland. Ca t'intéresse ?}
+{460}{KITTY39}{Tu sais, si tu m'apportais une série complète... dix numéros, disons... je te les achèterais. Ils iraient bien pour un étalage, ils pourraient attirer le chaland. Ca t'intéresse ?}
 {461}{}{Il faudrait que j'en TROUVE autant. Bon, j'avais d'autres questions...}
 {462}{}{Eh bien, il se trouve que j'en ai justement dix sur moi.}
 {463}{}{Bien sûr. Si jamais j'en trouve autant, je passerai ici.}
@@ -128,14 +128,14 @@
 {490}{KITTY42}{Tiens. [Elle compte l'argent et te le tend.] Merci encore.}
 {491}{}{Dites, j'ai d'autres questions...}
 {492}{}{Pas de problème. Au revoir.}
-{500}{}{Ah ? [Elle examine le numéro 5, puis le reste de ta pile.] Hum. Il est en double, je t'en laisse un... Mais d'abord, je vais enlever cette tâche.}
+{500}{KITTY43}{Ah ? [Elle examine le numéro 5, puis le reste de ta pile.] Hum. Il est en double, je t'en laisse un... Mais d'abord, je vais enlever cette tâche.}
 {501}{}{D'accord... Au fait, ce n'est pas moi qui l'ai faite, cette tâche. Je ne sais pas d'où elle vient.}
 {502}{}{D'accord. Crois-tu que tu réussiras à l'enlever ? Elle a vraiment l'air bien collée.}
-{510}{}{Ca arrive tout le temps, ici... [Miss Kitty entreprend de nettoyer la revue.] Surtout au poster central. Bon, ça devrait aller... [Elle le brandit.] Un numéro intéressant... avec un article sur les armes à énergie, on dirait. Tiens.}
+{510}{KITTY44}{Ca arrive tout le temps, ici... [Miss Kitty entreprend de nettoyer la revue.] Surtout au poster central. Bon, ça devrait aller... [Elle le brandit.] Un numéro intéressant... avec un article sur les armes à énergie, on dirait. Tiens.}
 {511}{}{J'ai d'autres questions...}
 {512}{}{Sur les armes à énergie. Merci. Il faudra que je le lise.}
-{520}{}{[Au son de ta voix, elle lève la tête, ébahie.] Toi ! Tu es de retour. Je... je ne te croyais plus de ce monde. [Elle a l'air soulagée.] Je me faisais tellement de *souci*. Risquer ta vie en attaquant l'Enclave... Quel courage !}
-{521}{}{[Au son de ta voix, elle lève la tête, ébahie.] Toi ! J'ai entendu parler de toi. [Elle te dévisage, admirative.] Risquer ta vie en attaquant l'Enclave... Quel courage !}
+{520}{KITTY46}{[Au son de ta voix, elle lève la tête, ébahie.] Toi ! Tu es de retour. Je... je ne te croyais plus de ce monde. [Elle a l'air soulagée.] Je me faisais tellement de *souci*. Risquer ta vie en attaquant l'Enclave... Quel courage !}
+{521}{KITTY47}{[Au son de ta voix, elle lève la tête, ébahie.] Toi ! J'ai entendu parler de toi. [Elle te dévisage, admirative.] Risquer ta vie en attaquant l'Enclave... Quel courage !}
 {522}{}{ ! Je suis ravie de te revoir. Avoir quelqu'un d'héroïque comme toi par ici fait du bien aux affaires. Risquer ta vie, attaquer l'Enclave... Quel courage !}
 {523}{}{Voyons, Miss Kitty. N'importe qui en aurait fait autant.}
 {524}{}{Oh, oui, mon coeur. Il n'y a pas plus courageux que moi parce que je suis le plus MECHANT.}
@@ -162,7 +162,7 @@
 {575}{}{Oh, }
 {576}{}{, espèce de brute briseuse d'Enclave...}
 {577}{}{*Bouanouan-bouan-ba-bouan oukouaka oukouaka*}
-{585}{}{[Elle hoche la tête.] Exact. On doit les entraîner longuement pour leur apprendre à réprimer leur dégoût naturel. C'est un vrai rite de passage, maintenant. Mais si une fille peut supporter Myron, c'est qu'elle en a...}
+{585}{KITTY52}{[Elle hoche la tête.] Exact. On doit les entraîner longuement pour leur apprendre à réprimer leur dégoût naturel. C'est un vrai rite de passage, maintenant. Mais si une fille peut supporter Myron, c'est qu'elle en a...}
 {586}{}{J'aimerais le voir. A ton avis, je peux me porter volontaire pour être la prochaine *visite* ?}
 {587}{}{Je vois. J'ai d'autres questions à poser...}
 {588}{}{Hum. Merci du renseignement.}
@@ -172,7 +172,7 @@
 {598}{}{Certainement.}
 {599}{}{Hum. J'avais d'autres questions...}
 {600}{}{Non, mais je te redemanderai ça plus tard, peut-être. J'ai d'autres questions...}
-{610}{}{[Elle hoche la tête.] Parfait. Un des lieutenants de Mordino devrait arriver bientôt. Si tu veux bien t'asseoir, je te présenterai comme... candidate.}
+{610}{KITTY55}{[Elle hoche la tête.] Parfait. Un des lieutenants de Mordino devrait arriver bientôt. Si tu veux bien t'asseoir, je te présenterai comme... candidate.}
 {611}{}{D'accord. Je vais l'attendre.}
 {612}{}{En fait, laisse tomber. J'avais d'autres questions...}
 {613}{}{Peu importe... J'ai changé d'avis. Une autre fois, peut-être.}
@@ -205,3 +205,80 @@
 {900}{}{Tu te sens mieux et plus en phase avec ton corps désormais.}
 {1218}{}{ allait t'envoyer... [Clin d'oeil.]}
 {1336}{}{ dollars par semaine.}
+
+{3000}{myron1}{Ouf.}
+{3001}{myron2}{::Sifflets::}
+{3002}{myron3}{::Applaudissements::}
+{3003}{myron4}{Extra !}
+{3004}{myron5}{*Yahou !*}
+{3011}{mrcus2}{::Sifflets::}
+{3012}{mrcus3}{::Applaudissements::}
+{3013}{mrcus4}{Extra !}
+{3014}{mrcus5}{*Yahou !*}
+{3020}{casdy1}{Ouf.}
+{3021}{casdy2}{::Sifflets::}
+{3022}{casdy3}{::Applaudissements::}
+{3023}{casdy4}{Extra !}
+{3024}{casdy5}{*Yahou !*}
+{3030}{vic206}{Ouf.}
+{3031}{vic207}{::Sifflets::}
+{3032}{vic208}{::Applaudissements::}
+{3033}{vic209}{Extra !}
+{3034}{vic210}{*Yahou !*}
+{3040}{sulik1}{Ouf.}
+{3041}{sulik2}{::Sifflets::}
+{3042}{sulik3}{::Applaudissements::}
+{3043}{sulik4}{Extra !}
+{3044}{sulik5}{*Yahou !*}
+{3050}{lenny79}{Ouf.}
+{3051}{lenny80}{::Sifflets::}
+{3052}{lenny81}{::Applaudissements::}
+{3053}{lenny82}{Extra !}
+{3054}{lenny83}{*Yahou !*}
+{3060}{jones22}{Ouf.}
+{3061}{jones23}{::Sifflets::}
+{3062}{jones24}{::Applaudissements::}
+{3063}{jones25}{Extra !}
+{3064}{jones26}{*Yahou !*}
+{3070}{davin45}{Ouf.}
+{3080}{miria40}{Ouf.}
+{3085}{miria41}{::Pleurs::}
+{3086}{miria42}{C'est une... trahison.}
+{3090}{sky32}{Ouf.}
+{3091}{}{::Sifflets::}
+{3092}{}{::Applaudissements::}
+{3093}{}{Extra !}
+{3094}{}{*Yahou !*}
+{3101}{dex160}{::Sifflets::}
+{3102}{dex161}{::Applaudissements::}
+{3103}{dex162}{Extra !}
+{3104}{dex163}{*Yahou !*}
+{3110}{cat45}{Ouf.}
+{3111}{cat46}{::Sifflets::}
+{3112}{cat47}{::Applaudissements::}
+{3113}{cat48}{Extra !}
+{3114}{cat49}{*Yahou !*}
+{3120}{kit203}{Ouf.}
+{3121}{kit204}{::Sifflets::}
+{3122}{kit205}{::Applaudissements::}
+{3123}{kit206}{Extra !}
+{3124}{kit207}{*Yahou !*}
+{7700}{KITTY1}{[La femme devant toi est d'une beauté renversante. Lorsque tu t'adresses à elle, elle lève la tête et sourit.] Ah ! Une nouvelle tête ! Je suis Miss Kitty... Bienvenue au Cat's Paw. Qu'est-ce qui vous ferait plaisir aujourd'hui, monsieur ?}
+{7701}{KITTY2}{Rebonjour ! Qu'est-ce qui vous ferait plaisir aujourd'hui, monsieur ?}
+{7702}{KITTY3}{Tiens, mais c'est la star de la boxe la plus célèbre de Reno ! Qu'est-ce qui vous ferait plaisir aujourd'hui, monsieur ?}
+{7707}{KITTY8}{Tiens, tiens, mais c'est la star de l'écran. Qu'est-ce qui vous ferait plaisir aujourd'hui, monsieur ?}
+{7708}{KITTY9}{[La femme devant toi est d'une beauté renversante. Lorsque tu t'adresses à elle, elle lève la tête et sourit.] Ah ! Une nouvelle tête ! Je suis Miss Kitty... Bienvenue au Cat's Paw. Qu'est-ce qui vous ferait plaisir aujourd'hui, mademoiselle ?}
+{7709}{KITTY10}{Rebonjour ! Qu'est-ce qui vous ferait plaisir aujourd'hui, mademoiselle ?}
+{7710}{KITTY11}{Tiens, mais c'est la star de la boxe la plus célèbre de Reno ! Qu'est-ce qui vous ferait plaisir aujourd'hui, mademoiselle ?}
+{7715}{KITTY16}{Tiens, tiens, mais c'est la star de l'écran. Qu'est-ce qui vous ferait plaisir aujourd'hui, mademoiselle ?}
+{7717}{KITTY23}{Bon, très bien. [Clin d'oeil.] C'est gratuit.}
+{7719}{KITTY25}{Bien sûr. On appelle ça le « Kesting spécial ». [Clin d'oeil.] C'est gratuit.}
+{7720}{KITTY26}{Ah... D'après la rumeur, c'était le nom d'un employé d'une célèbre société informatique qui adorait discuter avec les gens. [Elle hausse les épaules.] Il se trouve aussi qu'il ne gagnait pas du tout d'argent. Donc, tout ce qu'il pouvait se payer, c'était ça.}
+{7723}{KITTY35}{C'est cette personne, là ? [Elle la regarde et hoche la tête.] Je crois que nous pouvons trouver quelque chose pour toi. Ne t'en fais pas pour l'argent. C'est gratuit.}
+{7724}{KITTY36}{[Elle regarde la personne que tu as désignée et hoche la tête.] Je crois que nous pouvons trouver quelque chose pour toi. Ne t'en fais pas pour l'argent. C'est gratuit.}
+{7726}{KITTY48}{Quelle humilité ! J'ADORE ce style que tu as. [Elle montre tout le Cat's Paw d'un geste large.] Tu peux venir ici pour rien quand tu veux.}
+{7727}{KITTY49}{Quelle force ! Quelle... confiance en soi ! J'ADORE ce style que tu as. [Elle montre tout le Cat's Paw d'un geste large.] Tu peux venir ici pour rien quand tu veux.}
+{7730}{KITTY53}{[Elle t'examine.] Tourne-toi, un peu ? Hmmm... Oui... oui, je crois que ça irait. Le boulot t'intéresse ? Toutes mes autres filles le trouvent... à gerber.}
+{7731}{KITTY54}{[Elle t'examine.] Tourne-toi, un peu ? Hmmm... Non, je ne crois pas que tu lui conviendrais. Il faudrait que tu te nettoies un peu, que tu sois un peu plus présentable. Navrée.}
+{7734}{KITTY58}{[Elle t'étudie de pied en cap, et hoche la tête.] Je pense qu'on a ce qu'il te faut. [Un clin d'oeil.] C'est gratuit.}
+{7735}{KITTY59}{[Elle étudie de pied en cap qui tu lui désignes, et hoche la tête.] Je pense qu'on a ce qu'il lui faut. [Un clin d'oeil.] C'est gratuit.}

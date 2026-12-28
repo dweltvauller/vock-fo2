@@ -251,3 +251,17 @@
 {350}{}{You have lost -4 Max HP.}
 {351}{}{Wahh? Me still fee no good. Me go sleep now.}
 {352}{}{Ugh... otay. Byeeee}
+
+{1103}{andr1}{Úgy látom, akad némi kozmetikáznivaló rajtad, barátom. Helyrepofozás kell?}
+{1104}{andr2}{Ejha, úgy látom, alaposan helybenhagytak, barátom. Helyrepofozás kell?}
+{1105}{andr3}{Aszentségit, hogy nézel ki?! Átgázolt rajtad egy brahmin-csorda, vagy mi? Helyrepofozás kell?}
+{1106}{andr4}{Jézusom!!! Mindjárt kifolyik a beled a padlóra! Helyrepofozás kell?}
+{1135}{andr56}{Rendben van, megegyeztünk. Kezeket a bilincsbe... úgy... csuklópántok feszesek...}
+{1180}{andr57}{Rendben van, megegyeztünk. Akkor vágjunk is bele!... Nyugi, nem szó szerint értettem. Bilincsek a helyükön... pántok meghúzva...}
+{1190}{andr19}{Az. Tudod, én már csak így hívom az Auto-dokit a hátsó szobában. A városból adták kölcsön. Néha elég rakoncátlan tud lenni, de általában megcsinálja, amit kell. Mondom... általában.}
+{1191}{andr20}{Az. Tudod, én már csak így hívom az Auto-dokit a hátsó szobában. A városból adták kölcsön. Mostanában sokkal jobban vagdos, mint korábban, ami ugye jó dolog. Lefaragja a törzsvendégek számát.}
+{1241}{andr32}{Nos, technikailag a "nagy ütés-ellenállású" beültetés a Dermális Páncélzatra épül, amit további lemezekkel erõsítek meg a bõröd alatt. Tehát elõtte szükséged lesz egy "kis ütés-ellenállású" beültetésre.}
+{1256}{andr35}{Valószínûleg... szögletesebbé válnak a vonalaid... Azzal a sok lemezzel a bõröd alatt igencsak megcsappan majd a vonzerõd. Biztos, hogy ezt akarod?}
+{1257}{andr36}{Olyan... hehe... kocka forma leszel, mire végzünk. Azzal a sok lemezzel a bõröd alatt igencsak megcsappan majd a vonzerõd. Biztos, hogy ezt akarod?}
+{1294}{andr59}{Megegyeztünk. Akkor most beszíjazlak ide. Remélem, az anesztézia tartály nem dugult el már megint. Tudod mit? Talán jobb lenne, ha ráharapnál erre a brahmin csontra! Érted, csak a biztonság kedvéért.}
+{1316}{andr58}{Rendben van, megegyeztünk. Na, veselkedjünk neki! Pántok a helyükön,... szíjak feszesek...}

@@ -1,55 +1,46 @@
 {100}{}{Vedi una giovane donna.}
-{101}{}{You see Ann, Connar's wife.}
-{102}{}{She appears to be busily cooking.}
-{200}{}{Why hello there, I'm Connar's wife, Ann. You must be the one who helped us out. I can't tell you how much
- we appreciate all you've done. It's hard to believe that we can finally live in peace without fear of Vault City's goons
- coming to take us from our homes.}
-{201}{}{Glad to be of assistance. You seem to be quite busy here. Need some help with anything?}
-{202}{}{No problem. See you around.}
-{300}{}{Actually, I *could* use some help. Now that we're becoming more organized, we're starting to see our numbers
- grow. The problem is, I'm not sure we'll have enough food to go around. My husband has attempted to get the caravans
- to stop here, but they don't' think we're worth their time. I don't suppose you could get them to reconsider?}
-{301}{}{Sorry lady, but I think I've done enough here. I need to move on now. Bye.}
-{302}{}{Can't you people ever deal with your own fucking problems? Bye.}
-{303}{}{Sure. I'll see what I can do. Who do I talk to about this?}
-{310}{}{One of the caravan masters, Mr. Baron, will be passing by here shortly. The caravan trail isn't far from this
- village. If you could go out there and meet with him, we'd all appreciate it greatly.}
-{311}{}{Alright, I'll give it a shot. Show me where he is.}
-{312}{}{Alright, but I'm not ready yet. I'll let you know when I am.}
-{313}{}{On second thought, you're going to have to handle this on your own. Sorry.}
-{320}{annvv4}{Are you ready to go meet the caravan master yet?}
-{321}{}{Not yet. Bye.}
-{322}{}{Alright. I'm ready.}
-{330}{}{Oh, it's you! Thank you for speaking with Mr. Baron. He had just come by to make trade arrangements with my husband.
- You've done so much to help us, we're forever in your debt!}
-{331}{}{It's the least I could do. Take care.}
-{332}{}{You think I do all this for free? Let's talk money.}
-{340}{}{[Ann looks a bit flustered.] Well, yes... alright fine. I had a little something stored away for an emergency, but
- I suppose you can have it. And to think I saw you as a good person.}
-{341}{}{Looks are in the eyes of the beholder, lady. Good day.}
-{342}{}{Sorry, money makes the world go round. Bye.}
-{350}{}{Oh, it's you! I heard what you did to Mr. Baron. I never did care for him, but you didn't have to kill him. We'll
- stifle as a community without proper trade.}
-{351}{}{Sorry, mistakes happen. Bye.}
-{352}{}{Not my problem. Bye.}
-{353}{}{You don't need to worry about any damn merchants. Because I plan on killing the whole lot of you.}
-{400}{annvv8}{Did Vault City send you?}
-{401}{annvv9}{We have the right to live here, you know.}
+{101}{}{Vedi Ann, la moglie di Connar.}
+{102}{}{Sembra impegnata a cucinare.}
+{200}{annvv1}{Oh, salve, sono Ann, la moglie di Connar. Devi essere tu ad averci aiutati. Non posso dirti quanto apprezziamo tutto cio' che hai fatto. E' difficile credere che finalmente possiamo vivere in pace senza la paura che gli scagnozzi di Vault City vengano a portarci via dalle nostre case.}
+{201}{}{Felice di aver dato una mano. Sembri piuttosto impegnata qui. Hai bisogno di aiuto con qualcosa?}
+{202}{}{Nessun problema. Ci vediamo.}
+{300}{annvv2}{In realta', *potrei* aver bisogno di aiuto. Ora che stiamo diventando piu' organizzati, stiamo cominciando a crescere di numero. Il problema e' che non sono sicura che avremo abbastanza cibo per tutti. Mio marito ha provato a convincere le carovane a fermarsi qui, ma pensano che non valga la pena perdere tempo con noi. Non e' che potresti farli ricredere?}
+{301}{}{Mi spiace, signora, ma credo di aver fatto abbastanza qui. Devo andare. Ciao.}
+{302}{}{Non potete mai occuparvi dei vostri fottuti problemi? Ciao.}
+{303}{}{Certo. Vedro' cosa posso fare. Con chi devo parlare per questo?}
+{310}{annvv3}{Uno dei capi carovana, il signor Baron, passera' di qui a breve. La pista delle carovane non e' lontana da questo villaggio. Se potessi andare la' e incontrarlo, te ne saremmo tutti molto grati.}
+{311}{}{D'accordo, ci provero'. Fammi vedere dov'e'.}
+{312}{}{D'accordo, ma non e' ancora il momento. Te lo faro' sapere io.}
+{313}{}{A ripensarci, dovrai occupartene da sola. Mi spiace.}
+{320}{annvv4}{Allora, vuoi andare a incontrare il capo carovana?}
+{321}{}{Non ancora. Ciao.}
+{322}{}{D'accordo. Andiamo.}
+{330}{annvv5}{Oh, sei tu! Grazie per aver parlato con il signor Baron. Era appena passato per prendere accordi commerciali con mio marito. Hai fatto cosi' tanto per aiutarci, ti saremo per sempre debitori!}
+{331}{}{E' il minimo che potessi fare. Abbi cura di te.}
+{332}{}{Pensi che faccia tutto questo gratis? Parliamo di soldi.}
+{340}{annvv6}{[Ann sembra un po' agitata.] Beh, si'... d'accordo. Avevo messo via qualcosa per un'emergenza, ma suppongo che tu possa averlo. E pensare che ti consideravo una brava persona.}
+{341}{}{La bellezza e' negli occhi di chi guarda, signora. Buona giornata.}
+{342}{}{Mi spiace, il mondo gira grazie ai soldi. Ciao.}
+{350}{annvv7}{Oh, sei tu! Ho sentito cosa hai fatto al signor Baron. Non mi e' mai piaciuto, ma non dovevi ucciderlo. Come comunita' soffriremo senza un commercio adeguato.}
+{351}{}{Mi spiace, capita di sbagliare. Ciao.}
+{352}{}{Non e' un mio problema. Ciao.}
+{353}{}{Non dovete preoccuparvi di nessun dannato mercante. Perche' ho intenzione di uccidere tutti voi.}
+{400}{annvv8}{Ti ha mandato Vault City?}
+{401}{annvv9}{Abbiamo il diritto di vivere qui, lo sai.}
 {402}{annvv10}{Non ho nient'altro da dirti.}
-{403}{annvv11}{Thanks again for everything!}
-{404}{annvv12}{Thanks so much!}
-{405}{annvv13}{Finally we are safe.}
-{406}{annvv14}{Thanks for everything! Be sure to stop by again once we expand the place. I'll finally have a working kitchen to cook in.}
-{410}{annvv15}{Ciao.}
-{411}{}{You seem to be quite busy here. Need some help with anything?}
-{412}{}{Lasciamo perdere. Ci vediamo.}
-{420}{annvv16}{How did it go?}
-{421}{}{How did what go? Oh, the merchant. Actually, I lost interest with him and wandered off.}
-{430}{}{What!? You realize this was our last chance to make arragements with him. We look like fools now standing him up.
- You've doomed us.}
-{431}{}{Sorry, mistakes happen. Bye.}
-{432}{}{Not my problem. Bye.}
-{433}{}{You don't need to worry about any damn merchants. Because I plan on killing the whole lot of you.}
-{500}{}{You convinced the merchant to add the village to his trade route.}
-{510}{}{You killed the merchant, thus ensuring that the village won't be able to trade.}
-{511}{}{You fail to convince the merchant to add the village to his trade route.}
+{403}{annvv11}{Grazie ancora per tutto!}
+{404}{annvv12}{Grazie mille!}
+{405}{annvv13}{Finalmente siamo al sicuro.}
+{406}{annvv14}{Grazie di tutto! Assicurati di ripassare quando avremo ampliato il posto. Avro' finalmente una cucina funzionante in cui cucinare.}
+{410}{annvv15}{Rieccoti.}
+{411}{}{Sembri piuttosto impegnata qui. Hai bisogno di aiuto con qualcosa?}
+{412}{}{Lasciamo perdere. Ciao.}
+{420}{annvv16}{Com'e' andata?}
+{421}{}{Come e' andata cosa? Oh, il mercante. A dire il vero, ho perso interesse e ho lasciato perdere.}
+{430}{annvv17}{Cosa!? Ti rendi conto che questa era la nostra ultima occasione per prendere accordi con lui? Ora sembriamo degli idioti per avergli dato buca. Ci hai condannati.}
+{431}{}{Mi spiace, capita di sbagliare. Ciao.}
+{432}{}{Non e' un mio problema. Ciao.}
+{433}{}{Non dovete preoccuparvi di nessun dannato mercante. Perche' ho intenzione di uccidere tutti voi.}
+{500}{}{Hai convinto il mercante ad aggiungere il villaggio alla sua rotta commerciale.}
+{510}{}{Hai ucciso il mercante, assicurando cosi' che il villaggio non possa commerciare.}
+{511}{}{Non riesci a convincere il mercante ad aggiungere il villaggio alla sua rotta commerciale.}

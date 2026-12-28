@@ -214,3 +214,10 @@
 {709}{buck78}{Nech nás bıt.}
 {710}{buck75}{Jasnì. Jak myslíš, divochu. Starej se o sebe.}
 {800}{}{V chatrèi na pastvinách leela hromada èástí broukù. Na co je máte?}
+
+{2200}{buck16}{Fajn, vìc se má asi takhle. Potøebujeme trochu pomoct s... eh, vysvobozením nìkolika brahmín od toho idiota Torra. Nemìl by to bejt problém. Staèí se ho jen na chvíli zbavit. Co na to øíkáš? Mùeme jít?}
+{2202}{buck61}{A se Torr ukáe, tak ho musíš dostat na chvíli odsud. Mùeš si s ním povídat nebo ho zmlátit do bezvìdomí, ale v ádnım pøípadì ho nezabíjej nebo naštveš celej Klamath. My mezitím odvleèeme brahmíny. Sejdeme se zítra v našem obchodì, kde na tebe bude èekat tvoje odmìna.}
+{2203}{buck63}{Nikdo nás nesleduje. Dáváme si na to opravdu pozor. Máš z toho bobky, co? Pitomej srabe. Teï se vra zpátky ke svı práci a zbav se toho idiota Torra!}
+{2204}{buck64}{Nikdo nás nesleduje. Dáváme si na to opravdu pozor. Máš z toho bobky, co? Pitomej srabe. A sem ten blbec Torr pøijde, tak se ho zbav.}
+{2205}{buck67}{Nazdárek, divochu. Jsem Chuck Dunton.}
+{2206}{buck68}{Nazdárek, divochu. Jsem Buck Dunton.}

@@ -16,7 +16,7 @@
 {122}{}{Oh, he's alright. I told him to wait while I get some things done.}
 {123}{}{Sajnálom, de megdöglött.}
 {124}{chief7}{[Sulik and the tribe's chief exchange greetings.] It brings me great pleasure to see Sulik again. The bonespirits told me he had fallen into trouble. But what of his sister, Kurisu?}
-{125}{}{It is good to hear that Sulik is well. We were worried he got into trouble. So, his sister is still missing?
+{125}{chief8}{It is good to hear that Sulik is well. We were worried he got into trouble. So, his sister is still missing?
  She too is a member of our tribe.}
 {126}{chief9}{[He frowns and smokes his pipe in silence for a long time. Just when you consider leaving. He finally speaks.] The spirits were strong with Sulik. I always thought, he might one day take my place. Now, I see the spirits had other plans for Sulik. But what of his sister, Kurisu?}
 {127}{}{She was captured by slavers. I've offered Sulik assistance in locating her. Do you know anything that might help in the search?}

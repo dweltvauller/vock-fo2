@@ -49,9 +49,9 @@
 {148}{}{Przykro mi, stary.}
 {149}{danbh17}{Nienawidzê ciê! Wszyscy ciê nienawidz¹! Najlepiej umrzyj! [p³acz]}
 {150}{}{Przy jej ciele by³ list. Wynika z niego, ¿e by³a w grupie planuj¹cej wymordowanie mutantów w Broken Hills.}
-{151}{}{O mój Bo¿e! Ja... Ja nie wierzê, ¿e... To po prostu nie... [G³êboko wzdycha] To, co mówisz, mo¿e byæ niestety prawd¹. Ju¿ wczeœniej nienawidzi³a ka¿dego mutanta i ghula, jakiego spotka³a. Nie wiem dlaczego.}
+{151}{danbh15}{O mój Bo¿e! Ja... Ja nie wierzê, ¿e... To po prostu nie... [G³êboko wzdycha] To, co mówisz, mo¿e byæ niestety prawd¹. Ju¿ wczeœniej nienawidzi³a ka¿dego mutanta i ghula, jakiego spotka³a. Nie wiem dlaczego.}
 {152}{}{To wszystko prawda - ale pomyœl. Morderstwa mog¹ nie skoñczyæ siê na twojej ¿onie. Jeœli zabili j¹ - mog¹ te¿ chcieæ zabiæ ciebie.}
-{153}{}{Chyba nie chcesz powiedzieæ, ¿e moje ¿ycie jest w niebezpieczeñstwie? O Bo¿e. Mo¿esz mieæ racjê. Ostatniej nocy s³ysza³em jakieœ szepty i szuranie dooko³a domu.}
+{153}{danbh16}{Chyba nie chcesz powiedzieæ, ¿e moje ¿ycie jest w niebezpieczeñstwie? O Bo¿e. Mo¿esz mieæ racjê. Ostatniej nocy s³ysza³em jakieœ szepty i szuranie dooko³a domu.}
 {154}{}{Opuszczenie miasta mo¿e byæ w tej sytuacji jedynym rozwi¹zaniem. Uwa¿aj na siebie. Powodzenia.}
 {155}{danbh18}{Dziêki za pomoc. Zostanê tu tylko tyle, ile potrzeba na spakowanie siê.}
 {156}{}{Dan dowiedzia³ siê od ciebie o morderstwie ¿ony.}

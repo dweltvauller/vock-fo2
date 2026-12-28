@@ -27,10 +27,10 @@
  idea de lo que son. Tengo una aquí mismo.}
 {230}{}{Aquí está la colección de revistas de La Garra de la Gata que pediste.}
 {231}{}{Hoy nada, gracias.}
-{240}{}{(La chica bonita pone la palma de su mano en tu frente). Oh, pobrecito… puedes quedarte aquí
+{240}{KITTY17}{(La chica bonita pone la palma de su mano en tu frente). Oh, pobrecito… puedes quedarte aquí
  un rato hasta que te baje la fiebre, pero no demasiado, ¿vale? Prométemelo.}
 {241}{}{Bueeno, mujer guapa agradezco.}
-{245}{}{(Sonríe y te hace un guiño) ¿Se trata de eso? Bueno, en ese caso, has venido al sitio adecuado. Cualquier fantasía
+{245}{KITTY18}{(Sonríe y te hace un guiño) ¿Se trata de eso? Bueno, en ese caso, has venido al sitio adecuado. Cualquier fantasía
  que tengas, la podemos hacer realidad… y no tengas vergüenza, ya hemos oído de todo. ¿Qué te gustaría?}
 {246}{}{Bien, perdóname por ser tan directo, pero me gustaría CONOCERTE mejor. ¿A qué hora te pones...
  eh, en marcha, quiero decir, eh, sales?}
@@ -46,11 +46,11 @@
 {258}{}{Oye, no te preocupes… no llevaré puesta la armadura, ¿vale?}
 {259}{}{De acuerdo entonces. Me gustaría preguntarte algunas cosas…}
 {260}{}{Lo siento, no quería presionarte. Adiós.}
-{265}{}{(Mira a su alrededor, y luego se inclina y susurra). Mira… regresa cuando
+{265}{KITTY20}{(Mira a su alrededor, y luego se inclina y susurra). Mira… regresa cuando
  hayas hecho lo que tienes que hacer para salvar a tu gente, y entonces hablaremos, ¿vale?}
 {266}{}{De acuerdo entonces. Tenía algunas otras preguntas...}
 {267}{}{Es una cita. Nos veremos entonces.}
-{275}{}{Bien… (cuenta con los dedos)… tenemos amor dulce, el remolino, mamadas vibratorias, y otros
+{275}{KITTY21}{Bien… (cuenta con los dedos)… tenemos amor dulce, el remolino, mamadas vibratorias, y otros
  varios exotismos (sonríe). La cuestión es, ¿para qué estás de humor?}
 {276}{}{Me gustaría algo de… atención oral.}
 {277}{}{Con un poco de sexo básico, obsceno, barriobajero y sucio me conformo.}
@@ -120,16 +120,16 @@
 {426}{}{Tal vez más tarde… oye, tenía más preguntas.}
 {427}{}{Hmmm. Quizá en otro momento, cuando tenga dinero suficiente.}
 {428}{}{En realidad, he cambiado de opinión. Adiós.}
-{440}{}{(Parece sorprendida). Veamos (Ojea la revista). Vaya, vaya… verás, oí el rumor de que
+{440}{KITTY37}{(Parece sorprendida). Veamos (Ojea la revista). Vaya, vaya… verás, oí el rumor de que
  -antes de la guerra- La Garra de la Gata era una editorial… de material pornográfico.}
 {441}{}{¿Pornogru - porn-o-gra - pornu - eh, una editorial, has dicho?}
 {442}{}{¿Este lugar era una editorial?}
-{450}{}{Sí… las habitaciones se usaban para sesiones fotográficas con modelos de todo el mundo (parece encantada con la revista).
+{450}{KITTY38}{Sí… las habitaciones se usaban para sesiones fotográficas con modelos de todo el mundo (parece encantada con la revista).
  Tienes aquí un bonito pedazo de historia.}
 {451}{}{Bueno, ya sabes, sólo la tengo para leer los artículos.}
 {452}{}{Me alegra saber lo que es de una maldita vez. Es irritante examinarla una y otra vez y recibir 
 el mismo mensaje continuamente. Aunque seguro que TODAVÍA seguirá saliendo, aunque ya esté identificada.}
-{460}{}{Pues… si me puedes traer una colección completa… digamos de diez ejemplares, te los compraré. Estarían bien en
+{460}{KITTY39}{Pues… si me puedes traer una colección completa… digamos de diez ejemplares, te los compraré. Estarían bien en
  un escaparate, podrían atraer a clientes. ¿Te interesa?}
 {461}{}{Si es que puedo ENCONTRAR tantas... cambiando de tema, tenía algunas preguntas…}
 {462}{}{En realidad, resulta que tengo diez justo aquí mismo.}
@@ -146,17 +146,17 @@ el mismo mensaje continuamente. Aunque seguro que TODAVÍA seguirá saliendo, aunq
 {490}{KITTY42}{Aquí está (Cuenta el dinero, y te lo entrega). Gracias otra vez.}
 {491}{}{Eh, tenía algunas preguntas más...}
 {492}{}{No hay problema. Adiós.}
-{500}{}{¿En serio? (examina el número 5, y a continuación el resto del lote) Hmmmm. Bueno, parece que lo tienes
+{500}{KITTY43}{¿En serio? (examina el número 5, y a continuación el resto del lote) Hmmmm. Bueno, parece que lo tienes
  por duplicado, así que te puedes quedar con éste… pero antes déjame que le quite las manchas.}
 {501}{}{Vale. Eh… por cierto, esas manchas no son mías. No tengo ni idea de cómo llegaron ahí.}
 {502}{}{De acuerdo. ¿Estás segura de poder quitar las manchas? Parecen demasiado secas ya.}
-{510}{}{Sucede muy a menudo por aquí… (Miss Kitty empieza a limpiar la revista)… sobre todo con las sábanas. Eso
+{510}{KITTY44}{Sucede muy a menudo por aquí… (Miss Kitty empieza a limpiar la revista)… sobre todo con las sábanas. Eso
  debería servir...(la sostiene)... un buen número: tiene un artículo sobre armas de energía, por lo que parece. Aquí la tienes.}
 {511}{}{Tenía algunas preguntas más...}
 {512}{}{¿Un artículo sobre armas de energía? Gracias. Puede que lo lea más tarde.}
-{520}{}{(Al hablar, ella te mira, sorprendida) ¡Tú! ¡Has vuelto! Yo… pensé que habrías muerto (te observa
+{520}{KITTY46}{(Al hablar, ella te mira, sorprendida) ¡Tú! ¡Has vuelto! Yo… pensé que habrías muerto (te observa
  aliviada). Estaba tan preocupada... arriesgar tu vida, encargarse del Enclave… eso es lo más valiente que he oído jamás.}
-{521}{}{(Al hablar, ella te mira, sorprendida) ¡Tú! He oído hablar de ti (Su rostro se ilumina por la admiración). Arriesgar
+{521}{KITTY47}{(Al hablar, ella te mira, sorprendida) ¡Tú! He oído hablar de ti (Su rostro se ilumina por la admiración). Arriesgar
  tu vida, encargarse del Enclave… eso es lo más valiente que he oído jamás.}
 {522}{}{! Me alegra que hayas regresado. El hecho de tener a un héroe como tú por aquí hace maravillas con el negocio:
  Arriesgar tu vida, encargarse del Enclave… eso es lo más valiente que he oído jamás.}
@@ -185,7 +185,7 @@ el mismo mensaje continuamente. Aunque seguro que TODAVÍA seguirá saliendo, aunq
 {575}{}{Oh, }
 {576}{}{, eres una bestia aplasta-Enclave…}
 {577}{}{::Bwanbwan-bwan-ba-bwan oookwaka oookwaka::}
-{585}{}{(Asiente) Sí, eso es. Normalmente las tenemos que entrenar extensivamente para suprimir su repulsión
+{585}{KITTY52}{(Asiente) Sí, eso es. Normalmente las tenemos que entrenar extensivamente para suprimir su repulsión
  natural. Es casi como un rito de iniciación. De esa forma, si una chica soporta a Myron, significa que es dura…}
 {586}{}{Me gustaría conocerlo. ¿Crees que podría presentarme voluntaria para ser su próxima "elección"?}
 {587}{}{Ya veo. Tenías algunas preguntas más...}
@@ -198,7 +198,7 @@ el mismo mensaje continuamente. Aunque seguro que TODAVÍA seguirá saliendo, aunq
 {598}{}{Claro.}
 {599}{}{Hmmmph. Yo tenía algunas otras preguntas...}
 {600}{}{No, pero igual te lo vuelvo a plantear más tarde. Tenía más preguntas…}
-{610}{}{(Asiente) Excelente. Uno de los lugartenientes de Mordino tiene que aparecer por aquí dentro de poco. Si quieres
+{610}{KITTY55}{(Asiente) Excelente. Uno de los lugartenientes de Mordino tiene que aparecer por aquí dentro de poco. Si quieres
  tomar asiento, te presentaré como una de las… aspirantes.}
 {611}{}{Muy bien… lo esperaré.}
 {612}{}{En realidad, mejor que lo olvides. Tenía algunas preguntas más…}
@@ -233,3 +233,80 @@ el mismo mensaje continuamente. Aunque seguro que TODAVÍA seguirá saliendo, aunq
 {900}{}{Usted se siente más coordinada y en sintonía con tu cuerpo ahora.}
 {1218}{}{ te enviaría por aquí… (te guiña un ojo).}
 {1336}{}{ fichas por semana.}
+
+{3000}{myron1}{Vaya.}
+{3001}{myron2}{*silbidos*}
+{3002}{myron3}{*aplausos*}
+{3003}{myron4}{¡Así se hace!}
+{3004}{myron5}{Wahoo.}
+{3011}{mrcus2}{*silbidos*}
+{3012}{mrcus3}{*aplausos*}
+{3013}{mrcus4}{¡Así se hace!}
+{3014}{mrcus5}{Wahoo.}
+{3020}{casdy1}{Vaya.}
+{3021}{casdy2}{*silbidos*}
+{3022}{casdy3}{*aplausos*}
+{3023}{casdy4}{¡Así se hace!}
+{3024}{casdy5}{Wahoo.}
+{3030}{vic206}{Vaya.}
+{3031}{vic207}{*silbidos*}
+{3032}{vic208}{*aplausos*}
+{3033}{vic209}{¡Así se hace!}
+{3034}{vic210}{Wahoo.}
+{3040}{sulik1}{Vaya.}
+{3041}{sulik2}{*silbidos*}
+{3042}{sulik3}{*aplausos*}
+{3043}{sulik4}{¡Así se hace!}
+{3044}{sulik5}{Wahoo.}
+{3050}{lenny79}{Vaya.}
+{3051}{lenny80}{*silbidos*}
+{3052}{lenny81}{*aplausos*}
+{3053}{lenny82}{¡Así se hace!}
+{3054}{lenny83}{Wahoo.}
+{3060}{jones22}{Vaya.}
+{3061}{jones23}{*silbidos*}
+{3062}{jones24}{*aplausos*}
+{3063}{jones25}{¡Así se hace!}
+{3064}{jones26}{Wahoo.}
+{3070}{davin45}{Vaya.}
+{3080}{miria40}{Vaya.}
+{3085}{miria41}{*lloros*}
+{3086}{miria42}{Me siento tan... tan engañada...}
+{3090}{sky32}{Vaya.}
+{3091}{}{*silbidos*}
+{3092}{}{*aplausos*}
+{3093}{}{¡Así se hace!}
+{3094}{}{Wahoo.}
+{3101}{dex160}{*silbidos*}
+{3102}{dex161}{*aplausos*}
+{3103}{dex162}{¡Así se hace!}
+{3104}{dex163}{Wahoo.}
+{3110}{cat45}{Vaya.}
+{3111}{cat46}{*silbidos*}
+{3112}{cat47}{*aplausos*}
+{3113}{cat48}{¡Así se hace!}
+{3114}{cat49}{Wahoo.}
+{3120}{kit203}{Vaya.}
+{3121}{kit204}{*silbidos*}
+{3122}{kit205}{*aplausos*}
+{3123}{kit206}{¡Así se hace!}
+{3124}{kit207}{Wahoo.}
+{7700}{KITTY1}{(La mujer que tienes en frente es extremadamente bella. Conforme te diriges a ella, deja lo que estaba haciendo, y sonríe) ¡Ah, una cara nueva! Soy Miss Kitty encantada de recibirte en la Garra de la Gata. ¿Qué te apetece hoy, señor?}
+{7701}{KITTY2}{¡Hola otra vez! ¿Qué te apetece hoy, señor?}
+{7702}{KITTY3}{¡Vaya, pero si es la más famosa luchadora de Reno! ¿Qué te apetece hoy, señor?}
+{7707}{KITTY8}{Vaya, vaya, pero si es la estrella del celuloide. ¿Qué te apetece hoy, señor?}
+{7708}{KITTY9}{(La mujer que tienes en frente es extremadamente bella. Conforme te diriges a ella, deja lo que estaba haciendo, y sonríe) ¡Ah, una cara nueva! Soy Miss Kitty encantada de recibirte en la Garra de la Gata. ¿Qué te apetece hoy, señorita?}
+{7709}{KITTY10}{¡Hola otra vez! ¿Qué te apetece hoy, señorita?}
+{7710}{KITTY11}{¡Vaya, pero si es la más famosa luchadora de Reno! ¿Qué te apetece hoy, señorita?}
+{7715}{KITTY16}{Vaya, vaya, pero si es la estrella del celuloide. ¿Qué te apetece hoy, señorita?}
+{7717}{KITTY23}{De acuerdo entonces. (Te hace un guiño). Eso no tiene sobreprecio.}
+{7719}{KITTY25}{Bueno, por supuesto que puedes. Lo llamamos "especial Kesting". (Te hace un guiño). Eso no tiene sobreprecio.}
+{7720}{KITTY26}{Bueno según el rumor hubo una vez un empleado de una famosa empresa informática que disfrutaba hablando con los demás (Se encoge de hombros). Casualmente, no ganada nada de dinero, así que hablar era todo lo que se podía permitir.}
+{7723}{KITTY35}{¿Es este tu amigo? (Mira a tu compañero de arriba a bajo, y asiente). Creo que podemos complacerte No te preocupes por el dinero. Es gratis.}
+{7724}{KITTY36}{(Mira a tu compañero de arriba a bajo, y asiente). Creo que podemos complacerte No te preocupes por el dinero. Es gratis.}
+{7726}{KITTY48}{Eres tan humilde. TODA tú me encanta. (Hace un ademán hacia La Garra de la Gata). Siempre serás bienvenida aquí, y sin coste alguno.}
+{7727}{KITTY49}{Eres tan fuerte. Tienes tanta confianza. TODA tú me encanta. (Hace un ademán hacia La Garra de la Gata). Siempre serás bienvenida aquí, y sin coste alguno.}
+{7730}{KITTY53}{(Te estudia, y después te indica que te des la vuelta con el dedo). Gírate para que te vea. Hmmmm Sí sí, creo que lo harías bien. ¿Te interesa probar? El resto de mis chicas están hartas de ello.}
+{7731}{KITTY54}{(Te estudia, y después te indica que te des la vuelta con el dedo). Gírate para que te vea. Hmmmm No, no creo que pases la criba. Quizá si te lavases un poco, te pusieses presentable. Lo siento.}
+{7734}{KITTY58}{(Te mira de arriba a abajo, y asiente). Creo que podemos complacerte (Hace un guiño). Es gratis, así que no te preocupes por el dinero.}
+{7735}{KITTY59}{((Observa a tu compañero de arriba a abajo, y asiente). Creo que podemos complacer a tu amigo (Hace un guiño). Es gratis, así que no te preocupes por el dinero.}

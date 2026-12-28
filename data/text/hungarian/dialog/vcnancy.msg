@@ -196,3 +196,6 @@
 {295}{}{Meggyõzted Phyllist, hogy nézze meg a kinti világot.}
 {296}{}{Hamar rájöttél, hogy Phyllis elég unalmas és egoista. Úgy döntesz, többet nem randevúzol még csak hasonló nõkkel sem.}
 {297}{}{Ha már nyolcvanasokról beszélgetünk, eszembe jutott, hogy egy gyerek sincs Menedékvárosban.}
+
+{298}{phl43}{Értem. Akkor... légy üdvözölve Menedékvárosban, Kapitány! Ritkán látok új arcokat errefelé. Phyllis vagyok. Téged hogy hívnak?}
+{299}{phl44}{Üdvözöllek Menedékvárosban, Polgártárs! Ritkán látok új arcokat errefelé. Phyllis vagyok. Téged hogy hívnak?}

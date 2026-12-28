@@ -52,7 +52,7 @@
 {211}{}{Dobra, ale to ju¿ OSTATNIA szansa.}
 {212}{}{M¹dry ch³opiec.}
 {213}{}{No to chyba muszê ciê zabiæ.}
-{220}{}{Hej, Frankie, mogê na trochê zaj¹c pokój na zapleczu?}
+{220}{}{Hej, Frankie, mogê na trochê zaj¹æ pokój na zapleczu?}
 {221}{}{Hej, Frankie, zobacz, co z³owi³em.}
 {222}{}{Eee, Frankie, jakby ktoœ... eee... o mnie pyta³, to jestem za zapleczu.}
 {223}{}{ChodŸ za mn¹.}

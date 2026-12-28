@@ -13,15 +13,15 @@
 {209}{bmatt17}{So we tend to our holy task, lest all that wisdom, we lose.}
 {210}{bmatt18}{We must preserve and protect it, but never shall we use.}
 {211}{bmatt19}{So go now my friends, and let your spirits be lifted;}
-{212}{bmatt20}{For the guardians of knowledge, we have each, been gifted.}
+{212}{bmatt20}{For the guardians of knowledge, we have each been gifted.}
 {213}{bmatt21}{Now, please take a moment and reflect on what I have said.}
 {224}{}{Now, please take a moment and reflect on what I have said.}
-{300}{}{Greetings, friend. I don't think I have seen you around here before. My name is Brother Matthew and I help
+{300}{bmatt1}{Greetings, friend. I don't think I have seen you around here before. My name is Brother Matthew and I help
  spread the word about the importance of preserving the knowledge of the old ones.}
 {301}{}{It's good to meet you Matt. My name is }
 {302}{}{ and I am on a quest for the holy GECK.}
 {303}{}{Sorry, I must be going.}
-{400}{}{A GECK, huh? I seem to remember reading something about that during one of my transcribing sessions. So it must
+{400}{bmatt2}{A GECK, huh? I seem to remember reading something about that during one of my transcribing sessions. So it must
  be in our database, but I'm afraid access to our computers is restricted. However, if you talk to the Abbot, it's
  possible he'll grant you access. It couldn't hurt to try, anyway. Oh, and feel free to browse through our collection
  of holy pre-war relics. I'd ask you not to damage anything, but I'm afraid everything's already broken beyond repair.}
@@ -31,17 +31,17 @@
 {501}{}{Mit tudna mondani errõl a helyrõl?}
 {502}{}{You seem to be very poetic in your preaching. Any reason for this?}
 {503}{}{Nevermind. Take care.}
-{600}{}{The Abbey is home to anyone, so long as they don't cause trouble. We are an independent community and rarely get
+{600}{bmatt4}{The Abbey is home to anyone, so long as they don't cause trouble. We are an independent community and rarely get
  visitors, such as yourself. The majority of those you see here are descended from the original founders that settled in
  this old monastery not long after the great Flame Deluge.}
 {601}{}{Folytassa, kérem!}
-{602}{}{The quiet, peaceful quality of this place has made it an appealing home to other travelers that have wandered
+{602}{bmatt5}{The quiet, peaceful quality of this place has made it an appealing home to other travelers that have wandered
  here over the years, seeking to escape from the dark chaos of the wastes. Of course, the true value of this place lies
  in its vast library. It's filled with old tomes, containing the strange wisdom of a lost age. Over time, we've come to
  fancy ourselves the keepers and guardians of that wisdom.}
 {603}{}{Very interesting. Another question.}
 {604}{}{Interesting. Well, I must be going.}
-{700}{}{[The man chuckles at your question] No, no particular reason. I have just read much poetry throughout my life
+{700}{bmatt6}{[The man chuckles at your question] No, no particular reason. I have just read much poetry throughout my life
  and I enjoy applying it to my teachings. It helps leave a greater impact on those listening.}
 {701}{}{Fair enough. Another question.}
 {800}{}{It is good to see you again }

@@ -3,7 +3,7 @@
 {150}{}{Úgy tûnik, ezt a rabszolgát nagyon szemmel tartják.}
 {151}{}{Õ Vic.}
 {152}{}{[Beszéd]}
-{153}{}{Megmondaná neki, hogy én nem... na megálljunk! Ki vagy te? Te nem vagy hajcsár. Mit keresel itt?}
+{153}{vic1}{Megmondaná neki, hogy én nem... na megálljunk! Ki vagy te? Te nem vagy hajcsár. Mit keresel itt?}
 {154}{}{A nevem }
 {155}{}{. Azért jöttem, hogy megszöktesselek.}
 {156}{}{A nevem }
@@ -13,17 +13,17 @@
 {160}{}{ a nevem. Késõbb még visszajövök.}
 {161}{}{Dubba iba }
 {162}{}{ dollár.}
-{163}{}{Metzger még mindig nagyon mérges rám, annak ellenére, hogy megjavítottuk azt a nyamvadt rádióját. Azzal fenyeget, hogy elad valakinek! Ha kijuttatsz ebbõl a nagy rakás kupiból, bármit megteszek neked, amire csak kérsz!}
+{163}{vic2}{Metzger még mindig nagyon mérges rám, annak ellenére, hogy megjavítottuk azt a nyamvadt rádióját. Azzal fenyeget, hogy elad valakinek! Ha kijuttatsz ebbõl a nagy rakás kupiból, bármit megteszek neked, amire csak kérsz!}
 {164}{}{Renden, rendben.}
 {165}{}{Bocsi, nem tudlak. Minden jót!}
 {166}{}{Hohóóó.}
-{167}{}{Nahát, újra erre jártál? Ez a piszok rádió nem fog magától megjavulni! Hogyan is várhatná el tõlem Metzger, hogy helyre pofozzam?!}
+{167}{vic3}{Nahát, újra erre jártál? Ez a piszok rádió nem fog magától megjavulni! Hogyan is várhatná el tõlem Metzger, hogy helyre pofozzam?!}
 {168}{}{Honnan szerezhetném be az alkatrészeket?}
 {169}{}{Én talán meg tudnám javítani.}
 {170}{}{Hasznát vennéd ennek a rádiónak, amit találtam?}
 {171}{}{Majd kiderül, mit tudok tenni az ügy érdekében.}
 {172}{}{Spa pa?}
-{173}{}{Tudom, hogy semmiség megcsinálni, csak kellene egy-két alkatrész. Van egy régi rádióm Klamathban, a házikóm hátsó részében. Pont olyan, amilyen kell. Ismered a Duntonék üzletét? A házikóm az övékétõl keletre áll.}
+{173}{vic4}{Tudom, hogy semmiség megcsinálni, csak kellene egy-két alkatrész. Van egy régi rádióm Klamathban, a házikóm hátsó részében. Pont olyan, amilyen kell. Ismered a Duntonék üzletét? A házikóm az övékétõl keletre áll.}
 {174}{}{Erre a rádióra gondolsz?}
 {175}{}{Megyek és megkeresem!}
 {176}{}{Hmmm... Még visszanézek!}
@@ -38,10 +38,10 @@
 {186}{}{Csatlakozz hozzám! Jól jönne a segítség!}
 {187}{}{Á, semmiség, ugyan már! Ég veled!}
 {188}{}{Van cukorka?}
-{189}{}{A 13-as Menedék? Innen keletre ott van Menedékváros. Néhányszor jártam ott üzletelni.}
+{189}{vic9}{A 13-as Menedék? Innen keletre ott van Menedékváros. Néhányszor jártam ott üzletelni.}
 {190}{}{Eljössz velem oda?}
 {191}{}{Köszönöm. Viszlát!}
-{192}{}{Naná! Beállok hozzád! Ez a vén trotty már látott egy-két érdekes dolgot, ebben biztos vagyok! Ráadásul szinte mindent meg tudok szerelni, bármit is mondjon Metzger!}
+{192}{vic10}{Naná! Beállok hozzád! Ez a vén trotty már látott egy-két érdekes dolgot, ebben biztos vagyok! Ráadásul szinte mindent meg tudok szerelni, bármit is mondjon Metzger!}
 {193}{}{Nagyszerû, induljunk!}
 {194}{}{Üdvözöllek a csapatban!}
 {195}{}{Jól van, jól van...}
@@ -62,11 +62,11 @@
 {352}{vic119}{Én nem bírom itt tovább!}
 {353}{vic120}{Akármit megteszek érted, ha segítesz rajtam!}
 {354}{vic121}{Megtérítem az összes költségedet!}
-{400}{}{Ugye még nem voltál a házamban? Tényleg nagyon kellene az a rádió, Metzger kezd egyre jobban begõzölni!}
+{400}{vic16}{Ugye még nem voltál a házamban? Tényleg nagyon kellene az a rádió, Metzger kezd egyre jobban begõzölni!}
 {450}{}{Honnan szerezted azt a kulacsot?}
 {451}{}{Van egy kulacsom, rajta egy bazi nagy sárga tizenhármassal. Emlékszel még, honnan szerezted?}
 {500}{vic17}{Na, ja! Emlékszem bizony. Ed-tõl vettem. Õ egy menedékvárosi brahminkupec.}
-{501}{}{Kulacs? Óh, várj csak! Ja, van egy jó pár tucattal belõle. Elég jól el lehet passzolni. Ed-tõl, a menedékvárosi brahminkupectõl szereztem.}
+{501}{vic18}{Kulacs? Óh, várj csak! Ja, van egy jó pár tucattal belõle. Elég jól el lehet passzolni. Ed-tõl, a menedékvárosi brahminkupectõl szereztem.}
 {502}{}{Menedékvárost mondtál?!}
 {550}{}{Abbahagynád ezt a folytonos fõnöközést?}
 {600}{vic19}{Hogyne, fõnök!}
@@ -75,11 +75,11 @@
 {650}{vic20}{Rendicsek, komám!}
 {651}{}{Úúg!}
 {700}{}{Legyééél a barátom!}
-{710}{}{Megmondanád neki, hogy ezt nem tudom megcsinálni pótalkatrészek nélkül. Hát nem tudom... várj! Ki vagy te? Valami új ember? Ugye azért küldött ide, hogy megint buzeráljon, mint a múltkor? Ettõl még semmi nem fog megváltozni! Itt nem tudom megcsinálni!}
-{750}{}{Igazán megtennéd ezt értem? Semmit sem tudok tenni, amíg nem keveredtem ki innen. A gond csak az, hogy Metzger egy rádió megjavítása miatt zárt be ide, és nincsenek meg a szükséges pótalkatrészek.}
+{710}{vic21}{Megmondanád neki, hogy ezt nem tudom megcsinálni pótalkatrészek nélkül. Hát nem tudom... várj! Ki vagy te? Valami új ember? Ugye azért küldött ide, hogy megint buzeráljon, mint a múltkor? Ettõl még semmi nem fog megváltozni! Itt nem tudom megcsinálni!}
+{750}{vic22}{Igazán megtennéd ezt értem? Semmit sem tudok tenni, amíg nem keveredtem ki innen. A gond csak az, hogy Metzger egy rádió megjavítása miatt zárt be ide, és nincsenek meg a szükséges pótalkatrészek.}
 {753}{}{Honnan tudnám elõkeríteni azokat az alkatrészeket?}
 {754}{}{Majd kiderül, mit tudok tenni az ügy érdekében.}
-{760}{}{Ez egy bonyolult és hosszú történet. Szerintem annyi elég lesz röviden, hogy Metzger itt tart engem, amíg meg nem javítom neki ezt a nyamvadt rádiót. A kristály kiégett, és nincs semmilyen pótalkatrészem. Így hogy a francba várhatja el tõlem, hogy megcsináljam?!}
+{760}{vic23}{Ez egy bonyolult és hosszú történet. Szerintem annyi elég lesz röviden, hogy Metzger itt tart engem, amíg meg nem javítom neki ezt a nyamvadt rádiót. A kristály kiégett, és nincs semmilyen pótalkatrészem. Így hogy a francba várhatja el tõlem, hogy megcsináljam?!}
 {761}{}{Azért jöttem, hogy kiszabadítsalak.}
 {764}{}{Nem tudom. Na, minden jót!}
 {800}{vic24}{Meg kell szerelnem ezt a rádiót. Ha tudnál nekem segíteni ebbe, esetleg tudnánk mire hivatkozni.}
@@ -136,7 +136,7 @@
 {1905}{vic67}{Arrébb húzódok, fõnök!}
 {1906}{vic68}{Okés, fõnök!}
 {2000}{vic69}{Ööhm... fõnök? Egy kicsit sokan vagyunk. Itt maradok, és várok rád.}
-{2100}{}{Megrémisztesz, fõnök! Mi történt veled? Olyan... izé, ijesztõen nézel ki. Asszem, itt maradok egy ideig...}
+{2100}{vic198}{Megrémisztesz, fõnök! Mi történt veled? Olyan... izé, ijesztõen nézel ki. Asszem, itt maradok egy ideig...}
 {2200}{vic70}{Kétségtelen, fõnök!}
 {2201}{vic71}{Állatira rendben lesz, fõnök!}
 {2202}{vic72}{Tutira, fõnök!}
@@ -150,7 +150,7 @@
 {2210}{vic80}{Nem engedlek meghalni, fõnök!}
 {2211}{vic81}{Szuper vagy, fõnök!}
 {2212}{vic82}{Tudtam, hogy annyira öreg azért nem vagyok még ehhez. Csak kicsi volt a valószínûsége! Ugye, fõnök?}
-{2300}{}{Ed-tõl. A fickó brahminokkal kereskedik Menedékvárosban. Jártál már arra? Hadd mutatassam meg azon a térkép-izéden!}
+{2300}{vic83}{Ed-tõl. A fickó brahminokkal kereskedik Menedékvárosban. Jártál már arra? Hadd mutatassam meg azon a térkép-izéden!}
 {2305}{vic199}{Menedékvárosban. Itt! Hadd mutassam meg azon az aranyos térkép-micsodádon!}
 {2310}{vic84}{Neki valahol itt kell lennie.}
 {2311}{vic85}{Menedékvárosban. Nézd meg azon a térkép-bigyón!}
@@ -168,8 +168,8 @@
 {2603}{vic95}{Mit tehetek érted, fõnök?}
 {2604}{vic96}{Változik a terv, fõnök?}
 {2605}{vic97}{Más stratégia, fõnök?}
-{2700}{}{Elég jól ellátták a bajom, fõnök! Szerezned kell nekem egy orvost! Nem tudom, hogy valaha tudok-e még segíteni neked...}
-{2701}{}{Orvosra van szükségem, fõnök! Elég rosszul nézek ki. Nem tudom, hogy valaha tudok-e még harcolni az oldaladon.}
+{2700}{vic98}{Elég jól ellátták a bajom, fõnök! Szerezned kell nekem egy orvost! Nem tudom, hogy valaha tudok-e még segíteni neked...}
+{2701}{vic99}{Orvosra van szükségem, fõnök! Elég rosszul nézek ki. Nem tudom, hogy valaha tudok-e még harcolni az oldaladon.}
 {2702}{vic100}{Szépen tropára mentem, fõnök! El kell vinned Lennyhez, hogy meg tudjon vizsgálni.}
 {2800}{vic101}{Hé, fõnök! Azt akarod, hogy csatlakozzam hozzád most?}
 {2801}{vic102}{Hé, fõnök! Nem okoz gondot, hogy várni kell rád. Nagyon türelmes ember vagyok.}

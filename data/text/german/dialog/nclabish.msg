@@ -305,7 +305,7 @@
 {800}{lbshp109}{Jet ist in Vault City natürlich verboten. Die anderen Bürger haben es herausgefunden und mir die Bürgerrechte aberkannt. John war der einzige, an den ich mich wenden konnte... das war ihm natürlich klar. Er hatte das Ganze geplant.}
 {801}{}{Du hast deine Bildung also aus Vault City? Klingst du deshalb anders als alle anderen hier in New Reno?}
 {810}{lbshp110}{Du setzt einfach die Kopfhörer auf, schiebst den optischen Sensor über dein rechtes Auge und verbindest das andere Ende... hmpff... (Rollt sich auf die andere Seite.) ..mit dem PIPBoy. Du wirst einen leichten Stoß spüren, eine leichte Übelkeit, und dann fühlt sich dein Kopf... klarer an.}
-{815}{}{Mmmmmmm...? Ich weiß nicht. Vielleicht ist Johns Safe in seinem Zimmer... er legt Wert darauf, genauestens Buch über alles zu führen, damit er die Leute später erpressen kann.}
+{815}{lbshp111}{Mmmmmmm...? Ich weiß nicht. Vielleicht ist Johns Safe in seinem Zimmer... er legt Wert darauf, genauestens Buch über alles zu führen, damit er die Leute später erpressen kann.}
 {820}{lbshp112}{(Auf deine Frage folgt Schweigen... Mrs. Bishop ist eingeschlafen. Ihr Gesicht zeigt ein breites Lächeln, und sie umklammert ihr Kissen fest und murmelt deinen Namen.)}
 {821}{lbshp113}{(Auf deine Frage folgt Schweigen... Mrs. Bishop ist eingeschlafen. Du fragst dich, ob sie länger wach geblieben wäre, wenn du... talentierter gewesen wärst, aber du verdrängst den Gedanken schnell, bevor dein Ego angekratzt wird.)}
 {822}{}{(Schlüpfe leise aus dem Bett.)}
@@ -322,3 +322,22 @@
 {1760}{}{. Die Powerdisk ist in einem Fach unten im Safe... ein Dieb findet das Fach nie, außer er weiß, wonach er suchen muss.}
 {2315}{}{'...was, wenn ich mir die Frage erlauben darf, kann ich deiner Meinung nach für dich tun?}
 {2511}{}{... mmm}
+
+{2250}{lbshp12}{(Sie zieht eine Augenbraue hoch.) Diese Frage sollte ja wohl *ich* stellen. (Sie verschränkt die Arme.) Ich bin Leslie Anne Bishop. Mein Mann das Familienoberhaupt der Bishops hier in New Reno. Und wer bist DU?}
+{2251}{lbshp13}{(Sie zieht eine Augenbraue hoch.) Diese Frage sollte ja wohl *ich* stellen. (Sie verschränkt die Arme.) Ich bin Leslie Anne Bishop. Mein verstorbener Mann war das Familienoberhaupt der Bishops hier in New Reno. Und wer bist DU?}
+{2295}{lbshp19}{(Sie sieht deine bessere Hälfte belustigt an.) Aber deines ist es, was? (Sie runzelt wieder die Stirn.) Nein... mein verstorbener Mann hatte damit zu tun, Macht anzusammeln. Da blieb kaum noch Platz für... etwas anderes. Außerdem hat meine liebe Tochter schnell begriffen, was es in New Reno heißt, eine Frau zu sein.}
+{2296}{lbshp20}{(Sie sieht deine bessere Hälfte belustigt an.) Aber deines ist es, was? (Sie runzelt wieder die Stirn.) Nein... mein Mann hat damit zu tun, Macht anzusammeln. Da bleibt kaum noch Platz für... etwas anderes. Außerdem hat meine liebe Tochter schnell begriffen, was es in New Reno heißt, eine Frau zu sein.}
+{2297}{lbshp21}{(Sie sieht deine bessere Hälfte belustigt an.) Aber deines ist es, was? (Sie runzelt wieder die Stirn.) Nein... mein verstorbener Mann hatte damit zu tun, Macht anzusammeln. Da blieb kaum noch Platz für... etwas anderes.}
+{2298}{lbshp22}{(Sie sieht deine bessere Hälfte belustigt an.) Aber deines ist es, was? (Sie runzelt wieder die Stirn.) Nein... mein Mann hat damit zu tun, Macht anzusammeln. Da bleibt kaum noch Platz für... etwas anderes.}
+{2299}{lbshp23}{Nein... mein verstorbener Mann hatte damit zu tun, Macht anzusammeln. Da blieb kaum noch Platz für... etwas anderes. Außerdem hat meine liebe Tochter schnell begriffen, was es in New Reno heißt, eine Frau zu sein.}
+{2300}{lbshp24}{Nein... mein Mann hat damit zu tun, Macht anzusammeln. Da bleibt kaum noch Platz für... etwas anderes. Außerdem hat meine liebe Tochter schnell begriffen, was es in New Reno heißt, eine Frau zu sein.}
+{2370}{lbshp38}{Guter Junge... die Leute in Reno haben genug Probleme damit, sich morgens daran zu erinnern, bei welcher Hure sie in der letzten Nacht waren, geschweige denn, eine Vorstellung davon zu haben, wo das zu finden ist, was du beschreibst.}
+{2371}{lbshp39}{Liebes Mädchen... die Leute in Reno haben genug Probleme damit, sich morgens daran zu erinnern, bei welcher Hure sie in der letzten Nacht waren, geschweige denn, eine Vorstellung davon zu haben, wo das zu finden ist, was du beschreibst.}
+{2400}{lbshp43}{(Sie lacht.) Du hast eine blühende Phantasie. Ich habe dich nur für einen Drink hereingebeten. Selbst WENN etwas passieren sollte, kann ich dir versichern, dass mein Mann ZIEMLICH tot ist.}
+{2401}{lbshp44}{(Sie lacht.) Du hast eine blühende Phantasie. Ich habe dich nur für einen Drink hereingebeten. Selbst WENN etwas passieren sollte, kann ich dir versichern, dass mein Mann NICHT zu der eifersüchtigen Sorte gehört.}
+{2470}{lbshp55}{(Runzelt die Stirn.) Nein. Sollte ich? (Mustert dich vorsichtig und lächelt dann süffisant.) Du stellst aber viele gefährliche Fragen über die Geschäfte meines Mannes. Ich an deiner Stelle wäre *äußerst* vorsichtig.}
+{2471}{lbshp55}{(Runzelt die Stirn.) Nein. Sollte ich? (Mustert dich vorsichtig und lächelt dann wieder süffisant.) Du stellst aber viele gefährliche Fragen über die Geschäfte meines Mannes. Ich an deiner Stelle wäre *äußerst* vorsichtig.}
+{2670}{lbshp85}{(Runzelt die Stirn.) Was *ist* mit ihr? Wenn du anfängst zu erzählen, wie ihr zwei Unzucht getrieben habt, ich will *nichts* davon hören. Dir zuliebe hoffe ich, dass ihr ein Kondom benutzt habt. Das kleine Luder schläft mit jedem Wilden, der mit seiner Friedenspfeife wackelt...}
+{2671}{lbshp86}{(Runzelt die Stirn.) Was *ist* mit ihr? Das kleine Luder schläft mit jedem Wilden, der mit seiner Friedenspfeife wackelt...}
+{2680}{lbshp88}{Aber deine, was? Hmmmpf. Nein, meine "Ehe" war nicht besonders glücklich. Mein verstorbener Mann hatte damit zu tun, Macht anzusammeln, und da bleibt wenig Platz für... etwas anderes.}
+{2681}{lbshp89}{Aber deine, was? Hmmmpf. Nein, meine "Ehe" ist nicht besonders glücklich. Mein Mann hat damit zu tun, Macht anzusammeln, und da bleibt wenig Platz für... etwas anderes.}

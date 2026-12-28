@@ -26,7 +26,7 @@
 {130}{}{No tengo ningún interés en esa clase de cosas. Los cadáveres me aterran.}
 {131}{ana25}{Fuera de la fila, estás estorbando a mis clientes.}
 {132}{ana26}{No creo que esto sea adecuado para ti.}
-{133}{ana27}{Porqué no te llevas tu pequeño culo tribal a otra parte.}
+{133}{ana27}{Por qué no te llevas tu pequeño culo tribal a otra parte.}
 {134}{ana28}{De verdad que esto no es para ti.}
 {135}{ana29}{Ya veo, hmmm, ¡¿qué tal si (señala) TE VAS?!}
 {136}{ana5}{Para una persona de tu distinguida clase, estaría encantado de mostrarte éste único e histórico espécimen por una mera suma de $25.}
@@ -45,22 +45,22 @@
 {149}{ana10}{Puedo asegurarte que la momia es, desde luego, ge-nui-na.}
 {150}{}{No te creo. Déjame probar una cosa. ¡WOODY! ¡Eh, WOODY! ¿Eres tú?}
 {151}{}{Bien, si tú lo dices. Pero sinceramente creo que parece un necrófago ordinario. Adiós.}
-{152}{}{(Woody -porque es en verdad Woody, y no una momia la que se levanta soñolienta delante de ti- sale del sarcófago de papel maché, deja escapar un grito y corre hacia la puerta, dejando un rastro de 'vendas de momia' de papel higiénico y un apresurado 'Muchas gracias, desconocido' tras él.)}
+{152}{ana11}{(Woody -porque es en verdad Woody, y no una momia la que se levanta soñolienta delante de ti- sale del sarcófago de papel maché, deja escapar un grito y corre hacia la puerta, dejando un rastro de 'vendas de momia' de papel higiénico y un apresurado 'Muchas gracias, desconocido' tras él.)}
 {153}{}{¡Ja! ¡Lo sabía! Estás acabado en este pueblo. Ya no eres el Gran Ananías, sólo otro idiota.}
 {154}{}{¡Vamos, Woody, vamos! ¡Jajaja! ¡Lo sabía!}
 {155}{ana12}{(El Gran Ananías se encoge de hombros). Sabía que tenía que haberme quedado con aquel brahmin de una sola cabeza. Oh, vaya, vuelta a empezar.}
 {156}{}{¿Un brahmin con una sola cabeza? ¡Claro, quién se va a creer eso! Adiós, charlatán.}
 {157}{}{Has despertado a Woody el necrófago y le has liberado de su momificación temporal.}
 {158}{}{Creo que prefiero oír la historia del fantasma.}
-{200}{}{Conozco secretos que los meros mortales no deberían saber. ¡Aiiiaaaa! ¡Nyarloth...! Oh, perdón (je, je). Por un momento me he dejado llevar por la emoción.
+{200}{ana13}{Conozco secretos que los meros mortales no deberían saber. ¡Aiiiaaaa! ¡Nyarloth...! Oh, perdón (je, je). Por un momento me he dejado llevar por la emoción.
  Conozco historias de un fantasma que aparece por estos mismos suelos, así como de una genuina momia egipci-a-na que podrás ver,
  aquí en este mismo sarcófago.}
 {201}{}{Háblame de la momia. Me muero por saber más de ella.}
 {202}{}{Tengo que oír esa historia de fantasmas. Eh, ¿me daré una buena taza caliente de cacao con eso?}
 {203}{}{No voy a perder el tiempo en lo que sea que trates de venderme.}
-{300}{}{Bueno, verás, (se acerca a ti): había una vez una gran reina que mandaba sobre todos los pueblos de alrededor. Mantenía el trono por virtud de un amuleto especial que llevaba en el cuello a todas horas. Una gran historia, ¿eh?}
+{300}{ana14}{Bueno, verás, (se acerca a ti): había una vez una gran reina que mandaba sobre todos los pueblos de alrededor. Mantenía el trono por virtud de un amuleto especial que llevaba en el cuello a todas horas. Una gran historia, ¿eh?}
 {301}{}{Uh, sí. Claro. Así que esta princesa tenía un amuleto 'mágico'. Oh, continúa. No creo que pueda aguantar tanto suspense por mucho más tiempo. (bostezas).}
 {302}{}{Vale. Creo que ya he oído suficiente. Adiós.}
-{400}{}{Bien, iré al grano. Así que el mago malvado envenenó a la joven princesa y robó su amuleto. Desde entonces, ella vaga por la habitación contigua. Bueno, eh, tan sólo aparece a la hora de las brujas, claro. Eso es por lo que tengo la puerta cerrada. Bastante aterrador, ¿verdad?}
+{400}{ana15}{Bien, iré al grano. Así que el mago malvado envenenó a la joven princesa y robó su amuleto. Desde entonces, ella vaga por la habitación contigua. Bueno, eh, tan sólo aparece a la hora de las brujas, claro. Eso es por lo que tengo la puerta cerrada. Bastante aterrador, ¿verdad?}
 {401}{}{¿El fantasma de una princesa sin amuleto en la habitación destrozada de al lado? ¿Eso es todo? No me puedo creer que intentes vender eso como una historia. Prefiero que me hables de esa estúpida momia que se supone que tienes.}
 {402}{}{Vale. Creo que ya he oído suficiente. Adiós.}

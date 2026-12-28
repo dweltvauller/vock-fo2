@@ -91,7 +91,7 @@
 {221}{}{To brzmi jak to, czego szukam. Do widzenia.}
 {222}{}{PóŸniej to sprawdzê. W miêdzyczasie jednak chcia³bym zadaæ kilka pytañ, o ile nie masz nic przeciwko?}
 {223}{}{Nie, myœlê, ¿e trafi³em we w³aœciwe miejsce. Widzê, ¿e odwalasz tutaj dobr¹ robotê. Poyœla³em, ¿e mogê ofiarowaæ ci darowiznê.}
-{230}{}{[Marszczy brwi] Powinieneœ z kimœ o tym porozmawiaæ. Niestety, ja nie jestem odpowiednim typem lekarza. Wszystko co musisz wiedzieæ o tej pó³ce, to to, ¿e jeœli coœ pomieszasz lub nie zastosujesz siê do pewnych zaleceñ, jakiœ biedny facet bêdzie zobowi¹zany do koñca ¿ycia wiæ siê z bólu, o ile w ogóle prze¿yje. Najlepiej trzymaj rêce przy sobie.}
+{230}{jub30}{[Marszczy brwi] Powinieneœ z kimœ o tym porozmawiaæ. Niestety, ja nie jestem odpowiednim typem lekarza. Wszystko co musisz wiedzieæ o tej pó³ce, to to, ¿e jeœli coœ pomieszasz lub nie zastosujesz siê do pewnych zaleceñ, jakiœ biedny facet bêdzie zobowi¹zany do koñca ¿ycia wiæ siê z bólu, o ile w ogóle prze¿yje. Najlepiej trzymaj rêce przy sobie.}
 {231}{}{Robi siê, doktorze. Ale, uh, powiedzmy, ¿e mam kumpla, któremu niektóre z tych pigu³ek naprawdê mog³yby pomóc. Pomyœla³em, ¿e mo¿e sprzedasz mi jakieœ?}
 {240}{}{Awww, }
 {241}{}{Synu, }
@@ -141,6 +141,17 @@
 {321}{}{ dni, }
 {322}{}{ dnia, }
 {323}{}{a ja jestem zbyt zajêty by móc wydaæ w tym czasie kolejn¹ partiê.}
-{324}{}{(Mruczy do siebie.) Gdzie ja, do cholery, przesia³em te pigu³ki dla Westin'a. Bez nich jego serce d³ugo nie poci¹gnie. (Patrzy w górê) Oh, przepraszam. Jest coœ co mogê dla ciebie zrobiæ?}
+{324}{jub46}{(Mruczy do siebie.) Gdzie ja, do cholery, przesia³em te pigu³ki dla Westin'a. Bez nich jego serce d³ugo nie poci¹gnie. (Patrzy w górê) Oh, przepraszam. Jest coœ co mogê dla ciebie zrobiæ?}
 {325}{}{Mówi³eœ coœ o tabletkach na serce. Chcia³bym siê od ciebie dowiedzieæ czegoœ wiêcej na temat tych leków.}
 {330}{jub47}{(Mruczy do siebie.) Nie mogê w to uwierzyæ, Westin nie ¿yje. To nie mog³a byæ moja wina, przecie¿ dok³adnie dawkowa³em pigu³ki. (Patrzy w górê) Oh, przepraszam. Jest coœ co mogê dla ciebie zrobiæ?}
+
+{2000}{jub5}{A nie mo¿esz po prostu wzi¹æ jakichœ pigu³ek czy co, ¿eby przestaæ mnie ju¿ mêczyæ tym marudzeniem? To bêdzie kosztowaæ 50$.}
+{2001}{jub6}{Do diab³a, ledwo krwawisz. To bêdzie kosztowaæ 50$.}
+{2002}{jub26}{Hej tam, synu! Nie mo¿esz ingerowaæ w takie rzeczy! Mierzê dawki leków dla pana Westin'a i nie chcia³bym mu podaæ niew³aœciwego lekarstwa. Co ty u licha sobie myœlisz?}
+{2003}{jub27}{Hej tam, panienko! Nie mo¿esz ingerowaæ w takie rzeczy! Mierzê dawki leków dla pana Westin'a i nie chcia³bym mu podaæ niew³aœciwego lekarstwa. Co ty u licha sobie myœlisz?}
+{2006}{jub34}{Postawmy sprawê jasno drogi kolego. Co rozumiesz przez s³owo "darowizna?"}
+{2007}{jub35}{Postawmy sprawê jasno droga kole¿anko. Co rozumiesz przez s³owo "darowizna?"}
+{2008}{jub41}{Myœlisz, ¿e masz do czynienia ze zwyk³ym tanim chirurgiem, Synu, prawda? Otó¿ nie. Jestem dobrze przeszkolonym lekarzem - specjalist¹, dzia³am na rzecz medycyny RNK, a to jest warte o wiele wiêcej.}
+{2009}{jub42}{Myœlisz, ¿e masz do czynienia ze zwyk³ym tanim chirurgiem, dziewuszko, prawda? Otó¿ nie. Jestem dobrze przeszkolonym lekarzem - specjalist¹, dzia³am na rzecz medycyny RNK, a to jest warte o wiele wiêcej.}
+{2010}{jub43}{(Doktor Jubilee zaczyna siê czerwieniæ.) Chyba siê nie zrozumieliœmy ch³opcze. S³uchaj uwa¿nie: Jestem lekarzem RNK. Ta praca jest dla mnie œwiêtym obowi¹zkiem, sk³adaj¹c uroczyst¹ przysiêg¹ podj¹³em siê tego trudnego i wymagaj¹cego zadania, a teraz ty przychodzisz tu, rzucasz pieni¹dze na stó³ i prosisz abym naaszcza³ na s³owa swojej przysiêgi. Poproœ mnie o to jeszcze raz, a naprawdê bêdziesz potrzebowaæ pomocy lekarza. Chwytasz?}
+{2011}{jub44}{(Doktor Jubilee zaczyna siê czerwieniæ.) Chyba siê nie zrozumieliœmy dziewcze. S³uchaj uwa¿nie: Jestem lekarzem RNK. Ta praca jest dla mnie œwiêtym obowi¹zkiem, sk³adaj¹c uroczyst¹ przysiêg¹ podj¹³em siê tego trudnego i wymagaj¹cego zadania, a teraz ty przychodzisz tu, rzucasz pieni¹dze na stó³ i prosisz abym naaszcza³ na s³owa swojej przysiêgi. Poproœ mnie o to jeszcze raz, a naprawdê bêdziesz potrzebowaæ pomocy lekarza. Chwytasz?}

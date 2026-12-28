@@ -151,3 +151,10 @@
 {1413}{}{jeho syna?}
 {1600}{}{. Doufám, že se dobøe staráš o moji dcerku Miriu. Ona je svìtlo mého života a zlomilo by mi srdce, kdyby se jí nìco stalo. Mimochodem, kde je? Doufal jsem, že ji zase uvidím.}
 {1601}{}{. Tak jak se ti zamlouvá manželskej život? Vidím, že Davin s tebou necestuje. Moc mi chybí. Vezmi ho s sebou, až pøijdeš pøíštì na návštìvu. Starýho muže to potìší, když zase uvidí svýho jedinýho synka.}
+
+{470}{grish71}{Do prdele! Já vìdìl, že s Mirie není nìco v poøádku. Teï už zbývá jen jedinej zpùsob, jak to napravit!}
+{471}{grish72}{Do prdele! Já vìdìl, že s Davina není nìco v poøádku. Teï už zbývá jen jedinej zpùsob, jak to napravit!}
+{472}{grish73}{Jak se opovažuješ pošpinit èest Mirie ?! Existuje jen jedinej zpùsob, jak to napravit!}
+{473}{grish74}{Jak se opovažuješ pošpinit èest Davina ?! Existuje jen jedinej zpùsob, jak to napravit!}
+{476}{grish78}{Nechtìj, abych udìlal z Mirie vdovu.}
+{477}{grish79}{Nechtìj, abych udìlal z Davina vdovce.}

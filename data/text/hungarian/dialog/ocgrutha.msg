@@ -38,13 +38,13 @@
 {137}{}{Megértelek, Gruthar, és figyelembe veszem a bizalmas légkör utáni vágyad.}
 {138}{}{Megértem az aggodalmadat. Nem ismersz eléggé, hogy bízz bennem. Mi lenne, ha valahogy segítenék neked, és cserébe beengednél szétnézni?}
 {139}{gruth15}{(Gruthar fürkészõ tekintettel néz rád egy pillanatig.) Akarsz nekünk segíteni? Igen, nem sok gonoszságot érzek benned. Legyen, ahogy akarod, megbízom benned.}
-{140}{}{(Gruthar stares at you intently for a moment.) I think not. I can sense the evil in you, human.
+{140}{gruth16}{(Gruthar stares at you intently for a moment.) I think not. I can sense the evil in you, human.
  I cannot risk the lives of those I protect by taking a chance with you.}
 {141}{}{Köszönöm.}
 {142}{}{Jól van. Egy golyó általi lebenymetszés gyakorlati értékû megoldásnak tûnik a problémámra.}
 {143}{}{Sajnálom, hogy így érzel, Gruthar.}
 {144}{}{Akkor megyek.}
-{145}{}{There are many machines here, machines built by humans. Deathclaw hands cannot use these
+{145}{gruth17}{There are many machines here, machines built by humans. Deathclaw hands cannot use these
  machines. However, there is one machine that understands questions. I ask it to run the other machines
  and it obeys. This machine no longer listens. It will no longer run the other machines. We are running
  out of food and water. I have ordered raids on the human lands so that we may survive. I am not proud
@@ -68,7 +68,7 @@
 {161}{}{Hát igen... nekem kicsi az agyam, de van egy NAGY puskám.}
 {162}{}{Ennél jobban nem is érthetnék veled egyet. Én nem gondolom, hogy veszélyes vagy, Gruthar.}
 {163}{}{Öö... ja. Amit mondtál.}
-{164}{}{(Gruthar pauses and seems to be carefully considering his response to you) I am sorry to say
+{164}{gruth21}{(Gruthar pauses and seems to be carefully considering his response to you) I am sorry to say
  that I ordered the raids on the human lands. I am responsible for the lives of many here. We are
  running out of food, water, and other supplies. Until I can get the situation corrected, I need to take
  what I, a deathclaw, cannot ask humans for.}
@@ -93,7 +93,7 @@
 {183}{}{Yes, I am looking for a GECK. I have been told that I could find it here. Do you know where it is?}
 {184}{}{Kösz, nem. Mindenem megvan, ami kell.}
 {185}{gruth27}{Ah, let me see. [He leaves, then returns a moment later, awkwardly clutching some kind of metallic case in his large claws.] Yes, there was a geck in the vault storage room. It is yours with many thanks.}
-{186}{}{Yes, there was a geck in the vault storage room. However, it is missing. I am sorry
+{186}{gruth28}{Yes, there was a geck in the vault storage room. However, it is missing. I am sorry
  that I cannot give it to you as a reward for all your generous help.}
 {187}{}{Köszönöm!}
 {188}{}{Öö.. rendben. Keresek valahol egy másikat.}

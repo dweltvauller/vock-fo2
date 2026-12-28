@@ -3,7 +3,7 @@
 {150}{}{Dieser Sklave scheint unter strenger Überwachung zu stehen.}
 {151}{}{Das ist Vic.}
 {152}{}{[GESPRÄCH]}
-{153}{}{Kannst du ihm sagen, ich kann nicht... warte mal. Wer bist du? Du bist kein
+{153}{vic1}{Kannst du ihm sagen, ich kann nicht... warte mal. Wer bist du? Du bist kein
  Sklavenhändler. Was machst du hier?}
 {154}{}{Ich heiße }
 {155}{}{. Ich bin hier, um dich hier rauszuholen.}
@@ -14,20 +14,20 @@
 {160}{}{. Ich bin gleich zurück.}
 {161}{}{Dubba iba }
 {162}{}{.}
-{163}{}{Metzger ist immer noch ziemlich sauer auf mich, obwohl wir sein verdammtes Funkgerät
+{163}{vic2}{Metzger ist immer noch ziemlich sauer auf mich, obwohl wir sein verdammtes Funkgerät
  repariert haben. Er droht, mich zu verkaufen! Ich tu alles, wenn du mich nur aus diesem
  Schlamassel hier rausholst.}
 {164}{}{OK.}
 {165}{}{Tut mir leid, ich kann nicht. Tschüss.}
 {166}{}{Huuh.}
-{167}{}{Oh, hallo. Dieses verdammte Funkgerät repariert sich nicht von selbst. Was glaubt er, wie ich
+{167}{vic3}{Oh, hallo. Dieses verdammte Funkgerät repariert sich nicht von selbst. Was glaubt er, wie ich
  es wieder hinkriegen soll?}
 {168}{}{Wo bekomme ich die Teile?}
 {169}{}{Vielleicht kann ich es reparieren.}
 {170}{}{Kannst du dieses Funkgerät verwenden, das ich gefunden habe?}
 {171}{}{Ich werde sehen, was ich tun kann.}
 {172}{}{Ärsatz-tajle?}
-{173}{}{Ich weiß, dass ich es kann, ich brauch nur einige Ersatzteile. In meiner Hütte drüben in
+{173}{vic4}{Ich weiß, dass ich es kann, ich brauch nur einige Ersatzteile. In meiner Hütte drüben in
  Klamath steht ein altes Funkgerät mit allem, was ich brauche. Warst du schon mal bei den Duntons?
  Meine Hütte ist... ähm, war direkt östlich von ihnen.}
 {174}{}{Meinst du dieses Funkgerät?}
@@ -44,11 +44,11 @@
 {186}{}{Komm mit, ich kann Hilfe gebrauchen.}
 {187}{}{Es war nichts. Wiedersehn.}
 {188}{}{Schoko?}
-{189}{}{Vault 13? Es gibt die sogenannte Vault City östlich von hier. Ich handle dort
+{189}{vic9}{Vault 13? Es gibt die sogenannte Vault City östlich von hier. Ich handle dort
  manchmal.}
 {190}{}{Kommst du mit dorthin?}
 {191}{}{Danke. Tschüss.}
-{192}{}{Sicher, ich begleite dich! Diese alten Knochen sind noch gut für ein großes Abenteuer.
+{192}{vic10}{Sicher, ich begleite dich! Diese alten Knochen sind noch gut für ein großes Abenteuer.
  Ich bin sicher! Ich bin auch ziemlich geschickt Reparieren, egal, was Metzger sagt.}
 {193}{}{Großartig, los.}
 {194}{}{Willkommen an Bord.}
@@ -59,10 +59,10 @@
 {203}{vic11}{Vault City ist östlich von hier. Hier, ich zeig's dir auf der Karte.}
 {204}{}{Danke.}
 {206}{vic12}{Es ist genau hier. [Zeigt auf eine Karte]}
-{220}{}{Verdammt. Bin schon nah dran, aber ich brauch das Funkgerät aus meiner Hütte in
+{220}{vic13}{Verdammt. Bin schon nah dran, aber ich brauch das Funkgerät aus meiner Hütte in
  Klamath. Da drin sind die passenden Teile.}
 {300}{vic14}{Ja, ich kann dir wahrscheinlich helfen, aber du musst mich hier erst rausholen.}
-{301}{}{Ich hab's dir gesagt. Wenn du mich hier rausholen kannst, helfe ich dir mit allem, was du
+{301}{vic15}{Ich hab's dir gesagt. Wenn du mich hier rausholen kannst, helfe ich dir mit allem, was du
  willst.}
 {302}{}{Wie machen wir das?}
 {303}{}{Dann bist du auf dich selbst gestellt.}
@@ -72,14 +72,14 @@
 {352}{vic119}{Ich halte das nicht mehr lange aus.}
 {353}{vic120}{Ich tu alles für dich, wenn du mir hilfst.}
 {354}{vic121}{Ich arbeite alle Ausgaben ab, die du vielleicht hast!}
-{400}{}{Du warst noch nie bei mir, oder? Ich brauch das Funkgerät unbedingt, Metzger wird von Tag zu
+{400}{vic16}{Du warst noch nie bei mir, oder? Ich brauch das Funkgerät unbedingt, Metzger wird von Tag zu
  Tag wütender auf mich.}
 {450}{}{Woher hast du diese Wasserflasche?}
 {451}{}{Ich hatte eine Wasserflasche mit einer großen gelben 13 darauf. Weißt du noch, woher du
  sie hattest?}
-{500}{}{Oh, ja. Ich weiß es noch. Ich habe sie von Ed gekauft. Er ist ein Brahminhändler drüben
+{500}{vic17}{Oh, ja. Ich weiß es noch. Ich habe sie von Ed gekauft. Er ist ein Brahminhändler drüben
  in Vault City.}
-{501}{}{Wasserflasche? Oh, warte. Ja, ich hatte ein paar Dutzend davon. Gingen ziemlich gut. Hab
+{501}{vic18}{Wasserflasche? Oh, warte. Ja, ich hatte ein paar Dutzend davon. Gingen ziemlich gut. Hab
  sie von Ed gekriegt. Einem Brahminhändler drüben in Vault City.}
 {502}{}{Vault City?}
 {550}{}{Hörst du bitte auf, mich Boss zu nennen?}
@@ -89,20 +89,20 @@
 {650}{vic20}{Das ist es, Sportsfreund!}
 {651}{}{Uggg!}
 {700}{}{Sei Freund.}
-{710}{}{Sag ihm bitte, dass ich es ohne die Teile nicht reparieren kann. Ich weiß nicht... warte.
+{710}{vic21}{Sag ihm bitte, dass ich es ohne die Teile nicht reparieren kann. Ich weiß nicht... warte.
  Wer bist du? Ein Neuer? Er hat dich nicht geschickt, um mich wieder aufzumischen, oder? Das wird
  auch nichts ändern. Ich kann's hier nicht hinkriegen.}
-{750}{}{Wow! Das würdest du für mich tun? Ich tu alles, wenn du mich nur hier rausholst.
+{750}{vic22}{Wow! Das würdest du für mich tun? Ich tu alles, wenn du mich nur hier rausholst.
  Das Problem ist, dass Metzger mich hier eingesperrt hat, bis ich das Funkgerät repariert hab, ich hab
  aber nicht die nötigen Ersatzteile.}
 {753}{}{Wo krieg ich die Teile her, die du brauchst?}
 {754}{}{Ich werde sehen, was ich tun kann.}
-{760}{}{Das ist eine lange Geschichte. Man könnte sagen, dass Metzger mich hier festhält, bis ich
+{760}{vic23}{Das ist eine lange Geschichte. Man könnte sagen, dass Metzger mich hier festhält, bis ich
  das verdammte Funkgerät repariert habe. Der Quarz ist durchgebrannt und ich hab keine Ersatzteile.
  Was glaubt er, wie ich es so hinkriegen soll?}
 {761}{}{Nun, ich bin hier, um dich rauszuholen.}
 {764}{}{Weiß nicht. Bis später.}
-{800}{}{Ich muss dieses Funkgerät wieder hinkriegen. Hilf mir, wenn du kannst. Vielleicht lässt er dann
+{800}{vic24}{Ich muss dieses Funkgerät wieder hinkriegen. Hilf mir, wenn du kannst. Vielleicht lässt er dann
  mit sich reden.}
 {801}{}{Wie kann ich helfen?}
 {803}{}{Das bezweifle ich. Viel Glück.}
@@ -125,7 +125,7 @@
 {1100}{vic35}{Vollständig geheilt, Boss. Noch was?}
 {1200}{vic36}{Bin quasi in Topform, Boss.}
 {1300}{vic37}{Ich bin fast wiederhergestellt, Boss, aber mir ging's schon besser.}
-{1400}{}{Ich hab's versucht, Boss, aber ich krieg keine Glanzleistungen mehr hin. Trotzdem, werd
+{1400}{vic38}{Ich hab's versucht, Boss, aber ich krieg keine Glanzleistungen mehr hin. Trotzdem, werd
  ich tun, was ich kann.}
 {1500}{vic39}{Was immer du sagst, Boss.}
 {1501}{vic40}{Hier? Genau hier? Okay, du bist der Boss.}
@@ -158,7 +158,7 @@
 {1905}{vic67}{Schwärme aus, Boss.}
 {1906}{vic68}{Okay, Boss.}
 {2000}{vic69}{Äh, Boss? Du siehst etwas belagert aus. Ich warte einfach weiter hier auf dich.}
-{2100}{}{Du machst mir Angst, Boss. Was ist mit dir passiert? Du siehst... naja, gruselig aus. Ich
+{2100}{vic198}{Du machst mir Angst, Boss. Was ist mit dir passiert? Du siehst... naja, gruselig aus. Ich
  glaube, ich treibe mich hier noch eine Weile herum...}
 {2200}{vic70}{Und ob, Boss!}
 {2201}{vic71}{Verdammt richtig, ich werde es tun, Boss.}
@@ -173,7 +173,7 @@
 {2210}{vic80}{Ich werde dich nicht enttäuschen, Boss!}
 {2211}{vic81}{Du bist klasse, Boss!}
 {2212}{vic82}{Ich wusste, ich bin noch nicht zu alt dafür. Es war einfach Pech. Stimmt's, Boss?}
-{2300}{}{Von Ed. Er ist Brahminhändler drüben in Vault City. Warst du schon mal da? Komm, ich zeig's dir auf deinem Kartending da.}
+{2300}{vic83}{Von Ed. Er ist Brahminhändler drüben in Vault City. Warst du schon mal da? Komm, ich zeig's dir auf deinem Kartending da.}
 {2305}{vic199}{Vault City. Hier. Komm, ich zeig's dir auf deinem schicken Kartending da.}
 {2310}{vic84}{Er müsste hier irgendwo sein.}
 {2311}{vic85}{Vault City. Schau es auf deinem neumodischen Kartending da nach.}
@@ -191,8 +191,8 @@
 {2603}{vic95}{Was kann ich für dich tun, Boss?}
 {2604}{vic96}{Hat sich was am Plan geändert, Boss?}
 {2605}{vic97}{Eine andere Strategie, Boss?}
-{2700}{}{Boss, sie haben mich erwischt. Du musst einen Arzt holen. Ich weiß nicht, ob ich dich noch unterstützen kann.}
-{2701}{}{Ich brauche einen Arzt, Boss. Ich bin echt im Eimer. Ich weiß nicht, ob ich noch mit dir weiterkämpfen kann.}
+{2700}{vic98}{Boss, sie haben mich erwischt. Du musst einen Arzt holen. Ich weiß nicht, ob ich dich noch unterstützen kann.}
+{2701}{vic99}{Ich brauche einen Arzt, Boss. Ich bin echt im Eimer. Ich weiß nicht, ob ich noch mit dir weiterkämpfen kann.}
 {2702}{vic100}{Boss, ich bin echt im Eimer. Du musst Lenny herholen, damit er mich untersucht.}
 {2800}{vic101}{He, Boss. Soll ich jetzt mit dir kommen?}
 {2801}{vic102}{He, Boss. Ich warte gern auf dich. Ich bin ein sehr geduldiger Mensch. }

@@ -6,32 +6,30 @@
 {122}{}{Deerk deegler!}
 {123}{}{Chi tu?}
 {124}{}{Marcus ha fatto delle domande sul tuo conto.}
-{125}{}{There's enough evidence to arrest you for stealing money that's supposed to go to Broken Hills. You're going down.}
-{126}{}{There's enough evidence to arrest you for stealing money that's supposed to go to Broken Hills. Cut me in for $1000 and I'll make sure you can flee town.}
+{125}{}{Ci sono abbastanza prove per arrestarti con l'accusa di aver rubato del denaro destinato a Broken Hills. E' finita.}
+{126}{}{Ci sono abbastanza prove per arrestarti con l'accusa di aver rubato del denaro destinato a Broken Hills. Dammi 1000$ e faro' in modo che tu possa fuggire dalla citta'.}
 {127}{}{Chi sei?}
 {128}{}{Parlami di questo posto.}
-{129}{}{Nulla. Arrivederci.}
+{129}{}{Nulla. Ciao.}
 {130}{chad3}{Guardate un po' cos'e' sbucato fuori dalle Lande! Scusa, amico, non posso aiutarti.}
 {131}{}{Aivedecci!}
 {132}{chad4}{Io sono Chad. }
 {133}{chad5}{Guarda, sono molto occupato. Per favore, va' a disturbare qualcun altro.}
-{134}{chad6}{I'm the caravan master for the city. I take care of the business on the other end of the trade routes. These days, I'm focusing primarily on Gecko.}
-{135}{}{D'okay!}
+{134}{chad6}{Sono il capo carovaniere della citta'. Gestisco gli affari all'altro capo delle rotte commerciali. Ultimamente mi sto occupando soprattutto di Gecko.}
+{135}{}{D'accordo!}
 {136}{}{Vorrei lavorare con te.}
-{137}{}{Sembra eccitante.}
+{137}{}{Sembra emozionante.}
 {138}{}{Sembra noioso.}
 {139}{}{Ho delle altre domande.}
 {140}{}{Grazie. Ciao.}
-{141}{}{Tell you about Broken Hills? Well... I moved here a few years back. Got a job with the Bill --
- that's the Outfitter -- and moved up to where I am now. I report to Marcus and the Bill, but I'm
- responsible for the livelihood of the town.}
+{141}{chad7}{Vuoi che ti parli di Broken Hills? Beh... sono arrivato qui pochi anni fa. Ho iniziato a lavorare con Bill -- e' il Fornitore -- e sono giunto dove sono adesso. Devo rendere conto a Marcus e a Bill, ma sono io il responsabile del sostentamento di questa citta'.}
 {142}{}{Ho delle altre domande.}
-{143}{}{Addio.}
+{143}{}{Ciao.}
 {144}{chad8}{Ad esempio?}
-{145}{}{He suspects that you're skimming money that's supposed to be going to Broken Hills.}
-{146}{}{Non proprio. Arrivederci.}
-{147}{chad9}{Look, I don't know anything about that, and I sure as hell don't like it when people accuse me of things. Now I suggest you leave.}
-{150}{}{I'm going to find out the truth. Bye.}
+{145}{}{Sospetta che tu stia trattenendo parte del denaro destinato a Broken Hills.}
+{146}{}{Niente, davvero. Ciao.}
+{147}{chad9}{Senti, non so niente di questo, e di certo non mi piace quando la gente mi accusa di cose. Ora ti suggerisco di andartene.}
+{150}{}{Scopriro' la verita'. Ciao.}
 {156}{chad10}{Parla con Bill. Ti aiutera' lui.}
 {157}{}{Ho delle altre domande.}
 {158}{}{Grazie. Ciao.}
@@ -39,48 +37,50 @@
 {160}{}{Sembra splendido. Mi piacerebbe un lavoro cosi'.}
 {161}{}{In realta', mi sembra un po' noioso.}
 {162}{}{Ho delle altre domande.}
-{163}{}{Addio.}
-{164}{chad12}{Sicuramente piu' eccitante di quello che fai tu della tua vita, stronzo.}
+{163}{}{Ciao.}
+{164}{chad12}{Sicuramente piu' emozionante di quello che fai tu della tua vita, stronzo.}
 {165}{}{Se lo dici tu... Ho delle altre domande.}
-{166}{}{Ah ah ah ah! Certo. Ci vediamo, perdente.}
+{166}{}{Ah ah ah ah! Certo. Ci vediamo, sfigato.}
 {167}{chad24}{Un giorno la pagherai per questo, coglione.}
 {168}{chad25}{Sparisci dalla mia vista, stronzo.}
 {169}{chad26}{Quella carovana e' andata proprio a farsi benedire, amico mio. Lo stesso vale per i tuoi soldi.}
 {170}{chad27}{Hai davvero fatto un casino con quella carovana, amico mio. Dubito che riuscirai a fartene affidare un'altra da Broken Hills.}
 {171}{chad28}{Hai fatto un buon lavoro con quella carovana. Ecco i tuoi 200$.}
-{172}{chad29}{Fuori di qui. Il tuo aiuto non e' piu' desiderato.}
+{172}{chad29}{Fuori di qui. Non abbiamo piu' bisogno del tuo aiuto.}
 {173}{chad30}{Occhi aperti.}
 {174}{chad31}{Ti copro io.}
 {175}{chad32}{Non lasciare che i bastardi ti colgano di sorpresa.}
-{200}{chad13}{I don't know what yer talking about. I suggest you drop this matter before you start to piss people off. Now get outta here.}
-{201}{}{I got a better idea. How about I beat you to death instead.}
-{202}{chad14}{Wrong answer. Looks like you picked the wrong guy to mess with.}
-{203}{}{Fine, goodbye.}
-{204}{chad15}{Ah dammit, I knew this wouldn't last forever. [Looks around and lowers his voice.] Alright, listen. Keep your mouth shut about this little matter. Here's $1000 to keep you quiet. [He hands you the money.] Now, if you'll excuse me, I have to get going.}
+{200}{chad13}{Non so di cosa stai parlando. Ti suggerisco di lasciar perdere questa faccenda prima di iniziare a far incazzare la gente. Ora vattene.}
+{201}{}{Ho un'idea migliore. Che ne dici se invece ti ammazzo di botte?}
+{202}{chad14}{Risposta sbagliata. Hai scelto la persona sbagliata con cui scherzare.}
+{203}{}{D'accordo. Arrivederci.}
+{204}{chad15}{Ah accidenti, sapevo che non sarebbe durato per sempre. [Si guarda intorno e abbassa la voce.] Va bene, ascolta. Tieni la bocca chiusa su questa faccenda. Ecco 1000$ per il tuo silenzio. [Ti da' i soldi.] Ora, se mi scusi, devo andare.}
 {205}{}{[FATTO]}
-{206}{chad33}{Help! We have a thief on our hands here.}
+{206}{chad33}{Aiuto! Abbiamo un ladro qui!}
 {207}{}{}
-{208}{chad16}{What the!? Who the hell are you?}
-{209}{}{Me? Uh, I'm the tooth fairy. I have come to bring you great riches.}
-{210}{chad17}{Yeah and I'm Saint Nick. Now who the fuck are you and why are you in my house?}
-{211}{}{Really? I met a guy in New Reno who also claims to be Saint Nick.}
-{212}{}{*Stares blankly*}
-{213}{}{(going on) Yeah, and then I told him my life story about Arroyo...}
-{214}{chad18}{Listen, I don't give a flying fuck about any of your rambling bullshit. You're the one who's been snooping around, asking questions about the missing caravan money.}
-{215}{}{That's right. And I'm here to collect the final piece of evidence I need to put you away.}
-{216}{}{Oh yeah? Let me help. The documents you're looking for are in a briefcase that's locked away in the bottom drawer
- of that dresser over there. But you're never gonna touch it, 'cause I'm gonna kill you, you fuckin' do-gooder. If it
- weren't for you, I coulda kept skimming off the caravan runs for another couple months. But no, you had to go an'
- meddle in affairs that aren't any of your fuckin' concern. So now I gotta flee town, but at least I'll have the pleasure
- of leaving your corpse behind.}
-{217}{}{No one has to die here, Chad. Instead of doing something stupid that might get you killed, you should calm down, and we'll talk this over with Marcus.}
-{218}{chad20}{You think I'm stupid? That big ugly prick would lock me up in a second. No, I'm afraid someone's certainly going to die here. And it's not gonna be me!}
-{219}{}{I'm here for the last piece of evidence in the caravan skimming case.}
-{220}{}{Oh really?...I thought I recognized you.}
-{221}{chad22}{Alright, Alright. I admit to everything. I don't want to die for this. Tell Marcus I'll come peacefully.}
-{222}{}{Alright, don't move. I'll go get Marcus.}
-{300}{}{You allow Chad to skip town.}
+{208}{chad16}{Che diavolo!? Chi sei tu?}
+{209}{}{Io? Ehm, sono la fatina dei denti. Ti porto grandi ricchezze.}
+{210}{chad17}{Si' e io sono Babbo Natale. Ora chi cazzo sei e perche' sei in casa mia?}
+{211}{}{Davvero? Ho incontrato un tizio a New Reno che sostiene anche lui di essere Babbo Natale.}
+{212}{}{*Fissa nel vuoto*}
+{213}{}{(continuando) Si', e poi gli ho raccontato la storia della mia vita ad Arroyo...}
+{214}{chad18}{Ascolta, non me ne frega un cazzo delle tue cavolate deliranti. Sei tu che hai curiosato in giro, facendo domande sul denaro mancante della carovana.}
+{215}{}{Esatto. E sono qui per raccogliere l'ultima prova di cui ho bisogno per metterti dentro.}
+{216}{chad19}{Oh si'? Lasciami aiutare. I documenti che cerchi sono in una valigetta chiusa a chiave nel cassetto inferiore
+ di quel como' la'. Ma non la toccherai mai, perche' ti ammazzero', fottuto benefattore. Se non fosse
+ stato per te, avrei potuto continuare a sgraffignare dalle carovane per un altro paio di mesi. Ma no, dovevi andare a
+ ficcarti negli affari che non ti riguardano un cazzo. Ora devo fuggire dalla citta', ma almeno avro' il piacere
+ di lasciare il tuo cadavere dietro di me.}
+{217}{}{Nessuno deve morire qui, Chad. Invece di fare qualcosa di stupido che potrebbe farti uccidere, dovresti calmarti, e ne parleremo con Marcus.}
+{218}{chad20}{Pensi che sia stupido? Quel grosso stronzo brutto mi chiuderebbe dentro in un secondo. No, temo che qualcuno morra' di sicuro qui. E non saro' io!}
+{219}{}{Sono qui per l'ultima prova nel caso del furto dalla carovana.}
+{220}{}{Oh davvero?... Mi sembrava di averti riconosciuto.}
+{221}{chad22}{Va bene, va bene. Ammetto tutto. Non voglio morire per questo. Di' a Marcus che verro' con le buone.}
+{222}{}{D'accordo, non muoverti. Vado a chiamare Marcus.}
+{300}{}{Permetti a Chad di lasciare la citta'.}
 {400}{chad34}{Lasciami in pace.}
-{2040}{}{Ah dammit I knew this wouldn't last forever. (Looks around and lowers his voice.) Alright listen. Keep your
- mouth shut about this little matter. Here's $1000 to keep you quiet. [He hands you the money and you hand him his briefcase.]
- Now if you excuse me I have to get going.}
+{2040}{chad23}{Ah accidenti sapevo che non sarebbe durato per sempre. (Si guarda intorno e abbassa la voce.) Va bene ascolta. Tieni la
+ bocca chiusa su questa faccenda. Ecco 1000$ per il tuo silenzio. [Ti da' i soldi e tu gli consegni la sua valigetta.]
+ Ora se mi scusi devo andare.}
+
+{2200}{chad21}{Oh davvero?... Mi sembrava di averti riconosciuto. Oh si'? Lasciami aiutare. I documenti che cerchi sono in una valigetta chiusa a chiave nel cassetto inferiore di quel como' la'. Ma non la toccherai mai, perche' ti ammazzero', fottuto benefattore. Se non fosse stato per te, avrei potuto continuare a sgraffignare dalle carovane per un altro paio di mesi. Ma no, dovevi andare a ficcarti negli affari che non ti riguardano un cazzo. Ora devo fuggire dalla citta', ma almeno avro' il piacere di lasciare il tuo cadavere dietro di me.}

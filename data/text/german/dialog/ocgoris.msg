@@ -14,7 +14,7 @@
 {111}{}{Freut mich, dich kennenzulernen, }
 {112}{}{Du hast also mit Gruthar gesprochen. Er hat eine etwas zu hohe Meinung von mir. Ich weiß
  eigentlich nicht mal halb so viel wie er glaubt.}
-{113}{}{Du bist also ein Outsider! Ich hab schon einige wie dich gesehen. Einige sind hier in der
+{113}{goris4}{Du bist also ein Outsider! Ich hab schon einige wie dich gesehen. Einige sind hier in der
  Vault, aber du siehst anders aus. Du scheinst reifer zu sein, wenn du weißt, was ich meine.
  Ich wette, du bist schon länger unterwegs und hast einiges erledigt. Hab ich recht?}
 {114}{}{Äh... reif?}
@@ -39,7 +39,7 @@
 {132}{}{Du sagtest, du würdest gern reisen. Was hältst du davon, mich zu begleiten?}
 {133}{}{Tut mir leid, ich muss jetzt gehn.}
 {134}{goris8}{Hmm... Ich bin überrascht, dass Gruthar dir nichts über mich erzählt hat. Naja, was soll's.}
-{135}{}{Ich bin so eine Art Student. Ich versuche, so viel wie möglich über die Welt und die
+{135}{goris9}{Ich bin so eine Art Student. Ich versuche, so viel wie möglich über die Welt und die
  verschiedenen Kulturen, die sich entwickelt haben, zu lernen. Im Moment studiere ich die
  aufstrebende Kultur der Deathclaws und vergleiche sie mit menschlichen Entwicklungen. Ich hab
  hier fast alle Informationen gesammelt, die ich brauche. Eine Reise wäre genau das Richtige für
@@ -48,7 +48,7 @@
 {137}{}{Du bist also ein Gelehrter. Das ist in der heutigen Zeit eine ganz schöne Leistung.}
 {138}{}{Wie langweilig. Naja, es ist dein Leben, das du verschwendest. Ich brauche aber noch
  mehr Informationen.}
-{139}{}{Nein, ich kann hier jederzeit weg. Ich bin immer noch hier, weil ich nicht alleine
+{139}{goris10}{Nein, ich kann hier jederzeit weg. Ich bin immer noch hier, weil ich nicht alleine
  reisen will. Ich bin recht kräftig und kann auf mich selbst aufpassen, aber ich wäre trotzdem
  auf mich allein gestellt, wenn in der Wüste was passiert.}
 {140}{}{Verstehe.}
@@ -59,7 +59,7 @@
  noch was fragen.}
 {145}{}{Die Antwort kam ja schnell. Kannst du mir noch mehr sagen?}
 {146}{}{Verstehe. Ich würd gern noch mehr Fragen stellen.}
-{147}{}{Das hier sind keine normalen Deathclaws, wie du wahrscheinlich schon bemerkt hast: Ihre
+{147}{goris12}{Das hier sind keine normalen Deathclaws, wie du wahrscheinlich schon bemerkt hast: Ihre
  Intelligenz wurde auf ihnen unverständliche Weise erweitert. Eine Gruppe Menschen, genannt 'Die
  Enklave' ist hierfür verantwortlich. Scheinbar brauchte die Enklave eine Armee und hat sich für
  die Deathclaws entschieden, weil sie so stark sind und ....naja, du verstehst schon, oder?
@@ -70,12 +70,12 @@
 {149}{}{Das ist ja unglaublich. Du scheinst viel zu wissen. Darf ich dir noch mehr Fragen
  stellen?}
 {150}{}{Hmm... OK.}
-{151}{}{(Seufz) Sie wurden von der Enklave gefangen genommen. Gruthar und sein Rudel wurden gezwungen, 
+{151}{goris13}{(Seufz) Sie wurden von der Enklave gefangen genommen. Gruthar und sein Rudel wurden gezwungen, 
  bei der Gefangennahme zu helfen. Sie hatten keine andere Wahl - zu dem Zeitpunkt
  waren sie Sklaven. Das Schicksal der Menschen lastete schwer auf Gruthars Gewissen. Er hat es
  sich nie richtig verziehen, ein Komplize in dieser Sache gewesen zu sein. Die Menschen wurden
  lebend gefangen genommen, aber wer weiß, was dann mit ihnen passiert ist.}
-{152}{}{(Seufz) Sie wurden von einer Gruppe, die sich die Enklave nennt, gefangen genommen.
+{152}{goris14}{(Seufz) Sie wurden von einer Gruppe, die sich die Enklave nennt, gefangen genommen.
  Gruthar und sein Rudel wurden gezwungen, bei der Gefangennahme zu helfen. Sie hatten keine
  andere Wahl - zu dem Zeitpunkt waren sie Sklaven. Das Schicksal der Menschen lastete schwer auf
  Gruthars Gewissen. Er hat es sich nie richtig verziehen, ein Komplize in dieser Sache gewesen
@@ -86,14 +86,14 @@
  brauch noch mehr Informationen.}
 {155}{}{Manchmal sind wir durch Situationen, auf die wir keinen Einfluss haben, gezwungen,
  schreckliche Dinge zu tun. Gruthar sollte lernen, sich selbst zu vergeben.}
-{156}{}{Gruthar ist nicht das Monster, das er zu sein scheint. Er kümmert sich hier wirklich sehr
+{156}{goris15}{Gruthar ist nicht das Monster, das er zu sein scheint. Er kümmert sich hier wirklich sehr
  um uns und tut alles in seiner Macht stehende für unsere Sicherheit und unser Überleben. Wir
  vertrauen ihm alle unser Leben an. Ich weiß nicht, was ich sonst über ihn sagen soll. Du musst
  ihn selbst kennenlernen und dir dein eigenes Urteil bilden.}
 {157}{}{Ich will keine übereilten Urteile über ihn fällen. Er verdient Besseres.}
 {158}{}{Sicher. Lass uns über andere Dinge sprechen.}
 {159}{}{Er ist eine Deathclaw. Ich kann kaum glauben, dass er irgendwelche Qualitäten hat.}
-{160}{}{Tja,... das Potential ist vorhanden. Insbesondere, wenn du ihre neuerworbene Intelligenz
+{160}{goris16}{Tja,... das Potential ist vorhanden. Insbesondere, wenn du ihre neuerworbene Intelligenz
  bedenkst. Aber ich glaube nicht, dass Gruthar und sein Rudel eine Bedrohung sind. Sie alle
  respektieren das Leben und die persönliche Freiheit über alles andere. Aber das ist meine
  subjektive Meinung, du musst dir dein eigenes Bild machen. Es leben hier noch andere, die du
@@ -102,24 +102,24 @@
  Deathclaws ausgeht!}
 {162}{}{Danke für den Rat. Ich werd mich umhören. Kann ich dich noch was fragen?}
 {163}{}{Hmm... OK, Wie steht's mit noch ein paar Fragen?}
-{164}{}{Nein, nur was ich dir erzählt habe. Moment, da ist noch was. Die Enklave interessierte 
+{164}{goris17}{Nein, nur was ich dir erzählt habe. Moment, da ist noch was. Die Enklave interessierte 
  sich für Ruinen im Westen von hier. Ich weiß aber nicht weshalb. Das ist alles.}
 {165}{}{Jede kleinste Information hilft mir weiter, ich danke dir.}
 {166}{}{Das ist zufällig sehr wichtig für mich und du lässt mich im Stich!}
 {167}{}{Verstehe.}
-{168}{}{Ich glaube, es nennt sich FEV-Virus. Die Enklave hat sehr intensiv daran geforscht.
+{168}{goris18}{Ich glaube, es nennt sich FEV-Virus. Die Enklave hat sehr intensiv daran geforscht.
  Forscht vielleicht immer noch daran. Tut mir leid, aber mehr weiß ich nicht.}
 {169}{}{Das ist schon OK. Noch was anderes.}
 {170}{}{Das sollte dir auch leid tun; mir wurde gesagt, du bist eine Wissensquelle!}
 {171}{}{Du warst mir eine große Hilfe, Goris.}
-{172}{}{Ich hab meinen Teil der Abmachung erfüllt. Ich hab all deine Fragen beantwortet. Jetzt
+{172}{goris19}{Ich hab meinen Teil der Abmachung erfüllt. Ich hab all deine Fragen beantwortet. Jetzt
  halte dein Versprechen und erzähl mir von deinen Abenteuern.}
 {173}{}{Gern. Ich unterhalte mich gern mit dir.}
 {174}{}{Versprechen? Welches Versprechen?}
 {175}{}{Ja, sicher.}
-{176}{}{(Goris zögert und du hast das Gefühl, äußerst scharf gemustert zu werden.) Es wäre mir
+{176}{goris20}{(Goris zögert und du hast das Gefühl, äußerst scharf gemustert zu werden.) Es wäre mir
  eine Ehre, wenn ich dich begleiten dürfte!}
-{177}{}{(Goris zögert und du hast das Gefühl, äußerst scharf gemustert zu werden.) Tut mir leid,
+{177}{goris21}{(Goris zögert und du hast das Gefühl, äußerst scharf gemustert zu werden.) Tut mir leid,
  aber ich glaube, wir haben nicht die gleichen Ideale. Eine Zusammenarbeit läge nicht in unserem
  Interesse.}
 {178}{}{Wie du willst. Es ist dein Verlust.}
@@ -127,17 +127,17 @@
 {180}{}{Was? Ich bin dir nicht gut genug als Gesellschaft? Fahr zur Hölle!}
 {181}{}{OK, ich verstehe.}
 {182}{goris46}{Ich hab dir nichts zu sagen. Belästige mich nicht noch einmal.}
-{183}{}{Ich hab dich gebeten, mich nicht mehr zu belästigen. Gewalt ist wohl die einzige Sprache,
+{183}{goris47}{Ich hab dich gebeten, mich nicht mehr zu belästigen. Gewalt ist wohl die einzige Sprache,
  die du verstehst.}
 {184}{}{}
-{185}{}{Ja, du weißt schon, weit gereist... gebildet... erfahren... Du hast keine Ahnung, worüber
+{185}{goris22}{Ja, du weißt schon, weit gereist... gebildet... erfahren... Du hast keine Ahnung, worüber
  ich rede, oder?}
 {186}{}{Obst reif, nix ich.}
 {187}{}{Ich gehen jetzt.}
-{188}{}{Äh, ja, dein IQ ist vielleicht kleiner als der von Knäckebrot, aber irgendwas musst du ja
+{188}{goris23}{Äh, ja, dein IQ ist vielleicht kleiner als der von Knäckebrot, aber irgendwas musst du ja
  können, sonst hättest du nicht bis jetzt in dieser Welt überlebt... OK, versuchen wir's mal so:
  Ich wollen verlassen diesen Ort. Ich wollen reisen mit dir, OK?}
-{189}{}{Äh, ja, dein IQ ist vielleicht kleiner als der von Knäckebrot, aber irgendwas musst du ja
+{189}{goris24}{Äh, ja, dein IQ ist vielleicht kleiner als der von Knäckebrot, aber irgendwas musst du ja
  können, sonst hättest du nicht bis jetzt in dieser Welt überlebt...es muss diese Fiesheit sein,
  die ich in dir sehe. OK. Tschüss.}
 {190}{}{Äh... OK.}
@@ -147,7 +147,7 @@
 {194}{}{Jaja. Ich brauch einige Informationen von dir.}
 {195}{}{Tut mir leid Goris, ich bin heute etwas nervös. Ich wollte dir einige Fragen stellen,
  wenn du nichts dagegen hast.}
-{196}{}{Du hast wirklich schon interessante Dinge erlebt. Das sind ja Heldengeschichten.
+{196}{goris53}{Du hast wirklich schon interessante Dinge erlebt. Das sind ja Heldengeschichten.
  Ich beneide dich. Danke, dass du mir alles erzählt hast.}
 {197}{goris54}{Äh... Du bist ja ein wandelndes Massaker. Ich geh jetzt besser. Danke, Tschüss.}
 {198}{}{Gern geschehn, Goris.}
@@ -159,9 +159,9 @@
 {204}{}{Was kann ich für dich tun, }
 {205}{}{Du böses Ding. Warum nix sagen?}
 {206}{}{Du bist eine Deathclaw? Gibt es einen Grund, warum du mir das nicht erzählt hast?}
-{207}{}{Wie soll ich sagen... Du nix reden mit böse Kreaturen, du töten. Ich nix sagen, so du
+{207}{goris27}{Wie soll ich sagen... Du nix reden mit böse Kreaturen, du töten. Ich nix sagen, so du
  sehen, ich gut. Nix töten. Ich können gehen mit dir?}
-{208}{}{Es tut mir leid, dass ich dich getäuscht habe, aber Menschen haben die Angewohnheit, auf
+{208}{goris28}{Es tut mir leid, dass ich dich getäuscht habe, aber Menschen haben die Angewohnheit, auf
  Deathclaws zu schießen, wenn sie sie sehen. Ich dachte mir, es wäre besser, meine Identität
  zu verbergen, bis du von selbst entdeckst, dass ich in diesem Spiel auf deiner Seite bin. Wenn du
  willst, dass ich gehe, tu ich das. Aber ich würde lieber bleiben und dir bei deiner Suche
@@ -176,7 +176,7 @@
 {214}{}{. Ja, ich komme von außerhalb der Vault.}
 {215}{}{.}
 {216}{}{?}
-{217}{}{Also, die Enklave hat mit einem Virus oder so was ähnlichem experimentiert und hat die
+{217}{goris29}{Also, die Enklave hat mit einem Virus oder so was ähnlichem experimentiert und hat die
  Deathclaws damit infiziert. Dieses Virus konnte Menschen in Supergeschöpfe verwandeln. Die
  Enklave wollte sehen, welche Auswirkungen es auf die Deathclaws hat. Das Ergebnis war eine
  Brut von Deathclaws, die so klug waren, dass sie erkannten, dass die Sklaverei ihr Los sein
@@ -233,3 +233,7 @@
 {2000}{goris50}{Ich glaube ich hab mir was gebrochen. Ich brauche ärztliche Hilfe.}
 {2001}{goris51}{Ich glaube, ich habe eine Strahlenvergiftung. Hast du irgendetwas, um mir zu helfen?}
 {2002}{goris52}{Ich glaub ich bin vergiftet. Hast du irgendetwas, um mir zu helfen?}
+
+{2112}{goris3}{Du hast also mit Gruthar gesprochen. Er hat eine etwas zu hohe Meinung von mir. Ich weiß eigentlich nicht mal halb so viel wie er glaubt. Du bist also ein Outsider! Ich hab schon einige wie dich gesehen. Einige sind hier in der Vault, aber du siehst anders aus. Du scheinst reifer zu sein, wenn du weißt, was ich meine. Ich wette, du bist schon länger unterwegs und hast einiges erledigt. Hab ich recht?}
+{2120}{goris5}{Das ist ein Deal. Ich würd gern alles hören, was du zu erzählen hast. Was möchtest du denn wissen?}
+{2121}{goris6}{Außerdem könnte ich nie einen Freund von Gruthar abweisen. Was möchtest du denn wissen?}

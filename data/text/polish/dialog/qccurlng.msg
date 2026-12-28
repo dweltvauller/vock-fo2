@@ -162,3 +162,5 @@
 {261}{}{¯adnych igie³, w ¿adnym wypadku. Zaryzykujê.}
 {262}{curl47}{Nigdy nie uda ci siê uwolniæ swoich ludzi, chyba ¿e ciê zaszczepiê. Co z tob¹? Obawiasz siê ma³ego uk³ucia?}
 {263}{}{Nie, chyba nie. Tak d³ugo, jak nie bêdê ogl¹daæ, jak to robisz. A³! A wiêc co siê stanie, gdy wypuœcisz ju¿ toksynê FEV?}
+
+{2246}{curl44}{A gdy niebo pociemnia³o, Gdy gwiazdami zap³aka³o, Czy szczêœliwy pracê z³o¿y³? Pan Baranka - ciebie stworzy³?}

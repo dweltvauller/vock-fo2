@@ -1,95 +1,93 @@
-{100}{}{You see a tribal woman.}
-{101}{}{You see Kurisu, Sulik's sister.}
-{102}{}{You see a young, full figured tribal woman with several piercings and tattoos.}
+{100}{}{Vedi una donna della tribu'.}
+{101}{}{Vedi Kurisu, la sorella di Sulik.}
+{102}{}{Vedi una giovane donna tribale, formosa, con diversi piercing e tatuaggi.}
 {150}{}{[FINE]}
-{200}{kur1}{Sulik! [She catches herself and begins to whisper.] Do the spirits be teasing, or is that really you, brother?}
-{201}{}{Me? No, I'm the Chosen One. You must be thinking of old bone nose here.}
-{202}{}{[Sulik rushes to the gate door and clasps the outstretched hands of his sister. You turn away to give some privacy to their emotional reunion. Moments later, a twig snaps outside the building. Sulik lets go of his sister and reaches for his weapon as he glances at the door. No more sounds come from outside.]}
+{200}{kur1}{Sulik! [Si blocca e inizia a sussurrare.] Gli spiriti stanno scherzando, o sei davvero tu, fratello?}
+{201}{}{Io? No, sono il Prescelto. Ti starai confondendo con il vecchio naso-d'osso qui presente.}
+{202}{}{[Sulik corre verso il portone e afferra le mani tese di sua sorella. Ti giri per dare un po' di intimita' al loro commovente ricongiungimento. Pochi istanti dopo, un ramoscello si spezza fuori dall'edificio. Sulik lascia la sorella e afferra la sua arma mentre guarda verso la porta. Non arriva piu' alcun suono da fuori.]}
 {203}{}{[AVANTI]}
-{204}{kur2}{[Sulik's sister turns to you.] Bonespirits say you be leading Sulik. Name's Kurisu, but now not the time for proper greetin'. Please, you needin' to get us out of cage and away from de wicked men ruled by spirits of lust. [She sneers and spits in the dirt.] Filthy dogs will not be laying hands on us again. [Upon hearing this, Sulik's eyes widen as his face contorts with rage. He reaches for his weapon.]}
-{205}{}{Hold on there, Sulik, we're outnumbered here. Let me see if I can lockpick this door and we can sneak our way
- out of here.}
-{206}{}{Hold on there, Sulik, we're outnumbered here. I got the key to this door. Let's keep it quiet and we'll sneak our
- way out of here.}
-{207}{}{[You nod at Sulik] These bastards will pay. Lock and load ol' buddy.}
-{208}{}{[A few minutes pass by and you finally hear a click from the lock. The door swings open.]}
-{209}{}{[You turn to Kurisu.] Alright, stay close and keep your head down. [To the other slaves.] Keep quiet and head for the woods.}
-{210}{}{[A few minutes pass by and you are unsuccessful at unlocking the door.]}
-{211}{}{There must be another way to unlock this door. Let me see if I can get a key somehow. Wait here, I'll be back for you.}
-{212}{}{Alright Sulik, it's time for your plan. Time to take out the trash.}
-{213}{}{[You put the key in the lock and unlock the gate, it screeches as it opens.]}
-{214}{kur3}{Any luck, fren? Please hurry.}
-{215}{}{Not yet. I'm still working on it.}
-{216}{}{I got the keys. Time to get you out of here.}
-{217}{kur4}{Why there be so much commotion out there? Ah, I sense many have gone to join the spirits. Who be... Sulik? Do the spirits be teasing, or is that really you, brother?}
-{218}{kur5}{Why there be so much commotion out there? Ah, I sense many have gone to join the spirits. And I sense you be the one sending em. What you be needin', Ghost-maker?}
+{204}{kur2}{[La sorella di Sulik si gira verso di te.] Gli spiriti delle ossa dicono che tu stai guidando Sulik. Mi chiamo Kurisu, ma ora non e' il momento per i saluti come si deve. Per favore, devi tirarci fuori da questa gabbia e lontano da quegli uomini malvagi dominati dagli spiriti della lussuria. [Fa una smorfia di disprezzo e sputa per terra.] Cani luridi non poseranno piu' le mani su di noi. [Sentendo questo, gli occhi di Sulik si spalancano mentre il suo volto si contorce di rabbia. Afferra la sua arma.]}
+{205}{}{Aspetta, Sulik, qui siamo in inferiorita'. Fammi vedere se riesco a scassinare questa porta, cosi' possiamo sgattaiolare fuori di qui.}
+{206}{}{Aspetta, Sulik, qui siamo in inferiorita'. Ho la chiave di questa porta. Facciamo silenzio e sgattaioliamo fuori di qui.}
+{207}{}{[Annuisci a Sulik] Questi bastardi pagheranno. Carica l'arma, vecchio amico.}
+{208}{}{[Passano alcuni minuti e finalmente senti un clic dalla serratura. La porta si spalanca.]}
+{209}{}{[Ti giri verso Kurisu.] Va bene, stai vicina e tieni la testa bassa. [Agli altri schiavi.] State zitti e dirigetevi verso il bosco.}
+{210}{}{[Passano alcuni minuti e non riesci ad aprire la porta.]}
+{211}{}{Deve esserci un altro modo per aprire questa porta. Fammi vedere se riesco a procurarmi una chiave in qualche modo. Aspettate qui, tornero' a prendervi.}
+{212}{}{Va bene, Sulik, e' il momento del tuo piano. E' ora di fare un po' di pulizia.}
+{213}{}{[Infili la chiave nella serratura e apri il cancello, che stride mentre si apre.]}
+{214}{kur3}{Hai avuto fortuna, amico? Per favore, fai presto.}
+{215}{}{Non ancora. Ci sto ancora lavorando.}
+{216}{}{Ho le chiavi. E' ora di tirarti fuori di qui.}
+{217}{kur4}{Perche' c'e' cosi' tanto trambusto la' fuori? Ah, sento che molti sono andati a raggiungere gli spiriti. Chi e'... Sulik? Gli spiriti stanno scherzando, o sei davvero tu, fratello?}
+{218}{kur5}{Perche' c'e' cosi' tanto trambusto la' fuori? Ah, sento che molti sono andati a raggiungere gli spiriti. E sento che sei tu a mandarli. Di cosa hai bisogno, Fabbricante-di-fantasmi?}
 {219}{}{Sono venuto a salvarvi.}
-{221}{kur27}{Praise the spirits! Please, you needin' to get us out of cage. Away from this evil place.}
-{222}{kur28}{Spirits praise you! Now I must go and return to my people. Long have I been missed. Please, stop by my village. It be near the Great Salt Water, a few days south west of here. Thank you, fren.}
-{223}{kur6}{[Sulik rushes to the gate door and clasps the outstretched hands of his sister. You turn away to give some privacy to their emotional reunion. Moments later, his sister turns to you.] Bonespirits say you be leading Sulik. Name's Kurisu, but now not the time for proper greetin'. The Slavers, they be dead, yes?}
-{224}{}{Yes, the slavers are dead.}
-{225}{kur7}{Praise the spirits! Please, unlock this door. We eager to go from this evil place.}
-{226}{}{Don't worry. I got a key.}
-{227}{}{Alright, let me try and lockpick this door.}
-{400}{}{Let's keep moving.}
-{401}{kur29}{Please, I wantin' to be home.}
-{410}{}{[You turn to Kurisu.] Wait, I don't want to leave here until I free the slaves in the other holding pens. You wait
- here until I free everyone from this camp. [To the other slaves.] Keep quiet and head for the woods. I'll handle the guards.}
-{500}{kur8}{If you be choosin' me for a lay, you best expect a fight -- wait, you don't be having the demon mark on your head. Who you be?}
-{501}{}{I'm the "Chosen One" and who are you?}
+{221}{kur27}{Lode agli spiriti! Per favore, devi tirarci fuori da questa gabbia. Lontano da questo luogo malvagio.}
+{222}{kur28}{Gli spiriti ti lodano! Ora devo andare e tornare dal mio popolo. Manco da troppo tempo. Per favore, passa dal mio villaggio. E' vicino alla Grande Acqua Salata, qualche giorno a sud-ovest da qui. Grazie, amico.}
+{223}{kur6}{[Sulik corre verso il portone e afferra le mani tese di sua sorella. Ti giri per dare un po' di intimita' al loro commovente ricongiungimento. Pochi istanti dopo, sua sorella si gira verso di te.] Gli spiriti delle ossa dicono che tu stai guidando Sulik. Mi chiamo Kurisu, ma ora non e' il momento per i saluti come si deve. Gli schiavisti sono morti, vero?}
+{224}{}{Si', gli schiavisti sono morti.}
+{225}{kur7}{Lode agli spiriti! Per favore, apri questa porta. Siamo impazienti di andarcene da questo luogo malvagio.}
+{226}{}{Non preoccuparti. Ho una chiave.}
+{227}{}{D'accordo, lascia che provi a scassinare questa porta.}
+{400}{}{Andiamo avanti.}
+{401}{kur29}{Ti prego, voglio tornare a casa.}
+{410}{}{[Ti giri verso Kurisu.] Aspetta, non voglio andarmene finche' non libero gli schiavi nelle altre gabbie. 
+Tu aspetta qui finche' non avro' liberato tutti in questo campo. [Agli altri schiavi.] State zitti e dirigetevi verso il bosco. Pensero' io alle guardie.}
+{500}{kur8}{Se mi hai scelta per spassartela, aspettati di dover lottare -- aspetta, tu non hai il marchio del demone sulla testa. Chi sei?}
+{501}{}{Io sono il "Prescelto". E tu chi sei?}
 {502}{}{Il mio nome e' }
-{503}{}{. Who are you?}
-{510}{kur9}{My name be Kurisu. I come from tribe to south west, sits next to the Great Salt Water. Slavers got me. Got others too, but they been sent on. They say they ain't done with me. Be keeping me around for their wicked pleasure. Please, you needin' to get us out of cage and away from de evil men.}
-{511}{}{Don't worry I'm here to get you out. I got a key and permission to take you out of here.}
-{512}{}{Alright, let me try and lockpick this door.}
-{530}{kur10}{It be safe yet? You sent the slavers to the spirits?}
-{531}{}{Yes, it's safe. We can go to your village now.}
-{532}{}{Yes, but let me free all the slaves here first before we go.}
-{533}{}{No, not yet. I'll be back when it's safe.}
-{600}{kur11}{Praise the spirits, we be home at last! Thank you so much, fren.}
-{601}{}{You're welcome. So, how exactly were you captured?}
-{602}{kur12}{Was trading in nearby village. Slavers came. Much bloodshed and chaos. Then, everything go dark. Awoke in packed cage reeking of shit. Soon moved to smaller cage, with ones they like to be keeping. Peeped many slaves come and go. Sad to see people be treated like cattle.}
-{603}{}{Yeah, slavery is certainly a horrible thing. I'm sorry you had to go through that, Kurisu. So, what are you gonna do now?}
-{604}{kur13}{Slavers hurt me, but I far from broken. The spirits guided you to ensure my freedom. Clearly, the spirits be planning something big for me. Spirits got big plans for you, too. And brother Sulik. He will be much missed, but the spirits say his place is walking by-and-by with you. Hell, even Grampy Bone like you, so I know Sulik in good hands. You take care.}
-{605}{}{Thank you, Kurisu, see you around.}
-{606}{kur14}{Slavers hurt me, but I far from broken. The spirits guided you to ensure my freedom. Clearly, the spirits be planning something big for me. Soon, I think I be going to hunt down brother. Knowing Sulik, he prolly got in trouble, trying to come help me. Now, perhaps I be the one helping him.}
-{607}{}{Actually, I think I've seen your brother. Face full of tattoos and a big bone in the nose, right?}
-{608}{kur15}{That be Sulik alright! And Grampy Bone, too! Please, could you go bring Sulik home? I be missing that man so much.}
-{609}{}{No problem, I'll bring him here. See you around, Kurisu.}
-{610}{}{I don't think I can do that. You see, Sulik is dead.}
-{611}{kur16}{Sulik... dead? Truly, this be a dark day. I know he be with Grampy now, but Sulik... he will be much missed. [She looks away as tears fill her eyes.] Please... I need being alone now. Thank you... for bringing me home.}
-{650}{kur17}{Hello, fren. Any lu-- Sulik!}
+{503}{}{. Chi sei?}
+{510}{kur9}{Il mio nome e' Kurisu. Vengo da una tribu' a sud-ovest, vicino alla Grande Acqua Salata. Gli schiavisti mi hanno presa. Hanno preso anche altri, ma loro sono stati mandati via. Dicono che non hanno finito con me. Mi tengono qui per il loro piacere malvagio. Per favore, devi tirarci fuori da questa gabbia e lontano da quegli uomini malvagi.}
+{511}{}{Non preoccuparti, sono qui per tirarti fuori. Ho una chiave e il permesso di portarvi via da qui.}
+{512}{}{D'accordo, lascia che provi a scassinare questa porta.}
+{530}{kur10}{E' sicuro ora? Hai mandato gli schiavisti dagli spiriti?}
+{531}{}{Si', e' sicuro. Possiamo andare al tuo villaggio ora.}
+{532}{}{Si', ma prima lasciami liberare tutti gli schiavi che sono qui.}
+{533}{}{No, non ancora. Tornero' quando sara' sicuro.}
+{600}{kur11}{Lode agli spiriti, siamo finalmente a casa! Grazie mille, amico.}
+{601}{}{Prego. Allora, come ti hanno catturata esattamente?}
+{602}{kur12}{Stavo commerciando in un villaggio vicino. Sono arrivati gli schiavisti. Molto spargimento di sangue e caos. Poi tutto e' diventato buio. Mi sono svegliata in una gabbia affollata che puzzava di merda. Presto mi hanno spostata in una gabbia piu' piccola, con quelli che preferiscono tenersi. Ho visto molti schiavi andare e venire. Triste vedere le persone trattate come bestiame.}
+{603}{}{Si', la schiavitu' e' davvero una cosa orribile. Mi dispiace che tu abbia dovuto passare tutto questo, Kurisu. Allora, cosa farai ora?}
+{604}{kur13}{Gli schiavisti mi hanno ferita, ma sono lontana dall'essere spezzata. Gli spiriti ti hanno guidato per assicurare la mia liberta'. Chiaramente gli spiriti stanno preparando qualcosa di grande per me. Gli spiriti hanno grandi piani anche per te. E per mio fratello Sulik. Manchera' molto, ma gli spiriti dicono che il suo posto e' camminare accanto a te. Diamine, perfino Nonno Ossa ti apprezza, quindi so che Sulik e' in buone mani. Abbi cura di te.}
+{605}{}{Grazie, Kurisu. Ci vediamo.}
+{606}{kur14}{Gli schiavisti mi hanno ferita, ma sono lontana dall'essere spezzata. Gli spiriti ti hanno guidato per assicurare la mia liberta'. Chiaramente gli spiriti stanno preparando qualcosa di grande per me. Presto, credo che andro' a cercare mio fratello. Conoscendo Sulik, probabilmente si e' cacciato nei guai cercando di venire ad aiutarmi. Ora, forse saro' io ad aiutare lui.}
+{607}{}{In realta', credo di aver visto tuo fratello. Faccia piena di tatuaggi e un grande osso nel naso, giusto?}
+{608}{kur15}{Quello e' proprio Sulik! E anche Nonno Ossa! Per favore, potresti riportare Sulik a casa? Mi manca cosi' tanto.}
+{609}{}{Nessun problema, lo portero' qui. Ci vediamo, Kurisu.}
+{610}{}{Non credo di poterlo fare. Vedi... Sulik e' morto.}
+{611}{kur16}{Sulik... morto? Davvero, questo e' un giorno oscuro. So che ora e' con Nonno Ossa, ma Sulik... manchera' moltissimo. [Distoglie lo sguardo mentre gli occhi le si riempiono di lacrime.] Per favore... ho bisogno di stare sola ora. Grazie... per avermi riportata a casa.}
+{650}{kur17}{Ciao, amico. Hai avuto fo-- Sulik!}
 {651}{}{[AVANTI]}
-{652}{kur18}{[Kurisu rushes to Sulik, who sweeps her up into an embrace. You turn away to give them some privacy during their emotional reunion. Several moments later, Kurisu turns to you with a grin as she wipes tears from her eyes.] Thank you, fren, for finding brother. Spirits got big plans for you and Sulik. He will be much missed, but the spirits say his place is walking by-and-by with you. Hell, even Grampy Bone like you, so I know Sulik in good hands. You take care.}
-{653}{kur19}{Hello, fren. You be having luck finding brother Sulik?}
-{654}{}{No, still looking. I'll be back when I find him.}
-{700}{kur20}{Thanks again, fren. May the spirits bless you.}
-{701}{kur21}{Brother Sulik will be much missed.}
-{800}{kur22}{Evil spirits walk with you! Be away!}
-{810}{}{Get back in the building, Kurisu! I'll handle this.}
-{820}{kur23}{Please, don't be letting them hurt us.}
-{900}{}{Me? No, me Chosen One. You talk Sulik?}
-{910}{}{Yes, bad men dead.}
-{920}{}{I got key.}
-{921}{}{I try lockpick.}
-{922}{}{[You nod at Sulik] We fight bad men now.}
-{923}{}{I still work.}
-{930}{}{[You turn to Kurisu.] I protect yoo. [To the other slaves.] Go home.}
-{940}{}{Lockpick no work. I look for key. Yoo wait.}
-{941}{}{Lockpick no work. [You turn to Sulik] We fight bad men now.}
-{950}{}{I "Chosen One". Who yoo?}
+{652}{kur18}{[Kurisu corre verso Sulik, che la solleva in un abbraccio. Ti giri per dare loro un po' di intimita' in quel commovente ricongiungimento. Dopo alcuni istanti, Kurisu si gira verso di te con un sorriso mentre si asciuga le lacrime.] Grazie, amico, per aver trovato mio fratello. Gli spiriti hanno grandi piani per te e per Sulik. Manchera' molto, ma gli spiriti dicono che il suo posto e' camminare accanto a te. Diamine, perfino Nonno Ossa ti apprezza, quindi so che Sulik e' in buone mani. Abbi cura di te.}
+{653}{kur19}{Ciao, amico. Hai avuto fortuna a trovare mio fratello Sulik?}
+{654}{}{No, sto ancora cercando. Tornero' quando l'avro' trovato.}
+{700}{kur20}{Grazie ancora, amico. Che gli spiriti ti benedicano.}
+{701}{kur21}{Mio fratello Sulik manchera' moltissimo.}
+{800}{kur22}{Spiriti malvagi camminano con te! Vattene!}
+{810}{}{Torna dentro l'edificio, Kurisu! Me ne occupo io.}
+{820}{kur23}{Ti prego, non lasciare che ci facciano del male.}
+{900}{}{Io? No, io Prescelto. Tu parlare con Sulik?}
+{910}{}{Si', uomini cattivi morti.}
+{920}{}{Me ha chiave.}
+{921}{}{Me prova scassinare.}
+{922}{}{[Annuisci a Sulik] Ora combattiamo gli uomini cattivi.}
+{923}{}{Me ancora lavora.}
+{930}{}{[Ti giri verso Kurisu.] Io proteggere te. [Agli altri schiavi.] Andate a casa.}
+{940}{}{Scasso non funziona. Io cercare chiave. Tu aspettare.}
+{941}{}{Grimaldello no funziona. [Ti giri verso Sulik] Noi combattere uomini cattivi adesso.}
+{950}{}{Me Prescelto. Chi tu?}
 {951}{}{Me }
-{952}{}{. Who yoo?}
-{960}{}{It safe. We go home.}
-{961}{}{It no safe. More bad men to kill.}
-{970}{}{You welcome. How they get yoo?}
-{971}{}{Yes, bad men no good. What yoo do now?}
-{972}{}{Thankeee. Bye!}
-{973}{}{I know Sulik. Sulik me friend. He talk like me. He talk with bone in nose.}
-{974}{}{I bring him. He miss yoo.}
-{975}{}{Me sorry. He dead.}
-{976}{}{I still look.}
-{1000}{}{You reunite Sulik and his sister.}
-{2000}{kur24}{I *knew* the bonespirit's had big plans for you.}
-{2001}{kur25}{First you be saving me. Then you be saving the world. You quite the hero.}
-{2002}{kur26}{You don't be needin' Sulik, no more, do you?}
+{952}{}{. Chi tu?}
+{960}{}{E' sicuro. Noi va casa.}
+{961}{}{Non sicuro. Piu' uomini cattivi da uccidere.}
+{970}{}{Prego. Come loro prende te?}
+{971}{}{Si', uomini cattivi non buoni. Tu cosa fare adesso?}
+{972}{}{Grazieee. Ciao!}
+{973}{}{Io conoscere Sulik. Sulik amico mio. Lui parlare come me. Lui parlare con osso nel naso.}
+{974}{}{Me porta lui. Lui manca te.}
+{975}{}{Me dispiace. Lui morto.}
+{976}{}{Me ancora cerca.}
+{1000}{}{Riunisci Sulik con sua sorella.}
+{2000}{kur24}{Lo *sapevo* che gli spiriti delle ossa avevano grandi piani per te.}
+{2001}{kur25}{Prima tu salvare me. Poi tu salvare il mondo. Tu essere un vero eroe.}
+{2002}{kur26}{Tu non aver piu' bisogno di Sulik, vero?}

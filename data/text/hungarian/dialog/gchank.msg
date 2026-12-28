@@ -13,7 +13,7 @@
 {131}{}{A jelentés szerint a hûtõközeg szintje túl magas. Mit gondolsz, nem kéne kikapcsolni?}
 {132}{}{Remek okfejtés, Hank. Na, akkor én megyek is. Viszlát!}
 {133}{}{Most, hogy jobban végiggondolom, talán várhatnál vele egy kicsit. Hadd egyeztessek Harolddal, mielõtt lekapcsolnád a hûtést. Hamarosan jövök.}
-{140}{}{Hát igen, a reaktort építõ simabõrûek sem akartak megsülni, ezért rakták oda a robotot.
+{140}{hank5}{Hát igen, a reaktort építõ simabõrûek sem akartak megsülni, ezért rakták oda a robotot.
  Arra tervezték, hogy távirányítással tudjon karbantartó munkákat végrehajtani abból a terminálszobából.}
 {141}{}{Remek, ezt kipróbálom!}
 {142}{}{Ezt ki kell próbálnom. Majd még jövök.}

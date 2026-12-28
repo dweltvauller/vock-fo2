@@ -12,48 +12,48 @@
 {110}{prof2}{Ah, ein Versuchsobjekt! Möchtest Du einen Test machen, mein Freund?}
 {111}{}{Ja!}
 {112}{}{Nein!}
-{113}{}{Du möchtest einen Test machen, he? Willst Du Deine Hände testen, Deine Augen oder Dein
+{113}{prof3}{Du möchtest einen Test machen, he? Willst Du Deine Hände testen, Deine Augen oder Dein
  Gehirn?}
 {114}{}{Hände!}
 {115}{}{Augen!}
 {116}{}{Gehirn!}
 {117}{}{Nichts!}
-{118}{}{Warum verschwendest Du dann meine Zeit? Ich hab Dir doch gesagt, dass ich beschäftigt
+{118}{prof4}{Warum verschwendest Du dann meine Zeit? Ich hab Dir doch gesagt, dass ich beschäftigt
  bin, oder nicht? Ich hab zuviel um die Ohren, um meine Zeit mit Leuten wie.... warum spreche ich
  überhaupt noch mit Dir? Guten Tag!}
 {119}{}{Tschüüüüß!}
 {120}{}{Räusper... ja. Wiedersehen.}
-{121}{}{Du willst einen Test machen, he? Willst Du Deine Fingerbeweglichkeit testen, Dein
+{121}{prof5}{Du willst einen Test machen, he? Willst Du Deine Fingerbeweglichkeit testen, Dein
  Sehvermögen oder Deine Intelligenz?}
 {122}{}{Ich möchte meine Beweglichkeit testen.}
 {123}{}{Lass uns meine Augen testen.}
 {124}{}{Wie wär's mit meinen grauen Zellen?}
 {125}{}{Hmm. Nichts davon. Vergiss es.}
-{126}{}{Sehr gut. Ich lasse Dich gegen den Skorpion antreten. Ihr müsst beide versuchen, diese
+{126}{prof6}{Sehr gut. Ich lasse Dich gegen den Skorpion antreten. Ihr müsst beide versuchen, diese
  Kisten zu öffnen. Viel Glück.}
 {127}{}{Gehn!}
 {128}{}{Na, dann los.}
-{129}{}{Gut. Du stehst hinter diesem Gitter. Du und der Skorpion, ihr werdet mir sagen, welche
+{129}{prof7}{Gut. Du stehst hinter diesem Gitter. Du und der Skorpion, ihr werdet mir sagen, welche
  Buchstaben ihr lest, von oben bis unten, von links nach rechts.}
 {130}{}{Gehn!}
 {131}{}{Kapiert. Auf geht's.}
-{132}{}{Du und der Skorpion werdet ein Spiel nach meiner Anleitung spielen. Ich nenne es
+{132}{prof8}{Du und der Skorpion werdet ein Spiel nach meiner Anleitung spielen. Ich nenne es
  "Schach". Bist Du bereit?}
 {133}{}{Ja!}
 {134}{}{Ja. Bin bereit.}
-{135}{}{Ich bin der Professor. Ich teste erworbene Intelligenz. Ich mische chemische
+{135}{prof9}{Ich bin der Professor. Ich teste erworbene Intelligenz. Ich mische chemische
  Kompositionen, die Intelligenz steigern können. Ich probiere es gerade an diesem Radskorpion
  aus, nachdem ich mit der Pflanze gescheitert bin.}
 {136}{}{Du hast es an einer Pflanze probiert?}
 {137}{}{Ich möchte einen Test machen.}
 {138}{}{Hast Du irgend etwas geschaffen, dass funktioniert?}
 {139}{}{Ich verstehe. Das ist alles, was ich wissen wollte. Wiedersehen.}
-{140}{}{Natürlich habe ich es an einer Pflanze ausprobiert! Ich versuche, Intelligenz von Grund
+{140}{prof10}{Natürlich habe ich es an einer Pflanze ausprobiert! Ich versuche, Intelligenz von Grund
  auf zu steigern!}
 {141}{}{Ich verstehe. Hast Du irgend etwas geschaffen, dass funktioniert?}
 {142}{}{Ich möchte einen Test machen.}
 {143}{}{Das ist alles, was ich wissen wollte.}
-{144}{}{Ja, das habe ich, vielen Dank! Hast Du jemals von "Mentats" gehört? Ich habe mitgeholfen,
+{144}{prof11}{Ja, das habe ich, vielen Dank! Hast Du jemals von "Mentats" gehört? Ich habe mitgeholfen,
  eine einfache Methode für die Massenproduktion dieses Zeugs zu entwickeln! Und mehr! Vieles mehr!}
 {145}{}{Ist gut, ist gut. Sag mal, ich möchte meine Fähigkeiten im Vergleich mit deinem Skorpion
  testen.}
@@ -81,7 +81,7 @@
 {302}{}{M...O...O...Moo?}
 {303}{prof17}{Äh...nein, tut mir leid. Das ist ganz kalt.}
 {304}{}{::klicker klicker: ::klick klack:: ::zirp (Schwanz schwingt)::}
-{305}{}{Korrekt! Guter Junge! Guuuuuter Junge! Deine Fähigkeiten beim Morse Alphabet haben sich
+{305}{prof18}{Korrekt! Guter Junge! Guuuuuter Junge! Deine Fähigkeiten beim Morse Alphabet haben sich
  sehr verbessert.}
 {306}{}{Du hast bewiesen, dass Dein Sehvermögen genauso gut ist wie das des Radskorpions.}
 {400}{scorp1}{Schachmatt ::klick::}
@@ -92,3 +92,5 @@
 {405}{}{Schachmaaaatt!}
 {406}{scorp2}{::klicker:: Töte Pflanze! ::klick-klack-klick::}
 {407}{}{Du hast bewiesen, dass Du einen Skorpion besiegen kannst, der intelligenter ist als Du.}
+
+{1103}{prof12}{Du schon wieder? Was willst Du? Heraus damit! Ich bin ein vielbeschäftigter Mann!}

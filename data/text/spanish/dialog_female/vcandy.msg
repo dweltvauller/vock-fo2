@@ -102,7 +102,7 @@
 {201}{}{Adelante. Llámalos. No estarán aquí a tiempo de salvarte el culo.}
 {202}{}{De acuerdo entonces. De nada.}
 {203}{andr23}{Yo... ¿hay algo más en lo que pueda ayudarte?}
-{204}{andr24}{¿Puedo ayudarte en algo?}
+{204}{andr24}{¿En que puedo ayudarte?}
 {205}{}{Necesitaría cierta atención médica.}
 {206}{}{Um, necesito eliminar una excrecencia. Mi sexto dedo del pie.}
 {207}{}{Aquí mi amigo podría necesitar algo de atención médica.}
@@ -251,3 +251,18 @@
 {350}{}{Has perdido -4 Max PS.}
 {351}{}{¿Q-Qué? Aún no siento bueno. Duerme ahora.}
 {352}{}{Eh... de ac-cuerdo. Adiós}
+
+{1103}{andr1}{Parece que has estado en alguna pelea, chica. ¿Estás aquí para que te remienden?}
+{1104}{andr2}{Vaya... parece que has tenido acción de verdad, amigo. ¿Estás aquí para que te remienden?}
+{1105}{andr3}{Vaya... parece que has tenido una dura pelea, amigo. ¿Estás aquí para que te remienden?}
+{1106}{andr4}{¡Dios...! ¡Estás salpicando de sangre todo el suelo! ¿Estás aquí para que te remienden?}
+{1135}{andr56}{Bien... de acuerdo. Eso parece justo. Hagámoslo, entonces. Tan solo te voy a conectar al viejo Doctor... pon tus brazos en esas ranuras de ahí, y apretaré los tirantes y aseguraré las abrazaderas...}
+{1180}{andr57}{Bien... de acuerdo. Eso parece justo. Hagámoslo entonces. Simplemente te conectaré al viejo Doctor... recuéstate, y apretaré los tirantes y aseguraré las abrazaderas...}
+{1190}{andr19}{Sí, el "Auto-Doctor" de la habitación trasera. Es un préstamo de la ciudad. A veces puede ser un poco terco, pero casi siempre hace su trabajo. Casi siempre.}
+{1191}{andr20}{Sí, el "Auto-Doctor" de la habitación trasera. Es un préstamo de la ciudad. Ha estado funcionando con mucha más suavidad últimamente, lo cual es bueno. Reduce la repetición de las visitas.}
+{1241}{andr32}{Bueno, técnicamente, "alto impacto" es una armadura dérmica estándar con placas de impacto adicionales ubicadas bajo tu piel. Así que vas a necesitar el injerto dérmico básico en primer lugar.}
+{1256}{andr35}{Todas las curvas que tienes se van a convertir en ángulos rectos, hasta donde yo sé. Meter todas esas placas en tu cuerpo significa que tu carisma recibirá un duro golpe. ¿Aún quieres jugar?}
+{1257}{andr36}{Parecerás un bloque cuando haya terminado. Meter todas esas placas en tu cuerpo significa que tu carisma recibirá un duro golpe. ¿Aún quieres jugar?}
+{1275}{andr39}{Bien, técnicamente, "índice térmico superior" es la armadura Phoenix estándar con algunos disipadores térmicos dispuestos sobre las membranas. Así que necesitarás el injerto Phoenix básico en primer lugar.}
+{1294}{andr59}{Bien... eso parece justo. Muy bien, permíteme atornillarte al viejo Doctor... espero que el depósito con la anestesia no esté obstruido otra vez... tal vez sea mejor que muerdas este trozo de piel de brahmin por si acaso.}
+{1316}{andr58}{Bien... de acuerdo. Eso parece justo. Entonces, hagámoslo. Te llevaré junto al Doctor... deja que apriete los tirantes y asegure las abrazaderas...}

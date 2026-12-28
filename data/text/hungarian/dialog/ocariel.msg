@@ -26,31 +26,31 @@
 {125}{}{}
 {126}{ariel5}{Értem.}
 {127}{ariel6}{Mit akarsz tudni?}
-{128}{}{Te lenni rab?}
+{128}{female_addressee}{Te lenni rab?}
 {129}{}{A karmok jól bánnak veled?}
 {130}{}{Akarsz menni?}
 {131}{}{Akkor miért szomorú?}
 {132}{}{Hogy kerülsz ide?}
 {133}{}{Menni kell.}
-{134}{}{Rab vagy?}
+{134}{female_addressee}{Rab vagy?}
 {135}{}{A halálkarmok jól bánnak veled?}
 {136}{}{Szeretnéd elhagyni a menedéket?}
 {137}{}{Akkor mondd el, Ariel, miért vagy szomorú?}
 {138}{}{Hogy kerültél ide, a menedékbe?}
 {139}{}{Mennem kell.}
-{140}{}{Nem, bármikor elmehetek. A halálkarmok ezt értésemre adták. Senkit nem tartanak itt akarata ellenére. Legalábbis én nem tudok másról.}
+{140}{ariel7}{Nem, bármikor elmehetek. A halálkarmok ezt értésemre adták. Senkit nem tartanak itt akarata ellenére. Legalábbis én nem tudok másról.}
 {141}{}{Öö, oké.}
 {142}{}{Értem. Megyek.}
 {143}{}{Értem.}
 {144}{}{Hazudsz, kurva!}
 {145}{}{Értem. Ha nem gond, feltennék még néhány kérdést.}
-{146}{}{Igen. Ellátnak vízzel, élelemmel, fedéllel, és védelemmel. Biztonságban érzem magam, és ennél többet nem is kérhetnék.}
+{146}{ariel8}{Igen. Ellátnak vízzel, élelemmel, fedéllel, és védelemmel. Biztonságban érzem magam, és ennél többet nem is kérhetnék.}
 {147}{}{Oké. Akkor megyek is.}
 {148}{}{Jó. Kérdezni még.}
 {149}{}{Rendben. Még feltennék néhány kérdést.}
 {150}{}{Rendben. Nos, akkor errõl ennyit.}
 {151}{}{Nagyszerû! Egy hüllõbarát.}
-{152}{}{Elhagynám, pedig nemet kéne mondanom. Nagyobb biztonságban érzem itt magam, mint bárhol máshol, ahol eddig éltem. Idõnként hiányzik más, hozzám hasonló emberek társasága, de remélem, a jövõben mások is eljönnek ide lakni.}
+{152}{ariel9}{Elhagynám, pedig nemet kéne mondanom. Nagyobb biztonságban érzem itt magam, mint bárhol máshol, ahol eddig éltem. Idõnként hiányzik más, hozzám hasonló emberek társasága, de remélem, a jövõben mások is eljönnek ide lakni.}
 {153}{}{Én megy. Pá-pá.}
 {154}{}{Mongya több!}
 {155}{}{Oké, rohadj meg itt, kit érdekel!}
@@ -63,7 +63,7 @@
 {162}{}{Részvétem. Még találkozunk.}
 {163}{}{Az élet szar, az emberek meghalnak. Fõleg ha a környéken vagyok.}
 {164}{ariel11}{Már meséltem a fosztogatásról. Akkor esett meg.}
-{165}{}{My husband and I were traveling with a caravan on its way to the New California Republic. We
+{165}{ariel12}{My husband and I were traveling with a caravan on its way to the New California Republic. We
  wanted to start a new life for ourselves and our daughter, Sandy. Unfortunately, the caravan was
  attacked by raiders one night. They were incredibly brutal. They killed everyone: men, women, and
  children. Rand, my husband, died trying to defend Sandy and me. We were to die next when a miracle
@@ -82,4 +82,4 @@
 {177}{}{Viszlát!}
 {178}{}{ dollár.}
 {179}{}{. Igen, új vagyok itt.}
-{180}{}{Sandyt magam mögé húztam, úgy próbáltam megvédeni attól a szörnyetegtõl, amelyik lelõtte Rand-et. A férjem holtteste mellett állt, és nevetett, ahogy a pisztolyt a fejemhez tartotta. Hirtelen egy hatalmas halálkarom jött elõ a sötétbõl, hátulról megragadta, és... hát, jobb, hogy a kis Sandy nem látta, mit mûvelt vele. Szóval, az itteni halálkarom-falka bánt el a fosztogatókkal. Az, amelyik személyesen mentett meg minket, odajött hozzánk és beszélni kezdett. Közölte, hogy most már mindben rendben van, és sajnálja, hogy nem érkeztek hamarabb. A halálkarmok ezután idehoztak minket.}
+{180}{ariel13}{Sandyt magam mögé húztam, úgy próbáltam megvédeni attól a szörnyetegtõl, amelyik lelõtte Rand-et. A férjem holtteste mellett állt, és nevetett, ahogy a pisztolyt a fejemhez tartotta. Hirtelen egy hatalmas halálkarom jött elõ a sötétbõl, hátulról megragadta, és... hát, jobb, hogy a kis Sandy nem látta, mit mûvelt vele. Szóval, az itteni halálkarom-falka bánt el a fosztogatókkal. Az, amelyik személyesen mentett meg minket, odajött hozzánk és beszélni kezdett. Közölte, hogy most már mindben rendben van, és sajnálja, hogy nem érkeztek hamarabb. A halálkarmok ezután idehoztak minket.}

@@ -154,7 +154,7 @@
 {627}{}{Ez túl sokba kerül. Visszajövök, ha több lém lesz.}
 {630}{skeet54}{Fel akarod turbózni azt a kis fegyvert? Mit szólnál egy "túltöltõhöz" ? Az ára }
 {631}{}{Persze.}
-{640}{}{[Skeeter megnézi a fegyvert, közben furcsa fény csillan a szemében]
+{640}{skeet55}{[Skeeter megnézi a fegyvert, közben furcsa fény csillan a szemében]
  Hát ez nem piskóta, de összepofozunk belõle valamit. Csak maradj a fenekeden egy darabig.
  [Skeeter odaviszi a munkapadhoz, és egy jókora satuba befogja a fegyvert.]}
 {641}{}{Oké.}

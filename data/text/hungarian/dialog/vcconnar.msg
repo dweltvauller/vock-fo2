@@ -24,9 +24,9 @@
 {123}{}{Tedd amit tenned kell.}
 {124}{cnr8}{Megvettek kilóra? Még sokat kell tanulnod a világról, barátom.}
 {125}{}{Van valami, amiben segíthetnék?}
-{126}{}{A menedékvárosi srácok elég beszariak. Csinálsz egy-két figurát és már futnak is a hegyekbe. Ha lenne pár lõfegyverünk, azt hiszem, elbírnánk velük.}
+{126}{cnr9}{A menedékvárosi srácok elég beszariak. Csinálsz egy-két figurát és már futnak is a hegyekbe. Ha lenne pár lõfegyverünk, azt hiszem, elbírnánk velük.}
 {127}{}{I might be able to help you out, but guns aren't cheap. What sort of guns you looking for?}
-{128}{}{[He eyes you with a tentative grin.] You're serious about helping us, aren't you? Alright, if you're up for it,
+{128}{cnr10}{[He eyes you with a tentative grin.] You're serious about helping us, aren't you? Alright, if you're up for it,
  then some rifles would be ideal--that way we could start picking them off from a distance. So if you truly wanna help,
  then bring us some automatic rifles--four would do it. Oh, and a shotgun would be nice too, in case things get close and dirty.}
 {129}{}{I'll see what I can do. But like I said, guns aren't cheap, so I'm gonna need some money.}
@@ -39,7 +39,7 @@
 {136}{}{Ja, itt vannak.}
 {137}{cnr13}{We need four assault rifles and a shotgun. The sooner you can get them to us, the better.}
 {138}{}{Oké.}
-{139}{}{Alright! With these babies, we should able to make something of this place over the next couple months. Thanks a
+{139}{cnr14}{Alright! With these babies, we should able to make something of this place over the next couple months. Thanks a
  lot, and hey, if you ever need a place to rest, you'll always be welcome here, friend.}
 {140}{}{Szóra sem érdemes.}
 {141}{cnr43}{Hello! Things are going well. We're going to work on expanding the Village in the next month.}
@@ -53,7 +53,7 @@
 {149}{cnr46}{Let me out of here!!!}
 {150}{cnr47}{Mi rosszat tettem?}
 {151}{cnr48}{Segítség!}
-{152}{}{Of course. Here, this is all we can afford. [He hands you $5,000.] I might be a damn fool for trusting it to a
+{152}{cnr17}{Of course. Here, this is all we can afford. [He hands you $5,000.] I might be a damn fool for trusting it to a
  stranger, but you're the only hope we've got of staying free. Speak to Old Joe in Vault City's courtyard. He's usually
  in or around the bar. He'll know what to do.}
 {153}{}{Már megyek is.}
@@ -61,7 +61,7 @@
 {155}{cnr18}{Certainly, what's on your mind?}
 {156}{}{Where did these mole rats come from, and why aren't they aggressive?}
 {157}{}{Nothing, bye.}
-{158}{}{Well, it's kind of a strange story. You see, a bunch of ghouls came here one day, mumbling something about a "renewal",
+{158}{cnr19}{Well, it's kind of a strange story. You see, a bunch of ghouls came here one day, mumbling something about a "renewal",
  and giving out these funky amulets. [He shows you an Ankh shaped amulet.] These big rodents came with em, and the ghouls said
  they'd be protecting us from now on. The ghouls left--probably back up to Gecko--but the rodents stayed put, and they've
  been here ever since. Like I said, it's pretty strange stuff. It's kind of a pain to clean up after these things, but hell,

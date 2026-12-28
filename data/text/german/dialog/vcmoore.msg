@@ -11,7 +11,7 @@ struppigen Bart wirkt seine Kleidung ordentlich und gepflegt.}
 {108}{}{Wieso, nee, hab ich nicht.}
 {109}{}{Und wer bist du?}
 {110}{}{Ähh, nein und ich will auch nicht. Auf Wiedersehn.}
-{111}{}{DAS WORT, mein Freund, das Wort ist: EGOISMUS. Dazu noch eine Prise Arroganz... und was
+{111}{moore2}{DAS WORT, mein Freund, das Wort ist: EGOISMUS. Dazu noch eine Prise Arroganz... und was
  kommt dabei heraus? Vault City... in seiner ganzen selbstgerechten Herrlichkeit des
  Sklavenhandels.}
 {112}{}{Und wieso lebst du hier, wenn du es so zum Kotzen findest?}
@@ -19,21 +19,21 @@ struppigen Bart wirkt seine Kleidung ordentlich und gepflegt.}
 {114}{}{Also weißt du, das reicht mir jetzt. Mach's gut.}
 {115}{}{Versuch doch, deinen Mist woanders loszuwerden... wir haben keinen Bedarf.}
 {116}{}{Ja!}
-{117}{}{Die ZEIT ist gekommen, das Wimmern unserer Blutsverwandten dort draußen vor den
+{117}{moore4}{Die ZEIT ist gekommen, das Wimmern unserer Blutsverwandten dort draußen vor den
  Stadttoren zu erhören und sie endlich einzulassen! Wir haben mehr als genug, unsre Brüder zu
  nähren und ihnen Obdach zu schenken. Wie können wir reich sein, wenn so VIELE arm sind?}
 {118}{}{Ich höre!}
 {119}{}{Endlich mal jemand, der was Vernünftiges sagt! Warum müssen denn viele darben, wo doch
  der Hilfe genug hinter diesen Mauern liegt?}
 {120}{}{Ich hab genug gehört. Tschüss.}
-{121}{}{Mein Freund... als ich dich heut erblickte, sah ich KRAFT und GLAUBEN. Haben mich meine
+{121}{moore5}{Mein Freund... als ich dich heut erblickte, sah ich KRAFT und GLAUBEN. Haben mich meine
  Augen betrogen? Oder haben sie eine verwandte Seele erblickt, die - wie ich - der selben Sache
  dient?}
 {122}{}{Verdammt richtig!}
 {123}{}{Ja! So wisse, dass es an der ZEIT ist... Zeit für diese Stadt, erbaut aus Sünde und
  Sklaverei, einem jedem ihre Tore aufzutun! }
 {124}{}{Ich muss jetzt gehen. Es war gut dich vollzulab... ähh, mit dir zu reden.}
-{125}{}{Dann lass dich dies gefragt sein, Freund: wie WEIT würdest du gehen, das Wort zu
+{125}{moore6}{Dann lass dich dies gefragt sein, Freund: wie WEIT würdest du gehen, das Wort zu
  verbreiten?}
 {126}{}{Das hängt davon ab, wieviel Bares du in der Tasche hast, Freundchen.}
 {127}{}{Keine Ferne zu weit... keine Weite zu fern, für eine gerechte Sache und ein wahres Wort.
@@ -46,34 +46,34 @@ struppigen Bart wirkt seine Kleidung ordentlich und gepflegt.}
 {131}{}{Hast du irgendwas um meinen besten Freund von seinen Fesseln zu erlösen!}
 {132}{}{Also, ich weiß nicht... was soll ich denn deiner Meinung nach tun?}
 {133}{}{Hmmm. Also, wenn du mich so fragst: Wahrscheinlich nicht! Schönen Tag noch.}
-{134}{}{(Beugt sich zu dir.) Ich habe eine Aktentasche mit Informationen... die für unsere Sache entscheidend sind.
+{134}{moore8}{(Beugt sich zu dir.) Ich habe eine Aktentasche mit Informationen... die für unsere Sache entscheidend sind.
  Könntest du sie für mich nach New Reno schaffen? Ich würde es selbst tun, aber die Bürger hier
  beobachten mich...}
 {135}{}{So, du hast also Verbindungen mit New Reno, häh. Das wird teuer... mein "Freund".}
 {136}{}{Klar. Gib her.}
 {137}{}{Nein danke. Das ist mir ein bisschen zu gefährlich. Lass mich aus der Sache raus.}
-{138}{}{Hier ist sie... Schaff sie zu John Bishop in New Reno. Sei vorsichtig, mein Kind. Das
+{138}{moore9}{Hier ist sie... Schaff sie zu John Bishop in New Reno. Sei vorsichtig, mein Kind. Das
  Wort möge dich geleiten.}
 {139}{}{Diese Mappe zu John Bishop bringen? Kein Problem.}
-{140}{}{Mein Name? Ich bin Thomas Moore. Prediger des Wortes und der Wahrheit. Und was führt dich
+{140}{moore10}{Mein Name? Ich bin Thomas Moore. Prediger des Wortes und der Wahrheit. Und was führt dich
  heute zu mir, Freund? Suchst DU das Wort?}
 {141}{}{Das Wort?}
 {142}{}{Ähh, nein danke. Heute nicht. Tschüss.}
-{143}{}{Gerade die, die am unschuldigsten scheinen, können einen Verkünder des Wortes täuschen...
+{143}{moore11}{Gerade die, die am unschuldigsten scheinen, können einen Verkünder des Wortes täuschen...
  Wie soll ich wissen, dass du ein WAHRER Glaubender bist?}
 {144}{}{Jemand ist ein wahrer Glaubender, wenn ich ihn in den Hintern getreten habe!}
 {145}{}{Ich bin ein wirklicher Gläubiger, Bruder. Wie kann ich dir meine Ergebenheit beweisen?}
 {146}{}{Diese Stadt wurde auf Sünde und Sklaverei errichtet und nur der Gerechte
  kann Gerechtigkeit schaffen!}
 {147}{}{Ach weißt du, vielleicht unterhalten wir uns wir ein andermal.}
-{148}{}{Unwissender Heide! Du hast Ohren, ohne zu hören! Du hast Augen und bist doch blind! Geh
+{148}{moore12}{Unwissender Heide! Du hast Ohren, ohne zu hören! Du hast Augen und bist doch blind! Geh
  mir aus den Augen, dreckiges Schwein! }
 {149}{}{Dreckiges... äh... Schw... was? So redet keiner mit mir! Hoffentlich hast du keine
  Familie, die dich vermisst, denn gleich bist du tot...}
 {150}{}{So redet keiner mit mir und schon gar kein zweitklassiger Möchtegern-Pipifaxpriester.
  Wird Zeit, dass ich dir eine Lektion verpasse, kannst schon mal dein Testament machen.}
 {151}{}{Beruhige dich. Ich geh ja schon.}
-{152}{}{Hmmmmmm. Hütet euch vor Schlangen, aus deren Mäulern die Worte der Wahrheit strömen, doch
+{152}{moore13}{Hmmmmmm. Hütet euch vor Schlangen, aus deren Mäulern die Worte der Wahrheit strömen, doch
  die in ihren Herzen Lügen bergen.}
 {153}{}{Amen, Bruder! }
 {154}{}{Wenn zwischen uns kein Vertrauen herrscht, verlasse ich dich. Gehab dich wohl.}
@@ -86,14 +86,14 @@ struppigen Bart wirkt seine Kleidung ordentlich und gepflegt.}
 {161}{}{Genau! Diese Stadt wurde auf Sünde und Sklaverei errichtet und nur der Gerechte kann
  Gerechtigkeit schaffen!}
 {162}{}{Ähh... richtig. War ein echt nettes Gespräch. Tschüss.}
-{163}{}{Hier... in dieser Aktentasche befinden sich meine Kontonummern. Händige sie John Bishop 
+{163}{moore16}{Hier... in dieser Aktentasche befinden sich meine Kontonummern. Händige sie John Bishop 
 in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
 {164}{}{Vergiss es. Ich zeig dich auf jeden Fall an.}
 {165}{}{Dann vergiss die Bezahlung. Ich geh nicht nach Reno.}
 {166}{}{Klasse! Aber es muss sich für mich lohnen.}
-{167}{}{Wie es scheint, bist du bereits genug
+{167}{moore17}{Wie es scheint, bist du bereits genug
  gestraft. Vielleicht wirst auch du eines Tages errettet werden.}
-{168}{}{Ähhh... wohl nicht. Sei auf der Hut, wenn du das Ödland durchwanderst,
+{168}{moore18}{Ähhh... wohl nicht. Sei auf der Hut, wenn du das Ödland durchwanderst,
  mein einfältiger Freund.}
 {169}{}{Örf}
 {170}{moore19}{Nun, Freund. Hast du dich besonnen?}
@@ -116,7 +116,7 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
 {182}{}{Diese Stadt ist auf Sünde und Sklaverei errichtet und ich bin gekommen, um Gerechtigkeit
  zu schaffen!}
 {183}{}{Heute nichts, danke.}
-{184}{}{Diese Menschen kämpfen für Wahrheit und Gerechtigkeit und wir machen keinen Finger krumm,
+{184}{moore22}{Diese Menschen kämpfen für Wahrheit und Gerechtigkeit und wir machen keinen Finger krumm,
  um ihnen zu helfen.}
 {185}{}{Was können wir tun?}
 {186}{}{Klingt aber verdammt nach Hochverrat.}
@@ -127,7 +127,7 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
  überhaupt? Letztendlich würden die unseren Lebensstandard verringern... und uns sogar
  verseuchen.}
 {191}{}{Hmmm. Darüber müsste man mal nachdenken. Auf Wiedersehen.}
-{192}{}{Darauf gibt es keine Antwort, denn eine Stadt, die auf Sklaverei errichtet wurde, kann
+{192}{moore24}{Darauf gibt es keine Antwort, denn eine Stadt, die auf Sklaverei errichtet wurde, kann
  niemals eine wahrhaft freie Stadt sein.}
 {193}{}{Ja, aber reich können sie werden, was?}
 {194}{}{Deine Worte... haben mich zutiefst bewegt. Vielleicht ist es wirklich das beste für
@@ -136,7 +136,7 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
 {196}{}{Pah, verschon mich mit deiner Brahminkacke. Sklaverei... und Vault City... da wird
  sich so schnell nichts ändern.}
 {197}{}{Klingt interessant. Vielleicht reden wir 'n andermal weiter darüber.}
-{198}{}{Ich seh schon. Du bist ein leibhaftiger Menschenhändler. So einem wie dir habe ich
+{198}{moore25}{Ich seh schon. Du bist ein leibhaftiger Menschenhändler. So einem wie dir habe ich
  NICHTS zu sagen.}
 {199}{}{Uurmpf}
 {200}{}{Ecch}
@@ -148,13 +148,13 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
 {205}{}{Naja, der Zweck heiligt eben die Mittel, Bruder.}
 {206}{}{Naja, dann ist's ja OK. Tschüss.}
 {207}{}{Schön, dass die Intoleranz nach wie vor blüht und gedeiht. Schönen Tag noch.}
-{208}{}{Ob du's wirklich bist oder nur so tust: Das kommt aufs Selbe raus. Hau ab,
+{208}{moore26}{Ob du's wirklich bist oder nur so tust: Das kommt aufs Selbe raus. Hau ab,
  Sklavenhändler.}
 {209}{}{Aber ich habe aus meinen Fehlern gelernt!}
 {210}{}{Jetzt reicht's. Wird Zeit, dich mal 'n bisschen aufzuschlitzen, um zu sehn, wie du von
  innen ausschaust.}
 {211}{}{Also gut.}
-{212}{}{Mit Typen, die mir auf so 'ne miese Tour kommen, will ich nichts zu tun haben.
+{212}{moore27}{Mit Typen, die mir auf so 'ne miese Tour kommen, will ich nichts zu tun haben.
  Verschwinde.}
 {213}{}{Du willst 'ne miese Tour? Kannste haben...}
 {214}{}{Ich habe erkannt, dass ich in die Irre ging. Ich bin gekommen, um Reue zu üben und das
@@ -162,7 +162,7 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
 {215}{}{Es zerreißt mir das Herz, wenn ich an die Grausamkeit denke, die die Menschen einander
  zufügen!}
 {216}{}{Naja, dann ist's ja gut. }
-{217}{}{Hallo, da bist du ja wieder, Bruder Pilger. Hast du die Informationen abgeliefert,
+{217}{moore28}{Hallo, da bist du ja wieder, Bruder Pilger. Hast du die Informationen abgeliefert,
  wie ich es dich gebeten hatte?}
 {218}{moore29}{Hallo, da bist du ja wieder, Bruder Pilger. Wie kann ich dir heute helfen?}
 {219}{}{Schluss mit dem Mist, "Schnüffler". Ich weiß alles über dich und deine "Freunde" in der
@@ -170,11 +170,11 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
 {220}{}{Warum arbeitest du für die NCR? Ich dachte, du wärst ein ehrbarer Mann.}
 {221}{}{Hör zu: Bishop hat gesagt, du arbeitest für die NCR. Ist das wahr?}
 {222}{}{Ja, ich wollte dir bloß mitteilen, dass ich die Sache erledigt habe.}
-{223}{}{Freut mich, zu hören, dass die Saat meiner Worte in deinem Herzen aufgegangen ist.
+{223}{moore30}{Freut mich, zu hören, dass die Saat meiner Worte in deinem Herzen aufgegangen ist.
  Vielleicht werden wir uns irgendwann wieder begegnen.}
 {224}{}{Vielleicht. Bleibe fest im Glauben, Bruder.}
 {225}{}{Wiedersehn.}
-{226}{}{Die NCR möchte ganz Kalifornien unter ihre glorreiche Herrschaft bringen und Vault City
+{226}{moore31}{Die NCR möchte ganz Kalifornien unter ihre glorreiche Herrschaft bringen und Vault City
  hat die Macht, dies zu verwirklichen! Stell dir vor, wieviel Gutes wir erreichen könnten, wenn
  wir Zugang zur Vault City-Technologie hätten!}
 {227}{}{Das kaufe ich dir nicht ab. Ich denke, ich werde dich anzeigen - außer du zahlst dafür,
@@ -184,7 +184,7 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
  selbst belogen... mach du nicht denselben Fehler, OK?}
 {230}{}{Hmm. Darüber muss ich erst nachdenken.}
 {231}{}{Du hast Recht. Tut mir leid, dass ich dir nicht geglaubt habe.}
-{232}{}{ALLE Menschen haben ein Recht auf die Früchte der alten Welt. Technologie muss allen
+{232}{moore32}{ALLE Menschen haben ein Recht auf die Früchte der alten Welt. Technologie muss allen
  zugute kommen, nicht nur einigen wenigen.}
 {233}{}{Du hast es immer noch nicht kapiert, oder, Moore? Vielleicht hilft dir ja die gute alte
  Tritt-in-den-Hintern-Methode auf die Sprünge.}
@@ -192,7 +192,7 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
  sonst zeig ich dich an, kapiert?}
 {235}{}{Darüber muss ich erst mal nachdenken. Tschüss.}
 {236}{moore34}{Bitte, bring die Aktentasche nach New Reno, mein Freund. Und beeil dich!}
-{237}{}{Was du tun sollst? Verbreite das Wort, das genügt schon. Durchwandere sorgsam und mit
+{237}{moore33}{Was du tun sollst? Verbreite das Wort, das genügt schon. Durchwandere sorgsam und mit
  Entschlossenheit die Öde, mein Freund. Lass das Wort dein Licht sein, auf dass du nicht
  vom Weg abkommest.}
 {238}{}{Danke, Bruder. Ich werde tun, wie du gesagt hast.}
@@ -202,3 +202,5 @@ in New Reno aus und er wird dir Zugang zu meinen Konten verschaffen.}
 {242}{moore38}{Wir müssen die Tore von Vault City öffnen und die Außenwelt willkommen heißen!}
 {243}{moore39}{Warum sollen nicht alle an unseren Reichtum teilhaben?! }
 {244}{moore40}{Hört ihr nicht die Schreie der Menschen, die außerhalb der Mauern leiden?!}
+
+{2116}{moore3}{Ja! Die ZEIT ist gekommen, das Wimmern unserer Blutsverwandten dort draußen vor den Stadttoren zu erhören und sie endlich einzulassen! Wir haben mehr als genug, unsre Brüder zu nähren und ihnen Obdach zu schenken. Wie können wir reich sein, wenn so VIELE arm sind?}

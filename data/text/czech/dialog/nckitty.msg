@@ -24,9 +24,9 @@
 {229}{}{Víte, nacházím po celé poušti rozházené magazíny jménem "Koèièí Packa" a nemám ponìtí, co jsou zaè. Jeden mám zrovna u sebe.}
 {230}{}{Tady je ta sbírka magazínù Koèièí Packa, kterou jste chtìla.}
 {231}{}{Dnes nic, díky.}
-{240}{}{(Hezká dáma ti položí dlaò na èelo.) Ach, ubožáèku... mùžeš tady na chvíli zùstat a schovat se pøed tím horkem, ale ne moc dlouho, ano? Slib mi to.}
+{240}{KITTY17}{(Hezká dáma ti položí dlaò na èelo.) Ach, ubožáèku... mùžeš tady na chvíli zùstat a schovat se pøed tím horkem, ale ne moc dlouho, ano? Slib mi to.}
 {241}{}{Dobøe, héézka paní dìkuju.}
-{245}{}{(Usmìje se a mrkne.) Opravdu? No, v tom pøípadì jste na správném místì. Máte-li jakékoliv pøání nebo fantazii, my vám ji vyplníme... a nemusíte se ostýchat, slyšeli jsme tu už všechno. Takže, co to bude?}
+{245}{KITTY18}{(Usmìje se a mrkne.) Opravdu? No, v tom pøípadì jste na správném místì. Máte-li jakékoliv pøání nebo fantazii, my vám ji vyplníme... a nemusíte se ostýchat, slyšeli jsme tu už všechno. Takže, co to bude?}
 {246}{}{No, omlouvám se, že to na vás tak vybalím, ale chci poznat VÁS. Kdy budete hotová? Ehm, s prací.}
 {247}{}{To záleží na tom... jaká je nabídka?}
 {248}{}{Chci nìco speciálního pro mého kamaráda.}
@@ -39,10 +39,10 @@
 {258}{}{Hele, nebojte se... já si tu energo zbroj sundám, ano?}
 {259}{}{Tak dobøe. Chci se na nìco zeptat...}
 {260}{}{Promiòte, nebudu naléhat. Sbohem.}
-{265}{}{(Rozhlédne se a poté se nakloní a zašeptá.) Pøijïte, až udìláte to, co musíte udìlat pro záchranu svých lidí. Pak si promluvíme, ano?}
+{265}{KITTY20}{(Rozhlédne se a poté se nakloní a zašeptá.) Pøijïte, až udìláte to, co musíte udìlat pro záchranu svých lidí. Pak si promluvíme, ano?}
 {266}{}{Tak dobøe. Chci se ještì na nìco zeptat...}
 {267}{}{Rande domluveno. Nashle.}
-{275}{}{No... (Sjede prstem po papíru.) ...máme tady sladké milování, etnický rej, mumlající kuøbu a další rozmanitou exotiku. (Usmìje se.) Otázka zní, na co máte náladu VY?}
+{275}{KITTY21}{No... (Sjede prstem po papíru.) ...máme tady sladké milování, etnický rej, mumlající kuøbu a další rozmanitou exotiku. (Usmìje se.) Otázka zní, na co máte náladu VY?}
 {276}{}{Chci nìjakou... orální péèi.}
 {277}{}{Postaèí mi obyèejný, vzrušující, tvrdý sex.}
 {278}{}{Chci to poøádnì, takové menší orgie.}
@@ -106,13 +106,13 @@
 {426}{}{Možná pozdìji... poslyšte, chci se ještì na nìco zeptat.}
 {427}{}{Hmmm. Možná jindy, až budu mít víc penìz.}
 {428}{}{Vlastnì, radìji ne. Sbohem.}
-{440}{}{(Vypadá pøekvapenì.) Ukažte. (Dívá se na magazíny.) No... vlastnì, slyšela jsem, že tu pøed válkou bylo nakladatelství Koèièí Packa... vydávající pornografické magazíny.}
+{440}{KITTY37}{(Vypadá pøekvapenì.) Ukažte. (Dívá se na magazíny.) No... vlastnì, slyšela jsem, že tu pøed válkou bylo nakladatelství Koèièí Packa... vydávající pornografické magazíny.}
 {441}{}{Pornogru - porn-o-gra - pornu - eh, øíkáte nakladatelství?}
 {442}{}{Tohle místo bývalo nakladatelství?}
-{450}{}{Ano... místnosti se používaly pro fotografování modelek z celého svìta. (Vypadá to, že ji magazín fascinuje.) Pìkný kousek historie.}
+{450}{KITTY38}{Ano... místnosti se používaly pro fotografování modelek z celého svìta. (Vypadá to, že ji magazín fascinuje.) Pìkný kousek historie.}
 {451}{}{No, víte, já si jenom ètu ty èlánky.}
 {452}{}{Aspoò koneènì vím, co ta zatracená vìc je. Je pøíšernì otravné to neustále zkoumat a dostávat poøád stejnou hlášku dokola. A mám takový dojem, že se ta hláška bude STÁLE objevovat, i když už je to identifikované.}
-{460}{}{Víte... pokud mi seženete celou sbírku... øeknìme deseti èísel, tak je od vás koupím. Budou dobré do výlohy a možná i pøilákají zákazníky. Máte zájem?}
+{460}{KITTY39}{Víte... pokud mi seženete celou sbírku... øeknìme deseti èísel, tak je od vás koupím. Budou dobré do výlohy a možná i pøilákají zákazníky. Máte zájem?}
 {461}{}{Pokud jich tolik NAJDU... ale chci se ještì na nìco zeptat...}
 {462}{}{Vlastnì jich u sebe deset mám.}
 {463}{}{Jasnì. Pokud jich tolik najdu, tak se urèitì zastavím.}
@@ -128,14 +128,14 @@
 {490}{KITTY42}{Tady jsou. (Spoèítá peníze a podá ti je.) Ještì jednou díky.}
 {491}{}{Poslyšte, chci se ještì zeptat...}
 {492}{}{Žádný problém. Sbohem.}
-{500}{}{Vážnì? (Prohlédne si èíslo pìt a poté si prohlédne i ostatní èísla.) Hmmmm. Vypadá to, že tohle èíslo je tu dvakrát, takže si ho mùžete nechat... jenom odstraním tu skvrnu.}
+{500}{KITTY43}{Vážnì? (Prohlédne si èíslo pìt a poté si prohlédne i ostatní èísla.) Hmmmm. Vypadá to, že tohle èíslo je tu dvakrát, takže si ho mùžete nechat... jenom odstraním tu skvrnu.}
 {501}{}{Dobøe. Eh... mimochodem, ta skvrna není moje. Netuším, kde se tam vzala.}
 {502}{}{Dobøe. Jste si jistá, že ji odtamtud dostanete? Je to slepené opravdu poøádnì.}
-{510}{}{To se tady stává dost èasto... (Sleèna Kitty se pustí do odstraòování skvrny.) ...vìtšinou na prostìradlech. Tak a je to... (Drží ho v rukách.) ...dobré èíslo. Je tady èlánek o energetických zbraních. Vemte si ho.}
+{510}{KITTY44}{To se tady stává dost èasto... (Sleèna Kitty se pustí do odstraòování skvrny.) ...vìtšinou na prostìradlech. Tak a je to... (Drží ho v rukách.) ...dobré èíslo. Je tady èlánek o energetických zbraních. Vemte si ho.}
 {511}{}{Chci se ještì zeptat...}
 {512}{}{Èlánek o energetických zbraních? Díky, asi si ho pozdìji pøeètu.}
-{520}{}{(Jakmile promluvíš, polekanì zvedne hlavu.) Vy! Jste zpátky! Už... už jsem si myslela, že je po vás. (Oddechne si.) Mìla jsem *takový* strach. Riskovat život, porazit Enklávu... to je ta nejstateènìjší vìc, o které jsem kdy slyšela.}
-{521}{}{(Jakmile promluvíš, polekanì zvedne hlavu.) Vy! Slyšela jsem o vás! (Její tváø je plná obdivu k tobì.) Riskovat život, porazit Enklávu... to je ta nejstateènìjší vìc, o které jsem kdy slyšela.}
+{520}{KITTY46}{(Jakmile promluvíš, polekanì zvedne hlavu.) Vy! Jste zpátky! Už... už jsem si myslela, že je po vás. (Oddechne si.) Mìla jsem *takový* strach. Riskovat život, porazit Enklávu... to je ta nejstateènìjší vìc, o které jsem kdy slyšela.}
+{521}{KITTY47}{(Jakmile promluvíš, polekanì zvedne hlavu.) Vy! Slyšela jsem o vás! (Její tváø je plná obdivu k tobì.) Riskovat život, porazit Enklávu... to je ta nejstateènìjší vìc, o které jsem kdy slyšela.}
 {522}{}{! Jsem ráda, že jste zpìt. Hrdina jako vy dìlá s obchodem zázraky - riskuje vlastní život, porazí Enklávu... to je ta nejstateènìjší vìc, o které jsem kdy slyšela.}
 {523}{}{Ále, sleèno Kitty. Na mým místì by to pøece udìlal každej.}
 {524}{}{Pøééésnì tak, bejby. A o nièem odvážnìjším už ani neuslyšíš, páè já jsem TEN NEJLEPŠÍ!}
@@ -162,7 +162,7 @@
 {575}{}{Víte, }
 {576}{}{, ty divoké zvíøe...}
 {577}{}{::Bwanbwan-bwan-ba-bwan oookwaka oookwaka::}
-{585}{}{(Kývne.) Ano, to je pravda. Musíme je podrobit dùkladnému tréninku, abychom potlaèili jejich pøirozený odpor. Už je z toho skoro rituál. Ovšem pokud už dìvèe pøetrpí Myrona, tak to znamená, že je silná...}
+{585}{KITTY52}{(Kývne.) Ano, to je pravda. Musíme je podrobit dùkladnému tréninku, abychom potlaèili jejich pøirozený odpor. Už je z toho skoro rituál. Ovšem pokud už dìvèe pøetrpí Myrona, tak to znamená, že je silná...}
 {586}{}{Ráda bych se s ním setkala. Mohla bych se nabídnout jako další na "výbìr"?}
 {587}{}{Aha. Mám ještì jiné otázky...}
 {588}{}{Hmmmm. Díky za informace.}
@@ -172,7 +172,7 @@
 {598}{}{Jasnì.}
 {599}{}{Hmmm. Chci se ještì zeptat...}
 {600}{}{Ne, ale možná pozdìji. Chci se na nìco zeptat...}
-{610}{}{(Kývne.) Výbornì. Jeden z Mordinových poruèíkù by se mìl brzy objevit. Posaïte se a já vás pøedstavím jako jednu z... uchazeèek.}
+{610}{KITTY55}{(Kývne.) Výbornì. Jeden z Mordinových poruèíkù by se mìl brzy objevit. Posaïte se a já vás pøedstavím jako jednu z... uchazeèek.}
 {611}{}{Tak dobøe... poèkám na nìj.}
 {612}{}{No, vlastnì, zapomeòte na to. Chci se ještì na nìco zeptat...}
 {613}{}{Radìji ne... rozmyslela jsem si to. Možná nìkdy jindy.}
@@ -205,3 +205,80 @@
 {900}{}{Cítíš se teï koordinovanìjší a v mnohem lepší kondici.}
 {1218}{}{ pošle k nám... (Mrkne.)}
 {1336}{}{ dolarù týdnì.}
+
+{3000}{myron1}{Páni.}
+{3001}{myron2}{*písk*}
+{3002}{myron3}{*plesk plesk plesk*}
+{3003}{myron4}{Pokraèuj!}
+{3004}{myron5}{Fíha.}
+{3011}{mrcus2}{*písk*}
+{3012}{mrcus3}{*plesk plesk plesk*}
+{3013}{mrcus4}{Pokraèuj!}
+{3014}{mrcus5}{Fíha.}
+{3020}{casdy1}{Páni.}
+{3021}{casdy2}{*písk*}
+{3022}{casdy3}{*plesk plesk plesk*}
+{3023}{casdy4}{Pokraèuj!}
+{3024}{casdy5}{Fíha.}
+{3030}{vic206}{Páni.}
+{3031}{vic207}{*písk*}
+{3032}{vic208}{*plesk plesk plesk*}
+{3033}{vic209}{Pokraèuj!}
+{3034}{vic210}{Fíha.}
+{3040}{sulik1}{Páni.}
+{3041}{sulik2}{*písk*}
+{3042}{sulik3}{*plesk plesk plesk*}
+{3043}{sulik4}{Pokraèuj!}
+{3044}{sulik5}{Fíha.}
+{3050}{lenny79}{Páni.}
+{3051}{lenny80}{*písk*}
+{3052}{lenny81}{*plesk plesk plesk*}
+{3053}{lenny82}{Pokraèuj!}
+{3054}{lenny83}{Fíha.}
+{3060}{jones22}{Páni.}
+{3061}{jones23}{*písk*}
+{3062}{jones24}{*plesk plesk plesk*}
+{3063}{jones25}{Pokraèuj!}
+{3064}{jones26}{Fíha.}
+{3070}{davin45}{Páni.}
+{3080}{miria40}{Páni.}
+{3085}{miria41}{*smrk smrk smrk*}
+{3086}{miria42}{Cítím se tak... podvedená...}
+{3090}{sky32}{Páni.}
+{3091}{}{*písk*}
+{3092}{}{*plesk plesk plesk*}
+{3093}{}{Pokraèuj!}
+{3094}{}{Fíha.}
+{3101}{dex160}{*písk*}
+{3102}{dex161}{*plesk plesk plesk*}
+{3103}{dex162}{Pokraèuj!}
+{3104}{dex163}{Fíha.}
+{3110}{cat45}{Páni.}
+{3111}{cat46}{*písk*}
+{3112}{cat47}{*plesk plesk plesk*}
+{3113}{cat48}{Pokraèuj!}
+{3114}{cat49}{Fíha.}
+{3120}{kit203}{Páni.}
+{3121}{kit204}{*písk*}
+{3122}{kit205}{*plesk plesk plesk*}
+{3123}{kit206}{Pokraèuj!}
+{3124}{kit207}{Fíha.}
+{7700}{KITTY1}{(Žena pøed tebou vyniká omraèující krásou. Jakmile ji oslovíš, zvedne pohled od práce a usmìje se.) Á, nová tváø! Já jsem sleèna Kitty... vítejte v Koèièí Pacce. Èím posloužíme dnes, pane?}
+{7701}{KITTY2}{Zdravím! Èím posloužíme dnes, pane?}
+{7702}{KITTY3}{No jestlipak to není nejslavnìjší boxer v Renu! Èím posloužíme dnes, pane?}
+{7707}{KITTY8}{Ale ale, jestlipak to není naše hvìzda støíbrného plátna. Èím posloužíme dnes, pane?}
+{7708}{KITTY9}{(Žena pøed tebou vyniká omraèující krásou. Jakmile ji oslovíš, zvedne pohled od práce a usmìje se.) Á, nová tváø! Já jsem sleèna Kitty... vítejte v Koèièí Pacce. Èím posloužíme dnes, sleèno?}
+{7709}{KITTY10}{Zdravím! Èím posloužíme dnes, sleèno?}
+{7710}{KITTY11}{No jestlipak to není nejslavnìjší boxer v Renu! Èím posloužíme dnes, sleèno?}
+{7715}{KITTY16}{Ale ale, jestlipak to není naše hvìzda støíbrného plátna. Èím posloužíme dnes, sleèno?}
+{7717}{KITTY23}{Budiž. (Mrkne.) Bude to zadarmo.}
+{7719}{KITTY25}{Jistì, proè ne. Øíkáme tomu "Kestingùv speciál." (Mrkne.) Bude to zadarmo.}
+{7720}{KITTY26}{No... øíká se, že kdysi existoval zamìstnanec slavné poèítaèové firmy, který si rád povídal s ostatními. (Pokrèí rameny.) Shodou okolností nevydìlával žádné peníze, takže mluvení bylo to jediné, co si mohl dovolit.}
+{7723}{KITTY35}{Tenhle? (Prohlédne si tvého spoleèníka.) Myslím, že to zvládneme... O peníze se nestarejte. Je to zdarma.}
+{7724}{KITTY36}{(Prohlédne si tvého spoleèníka.) Myslím, že to zvládneme... O peníze se nestarejte. Je to zdarma.}
+{7726}{KITTY48}{Taková skromnost. TOHLE na vás miluju. (Ukáže na Koèièí Packu.) Máte tu vždy otevøené dveøe. A zadarmo.}
+{7727}{KITTY49}{Taková síla. Takové... sebevìdomí. TOHLE na vás miluju. (Ukáže na Koèièí Packu.) Máte tu vždy otevøené dveøe. A zadarmo.}
+{7730}{KITTY53}{(Prohlédne si tì a poté udìlá prstem kruh ve vzduchu.) Otoète se. Hmmmm... ano... ano, myslím, že budete vyhovovat. Máte zájem o práci? Všem mým dìvèatùm už se z nìj... dìlá špatnì.}
+{7731}{KITTY54}{(Prohlédne si tì a poté udìlá prstem kruh ve vzduchu.) Otoète se. Hmmmm... ne. Myslím, že nevyhovujete. Možná kdybyste se trochu umyla a... upravila. Lituji.}
+{7734}{KITTY58}{(Prohlédne si tì od hlavy k patì a poté kývne.) Myslím, že to by se zaøídit dalo... (Mrkne.) Je to zadarmo, takže se o peníze nestarejte.}
+{7735}{KITTY59}{(Prohlédne si tvého spoleèníka od hlavy k patì a poté kývne.) Myslím, že by se to pro vašeho pøítele zaøídit dalo... (Mrkne.) Je to zadarmo, takže se o peníze nestarejte.}

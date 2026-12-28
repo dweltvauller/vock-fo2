@@ -6,16 +6,16 @@
 {105}{merk63}{Scusami, ma ho degli affari di cui occuparmi.}
 {106}{merk64}{Se vuoi parlare di affari, vieni al Rawhide. Altrimenti lasciami in pace.}
 {107}{merk65}{Ti ho visto in qualche film, o sbaglio? Hai degli argomenti molto, ehm, convincenti.}
-{108}{merk66}{Nei tuoi occhi intravedo *quella* luce... Fa' un salto al Rawhide - Uno come te mi puo' sempre servire.}
+{108}{merk66}{Nei tuoi occhi intravedo *quella* luce... Fa' un salto al Rawhide - uno come te mi puo' sempre servire.}
 {109}{merk67}{Merda, cos'e' questa puzza? Qualcosa e' appena entrato nella stanza.}
 {110}{merk68}{Portami dell'altro whiskey - presto.}
 {111}{merk69}{Adesso non ho tempo.}
 {112}{merk70}{Sono un ospite, qui. Smetti di darmi noia.}
-{113}{merk71}{Ehi, baby, hai proprio un bel visino. I gusti di Carlson stanno migliorando.}
+{113}{merk71}{Ehi, tesoro, hai proprio un bel visino. I gusti di Carlson stanno migliorando.}
 {114}{merk72}{Non parlo di affari, qui.}
 {115}{merk73}{Non ti conosco. Sono un uomo d'affari rispettabile, io.}
 {116}{merk74}{Beh, che mi venga un colpo se non e' il fifone. Vattene e lasciami in pace.}
-{117}{merk75}{Allora ti sei decisa a venirmi a trovare, eh, baby?}
+{117}{merk75}{Allora ti sei decisa a venirmi a trovare, eh, tesoro?}
 {118}{merk76}{Io non so niente di niente, capito?}
 {119}{merk77}{Il Vicepresidente non sara' contento di sapere che qualcuno disturba i suoi ospiti.}
 {120}{merk78}{Il liquore che hanno qui e' dannatamente buono.}
@@ -23,9 +23,9 @@
 {122}{merk80}{Se vuoi parlare con qualcuno, vatti a trovare un amico.}
 {123}{merk81}{Non do informazioni e non cambio soldi. Smamma.}
 {124}{merk82}{Cos'e' questa - l'ora dedicata alla socializzazione?}
-{125}{merk1}{Sono Merk. Che vuoi? }
+{125}{merk1}{Sono Merk. Che vuoi?}
 {126}{merk2}{Ancora tu?}
-{127}{merk3}{Well, keep it polite, punk, or this could get ugly.}
+{127}{merk3}{Beh, comportati bene, stronzetto, o finira' male.}
 {128}{}{Oort.}
 {129}{}{Sto cercando lavoro.}
 {130}{}{Fonti ben informate mi dicono che sei tu la persona cui rivolgersi per parlare di certi affari, se capisci cio' che intendo.}
@@ -35,19 +35,19 @@
 {134}{merk4}{Ancora tu? Allora... hai fatto cio' che dovevi?}
 {135}{}{Glub.}
 {136}{}{No.}
-{137}{}{I got some questions.}
+{137}{}{Ho alcune domande.}
 {138}{merk5}{Hmm... Robusto. Stupido... se vuoi un lavoro, parla con Mira. Capito? Mi-ra. Laggiu'.}
-{139}{merk6}{Ti piace fare chiasso, eh? Qualcuno potrebbe gentilmente buttar fuori questo testa di brahmin?}
+{139}{merk6}{Ti piace fare chiasso, eh? Qualcuno potrebbe gentilmente buttar fuori questo stronzo di brahmin?}
 {140}{merk7}{Sei davvero cosi' stupido? Credi che io possa assumere il primo venuto come se fosse niente? Se vuoi lavorare per me, devi dimostrare di esser buono a qualcosa.}
 {141}{}{Che ne diresti se sparassi a Lenny? Se l'e' cercata.}
 {142}{}{Dimostrarlo... come?}
 {143}{}{Conosci qualcuno cui potrebbe interessare del Jet, forse?}
 {144}{}{Ascolta, io sono}
-{145}{}{Ma certo. Come se avessi davvero bisogno di dimostrati qualcosa. Scordatelo, perdente.}
+{145}{}{Ma certo. Come se avessi davvero bisogno di dimostrarti qualcosa. Scordatelo, perdente.}
 {146}{merk8}{E' stato quel dannato Doofus, vero? Quel tossico ha il vizio di parlare troppo... Ascolta: fallo fuori per me -- consideralo un "favore" -- e poi potremo parlare.}
 {147}{}{D'accordo.}
 {148}{}{Whoa - non ho tutto questo sangue freddo!}
-{149}{merk9}{E adesso ti dira' che sei stato un coglione. Ragazzi...}
+{149}{merk9}{E tutti diranno che sei stato un coglione. Ragazzi-}
 {150}{merk10}{Interessante. E chi sarebbe questo uccellino?}
 {151}{}{Non raccontarmi stronzate, grassone. Se non riavro' subito cio' che mi appartiene, qualcuno dovra' andarti a comprare un vestito per il tuo funerale.}
 {152}{}{Carino... Vuoi rispondere alla mia domanda, o no?}
@@ -56,11 +56,11 @@
 {155}{}{Mettiamo che ad una persona manchino alcuni oggetti. Puo' questa persona sperare di ricomprarseli ad un prezzo "onesto"?}
 {156}{}{Rivoglio indietro la mia roba, grassone!}
 {157}{}{E se mi rivolgessi alla legge?}
-{158}{merk12}{Questa conversazione mi ha stancato. Ragazzi - prendetevi cura del mio ospite.}
+{158}{merk12}{Questa conversazione mi ha stancato. Ragazzi - prendetevi cura del nostro ospite.}
 {159}{merk13}{Non credo che a Lenny piacerebbe.}
 {160}{}{Probabilmente no, ma non lo stavo chiedendo a lui.}
 {161}{}{Fa' come vuoi.}
-{162}{}{Vero. E' stato tutto un po' troppo tranquillo, ultimamente. E' ora di un bell'uno contro uno nello scantinato. Forza Lenny, voglio vederti uccidere questo}
+{162}{}{Vero. E' stato tutto un po' troppo tranquillo, ultimamente. E' ora di un bell'uno contro uno nello scantinato. Forza Lenny, voglio vederti uccidere}
 {163}{merk14}{Mettiamo che io abbia alcuni problemi da risolvere...}
 {164}{}{Ovvero?}
 {165}{merk15}{Jet? Mi stai proponendo qualcosa...?}
@@ -70,10 +70,10 @@
 {169}{}{D'accordo.}
 {170}{}{No, non posso fare questo ad un amico.}
 {171}{merk17}{Sembra proprio che possiamo parlare di affari, amico. Ecco la mia proposta: in citta' c'e' uno scienziato mezzo matto, il Dr. Henry. E' in possesso di documenti che vorrei avere per me. Ti daro' 1000$ per quelle carte. Oh, e non voglio che accada nulla al dottor Henry. Mi serve vivo. Ti interessa? }
-{172}{}{Lo faro'.}
+{172}{}{Ci penso io.}
 {173}{}{No, non e' nel mio stile.}
 {174}{merk18}{La conoscenza costa. Sono stato abbastanza chiaro?}
-{175}{merk19}{"La conoscenza non ha prezzo".}
+{175}{merk19}{"Il prezzo della sapienza e' superiore a quello delle perle."}
 {176}{}{Ecco 50$.}
 {177}{}{Scordatelo.}
 {178}{merk20}{Oh, sei tu quella persona.}
@@ -85,17 +85,17 @@
 {184}{}{Non pigliarmi per il culo!}
 {185}{merk24}{Per una persona simile dovrebbe essere possibile.}
 {186}{merk25}{Ora ti consiglio di andare.}
-{187}{merk26}{Accomodati: chiama pure la polizia. Naturalmente immagino che tu abbia delle prove per sostenere le tua accusa infamante.}
+{187}{merk26}{Accomodati: chiama pure la polizia. Naturalmente immagino che tu abbia delle prove per sostenere la tua accusa infamante.}
 {188}{}{Si', certo.}
-{189}{}{Nulla.}
+{189}{}{Lascia perdere.}
 {190}{merk27}{Ad esempio, in citta' ci sarebbe una dannata Hubologista che mi ha fatto perdere la pazienza. Una volta che questo prurito sara' stato eliminato, torna qui a parlare con me.}
-{191}{}{Consideralo fatto. Ho qui il grattaschiena adatto per lei, ma... cos'e' un Hubologista e dove posso trovarlo?}
+{191}{}{Consideralo fatto. Ho qui il grattaschiena adatto per lei, ma... cos'e' un Hubologista e dove posso trovarla?}
 {192}{}{Come osi parlare male della vera fede?!}
-{193}{}{Mi dispiace, ma non voglio essere coinvolto in guerre religiose.}
+{193}{}{Mi dispiace, ma non mi immischio in guerre religiose.}
 {194}{merk28}{Beh, io sono un uomo erudito. Qual e' la tua domanda?}
 {195}{merk29}{Chiedi pure.}
 {196}{}{Sto cercando il Vault 13.}
-{197}{}{Ever heard of a GECK?}
+{197}{}{Hai mai sentito parlare del GECK?}
 {198}{}{Che cosa mi puoi dire di un gruppo chiamato "I Ranger"?}
 {199}{}{Che cosa mi sai dire di un tipo di nome Westin?}
 {200}{}{Sto cercando delle informazioni a proposito del Vicepresidente Carlson.}
@@ -120,7 +120,7 @@
 {219}{}{Oh, beh, immagino che non riusciro' mai a incontrarlo... anch'io ho sentito molto parlare di lui.}
 {220}{}{E' tutto quello che mi serviva sapere.}
 {221}{merk36}{E' tutto?}
-{222}{}{No, I've got some more questions.}
+{222}{}{No, ho delle altre domande da farti.}
 {223}{}{Si', per il momento e' tutto.}
 {224}{merk37}{Ehi, io ci ho provato. Il Vault 13 e' praticamente una religione, da queste parti. Hanno persino eretto una statua in onore di un tale, un imbecille che *pare* provenisse da quel luogo. E' tutto quel che so.}
 {225}{merk38}{Ti ho venduto una mappa. Prova ad usare quella.}
@@ -134,7 +134,7 @@
 {233}{merk42}{Una situazione davvero sconveniente. Ragazzi, uccidetelo e recuperate queste prove.}
 {234}{merk43}{I tuoi patetici tentativi di intimorirmi sono quasi divertenti, ma adesso ti suggerisco di andartene, prima che io mi stanchi di questo gioco.}
 {235}{merk44}{Ah, ho sentito la novita'. Ti interessa ancora un lavoro?}
-{236}{}{Si', sono stanco di fare lavoretti saltuari. Un lavoro serio mi farebbe comodo.}
+{236}{}{Si', sono stufo di lavorare gratis. Un lavoro serio mi farebbe comodo.}
 {237}{}{No.}
 {238}{merk45}{Che cosa diavolo ci fai nella mia proprieta'?}
 {239}{}{Prima ho perso il controllo. Non succedera' piu'. Voglio solo un po' del tuo tempo.}
@@ -143,25 +143,25 @@
 {242}{merk47}{E allora cosa ci fai qui, idiota testa di cazzo? Se vuoi convincermi, fa' quello che devi!}
 {243}{merk48}{Non ti parlero' finche' non avrai portato a termine il lavoro!}
 {244}{merk49}{Mi deludi. E di solito le cose che mi deludono io le elimino. Tuttavia, nel tuo caso posso permettermi di essere generoso. Tu vattene senza fare storie e non tornare piu', e io dimentichero' tutta questa storia.}
-{245}{merk50}{Allora, hai risolto quella faccenducola con il dr. Henry?}
+{245}{merk50}{Allora, hai risolto quella faccenducola con il Dr. Henry?}
 {246}{}{Si', ho qui i documenti che volevi.}
 {247}{}{No.}
 {248}{merk51}{Giornate come questa mi rendono davvero felice. Bene, vediamo di concludere il nostro accordo.}
 {249}{merk52}{Mi e' stato riferito che il geniale dottore e' spirato durante la tua visita. Cio' va contro gli ordini che ti avevo impartito. Per rifarmi delle future perdite credo sia necessario che io riceva un indennizzo.}
-{250}{}{Senti, ti daro' 500 bigliettoni e poi potremo dimenticare l'intera faccenda, okay?}
+{250}{}{Guarda, ti do 500 bigliettoni e lasciamo perdere tutta la faccenda.}
 {251}{}{Fottiti.}
-{252}{merk53}{Bene, buona fortuna. Non vedo altra ragione perche' noi si parli ancora.}
+{252}{merk53}{Bene, buona fortuna. Non vedo perche' dovremmo parlarci ancora.}
 {253}{}{A me sta bene.}
 {254}{merk54}{D'accordo - ma solo perche' tu mi piaci. Ti suggerisco di non farti rivedere tanto presto, da queste parti.}
 {255}{merk55}{Credo che ti uccidero', mi riprendero' i miei soldi e andro' a farmi dare una ricompensa. Dopotutto, essere un buon cittadino significa questo.}
 {256}{merk83}{Ancora tu! MUORI!}
 {257}{merk84}{Mi pareva di averti detto di non venire piu' a disturbarmi.}
 {258}{}{ e sono uno con le palle. Prova a chiedere in giro.}
-{259}{}{ tipo.}
-{260}{}{ tipa.}
+{259}{}{ questo tipo.}
+{260}{}{ questa tipa.}
 {261}{merk56}{Un'Hubologista e' una fanatica religiosa schizzata. La puoi trovare nella chiesa che c'e' in citta'.}
 {262}{}{Sto andando.}
-{263}{merk57}{Non parlero' con te finche' non avrai portato a termine il lavoro! Mi servono quei documenti dal laboratorio del dr. Henry, subito.}
+{263}{merk57}{Non parlero' con te finche' non avrai portato a termine il lavoro! Mi servono quei documenti dal laboratorio del Dr. Henry, subito.}
 {264}{}{No, ma mi servono delle informazioni.}
 {265}{merk85}{So che la morte di Lenny non e' stata un incidente, bastardo.}
 {266}{}{Ehi, quella mappa era fasulla.}
@@ -169,7 +169,10 @@
 {268}{merk58}{Come ti ho gia' detto, mi dispiace che non ti sia servita.}
 {269}{}{Beh, che ne diresti di ingoiare questo proiettile, per il disturbo?}
 {270}{}{Hmmphf.}
-{271}{}{Ti sei "preso cura" dell'Hubologista per Merk.}
+{271}{}{Hai "sistemato" l'Hubologista per Merk.}
 {272}{}{Hai recuperato i documenti del Dr. Henry.}
-{300}{merk86}{Where the hell do you think you are going?! Try that again and I'll kick your ass.}
-{301}{merk87}{I warned you!}
+{300}{merk86}{Dove diavolo credi di andare?! Riprovaci e ti rompo il culo.}
+{301}{merk87}{Ti avevo avvertito!}
+
+{2200}{merk59}{Vero. E' stato tutto un po' troppo tranquillo, ultimamente. E' ora di un bell'uno contro uno nello scantinato. Forza Lenny, voglio vederti uccidere questo tipo.}
+{2201}{merk60}{Vero. E' stato tutto un po' troppo tranquillo, ultimamente. E' ora di un bell'uno contro uno nello scantinato. Forza Lenny, voglio vederti uccidere questa tipa.}

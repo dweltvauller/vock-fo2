@@ -14,14 +14,14 @@
 {306}{}{Viszlát!}
 {307}{}{I am in need of some specific information.}
 {308}{paul6}{Ûgymint?}
-{400}{}{Yes, we have. Too many, in my opinion. I can't express to you the tedium of having to back up all these files
+{400}{paul7}{Yes, we have. Too many, in my opinion. I can't express to you the tedium of having to back up all these files
  each and every day. There's just so much information to preserve, but, of course, it must be done.}
 {401}{}{Of course. Anyway, I have some other questions.}
 {402}{paul8}{We are an independent community. Anyone is welcome as long as they behave themselves.}
 {403}{}{Oké.}
 {404}{paul9}{The Abbot is a good spiritual leader, but he's been a little cranky since we lost Brother Thomas to the beast.}
 {405}{}{What kind of beast?}
-{406}{}{I haven't seen it, personally--there's nothing in the world that could get me to go down there and explore those
+{406}{paul10}{I haven't seen it, personally--there's nothing in the world that could get me to go down there and explore those
  caverns--but if I had to guess, I'd say it's probably just some overgrown radscorpion.}
 {407}{}{If you haven't seen it, then what makes you think it's a radscorpion?}
 {408}{paul11}{Because I've heard sounds echoing up from the caves--the sounds of snapping claws and skittering legs.}
@@ -30,7 +30,7 @@
 {411}{}{Wow, thanks a lot!}
 {412}{paul13}{I don't know anything about Vault 13, but there is Vault City down south. Maybe they have the info you need.}
 {413}{}{Kösz.}
-{414}{}{That computer near me should have the information you seek, but you'd need an access card to use it.
+{414}{paul14}{That computer near me should have the information you seek, but you'd need an access card to use it.
  We're very selective with who we give access to, but if you speak to the Abbot, perhaps he'll grant you permission.}
 {415}{}{Oké, köszönöm.}
 {420}{}{I'm guessing you've read a lot of books in your time. So I'm curious, what's the most fascinating thing you could tell me?}
@@ -42,7 +42,7 @@
 {426}{}{Any time. Well, see you around.}
 {430}{}{I found some information about Botany that might interest you.}
 {431}{paul20}{Really?! That's great. Please, do tell immediately.}
-{432}{}{Fascinating! I shall take this holodisk and add it to the computer database immediately. I appreciate you
+{432}{paul21}{Fascinating! I shall take this holodisk and add it to the computer database immediately. I appreciate you
  taking the time to find this for me. Thank you for collecting this for me.}
 {433}{}{Well you see... Understanding habitat destruction and species extinction is dependent on an accurate and complete catalog of plant systematics and taxonomy. And then this means that...}
 {434}{}{Any time. I have some other questions though.}
@@ -60,7 +60,7 @@
 {4210}{}{Uh, no, I can't say I knew that. That's... interesting.}
 {4211}{paul16}{And did you know a cucumber is 96% water?}
 {4212}{}{Wow, 96%, huh? Fascinating. But, um, what's a cucumber?}
-{4213}{}{I've never seen one, but I've read about them. [He looks around nervously and lowers his voice.] I know we're
+{4213}{paul17}{I've never seen one, but I've read about them. [He looks around nervously and lowers his voice.] I know we're
  not supposed to actually study these books, but when I was transcribing a book on botany, I just couldn't help but get
  sucked into it. The world of plants is simply captivating. Perhaps, if, during your travels, you happen upon some botany
  information, you could bring it to me? I'd be most grateful. Of course, it'd have to be our secret.}

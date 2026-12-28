@@ -18,7 +18,7 @@
 {117}{}{Chci jen vìdìt, kdo jsi a co se tady dìje.}
 {118}{chrsy5}{Opravdu? Skvìlé! Tak jdeme.}
 {119}{}{Dobøe.}
-{120}{}{V krátkosti, jmenuju se Chrissy a jsem ze Squatu. Byla jsem minulý týden venku na prùzkumu a našla jsem tu nìjaký vchod.
+{120}{chrsy6}{V krátkosti, jmenuju se Chrissy a jsem ze Squatu. Byla jsem minulý týden venku na prùzkumu a našla jsem tu nìjaký vchod.
  Myslela jsem si, že by to mohl být tøeba starý opuštìný dùl nebo tak nìco. Rozhodla jsem se to zjistit.
  No a není to dùl, je to tajný vstup do Vaultu 15. Vault používá banda nájezdníkù jako svoji základnu.
  Øíkají si Khanové. Chytili mì, když jsem èmuchala kolem a jejich vùdce, Darion, mì tady zamknul.}

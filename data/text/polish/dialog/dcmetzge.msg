@@ -2,7 +2,7 @@
 {101}{}{Widzisz Metzgera, handlarza niewolnikami.}
 {150}{}{Metzger jest g³ow¹ gildii ³owców niewolników.}
 {200}{metzg1}{Zap³acisz mi za to.}
-{210}{}{Czego tu kurwa szukasz? To jest gildia £owców Niewolników, a nie 
+{210}{metzg2}{Czego tu kurwa szukasz? To jest gildia £owców Niewolników, a nie 
 przytu³ek dla jebanych æpunów.}
 {211}{metzg3}{Czego tu szukasz, paskudna suko? Tu jest gildia £owców, a nie pieprzony burdel.}
 {212}{metzg4}{Czego tu szukasz, cholerna suko? Tu jest gildia £owców, a nie jakiœ pieprzony burdel.}
@@ -231,7 +231,7 @@ przytu³ek dla jebanych æpunów.}
 {911}{}{S³uchaj, to mo¿e nie codzienna proœba, ale lubiê œwie¿y towar. Czy jest szansa zobaczyæ niewolników w twoim drugim obozie? Oczywiœcie, zap³acê ekstra.}
 {912}{}{Dobra, jeszcze tu zajrzê.}
 {913}{metzg104}{Œwietnie, ale nastêpnym razem zrób mi przys³ugê i nie marnuj mojego czasu o ile nie masz interesu do omówienia.}
-{914}{}{P³acisz ekstra, co? Wreszcie mówisz moim jêzykiem. Zwykle za³atwiamy sprzeda¿ tutaj, ale myœlê, ¿e mo¿emy zrobiæ wyj¹tek, o ile mówisz powa¿nie. Mogê ci powiedzieæ jak tam trafiæ, 
+{914}{metzg105}{P³acisz ekstra, co? Wreszcie mówisz moim jêzykiem. Zwykle za³atwiamy sprzeda¿ tutaj, ale myœlê, ¿e mo¿emy zrobiæ wyj¹tek, o ile mówisz powa¿nie. Mogê ci powiedzieæ jak tam trafiæ, 
  ale lepiej to kurwa zachowaj dla siebie. Przysiêgam, jeœli oka¿esz siê szpiegiem zasranych Stra¿ników, dorwê ciê i obedrê ze skóry. [S³uchasz jego wskazówek i zaznaczasz po³o¿enie 
  Obozu £owców Niewolników na mapie w Pip-Boju.]}
 {915}{}{Mam to. Pozwól, ¿e jeszcze ciê o coœ zapytam.}

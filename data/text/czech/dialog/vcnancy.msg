@@ -196,3 +196,6 @@
 {295}{}{Podaøilo se ti pøesvìdèit Phyllis, aby se podívala za brány Vault City.}
 {296}{}{Rychle zjišuješ, e je Phyllis nezajímavá a sobecká. Rozhodneš se, e u nikdy nebudeš randit s nìkım, jako je ona.}
 {297}{}{Kdy u mluvíme o osmdesát... eh, o starıch lidech, všiml jsem si, e ve Vault City nejsou ádné dìti.}
+
+{298}{phl43}{Aha! Tak vítejte ve Vault City, Kapitáne. Nestává se pøíliš èasto, abychom tu vidìli nìkoho nového. Jmenuju se Phyllis. Jak se jmenuješ ty?}
+{299}{phl44}{No, tak vítej ve Vault City, Obèane. Nestává se pøíliš èasto, abychom tu vidìli nìkoho nového. Jmenuju se Phyllis. Jak se jmenuješ ty?}

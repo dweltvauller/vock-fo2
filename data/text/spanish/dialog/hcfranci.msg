@@ -57,7 +57,7 @@
 {155}{}{Sí, cuéntame más.}
 {156}{}{No, en realidad no.}
 {157}{}{Francamente, creo que los mutantes sois escoria y que esos humanos son traidores al trabajar contigo.}
-{158}{}{A veces me preocupa la gente de aquí... para algunos es demasiado duro superar su
+{158}{franc24}{A veces me preocupa la gente de aquí... para algunos es demasiado duro superar su
  miedo. Se dice que va a irrumpir una buena tormenta de mierda... aunque podría no ser más que un rumor.}
 {159}{}{Gracias. Adiós.}
 {160}{franc25}{De acuerdo. Bueno, si necesitas más información, ya sabes dónde encontrarme.}
@@ -68,7 +68,7 @@
 {202}{}{Gracias. Adiós.}
 {203}{}{[MÁS]}
 {204}{}{Desde luego. Gracias. Adiós.}
-{300}{}{Colega, no creo que supieras cómo usar lo que tengo para ofrecer. Vuelve cuando hayas
+{300}{franc27}{Colega, no creo que supieras cómo usar lo que tengo para ofrecer. Vuelve cuando hayas
  ganado algo más de experiencia.}
 {301}{}{Ves a un supermutante realmente fornido. Viste con cuero negro, y el aburrimiento está escrito
  en su cara. Parece tener un enorme guante de alguna clase sobresaliendo de su bolsa.}
@@ -103,18 +103,18 @@
 {531}{}{¡Así se hace, Francis!}
 {532}{}{¡Ostras! ¡Nunca había visto pasar eso!}
 {599}{}{Encontré una nota en los túneles con los nombres de Francis y Zaius escritos. Parece que habéis estado cometiendo algunos delitos.}
-{600}{}{Maldita sea. Zaius volvió a dejar la nota tirada, ¿eh? Bien, humano, déjame decirte esto:
+{600}{franc28}{Maldita sea. Zaius volvió a dejar la nota tirada, ¿eh? Bien, humano, déjame decirte esto:
  yo sabía que hay personas intentando matar a los mutantes en esta ciudad, y sabía que Marcus sólo los
  arrestaría con pruebas. Sólo quería que eso sucediera con el menor derramamiento de sangre posible.}
 {601}{}{Así que mataste inocentes, ¿eh?}
 {602}{}{Desde luego. ¿Y qué te propones hacer al respecto?}
-{603}{}{¿Inocentes? ¡Ja! ¡Las personas que maté estaban intentando MATARME! Sólo les devolví el favor
+{603}{franc29}{¿Inocentes? ¡Ja! ¡Las personas que maté estaban intentando MATARME! Sólo les devolví el favor
  para asegurarme de que sus muertes sirvieran a otro propósito... uno que podría promover la causa de la paz.}
 {604}{}{Pero de esta forma sigues siendo nada más que un criminal y un asesino... y sólo
  tengo tu palabra de que hay una conspiración.}
 {605}{}{Lo único que promoverá la causa de la paz es que todos los asesinos mueran.
  Y yo voy a hacer mi parte acabando contigo.}
-{606}{}{Si has hablado con algunas de las personas de la ciudad acerca de su odio a los mutantes,
+{606}{franc30}{Si has hablado con algunas de las personas de la ciudad acerca de su odio a los mutantes,
  habrás oído hablar de la conspiración. Sé que dos errores no suman un acierto, pero lo denomino autodefensa.
  Hice algo mal, y lo admito. No puedo permanecer aquí. Iré a buscar una forma de expiar mis acciones...
  ¿Eso satisfacería tu sentido de la justicia?}
@@ -123,3 +123,16 @@
 {700}{}{Has vencido a Francis en una competición de pulso.}
 {701}{}{Has hecho frente a Francis por la nota a Zaius.}
 {800}{}{(Mirando al enorme mutante, comprendes que no habrías tenido una sola oportunidad. Es hora de irse mientras aún mantienes tu dignidad.)}
+
+{1400}{}{¡Urrggghh!}
+{1401}{}{¡Arrrrr!}
+{1402}{}{Aiiigggggg.}
+{1403}{}{Rnnrnrnrnnrrr.}
+{1404}{}{Hagggahhhaaaggga.}
+{1405}{}{Hominahominahomina.}
+{1406}{}{Eeeeeccchhhh.}
+{1407}{}{¡Grrr!}
+{1408}{}{¡-Gemido-!}
+{1409}{}{¡Ay!}
+{1410}{}{¡Ow! ¡Mi brazo!}
+{1411}{}{¡Ja ja! ¡Te tengo!}

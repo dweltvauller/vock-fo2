@@ -14,7 +14,7 @@
 {163}{}{Proprio qui, baby.}
 {164}{}{Quanto, sorella?}
 {165}{}{Um, devo andare. Ciao.}
-{166}{}{Whee!}
+{166}{}{Evviva!}
 {167}{shela4}{Mi piacciono grossi e stupidi.}
 {168}{}{Son proprio io!}
 {169}{}{Yay!}
@@ -36,32 +36,32 @@
 {186}{shela8}{Sei stato incredibile!}
 {187}{}{Come sempre, baby.}
 {188}{}{Vabbe'.}
-{189}{}{Anche tu lo sei stata.}
+{189}{}{Anche tu.}
 {190}{}{Me commestibile!}
 {191}{shela9}{Sei stato grande!}
 {192}{}{Grazie. Anche tu.}
 {193}{}{Hmm.}
-{194}{}{Yeah.}
+{194}{}{Gia'.}
 {195}{}{Grande!}
 {196}{shela10}{OK, abbiamo finito. Ciao.}
-{197}{}{That's it?}
-{198}{}{OK. Ciao.}
+{197}{}{Tutto qui?}
+{198}{}{OK. Ciao}
 {199}{}{E' stato bello.}
-{200}{}{Bye bye.}
+{200}{}{Ciao ciao.}
 {201}{shela11}{Non mi pagano abbastanza.}
 {202}{}{Non che tu li valga, quei soldi.}
 {203}{}{Mi mancherai.}
-{204}{}{Addio.}
+{204}{}{Ciao.}
 {205}{}{Ti sei perso?}
 {206}{shela12}{Torna quando vuoi.}
-{207}{}{OK. ciao.}
-{208}{}{Yeah, certo.}
+{207}{}{OK. Ciao.}
+{208}{}{Si', certo.}
 {209}{}{Whoo!}
 {210}{shela13}{Ci vediamo.}
-{211}{}{Addio.}
-{212}{}{Bye bye.}
-{213}{shela14}{Una 'seduta' ti costera' }
-{214}{}{$. Pagamento anticipato.}
+{211}{}{Ciao.}
+{212}{}{Ciao ciao.}
+{213}{shela14}{Ti costera' }
+{214}{}{$ per una prestazione. Paga prima.}
 {215}{shela17}{Seguimi.}
 {216}{shela18}{Sto aspettando.}
 {217}{shela19}{Non staro' qui in questa stanza gelida per tutto il giorno.}

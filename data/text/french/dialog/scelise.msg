@@ -85,11 +85,11 @@
 {201}{}{Avant que je m'en aille, j'ai des informations qui peuvent t'intéresser.}
 {202}{elise33}{Oui, qu'est-ce que c'est ?}
 {203}{}{J'ai été averti de l'emplacement d'un grand camp d'esclaves au Nord-Ouest, le repaire. C'est l'une des possessions principales de Metzger.}
-{204}{}{En es-tu sur ? Bien, il doit être détruit immédiatement. Nos hommes ont essayé de trouver de tels endroits dans tout le Nord, mais en vain. La destruction de ce camp horrible est cruciale à notre succès dans le combat contre l'esclavage. Mais, à quel point est-elle gardée ? Et où ?}
+{204}{elise34}{En es-tu sur ? Bien, il doit être détruit immédiatement. Nos hommes ont essayé de trouver de tels endroits dans tout le Nord, mais en vain. La destruction de ce camp horrible est cruciale à notre succès dans le combat contre l'esclavage. Mais, à quel point est-elle gardée ? Et où ?}
 {205}{}{Détends-toi. J'ai déjà pris soin de tout. Le camp d'esclave a été détruit.}
 {206}{}{Il y a presque une douzaine d'hommes qui gardent ce camp.}
 {207}{}{Je ne suis pas certain de leur nombre. Je n'y suis pas encore allé.}
-{208}{}{C'est fait ? Excellent. Cela affectera beaucoup les esclavagistes. Nous sommes tes débiteurs.}
+{208}{elise35}{C'est fait ? Excellent. Cela affectera beaucoup les esclavagistes. Nous sommes tes débiteurs.}
 {209}{}{En tant que Ranger, tes remerciements sont tout ce que je recherche. Prends soin de toi.}
 {210}{}{Si tu es si contente de mon boulot, Que dirais tu de me donner une petite récompense ?}
 {211}{elise36}{Nous devons les attaquer immédiatement. Serais-tu disposé à nous aider dans cette bataille ?}

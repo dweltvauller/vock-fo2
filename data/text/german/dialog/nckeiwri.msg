@@ -77,3 +77,8 @@
 {1220}{}{. Was ist los?}
 {1252}{}{. Wirst du auch gut behandelt? Kann ich was für dich tun?}
 {1253}{}{. Wir stehen in deiner Schuld und die Wrights bezahlen ihre Schulden immer. Was kann ich für dich tun?}
+
+{1350}{keith3}{Hey. Was ist los?}
+{1352}{keith9}{Danke, dass du herausgefunden hast, wer Richard umgebracht hat. Wir stehen in deiner Schuld und die Wrights bezahlen ihre Schulden immer. Was kann ich für dich tun?}
+{1355}{keith18}{Nee...wir stellen niemanden ein wie die anderen Familien, jedenfalls nicht im Moment. Hau lieber ab.}
+{1356}{keith19}{Nee...wir handeln nicht mit solchem Abschaum von Sklavenhändlern wie die anderen Familien. Hau lieber ab.}

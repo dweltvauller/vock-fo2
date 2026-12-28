@@ -227,7 +227,7 @@
 {901}{}{Eh, lo siento. Entonces déjame preguntarte otra cosa.}
 {902}{}{Bien. Creo que iré entonces.}
 {903}{}{En realidad, creo que voy a malgastar-*te* y toda tu maldita operación enferma.}
-{910}{}{Esto es todo lo que tengo, selectivo de mierda, pero siempre recibo nuevos productos de mi otro campamento de esclavos.
+{910}{metzg103}{Esto es todo lo que tengo, selectivo de mierda, pero siempre recibo nuevos productos de mi otro campamento de esclavos.
 Tal vez si vuelves más tarde, tendré algo que te haga gracia, pero en su mayoría son tribus ignorantes que se ven jodidamente igual, entonces si eso no es lo tuyo, tal vez no seas afortunado.}
 {911}{}{Mira, esta podría ser una solicitud inusual, pero realmente me gustaría obtener las primeras impresiones sobre cualquier mercancía nueva que hayas obtenido. Hay posibilidad de ir a ver la mercancía en tu otro campamento? Por supuesto, estaría dispuesto a pagar un precio superior.}
 {912}{}{Está bien. Volveré más tarde entonces.}

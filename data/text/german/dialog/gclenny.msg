@@ -4,7 +4,7 @@
 {110}{lenny1}{Hallo. Ich heiße Lenny. W-was kann ich für d-dich tun?}
 {111}{lenny2}{Hallo. W-was kann ich für dich t-tun?}
 {112}{lenny3}{Ich hab gehört, du bist ein Nachkomme des Vaultbewohners. Weißt du, ich hab den Vaultbewohner einmal getroffen.}
-{113}{}{Hallo. I-ich komme g-gar nicht drüber hin-hinweg, wie ähnlich d-du dem Vaultbewohner siehst. Wa-was kann ich f-für dich tun?}
+{113}{lenny4}{Hallo. I-ich komme g-gar nicht drüber hin-hinweg, wie ähnlich d-du dem Vaultbewohner siehst. Wa-was kann ich f-für dich tun?}
 {114}{}{Grenny? Heeo.}
 {115}{}{Was machst du hier?}
 {116}{}{Ich bin verletzt. Kannst du mir helfen?}
@@ -21,7 +21,7 @@
 {140}{lenny65}{D-du s-solltest nach H-hause gehn.}
 {141}{lenny66}{Ich h-hab k-keine Zeit für dich.}
 {142}{lenny67}{Sch-schuu! Geh weg!}
-{150}{}{Ein G-garden-Eden-C-creation-Kit? Ich hab gehört, dass Vault City so was hatte. Das ist aber das einzige, von dem ich gehört hab.}
+{150}{lenny7}{Ein G-garden-Eden-C-creation-Kit? Ich hab gehört, dass Vault City so was hatte. Das ist aber das einzige, von dem ich gehört hab.}
 {151}{}{Ich bin verletzt. Kannst du mir helfen?}
 {152}{}{Einer meiner Freunde ist verletzt. Kannst du ihm helfen?}
 {153}{}{Also, mein Vorfahre, der Vaultbewohner, sagte, dass uns Vault 13 was schuldet. Ich muss die Vault finden.}
@@ -45,7 +45,7 @@
 {183}{}{Danke, Lenny. Ich hab noch 'ne Frage.}
 {184}{}{Danke, Lenny. Tschüss.}
 {185}{lenny13}{Dein F-freund ist verletzt. Ich könnt ihn f-für $30 heilen. Das Geld b-brauch ich für M-medikamente.}
-{186}{}{Was ist denn mit euch p-passiert? S-sieht a-aus, als könntet ihr wirklich 'n-n A-arzt vertragen. F-für $60 heile ich euch alle auf einmal.}
+{186}{lenny14}{Was ist denn mit euch p-passiert? S-sieht a-aus, als könntet ihr wirklich 'n-n A-arzt vertragen. F-für $60 heile ich euch alle auf einmal.}
 {187}{lenny15}{Dein F-freund scheint ganz OK zu sein.}
 {190}{lenny16}{Äh, ich h'hab den V'Vaultbewohner nie k'kennengerlernt. Aber ich hab ihn einmal g'gesehn.}
 {191}{}{Du hast den Vaultbewohner gesehen? Wo?}
@@ -53,7 +53,7 @@
 {200}{lenny17}{V-vor dem K-krieg war ich Arzt.}
 {201}{}{Vor dem Krieg? Das muss ja 160 Jahre her sein.}
 {202}{}{Das erklärt einiges. Danke. Tschüss.}
-{210}{}{Das stimmt. A-aber die R-radioaktive Strahlung scheint uns Ghuls ein längeres Leben zu geben. Aber a-alles andere ist vernichtet.}
+{210}{lenny18}{Das stimmt. A-aber die R-radioaktive Strahlung scheint uns Ghuls ein längeres Leben zu geben. Aber a-alles andere ist vernichtet.}
 {211}{}{Vernichtet?}
 {212}{}{Alles hat seine guten und schlechten Seiten. Tschüss.}
 {220}{lenny19}{J-ja. W-wir sehn aus w-wie verdammte M-missgeburten. Wir h-haben k-keine Haut, zum Teufel.}
@@ -62,33 +62,33 @@
 {230}{lenny20}{D-das kannst du laut sagen. Ich würd all d-diese Jahre g-geben, um wieder ein n-normaler Mensch z-zu sein.}
 {231}{}{Da besteht nicht viel Hoffnung, denk ich.}
 {232}{}{Das glaub ich. Tschüss.}
-{240}{}{Wenn diese I-idioten in Vault City ihre M-medizintechnologie mit uns teilen w-würden, k-könnten wir bestimmt die überschüssige R-radioaktivität b-beseitigen und w-wir könnten geheilt werden.}
+{240}{lenny21}{Wenn diese I-idioten in Vault City ihre M-medizintechnologie mit uns teilen w-würden, k-könnten wir bestimmt die überschüssige R-radioaktivität b-beseitigen und w-wir könnten geheilt werden.}
 {241}{}{Sie wollen euch nicht helfen?}
 {242}{}{Also weißt du, das reicht mir jetzt. Mach's gut.}
-{250}{}{D-du warst in Vault City? D-dann sag mir, f-für wie wahrscheinlich d-du's hältst, von diesen Bastarden Hilfe zu bekommen. G-genausogut kann ein P-papierhund eine Asbestkatze durch die Hölle jagen.}
+{250}{lenny22}{D-du warst in Vault City? D-dann sag mir, f-für wie wahrscheinlich d-du's hältst, von diesen Bastarden Hilfe zu bekommen. G-genausogut kann ein P-papierhund eine Asbestkatze durch die Hölle jagen.}
 {251}{}{Tut mir leid, das hören zu müssen, aber ich glaub, du hast recht. Ich hab noch 'ne Frage.}
 {252}{}{Tut mir leid, das zu hören. Tschüss.}
-{260}{}{N-nein. D-das Leben ist zu kurz - he, he - naja, z-zumindest für die m-meisten Leute -, um vor diesen kleinen Dingen Angst zu haben. Weißt du was? Das ist alles Kleinkram. Das k-kostet nichts.}
+{260}{lenny23}{N-nein. D-das Leben ist zu kurz - he, he - naja, z-zumindest für die m-meisten Leute -, um vor diesen kleinen Dingen Angst zu haben. Weißt du was? Das ist alles Kleinkram. Das k-kostet nichts.}
 {261}{}{Danke Lenny.}
-{270}{}{Es i-ist lange her. Der Ort h-hieß N-nekropolis. V-viele von uns Ghuls haben d-dort gelebt. Eines Tages habe ich jemanden durch die Stadt rennen sehen.}
+{270}{lenny24}{Es i-ist lange her. Der Ort h-hieß N-nekropolis. V-viele von uns Ghuls haben d-dort gelebt. Eines Tages habe ich jemanden durch die Stadt rennen sehen.}
 {271}{}{Rennen?}
 {272}{}{Ich glaub, ich hab genug von deinen verschwommenen Erinnerungen. Tschüss.}
-{280}{}{Ja, rennen. Weißt du, w-wir Ghuls k-können nicht mehr rennen. Also wusste ich, d-dass es ein Fremder sein muss, als ich ihn sah. Er kam so dicht heran, dass ich ihn b-beinahe anfassen konnte. Ich hätt mich dem V-Vaultbewohner anschließen sollen...}
+{280}{lenny25}{Ja, rennen. Weißt du, w-wir Ghuls k-können nicht mehr rennen. Also wusste ich, d-dass es ein Fremder sein muss, als ich ihn sah. Er kam so dicht heran, dass ich ihn b-beinahe anfassen konnte. Ich hätt mich dem V-Vaultbewohner anschließen sollen...}
 {281}{}{Du wolltest dich meinem Ahnen anschließen?}
 {282}{}{Haha, als ob mein Vorfahr das einer klumpigen Missgeburt wie dir erlaubt hätte. Tschüss.}
 {283}{}{Äh, ich würde schon gern die ganze Geschichte hören, aber ich hab noch einiges zu erledigen. Tschüss.}
 {290}{lenny26}{Ja, ich h-hatte die Chance m-meines Lebens und ich hab sie vertan.}
 {291}{}{Was meinst du damit?}
 {292}{}{Tja, das Leben ist hart. Tschüss.}
-{300}{}{Sp-später hab ich g-gehört, dass der Vaultbewohner unser Wassersystem repariert hat. Der V-Vaultbewohner hat uns gerettet - uns alle. Verstehst du? Es spielte keine Rolle, dass wir Ghuls waren. Dieses eine M-mal hat es keine Rolle gespielt. W-wir waren Menschen, die es wert waren, ge-gerettet zu werden.}
+{300}{lenny27}{Sp-später hab ich g-gehört, dass der Vaultbewohner unser Wassersystem repariert hat. Der V-Vaultbewohner hat uns gerettet - uns alle. Verstehst du? Es spielte keine Rolle, dass wir Ghuls waren. Dieses eine M-mal hat es keine Rolle gespielt. W-wir waren Menschen, die es wert waren, ge-gerettet zu werden.}
 {301}{}{Mein Vorfahr gründete unsere Sippe. Wir gedenken seiner in Ehren.}
 {302}{}{Mir geht es nur darum, meine Sippe zu retten. Der Rest der Welt kann sich selbst verteidigen. Tschüss.}
-{310}{}{Sp-päter hörte ich, dass der Vaultbewohner die Quelle der M-mutantenarmee zerstört hat. Der Vaultb-bewohner hat uns alle gerettet. Menschen und Ghuls... Ich hä-hätte dabei sein können, aber mir f-fehlte der M-mut. Ich hab mir das nie v-verziehen.}
+{310}{lenny28}{Sp-päter hörte ich, dass der Vaultbewohner die Quelle der M-mutantenarmee zerstört hat. Der Vaultb-bewohner hat uns alle gerettet. Menschen und Ghuls... Ich hä-hätte dabei sein können, aber mir f-fehlte der M-mut. Ich hab mir das nie v-verziehen.}
 {311}{}{Ich trete in die Fußstapfen meines Vorfahren. Möchtest du eine zweite Chance? Willst du mitkommen?}
 {312}{}{Ich bin sicher, dass die Arbeit, die du hier unter den Ghuls verrichtest von hohem Wert und großer Bedeutung ist. Es war schön, von meinem Vorfahren zu hören. Ich möcht dich noch was fragen.}
 {313}{}{Viele Leute sind eigentlich tief im Inneren Feiglinge. Das ist nichts, wofür man sich schämen sollte. Du bist nur schwach. Tschüss.}
 {314}{}{Oft ist der rechte Weg nicht zu erkennen. Jedes Leben hat seinen Sinn. Danke, dass du mir von meinem Vorfahren erzählt hast. Tschüss.}
-{320}{}{Ich bin g-glücklicher als ein B-brahminbulle auf einer Weide voller Brahminkühe. I-ich wär sehr stolz, w-wenn ich dich b-begleiten dürfte. Ich b-bin vielleicht alt und k-kann mich nicht m-mehr so schnell bewegen, j-jedenfalls nicht la-lang. Aber ich k-kann dich s-sicher zusam-menflicken, wenn du's n-nötig hast.}
+{320}{lenny29}{Ich bin g-glücklicher als ein B-brahminbulle auf einer Weide voller Brahminkühe. I-ich wär sehr stolz, w-wenn ich dich b-begleiten dürfte. Ich b-bin vielleicht alt und k-kann mich nicht m-mehr so schnell bewegen, j-jedenfalls nicht la-lang. Aber ich k-kann dich s-sicher zusam-menflicken, wenn du's n-nötig hast.}
 {321}{}{Ich freue mich, dass du mich begleiten kannst. Ich bin sicher, deine Heilkräfte werden sehr nützlich sein.}
 {322}{}{Hmm, vielleicht ist das zu beschwerlich für jemanden in deinem Alter. Ich denke, du solltest besser hier bleiben. Tut mir leid. Tschüss.}
 {330}{lenny30}{Ich habe hier was zu tun. Ich k-kann dich nicht begleiten.}
@@ -99,13 +99,13 @@
 {340}{lenny31}{I-ch helfe H-harold, die Stadt zu v-verwalten. D-da ist immer P-papierkram zu erledigen.}
 {341}{}{Und was sagtest du, machst du hier sonst noch?}
 {342}{}{Ich glaube, das ist im Augenblick alles. Wiedersehn.}
-{350}{}{Du hattest n-nicht genug G-geld... aber ich h-hab dir t-trotzdem geholfen. Ich e-ertrag es einfach n-nicht, Leute mit Sch-schmerzen zu sehn.}
+{350}{lenny32}{Du hattest n-nicht genug G-geld... aber ich h-hab dir t-trotzdem geholfen. Ich e-ertrag es einfach n-nicht, Leute mit Sch-schmerzen zu sehn.}
 {351}{}{Ich kann dir gar nicht genug danken, Lenny. Aber ich bräuchte noch ein paar Informationen von dir.}
 {352}{}{Danke, Lenny. Ich schuld dir was. Tschüss.}
 {360}{lenny33}{Hier s-sind so viele L-leute. D-du brauchst m-meine Hilfe n-nicht. V-viel Glück.}
-{370}{}{Ich hätt n-nicht gedacht, dass ich den Tag erlebe, an d-dem ich mich für das w-was du
+{370}{lenny46}{Ich hätt n-nicht gedacht, dass ich den Tag erlebe, an d-dem ich mich für das w-was du
  tust sch-schämen würde. Du bist eine Schande für den Vaultbewohner. Wiedersehn.}
-{371}{}{Weißt d-du, ich d-dacht, es würde Spaß m-machen, m-mit dir herumzureisen, aber du b-bist nur ein gewöhnliches und mürrisches B-Brahmin mit 'nem K-kaktus im Hintern. Und du r-riechst auch nicht viel besser. Tschüss.}
+{371}{lenny34}{Weißt d-du, ich d-dacht, es würde Spaß m-machen, m-mit dir herumzureisen, aber du b-bist nur ein gewöhnliches und mürrisches B-Brahmin mit 'nem K-kaktus im Hintern. Und du r-riechst auch nicht viel besser. Tschüss.}
 {372}{}{Schade, dass du gehst, Lenny.}
 {373}{}{Du wirst damit nicht fertig, wie? Du solltest deinen halb verrotteten Kadaver hier schleunigst weg bewegen, bevor ich mir überlege, ob es mir eine Kugel wert ist, dir das Licht auszuknipsen.}
 {374}{}{Rülps Jaja, wie auch immer, ich denke, du hast anderes zu tun, zum Beispiel deine Zeit an Erinnerungen zu verschwenden, wie es war, eine Haut zu haben, die nicht so aussieht, wie die eines drei Monate alten Verkehrstoten im Juli. Verschwinde hier, du verdammte Missgeburt.}
@@ -188,13 +188,13 @@
 {1200}{lenny37}{Ich bin l-leicht verletzt, aber ich k-kann weiter machen.}
 {1300}{lenny38}{Das ist eine gute Idee. Ich h-hab mich schon g-gefragt, wann wir d-dafür anhalten. Mi-mir tut j-jedenfalls a-alles weh.}
 {1400}{lenny39}{Ich b-brauche Heilung, oder ich st-terbe.}
-{1500}{}{Oh, OK. Ich w-warte hier, bis du z-zurück bist. Dann können sich meine m-müden Glieder etwas ausruhen.}
+{1500}{lenny40}{Oh, OK. Ich w-warte hier, bis du z-zurück bist. Dann können sich meine m-müden Glieder etwas ausruhen.}
 {1600}{lenny41}{OK.}
 {1700}{lenny42}{Ich bleib dicht bei dir.}
 {1800}{lenny43}{W-wir wollen ihnen k-keine zu einfache Z-zielscheibe bieten, was?}
 {1900}{lenny44}{OK, ich b-bleib etwas zurück. Scheint, als w-wollten die meisten L-leute dich töten.}
 {2000}{lenny33}{Hier sind so v-viele Leute. Du brauchst m-meine Hilfe nicht mehr. Ich wünsche dir v-viel Glück.}
-{2100}{}{Ich hätt n-nicht gedacht, dass ich den Tag erlebe, an d-dem ich mich für das w-was du
+{2100}{lenny46}{Ich hätt n-nicht gedacht, dass ich den Tag erlebe, an d-dem ich mich für das w-was du
  tust sch-schämen würde. Du bist eine Schande für den Vaultbewohner. Wiedersehn.}
 {2200}{lenny47}{Ich w-wusste nicht, ob du z-zurückkommst.}
 {2300}{}{Nur nicht drängeln.}

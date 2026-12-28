@@ -8,7 +8,7 @@
 {109}{}{Uh, esto no es donde yo había dejado el coche...}
 {200}{don2}{En primer lugar, gilipollas.}
 {201}{don3}{No tengo tiempo para esto, get 'em chicos.}
-{202}{}{Únase a nosotros? Este no es un fuckin centro de reclutamiento. Si desea unirse a los traficantes de esclavos que ir a la Guarida y hablar con Metzger.
+{202}{don4}{Únase a nosotros? Este no es un fuckin centro de reclutamiento. Si desea unirse a los traficantes de esclavos que ir a la Guarida y hablar con Metzger.
  Ahora, ¿necesitas algo o simplemente que aquí me cabrean?}
 {203}{don5}{Metzger te envía? [Él mueve incómodamente.] No me digas que él quiere más esclavos ya-por el motivo de la cogida, nos acaba de enviar un envío la semana pasada.}
 {300}{}{La verdad que sí, me hace falta algo.}
@@ -30,5 +30,5 @@
 {800}{don16}{Umm... Dar Metzger saludo de mi parte.}
 {900}{}{No, en realidad, él me envió a mí para tener una mirada en su stock. Ya ves, yo tengo muy particular gusto, pero estoy dispuesto a
  pagar un precio premium.}
-{901}{}{Mierda. Metzger nunca es enviado a un cliente fuera de aquí antes. No sé lo que usted está tratando de tirar, pero has
+{901}{don12}{Mierda. Metzger nunca es enviado a un cliente fuera de aquí antes. No sé lo que usted está tratando de tirar, pero has
  tienes tres segundos para volver a la mierda fuera de mi cara antes de tener a mis hijos de la bomba se llena de plomo.}

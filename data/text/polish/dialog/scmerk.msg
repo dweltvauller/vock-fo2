@@ -173,3 +173,6 @@
 {272}{}{Uda³o ci siê zdobyæ papiery dr Henry'ego.}
 {300}{merk86}{Gdzie do cholery wydaje ci siê, ¿e idziesz?! Zrób to jeszcze raz, a skopie ci dupê.}
 {301}{merk87}{Ostrzega³em ciê!}
+
+{2200}{merk59}{To prawda. Ostatnio bardzo tu nudno. Czas na jakieœ urozmaicenie. ChodŸ Lenny, chce zobaczyæ jak 'to' mia¿d¿ysz. facet.}
+{2201}{merk60}{To prawda. Ostatnio bardzo tu nudno. Czas na jakieœ urozmaicenie. ChodŸ Lenny, chce zobaczyæ jak 'to' mia¿d¿ysz. laska.}

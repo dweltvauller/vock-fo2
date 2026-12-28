@@ -16,7 +16,7 @@
 {131}{}{Schüssi!}
 {132}{chad4}{Ich heiße Chad. }
 {133}{chad5}{Ich hab leider sehr viel zu tun. Such dir jemand anderen, und geh dem auf die Nerven.}
-{134}{}{Ich bin der Karawanenmeister der Stadt. Ich kümmere mich um die Geschäfte am anderen Ende
+{134}{chad6}{Ich bin der Karawanenmeister der Stadt. Ich kümmere mich um die Geschäfte am anderen Ende
  der Handelswege, in letzter Zeit hauptsächlich um Gecko. }
 {135}{}{OK!}
 {136}{}{Ich würde gern für dich arbeiten.}
@@ -24,7 +24,7 @@
 {138}{}{Das hört sich aber langweilig an.}
 {139}{}{Ich habe noch weitere Fragen.}
 {140}{}{Danke. Tschüss.}
-{141}{}{Dir was über Broken Hills erzählen? Tja... ich bin vor ein paar Jahren hierhergezogen.
+{141}{chad7}{Dir was über Broken Hills erzählen? Tja... ich bin vor ein paar Jahren hierhergezogen.
  Hab eine Stelle bei Bill bekommen, das ist unser Ausstatter hier. Hab mich dann bis hierhin
  hochgearbeitet. Ich unterstehe Marcus und Bill, aber ich bin für das Wohlergehen der Stadt
  verantwortlich.}
@@ -38,7 +38,7 @@
 {156}{chad10}{Red mal mit Bill. Der wird dir helfen.}
 {157}{}{Ich habe noch weitere Fragen.}
 {158}{}{Danke. Tschüss.}
-{159}{}{Ja stimmt. Hört sich zwar nicht so an, aber ich reise herum und sehe was von der Welt...
+{159}{chad11}{Ja stimmt. Hört sich zwar nicht so an, aber ich reise herum und sehe was von der Welt...
  und ich kann was zum Wohlergehen der Stadt beitragen. Mir geht's schon ganz gut.}
 {160}{}{Hört sich ja toll an. So einen Job hätte ich auch gern.}
 {161}{}{Das klingt ja todlangweilig.}
@@ -50,7 +50,7 @@
 {167}{chad24}{Dafür wirst du eines Tages büßen, du Nichts.}
 {168}{chad25}{Geh mir aus den Augen, du Schwachkopf.}
 {169}{chad26}{Das mit der Karawane hast du ganz schön versaut, Freundchen. Soviel zu deiner Bezahlung.}
-{170}{}{Die Karawane hast du ganz schön vermasselt. Viel Glück, wenn du versuchen solltest,
+{170}{chad27}{Die Karawane hast du ganz schön vermasselt. Viel Glück, wenn du versuchen solltest,
  jemals wieder eine aus Broken Hills zu kriegen.}
 {171}{chad28}{Gute Arbeit während der Karawane. Hier sind deine $200.}
 {172}{chad29}{Raus hier. Deine Hilfe wird nicht mehr benötigt.}
@@ -61,7 +61,7 @@
 {201}{}{Ich hab ne bessere Idee. Wie wärs wenn ich dich stattdessen totschlage?}
 {202}{chad14}{Falsche Antwort. Sieht so aus, als hättest du dir den Falschen ausgesucht den du ans Bein pissen kannst!}
 {203}{}{Schön, Tschüss.}
-{204}{}{Ach Scheiße! Ich wusste, dass es nicht ewig so weitergehen kann. [Sieht dich an und senkt seine Stimme.] Ok hör zu.
+{204}{chad15}{Ach Scheiße! Ich wusste, dass es nicht ewig so weitergehen kann. [Sieht dich an und senkt seine Stimme.] Ok hör zu.
  Verliere kein Wort über diese Angelegenheit. Hier sind $1000 für dein Schweigen. [Er gibt dir das Geld] Nun, wenn du mich
  jetzt entschuldigen würdest, ich muss gehen.}
 {205}{}{[Fertig]}
@@ -73,10 +73,10 @@
 {211}{}{Wirklich? Ich hab 'nen Typen in New Reno getroffen der auch von sich behauptet der Nikolaus zu sein.}
 {212}{}{*Starrt dich ausdruckslos an*}
 {213}{}{(Weiter) Ja und dann hab ich ihm meine Lebensgeschichte über Arroyo erzählt...}
-{214}{}{Hör mal, ich geb einen Scheiß auf dein Gefasel. Du bist derjenige der hier rumschnüffelt und nach
+{214}{chad18}{Hör mal, ich geb einen Scheiß auf dein Gefasel. Du bist derjenige der hier rumschnüffelt und nach
  dem fehlenden Karawanengeld rum fragt.}
 {215}{}{Das ist richtig. Und ich bin hier, um das letzte Beweisstück zu sammeln, das ich brauche, um dich ins Gefängnis zu stecken.}
-{216}{}{Ach ja? Lass mich helfen. Die Dokumente, die du suchst, sind in einer Aktentasche, die in der untersten Schublade der
+{216}{chad19}{Ach ja? Lass mich helfen. Die Dokumente, die du suchst, sind in einer Aktentasche, die in der untersten Schublade der
  Kommode dort weggeschlossen ist. Aber du wirst sie nie bekommen, denn ich werde dich töten, du verdammter Weltverbesserer.
  Wenn du nicht deine Nase reingesteckt hättest, hätte ich die Karawane noch für ein paar Monate schröpfen können.
  Aber nein, du musstest dich in Angelegenheiten einmischen, die dich einen Dreck angehen. Nun muss ich aus der Stadt abhauen,
@@ -89,6 +89,8 @@
 {222}{}{Ok, keine Bewegung. Ich werd Marcus holen.}
 {300}{}{Du hast Chad erlaubt aus der Stadt zu fliehen.}
 {400}{chad34}{Lass mich in Ruhe.}
-{2040}{}{Ach Scheiße! Ich wusste das es nicht ewig so weitergehen kann. [Sieht sich an und senkt seine Stimme.] Ok hör zu.
+{2040}{chad23}{Ach Scheiße! Ich wusste das es nicht ewig so weitergehen kann. [Sieht sich an und senkt seine Stimme.] Ok hör zu.
  Verliere kein Wort über diese Angelegenheit. Hier sind $1000 für dein Schweigen. [Er gibt dir das Geld und du überreichst
  ihm seinen Koffer.] Nun, wenn du mich jetzt entschuldigen würdest, ich muss gehen.}
+
+{2200}{chad21}{Ach wirklich?... Ich dachte, ich kenne dich. Ach ja? Lass mich helfen. Die Dokumente, die du suchst, sind in einer Aktentasche, die in der untersten Schublade der Kommode dort weggeschlossen ist. Aber du wirst sie nie bekommen, denn ich werde dich töten, du verdammter Weltverbesserer. Wenn du nicht deine Nase reingesteckt hättest, hätte ich die Karawane noch für ein paar Monate schröpfen können. Aber nein, du musstest dich in Angelegenheiten einmischen, die dich einen Dreck angehen. Nun muss ich aus der Stadt abhauen, aber wenigstens werde ich das Vergnügen haben, deine Leiche zurückzulassen.}

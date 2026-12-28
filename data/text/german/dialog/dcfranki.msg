@@ -40,7 +40,7 @@
 {187}{frank9}{Leute wie dich will ich in meinem Laden nicht haben. Verschwinde!}
 {188}{}{In Ordnung, ich gehe schon. }
 {189}{}{Uaah.}
-{190}{}{Diese Familien aus New Reno verlangen irre viel Kohle für ihren Schnaps. Ich weiß nicht,
+{190}{frank10}{Diese Familien aus New Reno verlangen irre viel Kohle für ihren Schnaps. Ich weiß nicht,
  wie sie das macht!}
 {191}{}{Vielleicht solltest du versuchen, es herauszukriegen.}
 {192}{}{Ich könnte es rauskriegen...}
@@ -52,7 +52,7 @@
 {198}{frank12}{Also, wie schafft Becky das? Wie kann sie ihren Schnaps so billig verkaufen?}
 {199}{}{Sie hat einen Destillator.}
 {200}{}{Ich weiß es noch nicht. Ich komme wieder.}
-{201}{}{Was! Einen Destillator! Verdammt. Hey, hier sind die $100 und du kriegst noch $500,
+{201}{frank13}{Was! Einen Destillator! Verdammt. Hey, hier sind die $100 und du kriegst noch $500,
  wenn du ihn zerstörst.}
 {202}{}{Schon passiert.}
 {203}{}{OK, ich zerstöre ihn.}
@@ -122,15 +122,15 @@
 {266}{}{Niemand redet so mit mir! Verrecke!}
 {267}{frank36}{Ich hab dir alle möglichen Chancen gegeben. Jetzt hau ab.}
 {268}{}{Mit dieser Ratte gehst du nicht in mein Hinterzimmer!}
-{300}{}{Hey, ich hab dir verdammt noch mal nicht gesagt, dass ich dich bezahle, damit du die
+{300}{frank24}{Hey, ich hab dir verdammt noch mal nicht gesagt, dass ich dich bezahle, damit du die
  Olle umbringst. Mach dich weg!}
 {350}{frank28}{Wow! Heiliger Himmel. Das war unglaublich.}
 {351}{frank29}{Verdammt, du warst wirklich gut, Baby.}
 {352}{frank30}{Danke, es hat Spaß gemacht. Und jetzt hau ab.}
 {353}{frank31}{Du warst ähhh... egal, raus jetzt...}
 {354}{frank32}{Verdammt, ich wette Billy wär 'ne bessere Nummer gewesen als du.}
-{400}{}{Weißt du Baby, du bist vielleicht heiß und alles. Aber du bumst wie ein toter Fisch.
+{400}{frank25}{Weißt du Baby, du bist vielleicht heiß und alles. Aber du bumst wie ein toter Fisch.
  Vielleicht kannst du ja irgendwann mal Klein-Frankie reiten, nachdem du den Kniff raus hast.}
-{410}{}{Baby, ich hab jetzt zu arbeiten. Ich stehe hier nicht den ganzen Tag blöd herum. Gut und
+{410}{frank26}{Baby, ich hab jetzt zu arbeiten. Ich stehe hier nicht den ganzen Tag blöd herum. Gut und
  wenn schon. Dafür bin ich hier.}
 {420}{frank27}{Schau mal, ich wollte sie gerade noch zerstörten, und du hast es getan. Schlag es jetzt.}

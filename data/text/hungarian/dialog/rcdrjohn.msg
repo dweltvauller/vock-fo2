@@ -119,7 +119,7 @@
 {218}{docj46}{Nem igazán. Szerintem õk már úgy megszokták, hogy a nagy csomagok tartalmát én töltögetem át az ampullákba, hogy meg sem fordult a fejükben, hogy másképp is lehetne. Már jó ideje csinálom ezt, és az orvos is elég régóta én vagyok itt.}
 {219}{}{Örülök, hogy nem keveredtél semmilyen slamasztikába. Hadd kérdezzek még valami mást is, doki!}
 {220}{}{Aha. Fogadok, hogy a dolgok sokkal csúnyábbra is fordulhattak volna, ha valaha is megneszelik. Na, akkor minden jót, doki!}
-{221}{}{Well, everyone wants a part of the gold here in Redding, so we're going to be controlled
+{221}{docj47}{Well, everyone wants a part of the gold here in Redding, so we're going to be controlled
  by someone, eventually. I just want us to have the master that's going to do the best job for Redding.}
 {222}{}{És mit gondolsz, ki lehetne az?}
 {223}{docj48}{Ahogyan én látom a dolgokat, Redding Menedékvárossal járna a legjobban. Onnan származom - talán elfogult is vagyok emiatt - de én valóban úgy gondolom, hogy a legtöbbet Menedékváros tehetné Redding polgáraiért.}
@@ -203,7 +203,7 @@
 {301}{}{Ha sikerül elõkerítenem valahonnan egy harci páncélt, visszanézek, doki. Viszlát!}
 {302}{}{Úgy érzem, nem akarom igazán végigcsinálni ezt az egészet. Viszlát, doki!}
 {303}{docj74}{A rohamváltozathoz elõször is rendelkezned kell a Dermális Páncéllal. Elmondom, mire számíthatsz. A rohamváltozat összeségében további 10%-os ellenállást ad minden normális és robbanás okozta sérülés ellen - annak a páncélzatnak a védõértékén felül, amit épp viselsz. A beavatkozás eltart majd néhány napig, és 30000 dollárodba fog kerülni. Ráadásul, ha végeztünk, többé nem leszel túl vonzó ember. A bõröd alá bezsúfolt merevítõlemezektõl feltûnõen szögletesnek fogsz majd kinézni, amolyan modern módra. Vannak, akik nem szeretik az új autók kinézetét... szóval a függõleges vezérsíkot megpróbálom kihagyni...}
-{304}{}{The Assault Enhancement of the Dermal Impact Armor should give you a total of 10% resistance to
+{304}{docj75}{The Assault Enhancement of the Dermal Impact Armor should give you a total of 10% resistance to
  normal and explosive damage - over and above any other armor you're wearing. The operation takes a few
  days and it'll cost you $30,000. In addition, you're not going to be too charismatic after I finish.
  Cramming all those impact plates under your skin is going to make you look pretty damn angular, but in
@@ -220,7 +220,7 @@
 {313}{}{Visszajövök, ha több pénz lesz nálam, doki... Addig is, viszlát!}
 {314}{}{Ha sikerül elõkerítenem valahonnan egy harci páncélt, visszanézek, doki. Viszlát!}
 {315}{}{Úgy érzem, nem akarom igazán végigcsinálni ezt az egészet. Viszlát, doki!}
-{316}{}{You need to have the Phoenix Armor Implants before I can give you the Assault Enhancement. But
+{316}{docj77}{You need to have the Phoenix Armor Implants before I can give you the Assault Enhancement. But
  I'll tell you what it should do. The Assault Enhancement should give you a total of 10% resistance to
  thermal damage (fire, laser, and plasma) - over and above any other armor you're wearing. The operation
  takes a few days and it'll cost you $48,000. In addition, you're not going to be too charismatic after
@@ -235,7 +235,7 @@
 {323}{docj79}{Na, megvagyunk! A mûtét sikerült. Többet már nem kell annyira aggódnod az ütõdések és zúzódások miatt. A számos duzzanat meg az érzékenység napokon belül megszûnik.}
 {324}{docj80}{Nem is gondoltam volna, hogy a bõröd ilyen sok merevítõlemezt képes magába fogadni. Most már készen állsz a harcra. Nem csak úgy nézel ki, mint Frankenstein, de keménységben és szívósságban is hozod a formáját. Ööö... amíg a varratok ki nem jönnek, lehetõleg ne maradj túl sokáig a napon.}
 {325}{docj81}{Sokkal jobban sikerült, mint ahogy sejteni lehetett. A beültetett Fõnixvért sokkal jobban beilleszkedett a szervezetedbe, mint egyáltalán reméltem. Az égetõ és viszketõ érzés valószínûleg pár héten belül elmúlik... amint a szervezeted hozzászokik a hártyákhoz.}
-{326}{}{Coming around, are we? You're just jam-packed with thermal-dissipaters and dissipative membranes.
+{326}{docj82}{Coming around, are we? You're just jam-packed with thermal-dissipaters and dissipative membranes.
  You won't look quite so lumpy in a few weeks, but you won't be winning any beauty pageants again,
  either. Try not to pick at the pus-crusts near the drainage incisions until they stop suppurating.}
 {327}{}{Kösz a tanácsot, doki! Ez marha jó! Mit szólnál lazításképp egy-két kérdéshez?}

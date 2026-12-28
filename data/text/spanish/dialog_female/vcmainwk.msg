@@ -40,7 +40,7 @@
 {139}{VCVAL5}{Sal de aquí. O llamaré a los guardias para que te ECHEN.}
 {140}{}{Inténtalo. Me encantaría.}
 {141}{}{De acuerdo, me marcho.}
-{142}{}{Es el centro de mantenimiento para Ciudad Refugio. ¿O es que no has VISTO el enorme letrero del
+{142}{VCVAL6}{Es el centro de mantenimiento para Ciudad Refugio. ¿O es que no has VISTO el enorme letrero del
  lateral del edificio?}
 {143}{}{No, lo siento. Pensé que esto sería una tienda de alguna clase.}
 {144}{}{Olvídalo. Perdona por molestarte.}
@@ -79,7 +79,7 @@
 {177}{}{Gracias. Verás, tenía más preguntas...}
 {178}{}{Tal vez podrías usas esas herramientas para arreglar esa actitud tuya.}
 {179}{}{No hay problema. Encantado de ayudar.}
-{180}{}{Sí, sí... mira, tengo trabajo que hacer. Vuelve dentro de uno o dos días, ¿vale? Tendré
+{180}{VCVAL17}{Sí, sí... mira, tengo trabajo que hacer. Vuelve dentro de uno o dos días, ¿vale? Tendré
  tiempo para charlar entonces.}
 {181}{}{Nos vemos mañana, entonces.}
 {182}{}{Eh, está bien. Volveré en uno o dos días. Adiós.}
@@ -261,3 +261,11 @@
 {358}{}{}
 {359}{}{Oye, tengo esas herramientas que buscabas.}
 {360}{VCVAL31}{No parece que tengas muchas de las cosas con las que podría jugar. Sobre todo pistolas, rifles, ese tipo de cosas.}
+
+{7700}{VCVAL1}{Vaya, si es la "jefa" de mi papá. ¿QUIERES algo, o tan solo te vas a quedar ahí embobada como una imbécil?}
+{7701}{VCVAL2}{¡¿Sí?! ¿QUIERES algo, o tan solo te vas a quedar ahí embobada como una imbécil?}
+{7702}{VCVAL26}{Je je. Tienes un lado sarcástico. Me gusta eso. En cuanto al viejo "papá"... bien... hmmm. Intentaré ser un poco más civilizada. Durante un tiempo, en todo caso. Um... asegúrate de mantenerte lejos de los problemas, ¿de acuerdo?}
+{7703}{VCVAL32}{Podría instalar un cargador rápido en esa mágnum tuya por 800 dólares. Hmmmm. Esa Desert Eagle que tienes... Podría instalarle una recámara expandida, si quieres. Eso costaría 1.000 dólares.}
+{7704}{VCVAL35}{Ese rifle de asalto que tienes ahí... puedo instalarle una recámara expandida por 1.500 dólares. Hmmmm. Tengo una mira de visión nocturna que puedo instalar en ese FN FAL que tienes por $3.500.}
+{7705}{VCVAL44}{¡Vaya! Me alegra tenerte de vuelta. Lo último que supe es que viajabas por el sur, usando viejos petroleros y haciendo volar plataformas petrolíferas. ¿Vuelves aquí en busca de un poco de paz y tranquilidad, señor Gran Héroe?}
+{7706}{VCVAL45}{¡Vaya! Me alegra tenerte de vuelta. Lo último que supe es que viajabas por el sur, usando viejos petroleros y haciendo volar plataformas petrolíferas. ¿Vuelves aquí en busca de un poco de paz y tranquilidad, señora Gran Heroína?}

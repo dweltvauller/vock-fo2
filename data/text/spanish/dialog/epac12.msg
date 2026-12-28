@@ -4,13 +4,13 @@
 {103}{}{Ves a una mujer delgada y de pelo oscuro que parece difícil de predecir.}
 {104}{}{Ella tiene un rostro suave y fascinantes ojos.}
 {150}{}{No es agradable mirar fijamente.}
-{200}{}{Antes de que usted se encuentra en un tanque abierto con el hielo de agua fría poco a poco se drena a través de un largo, serpentina de la tubería. En el interior, una
+{200}{kit1}{Antes de que usted se encuentra en un tanque abierto con el hielo de agua fría poco a poco se drena a través de un largo, serpentina de la tubería. En el interior, una
  mujer, desnuda de pies a cabeza, se encuentra jadeando y temblando. Mirando a su alrededor rápidamente, usted arrebatar un paquete de ropa suelta
  en las inmediaciones de un armario y desplegarlas sobre ella por el calor.}
 {201}{}{Whoa. Que tenía que ser algún viaje. Te encuentras bien?}
 {202}{kit2}{Y sí, el p-p-preservator r-restaurado mi b-cuerpo t-t-temperatura.}
 {203}{}{No todos, se ve como. }
-{204}{}{[Le das algo de tiempo para sus dientes, para dejar de parloteo. Ella se recupera mucho más rápido de lo que usted esperaba que ella
+{204}{kit3}{[Le das algo de tiempo para sus dientes, para dejar de parloteo. Ella se recupera mucho más rápido de lo que usted esperaba que ella
  y mira que con repentina gravedad.] Es... es sobre?}
 {205}{}{¿Qué ha terminado? }
 {206}{}{¿Te refieres a la guerra?}
@@ -36,7 +36,7 @@
 {224}{}{Tengo esta terrible costumbre de tocar todo lo que me encuentro. Una cosa llevó a la otra.}
 {225}{kit13}{¿Dices que ni siquiera trabajas en este lugar?}
 {226}{}{Eso es lo que dije}
-{227}{}{Entonces, si usted no hubiera venido a lo largo, yo he sido atrapado en la que la cosa aún más. Tal vez para siempre.
+{227}{kit14}{Entonces, si usted no hubiera venido a lo largo, yo he sido atrapado en la que la cosa aún más. Tal vez para siempre.
  (Saca una de las camisetas que envolvió su en encima de su cabeza.) ¿Qué se siente ahora, el mundo de fuera?
  Usted dijo que el 90% de ella fue destruida?}
 {228}{}{Mi mundo es un páramo donde cada día es una lucha por la supervivencia. La mayoría de las personas han tomado refugio en las ruinas de las antiguas.
@@ -50,7 +50,7 @@
 {235}{}{Kitsune, ¿qué hacías cryoed en ese tanque?}
 {236}{kit18}{Yo no lo sé. Ellos sabían que la Guerra estaba a punto de suceder, así que me pusieron en un preservator como los demás.}
 {237}{}{¿Tienes idea de lo que es este lugar?}
-{238}{}{A partir de lo que saben, es una rama de los Estados unidos Agencia de Protección Ambiental. Yo estaba en Arizona, cuando el
+{238}{kit19}{A partir de lo que saben, es una rama de los Estados unidos Agencia de Protección Ambiental. Yo estaba en Arizona, cuando el
  Una guerra que pasó. Que fue tomada de aquí inmediatamente.}
 {239}{}{Usted debe haber sido bastante importante para ellos desea conservar usted. Fue Elegido Uno, como yo?}
 {240}{kit20}{Uh, no exactamente. Yo era un ama de casa, casada con un concejal. Antes de que me escribió para varias publicaciones de noticias. No era lo que se llama una terriblemente excitante vida.}
@@ -60,12 +60,12 @@
 {246}{kit22}{[Ella te mira sin palabras.]}
 {247}{}{Oh, me refiero, por supuesto, voy a ayudarle a subir. [Le ayuda a sus pies.]}
 {250}{}{¿Y ahora qué vas a hacer?}
-{251}{}{No sé. ¿Qué hacer cuando usted ha estado hibernando durante más de un siglo? Hasta los osos no dormir por mucho tiempo.
+{251}{kit23}{No sé. ¿Qué hacer cuando usted ha estado hibernando durante más de un siglo? Hasta los osos no dormir por mucho tiempo.
  El mundo no es el mundo que yo conocía. Yo no sé si podría soportar ver lo que se ha convertido en.}
 {252}{}{Sé que es un páramo, pero todavía tienes toda una vida para vivir. Estás perdiendo tiempo aquí abajo.
  Ven conmigo y tal vez podamos hacer algo.}
 {253}{}{No se ve que tienes mucho de una elección. Usted puede sentarse aquí y a la podredumbre, o podrías venir conmigo. Es hasta usted.}
-{260}{}{Usted sabe, usted está en lo correcto. Yo podría volver a ser congelado y el sueño de otros cien años, pero que
+{260}{kit24}{Usted sabe, usted está en lo correcto. Yo podría volver a ser congelado y el sueño de otros cien años, pero que
  sería la salida barata. Tengo que ver por mí mismo lo que es el mundo del ser, y desempeñar un papel en poner de nuevo juntos.}
 {261}{}{Venga a continuación. Vamos a ir a tomar un brahmán filete primero.}
 {262}{kit97}{No me hagas arrepentirme de esto.}
@@ -104,7 +104,7 @@
 {319}{}{Eso no puede ser nada bueno...}
 {320}{kit42}{En realidad, no es tan malo. Usted ve, ella pensaba que a lo largo de las mismas líneas como mi padre, y dentro de un par de meses, se casaron.}
 {321}{}{Algunos chicos tienen toda la suerte, ¿eh?}
-{322}{}{Que me tenía un año más tarde. Yo me crié en China bajo la fachada de un patriota. En la escuela me gustaría escribir acerca de la manera en que China era el más fuerte cuando unificada, y cómo teníamos que seguir luchando hacia la igualdad social. 
+{322}{kit43}{Que me tenía un año más tarde. Yo me crié en China bajo la fachada de un patriota. En la escuela me gustaría escribir acerca de la manera en que China era el más fuerte cuando unificada, y cómo teníamos que seguir luchando hacia la igualdad social. 
  Cuando yo era más viejo que yo escribí para los nacionalistas prensa y participó en los debates de apoyo al partido gobernante.}
 {323}{}{Wow, la mayoría de los que se fue por encima de mi cabeza. Pero si he entendido bien, estás diciendo que tú y tus padres engañado a los Chinos a pensar que eran leales.}
 {324}{}{Los padres hacían grandes esfuerzos para asegurarse de que su familia verdaderas lealtades se quedó en secreto.}
@@ -136,13 +136,13 @@
  hasta pronto o más tarde. Era sólo cuestión de tiempo.}
 {353}{kit57}{Los humanos son las peores cosas.}
 {354}{}{No me considero tan malo.}
-{355}{}{La naturaleza ha estado tratando de limpiar con nosotros durante milenios. Todas estas nuevas enfermedades, los desastres naturales. Que era una especie
+{355}{kit58}{La naturaleza ha estado tratando de limpiar con nosotros durante milenios. Todas estas nuevas enfermedades, los desastres naturales. Que era una especie
  de evolución en el error. Tal vez en que se produjo demasiado pronto o no supongo que para venir a todos. Hemos hecho más daño
  para este planeta que cualquier cosa viva o muerta.}
 {356}{}{Pero podemos expiar por él. Eso es lo que es especial acerca de nosotros.}
 {357}{kit59}{Tienes una muy buena manera de decirlo. Gracias por escucharme a cabo. Casi me siento como si me puede pasar.}
 {360}{}{Es decir, desde que eras un espía, estoy seguro de que eres bastante experto en sigilo y todo eso. Cualquier cosa que usted me puede enseñar?}
-{361}{}{Sí, he tenido un poco de práctica con sigilo, cerrajería, y el robo. Aquí, te voy a mostrar un par de cosas
+{361}{kit60}{Sí, he tenido un poco de práctica con sigilo, cerrajería, y el robo. Aquí, te voy a mostrar un par de cosas
  que no te enseñan en los libros.}
 {362}{kit61}{Tienes que hacerlo ahora. Recuerde que la práctica hace al maestro.}
 {363}{}{Hey, gracias. Creo que ya es hora de que salgamos.}
@@ -150,10 +150,10 @@
 {371}{kit62}{¿Qué pasa con ellos?}
 {372}{}{Tienen distintos colores.}
 {373}{}{¿Cuál es el término para ella... heterocromía? Es que lo que usted tiene?}
-{374}{}{La mía no es una condición natural. El de la izquierda no me pertenecen a mí. He perdido a la antigua en un accidente.
+{374}{kit63}{La mía no es una condición natural. El de la izquierda no me pertenecen a mí. He perdido a la antigua en un accidente.
  Y nunca he aprendido a apreciar que hasta ahora.}
 {375}{}{¿Qué quieres decir?}
-{376}{}{Desde el trasplante siempre sentí que estaba viendo el pasado en un ojo y en el otro.
+{376}{kit64}{Desde el trasplante siempre sentí que estaba viendo el pasado en un ojo y en el otro.
  Más que nunca ahora. Y que me ayuda a continuar.}
 {377}{}{Todos tenemos nuestras maneras de sobrellevarlo.}
 {410}{kit65}{¿Qué quieres saber?}

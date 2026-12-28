@@ -73,7 +73,7 @@
 {172}{}{Laisse tomber. Pas de rancune. C'est tout.}
 {173}{eo25}{Tu veux dire ce super jeu d'Interplay et la suite du très primé Fallout ?}
 {174}{}{Oui !}
-{175}{}{Tu confonds le rêve et la réalité, non ? Et si on revenait au jeu ? Voyons... Je t'ai demandé si tu étais l'Eclairé et tu m'as répondu *Oui*. D'accord. Maintenant, j'ai une motivation...}
+{175}{eo26}{Tu confonds le rêve et la réalité, non ? Et si on revenait au jeu ? Voyons... Je t'ai demandé si tu étais l'Eclairé et tu m'as répondu *Oui*. D'accord. Maintenant, j'ai une motivation...}
 {176}{eo27}{Transcendance ? Vraiment, comment veulent-ils que je fasse passer le message s'ils me tiennent pas au courant des dernières doctrines ?!!}
 {177}{}{[Continuer]}
 {178}{eo28}{Tu dormais pendant l'endoctrinement ? Hum... Tu ne fais pas partie des Eclairés !}

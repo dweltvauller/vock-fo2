@@ -22,7 +22,7 @@
 {121}{quin5}{Mieszcz¹ siê tylko w hangarze, albo na zewn¹trz. Dalej siê ju¿ domyœl, dobra?}
 {122}{}{Och... dobra.}
 {123}{}{Och, jasne. Rozumiem.}
-{124}{}{Ech... mam kopiê planów, ale nie mogê ich tak po prostu dawaæ ka¿demu, kto o nie poprosi. Po co ci one?}
+{124}{quin6}{Ech... mam kopiê planów, ale nie mogê ich tak po prostu dawaæ ka¿demu, kto o nie poprosi. Po co ci one?}
 {125}{}{Ja mieæ kumple na po³udnie oni chcieæ.}
 {126}{}{Uch... noo...}
 {127}{}{Mam na po³udniu kilku przyjació³, którzy chcieliby dostaæ je w swoje rêce.}
@@ -30,8 +30,8 @@
 {129}{quin7}{Na po³udniu... o cholera! Mamy tu szpiega! Stra¿e! Alarm!}
 {130}{}{Uuups.}
 {131}{}{Uuups. Nie ma to jak dobrze wdepn¹æ.}
-{132}{}{Twój magazynek nie jest ca³kiem pe³ny, co? S³uchaj, Einsteinie, nie mogê daæ ci planów bez upowa¿nienia, no nie? Wiêc wracaj do tego, kto ciê tu przys³a³ i za³atw najpierw ca³¹ papierkow¹ robotê.}
-{133}{}{S³uchaj, Einsteinie, nie mogê daæ ci planów bez upowa¿nienia, no nie? Wiêc wracaj do tego, kto ciê tu przys³a³ i za³atw najpierw ca³¹ papierkow¹ robotê.}
+{132}{quin8}{Twój magazynek nie jest ca³kiem pe³ny, co? S³uchaj, Einsteinie, nie mogê daæ ci planów bez upowa¿nienia, no nie? Wiêc wracaj do tego, kto ciê tu przys³a³ i za³atw najpierw ca³¹ papierkow¹ robotê.}
+{133}{quin9}{S³uchaj, Einsteinie, nie mogê daæ ci planów bez upowa¿nienia, no nie? Wiêc wracaj do tego, kto ciê tu przys³a³ i za³atw najpierw ca³¹ papierkow¹ robotê.}
 {134}{}{Dobra, moja iœæ.}
 {135}{}{Nie, ja po pierwszy zastrzeliæ, po drugi znaleŸæ plany, potem... co byæ po dwa?}
 {136}{}{Nie ma sprawy.}
@@ -41,7 +41,7 @@
 {140}{}{Ee, nie.}
 {141}{}{Tak, to ten facet.}
 {142}{}{Nie, to chyba nie by³ Raul.}
-{143}{}{Do licha! Wiesz, Raul to by zgubi³ nawet w³asn¹ g³owê, gdyby nie by³a tak mocno przylepiona do jego dupy! Zgubi³ te plany ju¿ trzeci raz w tym kwartale! I do tego jeszcze ma pietra jak st¹d na Ksiê¿yc, ¿eby tu przyjœæ i o nie poprosiæ! Niech bêdzie, plany le¿¹ w tamtej szafce. Aha, jak ju¿ mu je zaniesiesz, powiedz mu, ¿e chcê, ¿eby tu przyszed³.}
+{143}{quin11}{Do licha! Wiesz, Raul to by zgubi³ nawet w³asn¹ g³owê, gdyby nie by³a tak mocno przylepiona do jego dupy! Zgubi³ te plany ju¿ trzeci raz w tym kwartale! I do tego jeszcze ma pietra jak st¹d na Ksiê¿yc, ¿eby tu przyjœæ i o nie poprosiæ! Niech bêdzie, plany le¿¹ w tamtej szafce. Aha, jak ju¿ mu je zaniesiesz, powiedz mu, ¿e chcê, ¿eby tu przyszed³.}
 {144}{}{Dziêkujê.}
 {145}{quin12}{Jesteœ z powrotem. Masz upowa¿nienie?}
 {146}{quin13}{Znowu ty? O co chodzi tym razem?}

@@ -111,7 +111,7 @@
 {487}{}{Wenn du rausfindest, wer meinen Bruder umgelegt hat, ist dir der Dank der ganzen Familie Wright gewiss. Und wir lassen
  gerne mal was springen, wenn wir dankbar sind. Verstehste?}
 {488}{}{Ich verstehe. Bis später, Chris. }
-{495}{}{Jules oben in der Stadt verkauft auch Jet, aber hauptsächlich an Touristen... dann ist da noch
+{495}{cw42}{Jules oben in der Stadt verkauft auch Jet, aber hauptsächlich an Touristen... dann ist da noch
  Little Jesus Mordino: der könnte Rich Drogen aufgedrängt haben,
  als Rich allein draußen war. Er hängt im Desperado rum.}
 {497}{}{Jagged Jimmy J, Renesco, genannt Rocketman, Jules und Little Jesus...die knöpf ich mir vor. Besten Dank für die
@@ -123,3 +123,12 @@
 {1221}{}{?}
 {1222}{}{. Wie steht's?}
 {1246}{}{? Behandeln dich alle ordentlich? Brauchst du irgendwas?}
+
+{1301}{cw2}{Volle Lotte! Das geht voll ab!}
+{1302}{cw3}{Nur nicht müde werden!}
+{1303}{cw8}{Hallöchen. Wie läuft's bei dir so?}
+{1304}{cw9}{Verdammt heiße Sache, was?}
+{1305}{cw10}{Hallöchen. Wie steht's?}
+{1306}{cw16}{Hey! Wie geht's? Behandeln dich alle ordentlich? Brauchst du irgendwas?}
+{1307}{cw17}{Hey, danke, dass du herausgefunden hast, wer Richard getötet hat. Ich schulde dir ordentlich was und die Wright-Familie zahlt immer ihre Schulden. Was kann ich für dich tun?}
+{1308}{cw24}{(Der junge Mann sieht dich von oben bis unten an.) Na, sowas. (Er grinst höhnisch, dann spuckt er auf deine Füße.) Warum machst du dich nicht nützlich und leckst das auf, du Stück Dreck?}

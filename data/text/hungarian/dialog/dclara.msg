@@ -1,6 +1,6 @@
 {100}{}{Õ Lara.}
 {150}{}{Õ ennek a bandának a fõnöke.}
-{200}{}{Lara vagyok. Én vezetem ezt a bandát. Jobb, ha nem csinálsz itt semmi zûrt, különben hatalmas ruhát kapsz.}
+{200}{larad1}{Lara vagyok. Én vezetem ezt a bandát. Jobb, ha nem csinálsz itt semmi zûrt, különben hatalmas ruhát kapsz.}
 {201}{larad2}{Szia! Kell valami?}
 {202}{}{Nincs nálatok melólehetõség?}
 {203}{}{Csak nézelõdök.}
@@ -28,7 +28,7 @@
 {263}{}{Talán késõbb.}
 {270}{larad12}{Szólj, ha meggondoltad magad!}
 {271}{}{Értem.}
-{280}{}{Naszóval... innen keletre van egy templom. Metzger néhány embere õrzi, akármit is
+{280}{larad13}{Naszóval... innen keletre van egy templom. Metzger néhány embere õrzi, akármit is
  tárolnak odabenn. Derítsd ki, mi az, és fizetek érte 200 dollárt.}
 {281}{}{Ez nagyon egyszerû. Idõközben megtudtam.}
 {282}{}{Persze.}
@@ -77,7 +77,7 @@
 {422}{}{Mi az?}
 {430}{larad28}{Biztosan ki tudsz találni valamit.}
 {431}{}{Oké, mi lenne az?}
-{440}{}{Jelenleg nem volnánk képesek legyõzni õket. Jó a felszerelésük és enyhe számbeli fölényben is vannak. Találj valami gyenge pontot, ami kiegyenlíti az esélyeket vagy amit ki tudnánk használni...}
+{440}{larad29}{Jelenleg nem volnánk képesek legyõzni õket. Jó a felszerelésük és enyhe számbeli fölényben is vannak. Találj valami gyenge pontot, ami kiegyenlíti az esélyeket vagy amit ki tudnánk használni...}
 {441}{}{Hogyan? Találjak egy gyenge pontot? Mégis, hogy képzeled?}
 {442}{}{Mennyibe?}
 {443}{}{Tekintsd úgy, hogy már el is intéztem!}
@@ -92,9 +92,9 @@
 {472}{}{Még nem. Majd szólok.}
 {473}{}{Gra.}
 {474}{}{Nem.}
-{480}{}{Tökéletes! Biztosan csak egy maroknyi õrséget hagynak. Ez jó esélyt jelent. Miután lecsaptunk a templomra, elintézzük a bulizókat is.}
+{480}{larad33}{Tökéletes! Biztosan csak egy maroknyi õrséget hagynak. Ez jó esélyt jelent. Miután lecsaptunk a templomra, elintézzük a bulizókat is.}
 {481}{}{És a pénzemmel mi lesz?}
-{490}{}{Lassan a testtel! Ha kell a pénzed, velünk kell jönnöd! Nem kell harcolnod, de biztosnak kell lennem, hogy nem csaltak csapdába minket. Kapsz összesen 300 dolcsit.}
+{490}{larad34}{Lassan a testtel! Ha kell a pénzed, velünk kell jönnöd! Nem kell harcolnod, de biztosnak kell lennem, hogy nem csaltak csapdába minket. Kapsz összesen 300 dolcsit.}
 {491}{larad35}{Készen állsz?}
 {492}{}{Oké, mehetünk.}
 {493}{}{Adj egy kis idõt, hogy felkészüljek!}
@@ -154,7 +154,7 @@
 {618}{larad76}{Jobb, ha gyorsan lelépünk, mielõtt Metzger azt hiszi, megöltük az õreit.}
 {619}{larad77}{Voltál valaha New Renóban? Lehet, hogy arra megyünk... vagy északnak.}
 {650}{larad78}{Rendben, induljunk! Mindenki utánam!}
-{700}{}{Alright, we took care of the skeleton crew here at the church, but there still is Tyler and his cronies over in the Residential area.
+{700}{larad46}{Alright, we took care of the skeleton crew here at the church, but there still is Tyler and his cronies over in the Residential area.
  They should be pretty drunk by now and we can easily catch them off guard. You ready to finish this?}
 {701}{}{Let me heal first. I'll tell you when I am ready.}
 {702}{}{Gyerünk!}

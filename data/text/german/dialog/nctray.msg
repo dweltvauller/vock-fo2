@@ -64,19 +64,19 @@
 {331}{}{Kennste das (singt): "Time keeps on ticking, ticking, ticking...into the fuuuuture."}
 {333}{}{Wenn du die Hunde fangen kannst, kannste mit denen wohl auch anstellen, wasde willst. Wiedersehn.}
 {334}{}{Das überrascht mich jetzt nicht sehr, dass du es mit Hunden machst. Wiedersehn.}
-{340}{}{Der Highwayman draußen? KLAR gefällt der dir. Das ist ein Superschlitten, erst vor kurzem erstanden...wir waren gerade dabei, ihn ein bisschen aufzumöbeln, paar kleine Änderungen und dann wird er an den alten Bishop verkauft.}
+{340}{tray10}{Der Highwayman draußen? KLAR gefällt der dir. Das ist ein Superschlitten, erst vor kurzem erstanden...wir waren gerade dabei, ihn ein bisschen aufzumöbeln, paar kleine Änderungen und dann wird er an den alten Bishop verkauft.}
 {341}{}{"Änderungen"? Was denn für Änderungen?}
 {342}{}{An BISHOP? Moment mal, du Idiot...Bishop ist to-...äh...also, ich kann dasselbe Angebot machen.}
 {343}{}{An Bishop verkaufen? Verdammt noch mal, ich kann dasselbe Angebot machen wie Bishop und dann noch was drauflegen.}
 {344}{}{So ein Zufall. Ich bin Bishops Leutnant, }
 {346}{}{Das Auto wirst du an niemanden verkaufen. Das gehört nämlich mir.}
 {347}{}{Hört sich nach einem guten Geschäft an. OK, wir sehen uns später.}
-{360}{}{Motor bisschen frisieren, innen alles saubermachen, Messingkette ums Nummernschild und dann noch das ganze Zeug aus dem Kofferraum räumen, damit man da Platz hat. Wenn wir damit fertig sind, wird Mr. Bishop ganz schön was hinlegen.}
+{360}{tray11}{Motor bisschen frisieren, innen alles saubermachen, Messingkette ums Nummernschild und dann noch das ganze Zeug aus dem Kofferraum räumen, damit man da Platz hat. Wenn wir damit fertig sind, wird Mr. Bishop ganz schön was hinlegen.}
 {361}{}{An Bishop verkaufen? Ich kann dasselbe Angebot machen wie Bishop und dann noch was drauflegen.}
 {362}{}{So ein Zufall. Ich bin einer von Bishops Leutnants: }
 {365}{}{Hört sich gut an. Wir sehen uns dann später.}
-{375}{}{Du willst bei BISHOPS Angebot mithalten? Das ist ganz schön viel Kies, Mann. VERDAMMT viele Chips. Außerdem ist er einer der wichtigsten Männer in Reno musste wissen. Wenn ich dem das Auto hier verschaffe, springt da auch sonst noch was raus.}
-{376}{}{Du willst bei BISHOPS Angebot mithalten? Das ist ganz schön viel Kies, Alte. VERDAMMT viele Chips. Außerdem ist er einer der wichtigsten Männer in Reno musste wissen. Wenn ich dem das Auto hier verschaffe, springt da auch sonst noch was raus.}
+{375}{tray12}{Du willst bei BISHOPS Angebot mithalten? Das ist ganz schön viel Kies, Mann. VERDAMMT viele Chips. Außerdem ist er einer der wichtigsten Männer in Reno musste wissen. Wenn ich dem das Auto hier verschaffe, springt da auch sonst noch was raus.}
+{376}{tray13}{Du willst bei BISHOPS Angebot mithalten? Das ist ganz schön viel Kies, Alte. VERDAMMT viele Chips. Außerdem ist er einer der wichtigsten Männer in Reno musste wissen. Wenn ich dem das Auto hier verschaffe, springt da auch sonst noch was raus.}
 {377}{tray14}{Ich bin ganz Ohr...}
 {378}{}{Würden 1000 Chips deine Meinung ändern?}
 {379}{}{Würden 750 Chips deine Meinung ändern?}
@@ -92,7 +92,7 @@
 {399}{}{Wart mal, jetzt sofort kann ich dir kein Angebot machen, aber wenn ich die Chips zusammen hab...}
 {401}{}{Nein, aber dein Leben schon. Ich lass dich in einem Stück, wenn du mir MEIN Auto jetzt sofort wiedergibst.}
 {402}{}{Dafür hab ich jetzt im Moment keine Zeit. Wiedersehn.}
-{420}{}{Nee danke, ich hab schon einen Hund, den ich füttern muss und ich will keinen Zwinger aufmachen. So wie du aussiehst, hast du gar nichts, was für mich von Wert sein könnte.}
+{420}{tray17}{Nee danke, ich hab schon einen Hund, den ich füttern muss und ich will keinen Zwinger aufmachen. So wie du aussiehst, hast du gar nichts, was für mich von Wert sein könnte.}
 {421}{}{Dein Pech. Dann lass mal sehen, was du sonst so hast.}
 {422}{}{Weißt du was? Ich hab's SATT, mir deine Kacke anzuhören. Ich schneid dich jetzt in so viele Stückchen, dass du eine eigene Metzgerei aufmachen kannst.}
 {423}{}{Alles klar, dann. Ich geh mal.}
@@ -105,7 +105,7 @@
 {457}{}{Vergiss das Verhandeln. Gib mir jetzt sofort MEIN Auto wieder. Sonst kannste was erleben.}
 {458}{}{Ich hab's mir anders überlegt. Ich bring dich statt dessen lieber um.}
 {459}{}{Vergiss es. Ich gehe.}
-{470}{}{Hör mal, warum verschwendest du hier meine Zeit? Wenn du keine Chips hast, dann haste hier auch nichts verloren. Ich hab besseres zu tun, als hier mit einem wertlosen Hintern rumzudiskutieren.}
+{470}{tray20}{Hör mal, warum verschwendest du hier meine Zeit? Wenn du keine Chips hast, dann haste hier auch nichts verloren. Ich hab besseres zu tun, als hier mit einem wertlosen Hintern rumzudiskutieren.}
 {471}{}{Billig ist hier nur dein Leben. Ich lass dich in einem Stück, wenn du mir MEIN Auto jetzt sofort wiedergibst.}
 {472}{}{Du weißt ja, dass das deine letzte Chance war. Jetzt muss ich dich leider UMBRINGEN.}
 {485}{}{DEIN Auto? }
@@ -126,16 +126,16 @@
 {520}{tray25}{Ja, DACHTE ich mir doch. Lauf lieber nach Hause, bevor sich Mami noch Sorgen um dich macht.}
 {521}{}{Eigentlich macht sich DEINE Mama immer Sorgen, wenn ich nicht bei ihr bin und es ihr besorge.}
 {522}{}{Hör jetzt auf damit und hau endlich ab.}
-{530}{}{Alles klar. Wir sind im Geschäft. (Überprüft schnell das Geld und steckt es weg.) Der Highwayman gehört dir. Hat natürlich keine Batteriepower und keins von den Extras, die ich noch einbauen wollte...}
+{530}{tray26}{Alles klar. Wir sind im Geschäft. (Überprüft schnell das Geld und steckt es weg.) Der Highwayman gehört dir. Hat natürlich keine Batteriepower und keins von den Extras, die ich noch einbauen wollte...}
 {531}{}{Von was für Extras redest du denn?}
 {532}{}{Ich hab's satt, mir deine Kacke anzuhören. Jetzt gibt's eben Blei für dich...}
 {533}{}{Oh, aber du hast mir doch schon so VIEL gegeben. Ich hau ab.}
-{540}{}{(T-Ray wischt sich den Schweiß ab.) Verdammt, Alte. OK, der Highwayman gehört dir. Hat wohl keins von den Extras, die ich noch einbauen wollte...}
+{540}{tray27}{(T-Ray wischt sich den Schweiß ab.) Verdammt, Alte. OK, der Highwayman gehört dir. Hat wohl keins von den Extras, die ich noch einbauen wollte...}
 {541}{}{*Schnauf* Von was für Extras...*schnauf*...redest du denn?}
 {542}{}{Ich hab diese...*schnauf*...Kacke satt. Jetzt...*keuch*...gibt's eben Blei für dich...}
 {543}{}{Ich...*schnauf*...hab mein Auto wieder und...*schnauf*...will nicht, dass du es noch mal anfasst, klar? Jetzt...hau ich ab hier.}
-{550}{}{Klar. Ich kann den Batterielader aufmöbeln, den Motor frisieren, innen alles 'n bisschen ausräumen, polieren, Messingkette ums Nummernschild machen - und was von dem Krempel im Kofferraum ausräumen, damit da was Platz ist. 500 Chips.}
-{551}{}{Weißt schon, ich kann den Batterielader aufmöbeln, den Motor frisieren, innen alles 'n bisschen ausräumen, polieren, Messingkette ums Nummernschild machen - und was von dem Krempel im Kofferraum ausräumen, damit da was Platz ist. Interessiert dich sowas? Nur 500 Chips.}
+{550}{tray28}{Klar. Ich kann den Batterielader aufmöbeln, den Motor frisieren, innen alles 'n bisschen ausräumen, polieren, Messingkette ums Nummernschild machen - und was von dem Krempel im Kofferraum ausräumen, damit da was Platz ist. 500 Chips.}
+{551}{tray29}{Weißt schon, ich kann den Batterielader aufmöbeln, den Motor frisieren, innen alles 'n bisschen ausräumen, polieren, Messingkette ums Nummernschild machen - und was von dem Krempel im Kofferraum ausräumen, damit da was Platz ist. Interessiert dich sowas? Nur 500 Chips.}
 {552}{}{Klar. Hier sind 500 Chips.}
 {553}{}{Wie wär's mit 300 Chips?}
 {554}{}{Soviel hab ich jetzt gerade nicht dabei. Ich kann's ja wiederbringen, wenn ich das Geld hab, OK?}
@@ -151,17 +151,17 @@
 {616}{}{Ich brauch sogar jetzt gleich ein paar Batterien.}
 {617}{}{Ich könnte jetzt ein paar Batterien brauchen, aber weißte was? Ich hab keine Lust, mit Chips zu zahlen wärst du auch an...was ANDEREM interessiert?}
 {619}{}{OK, alles klar. Bis später dann.}
-{630}{}{(Zuckt die Achseln) Tut mir leid, im Moment haben wir keine Batterien...komm in einer oder zwei Wochen wieder, dann haben wir vielleicht wieder welche. Wir könnten natürlich...TROTZDEM ins Geschäft kommen...}
+{630}{tray33}{(Zuckt die Achseln) Tut mir leid, im Moment haben wir keine Batterien...komm in einer oder zwei Wochen wieder, dann haben wir vielleicht wieder welche. Wir könnten natürlich...TROTZDEM ins Geschäft kommen...}
 {631}{}{Also gut.}
 {632}{}{Tut mir leid, nur wenn's auch WIRKLICH geschäftlich ist. Bis dann, T-Ray.}
 {640}{tray34}{Puhh, bist du scharf! Ich hab dir doch erst vor fünf Minuten gezeigt, was ich kann! Willst du mich UMBRINGEN?}
 {641}{tray35}{Jetzt hör aber auf...}
 {642}{}{Los, ich muss mal nachladen und das kann ich nur mit DEINER heißen Liebe.}
 {643}{}{OK, in Ordnung. Von mir aus.}
-{650}{}{Nee danke, ich hab schon einen Hund zu füttern und ich will keinen Zwinger aufmachen. So wie du aussiehst, hast du gar nichts, was für mich von Wert sein könnte. Den Highwayman aufzumöbeln kostet dich 500 Chips, Punkt.}
+{650}{tray36}{Nee danke, ich hab schon einen Hund zu füttern und ich will keinen Zwinger aufmachen. So wie du aussiehst, hast du gar nichts, was für mich von Wert sein könnte. Den Highwayman aufzumöbeln kostet dich 500 Chips, Punkt.}
 {651}{}{OK, alles klar. Hier sind 500 Chips.}
 {653}{}{Weißte was? Ich hab's SATT, mir deine Kacke anzuhören. Ich leg dich jetzt um.}
-{660}{}{(Hält dich auf, bevor du dich umdrehst.) Moment mal eben. Ich hab ja nicht gesagt, dass ich dir NICHTS von meiner heißen Liebe geben will. Lass uns mal das Geschäftliche regeln.}
+{660}{tray37}{(Hält dich auf, bevor du dich umdrehst.) Moment mal eben. Ich hab ja nicht gesagt, dass ich dir NICHTS von meiner heißen Liebe geben will. Lass uns mal das Geschäftliche regeln.}
 {661}{tray38}{(Mustert dich von oben bis unten.) Tja, ein Mann muss tun, was ein Mann tun muss. Lass uns mal das Geschäftliche regeln.}
 {662}{}{Das "Geschäftliche", soso.}
 {663}{}{Nein, ich hab's mir anders überlegt. Tschüss dann.}
@@ -174,12 +174,12 @@
 {691}{tray44}{Du willst NOCH MAL? Nicht schlecht! Kriegst die Beine wohl NIE zusammen, was?}
 {692}{tray45}{Also...}
 {693}{}{Los, ich brauch was Starkes und nur DEINE heiße Liebe bringt mich jetzt wieder auf Trab.}
-{710}{}{(Schaut dich an und runzelt die Stirn) Ja, klar doch. Ich kenn ALLE von Bishops Leutnants und du gehörst da nicht zu. (Nickt zur Tür hin.) Raus hier, bevor ich wild werde.}
+{710}{tray46}{(Schaut dich an und runzelt die Stirn) Ja, klar doch. Ich kenn ALLE von Bishops Leutnants und du gehörst da nicht zu. (Nickt zur Tür hin.) Raus hier, bevor ich wild werde.}
 {711}{}{Ich BIN einer von Bishops Leutnants. Also, kommen wir jetzt ins Geschäft oder nicht?}
 {712}{}{Ich geh ja schon...}
 {720}{tray47}{(Höhnisch) Ja ja, wir kommen schon ins Geschäft. Kannst nur hoffen, dass du keine Familie hast, die dich vermissen könnte...}
 {721}{}{Hoffentlich haste genug Familienmitglieder, dass sie deine verstreuten Einzelteile auch finden.}
-{730}{}{(Sieht dich an.) Du bist einer von Bishops Leut-nants?! Nie im Leben...dann wärste ein bisschen größer, irgendwie... (skeptisch) ...durchtriebener.}
+{730}{tray48}{(Sieht dich an.) Du bist einer von Bishops Leut-nants?! Nie im Leben...dann wärste ein bisschen größer, irgendwie... (skeptisch) ...durchtriebener.}
 {731}{}{(Sieht dich an.) Du bist}
 {732}{}{Ich werd verrückt. Du willst mich rausfordern?}
 {733}{}{Ich bin }
@@ -188,18 +188,18 @@
 {745}{tray50}{(Hebt die Hände als wolle er sich ergeben) Nee nee, ich hab ja nur Spaß gemacht.}
 {746}{}{Reden wir mal von Mr. Bishops Wagen.}
 {747}{}{Pass nächstes Mal besser auf, ja? Ich hau jetzt ab.}
-{755}{}{Is' ja gut, is' ja gut...also: Wir rüsten alles auf, frisieren den Motor und liefern den Wagen so schnell wie möglich bei Mr. Bishop ab. (Zuckt die Achseln, lächelt) Die Preisfrage......ist jetzt: wie KANN man einen Preis für so einen Highwayman festlegen?}
+{755}{tray51}{Is' ja gut, is' ja gut...also: Wir rüsten alles auf, frisieren den Motor und liefern den Wagen so schnell wie möglich bei Mr. Bishop ab. (Zuckt die Achseln, lächelt) Die Preisfrage......ist jetzt: wie KANN man einen Preis für so einen Highwayman festlegen?}
 {756}{}{Ja?}
 {757}{}{Ich hab keine ZEIT für diese ganze Kacke. Was willste mir damit sagen?}
 {758}{}{Hast recht. Das geht gar nicht. Ich nehm den Wagen mit und Mr. Bishop lässt dich dafür hier weitermachen.}
 {759}{}{Da hab ich jetzt keine Zeit für. Ich hau ab.}
-{770}{}{So wie ich das sehe, ist dieser Highwayman...höchstwahrscheinlich der letzte seiner Art, der noch funktionsfähig ist...deswegen ist er MINDESTENS 3000 Chips wert...aber weißte was? (Zwinkert) Ich trenn mich auch für 2700 Chips von dieser Luxusmaschine, weil sie jetzt in diesem Zustand ist. Klar, da müssen wir noch über SONSTIGE Vergütungen reden: Clubzugehörigkeit, freier Eintritt in die Etablissements...}
+{770}{tray52}{So wie ich das sehe, ist dieser Highwayman...höchstwahrscheinlich der letzte seiner Art, der noch funktionsfähig ist...deswegen ist er MINDESTENS 3000 Chips wert...aber weißte was? (Zwinkert) Ich trenn mich auch für 2700 Chips von dieser Luxusmaschine, weil sie jetzt in diesem Zustand ist. Klar, da müssen wir noch über SONSTIGE Vergütungen reden: Clubzugehörigkeit, freier Eintritt in die Etablissements...}
 {771}{}{2700? Einverstanden. Hier.}
 {772}{}{Mr. Bishop will dir 1500 Chips anbieten.}
 {773}{}{2700? Nee, nee...Mr. Bishop nimmt es für 900 Chips.}
 {774}{}{Ich hab ein Gegenangebot. Ich nehm das Auto umsonst mit und Mr. Bishop erlaubt dir, dein Geschäft hier weiterzuführen.}
 {775}{}{Ich sag's Mr. Bishop und komm dann später wieder.}
-{780}{}{(T-Ray blinzelt erst und schenkt dir dann ein breites Lächeln, als du ihm die Chips gibst.) Na, so gefällt mir das, wenn ein Geschäft so schnell und einfach läuft. Ich mach gern wieder mit dir Geschäfte...wie sieht's jetzt mit diesen ZUSATZvergütungen aus...?}
+{780}{tray53}{(T-Ray blinzelt erst und schenkt dir dann ein breites Lächeln, als du ihm die Chips gibst.) Na, so gefällt mir das, wenn ein Geschäft so schnell und einfach läuft. Ich mach gern wieder mit dir Geschäfte...wie sieht's jetzt mit diesen ZUSATZvergütungen aus...?}
 {781}{}{Darüber musst du mit Mr. Bishop reden. Mr. Bishop hat noch eine Bitte: Gratisbatterien von dir. Ich werd die Batterien dann immer abholen.}
 {782}{}{Darüber musst du mit Mr. Bishop persönlich reden. Am besten gehst du bewaffnet hin und schreist ihn an, dass er dir noch was schuldet. Solche Männer respektiert er.}
 {783}{}{Über deine Zusatzvergütungen musst du mit Mr. Bishop reden. Wiedersehen.}
@@ -223,7 +223,7 @@
 {832}{}{Was hab ich dem Bishop denn getan, dass er mich so behandelt? Häh?}
 {834}{}{Ich werd's ihm so sagen. Oh...und Mr. Bishop hat da noch eine Bitte: Er hätte gerne die Batterien gratis von dir. Ich werd die Batterien dann immer abholen.}
 {835}{}{Irgendwas war da bestimmt. Er kann dich nicht besonders gut leiden. Hab gern Geschäfte mit dir gemacht.}
-{845}{}{Nee, nee, nichts in der Richtung...! Mir und Mr. Bishop, uns ist das klar, kein Problem. Er hat mich fair behandelt und das kannst du ihm so sagen, OK? Aber...äh...was ist jetzt mit diesen ZUSATZvergütungen...?}
+{845}{tray60}{Nee, nee, nichts in der Richtung...! Mir und Mr. Bishop, uns ist das klar, kein Problem. Er hat mich fair behandelt und das kannst du ihm so sagen, OK? Aber...äh...was ist jetzt mit diesen ZUSATZvergütungen...?}
 {846}{}{Darüber musst du mit Mr. Bishop reden. Mr. Bishop hat noch eine Bitte: Gratisbatterien von dir. Ich werd die Batterien dann immer abholen.}
 {847}{}{Darüber musst du mit Mr. Bishop persönlich reden. Am besten gehst du bewaffnet hin und schreist ihn an, dass er dir noch was schuldet. Solche Männer respektiert er.}
 {855}{tray61}{(T-Rays Lächeln erstirbt.) Klar...sicher...gar kein Problem.}
@@ -240,7 +240,7 @@
 {906}{}{Kann ich mir deine Bestände mal ansehen?}
 {907}{}{Tja, ich hätte schon gern eine, aber ich will nicht dafür bezahlen. Kann ich dir nicht was ... ANDERES als Bezahlung geben?}
 {909}{}{Ich frag ja nur. Bis dann.}
-{915}{}{Gravitationsplatten! Diese Hübschen lassen dich durch die Einöde fliegen und sie haben einen sich regenerierenden Power Chip installiert, so dass sie enorm wenig Kraftstoff verbrauchen. Na, wie gefällt dir das? Willste'n haben?}
+{915}{tray66}{Gravitationsplatten! Diese Hübschen lassen dich durch die Einöde fliegen und sie haben einen sich regenerierenden Power Chip installiert, so dass sie enorm wenig Kraftstoff verbrauchen. Na, wie gefällt dir das? Willste'n haben?}
 {916}{}{Gefallen mitnehmen}
 {918}{}{Hört sich gut an. Nehm ich.}
 {919}{}{Im Moment nicht. Ich wollt nur die Gratisbatterien für Mr. Bishop abholen.}
@@ -264,3 +264,18 @@
 {5731}{}{?! Ich hab gehört }
 {5733}{}{. Willst du mich rausfordern?}
 {6731}{}{ wär ein bisschen größer, irgendwie... (skeptisch) ...durchtriebener.}
+
+{2020}{tray15}{Mann, für das Geld änder ich nicht mal meinen Gesichtsausdruck und schon gar nicht meine Meinung. Du glaubst wohl, dass Autos billig sind.}
+{2021}{tray16}{Mensch Alte, für das Geld änder ich nicht mal meinen Gesichtsausdruck und schon gar nicht meine Meinung. Du glaubst wohl, dass Autos billig sind.}
+{2022}{tray21}{DEIN Auto? Mann, du hast doch gar keine Ahnung, wovon du da redest. Dieser Highwayman hier war schrottreif und lag in der Gegend rum und jetzt gehört er uns. Wenn du damit ein PROBLEM hast, können wir das ja hier und jetzt klären...}
+{2023}{tray22}{DEIN Auto? Mensch Alte, du hast doch gar keine Ahnung, wovon du da redest. Dieser Highwayman hier war schrottreif und lag in der Gegend rum und jetzt gehört er uns. Wenn du damit ein PROBLEM hast, können wir das ja hier und jetzt klären...}
+{2024}{tray23}{Augenblick mal! *Schrotthaufen? Stinkt nach Gecko?* Mann, auf was für Jet bist du denn? Das hier ist ein HIGHWAYMAN. Der läuft nicht nur gut, wenn ich damit fertig bin, schnurrt er auch wie 'ne Frau unter mir.}
+{2025}{tray24}{Augenblick mal! *Schrotthaufen? Stinkt nach Gecko?* He Alte, auf was für Jet bist du denn? Das hier ist ein HIGHWAYMAN. Der läuft nicht nur gut, wenn ich damit fertig bin, schnurrt er auch wie 'ne Frau unter mir.}
+{2026}{tray40}{He, Mann! Der große Held verirrt sich hierhin zu T-Ray! Willkommen, willkommen... Warte mal...ich hab hier noch was, was dich interessieren könnte - für dein Auto...WENN du's noch hast.}
+{2027}{tray42}{Na, du Süße. Willste dich bei Ray 'n bisschen ausruhen, nachdem du's der ganzen Welt gezeigt hast? Warte mal...ich hab hier noch was, was dich interessieren könnte - für dein Auto...WENN du's noch hast.}
+{2029}{tray54}{Mann, für das Geld änder ich nicht mal meinen Gesichtsausdruck! Denkt Bishop vielleicht, Autos wären BILLIG?!}
+{2030}{tray55}{Mensch Alte, für das Geld änder ich nicht mal meinen Gesichtsausdruck! Denkt Bishop vielleicht, Autos wären BILLIG?!}
+{2031}{tray56}{Neunhun...du machst wohl Witze, Mann?! Hör auf mit dem Scheiß! Das ist ein HIGHWAYMAN. Die werden NIRGENDWO mehr hergestellt, kapiert? ANDERE Familien bezahlen mir den gerne, wenn dieser Bastard Bishop zu geizig dafür ist...}
+{2032}{tray57}{Neunhun...du machst wohl Witze, Alte?! Hör auf mit dem Scheiß! Das ist ein HIGHWAYMAN. Die werden NIRGENDWO mehr hergestellt, kapiert? ANDERE Familien bezahlen mir den gerne, wenn dieser Bastard Bishop zu geizig dafür ist...}
+{2033}{tray58}{(T-Ray steht plötzlich stocksteif da. Du denkst einen Moment lang, dass er dich angreifen will, aber dann entspannt er sich wieder.) Mann, das ist ein ganz schön harter Deal. Was hab ich dem Bishop denn getan, dass er mich so behandelt? Häh?}
+{2034}{tray59}{(T-Ray steht plötzlich stocksteif da. Du denkst einen Moment lang, dass er dich angreifen will, aber dann entspannt er sich wieder.) Mensch Alte, das ist ein ganz schön harter Deal. Was hab ich dem Bishop denn getan, dass er mich so behandelt? Häh?}

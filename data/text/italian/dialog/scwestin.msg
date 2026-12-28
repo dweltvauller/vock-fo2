@@ -5,7 +5,7 @@
 {104}{WEST2}{Ancora tu? Che cosa vuoi?}
 {105}{WEST3}{Cosa vuoi?}
 {106}{}{Duh...}
-{107}{}{Me look Vault 13. You help?}
+{107}{}{Me cerca Vault 13... Tu aiutare?}
 {108}{}{Sto cercando il Vault 13. Lei puo' aiutarmi?}
 {109}{}{Ho portato a termine il suo sporco lavoro.}
 {110}{}{Cose cattive venute. Me spaventate. Mu-mu' salvate.}
@@ -14,10 +14,10 @@
 {113}{}{Il Primo Cittadino Lynette le manda i suoi saluti. Mi ha dato qualcosa per lei.}
 {114}{}{Mi manda Bishop.}
 {115}{}{Oops.}
-{116}{WEST4}{Tutto qui? Parla con Felix, il mio capomastro.}
+{116}{WEST4}{Tutto qui? Parla con Felix, il mio caposquadra.}
 {117}{}{Lei non capisce. Sono qui per portare a termine un lavoro.}
 {118}{}{Lo sceriffo mi ha consigliato di parlare personalmente con lei.}
-{119}{}{Bene...}
+{119}{}{Bene. Come vuole.}
 {120}{WEST5}{Dovevo immaginarlo. Che cosa ti ha promesso - soldi, droga, o sesso? Non ha importanza. Non vedrai nulla di tutto cio'.}
 {121}{}{Che cosa vuoi dire?}
 {122}{}{Taci.}
@@ -25,10 +25,10 @@
 {124}{}{Uh-huh.}
 {125}{WEST7}{Tu cosa pensi? Sai troppo. Cosa succederebbe se tu tornassi a NCR e lo tradissi - o se minacciassi di farlo? Sei gia' morto e non lo sai. D'altro canto, io ho un'offerta migliore da farti.}
 {126}{}{Ovvero?}
-{127}{}{Non ti credo.}
+{127}{}{Non le credo.}
 {128}{WEST8}{Fa' fuori Bishop, invece. Ti paghero' in contanti: qualsiasi cifra ti abbia offerto, piu' il 50%. Quanto era?}
-{129}{}{(need info from Chris)}
-{130}{}{(Avellone, that is)}
+{129}{}{(serve info da Chris)}
+{130}{}{(Avellone, intendo)}
 {131}{}{Bene.}
 {132}{}{D'accordo.}
 {133}{}{E' un vero peccato per te, vecchio.}
@@ -42,19 +42,19 @@
 {141}{}{Ho deciso di non farlo.}
 {142}{WEST14}{Qualcosa o qualcuno attacca i miei brahmin di notte. Ho bisogno di sapere cosa sta succedendo. Cosa ne dici di andare a scoprirlo per me? Ti paghero' per il disturbo.}
 {143}{}{Sembra una buona idea. Lo faro'.}
-{144}{}{No, grazie. Stare seduto in un campo ad aspettare che appaia dal nulla qualche bestia mi pare noioso.}
+{144}{}{No, grazie. Starmene in un campo ad aspettare che appaia dal nulla qualche bestia mi pare noioso.}
 {145}{WEST15}{Eccellente. Felix ti condurra' sul posto. Ora, se vuoi scusarmi...}
-{146}{WEST16}{Beh, forse posso farlo. Ho sentito un sacco di racconti riguardanti Tandi e l'Abitante del Vault. Sembra che lui l'abbia salvata anni prima che NCR fosse fondata. Comunque, la leggenda vuole che passo' molto tempo esplorando un vault ad est di qui. Se quello non e' il vault 13, forse li' dentro potrai trovare qualche indizio che ti conduca ad esso.}
+{146}{WEST16}{Beh, forse posso farlo. Ho sentito un sacco di racconti riguardanti Tandi e l'Abitante del Vault. Sembra che lui l'abbia salvata anni prima che NCR fosse fondata. Comunque, la leggenda vuole che abbia passato molto tempo a esplorare un Vault a est di qui. Se quello non e' il Vault 13, forse li' dentro potrai trovare qualche indizio che ti conduca ad esso.}
 {147}{}{Ooooh. Bene.}
 {148}{}{Grazie!}
 {149}{WEST17}{Beh, forse posso farlo. Tuttavia, ho bisogno che tu mi faccia un favore, prima. Qualcosa, o qualcuno, attacca i miei brahmin di notte. Ho bisogno di sapere cosa sta succedendo. Cosa ne dici di andare a scoprirlo per me? Ti paghero' per questo e ti diro' quello che so.}
 {150}{}{Sembra una buona idea. Lo faro'.}
-{151}{}{No, grazie. Stare seduto in un campo ad aspettare che appaia dal nulla qualche bestia mi pare noioso.}
+{151}{}{No, grazie. Starmene in un campo ad aspettare che appaia dal nulla qualche bestia mi pare noioso.}
 {152}{WEST18}{Bene, allora ecco a te. E' stato un piacere conoscerti, straniero.}
-{153}{WEST19}{Non sono sicuro di poter credere alle tue parole, ma ecco la tua ricompensa. Diavolo, se stai mentendo, i miei ragazzi ti scoveranno. Ti ho anche detto che ti avrei dato delle informazioni, percio' eccole. Ho sentito un sacco di racconti riguardanti Tandi e l'Abitante del Vault. Sembra che lui l'abbia salvata anni prima che NCR fosse fondata. Comunque, la leggenda vuole che passo' molto tempo esplorando un vault ad est di qui. Se quello non e' il vault 13, forse li' dentro potrai trovare qualche indizio che ti conduca ad esso.}
+{153}{WEST19}{Non sono sicuro di poter credere alle tue parole, ma ecco la tua ricompensa. Diavolo, se stai mentendo, i miei ragazzi ti scoveranno. Ti ho anche detto che ti avrei dato delle informazioni, percio' eccole. Ho sentito un sacco di racconti riguardanti Tandi e l'Abitante del Vault. Sembra che lui l'abbia salvata anni prima che NCR fosse fondata. Comunque, la leggenda vuole che abbia passato molto tempo a esplorare un Vault a est di qui. Se quello non e' il Vault 13, forse li' dentro potrai trovare qualche indizio che ti conduca ad esso.}
 {154}{}{Me ringrazia te!}
 {155}{}{Grazie.}
-{156}{WEST20}{The First Citizen? Excellent, this is what I've been waiting for. Are you a Vault Citizen?}
+{156}{WEST20}{Il Primo Cittadino? Eccellente, questo e' proprio quello che stavo aspettando. Sei un Cittadino del Vault?}
 {157}{}{Si'.}
 {158}{}{No.}
 {159}{WEST21}{E un buon Cittadino, ne sono certo. Vorrei che tu portassi questo olodisco al Primo Cittadino. E' importante. Contiene le informazioni che le servono per smascherare i progetti di NCR e New Reno.}
@@ -64,9 +64,9 @@
 {163}{}{Ho delle altre domande.}
 {164}{}{Vabbe'.}
 {165}{WEST23}{Un lavoro. Vuoi forse dire--}
-{166}{}{Mi manda Bishop. Ho un breve messaggio da consegnarle. }
+{166}{}{Mi manda Bishop. Ho un breve messaggio da consegnarle.}
 {167}{}{Buonanotte e sogni d'oro, vecchio.}
-{168}{}{ dollari per te, allora. Tu esegui il lavoro, e io ti pago. Tu mi dici di no, e tu non esci vivo di qui. D'accordo?}
+{168}{}{dollari per te, allora. Tu esegui il lavoro, e io ti pago. Tu mi dici di no, e tu non esci vivo di qui. D'accordo?}
 {169}{WEST13}{Ohh, certo. Beh, avevo un problema con dei predatori, ma non si sono piu' fatti vedere. Mi dispiace. Prova con Felix e vedi se ha qualcosa da farti fare.}
 {170}{}{Ok, grazie.}
 {171}{west24}{Ehhh.... Ho il cuore in cattive condizioni... non posso prendere...}
@@ -74,4 +74,4 @@
 {173}{}{Wow, credo proprio che avesse qualche problema di cuore.}
 {174}{west26}{AHHAHH!!! AHAHAHHAH!!! AHHAHAH!!! BRUCIA!!!}
 {175}{}{Hai consegnato l'olodisco a Westin.}
-{176}{}{His heart go boom boom.}
+{176}{}{Il suo cuore fa boom boom.}

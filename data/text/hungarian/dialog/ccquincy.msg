@@ -22,7 +22,7 @@
 {121}{quin5}{Az egyetlen hely, ami alkalmas rá az a hangár belseje, vagy a szabad ég alatt. Innen fogva kitalálod magad is?}
 {122}{}{Öhm... Oké.}
 {123}{}{Oké. Vettem a lapot.}
-{124}{}{Nos... Van másolatom a tervekrõl, de nem adhatom oda csak úgy akárkinek. Mit akarsz velük?}
+{124}{quin6}{Nos... Van másolatom a tervekrõl, de nem adhatom oda csak úgy akárkinek. Mit akarsz velük?}
 {125}{}{Lenni barátok délen, kiknek kelleni.}
 {126}{}{Nos... öhm...}
 {127}{}{Van néhány déli illetõségû barátom, akiknek kellene.}
@@ -30,8 +30,8 @@
 {129}{quin7}{Délen... Szent szar! Egy kém! Õrség! Riadó!}
 {130}{}{Upsz.}
 {131}{}{Hoppá. Lépjünk olajra!}
-{132}{}{Te is csak az üres tárig vagy képes gondolkodni, mi? Na, figyelj, te IQ-bajnok, nem adhatom oda a terveket engedély nélkül. Szóval menj vissza, akárki küldött is, és intézd el a papírmunkát, oké?}
-{133}{}{Na, figyelj, te IQ bajnok, nem adhatom oda a terveket engedély nélkül. Szóval menj vissza, akárki küldött is, és intézd el a papírmunkát, oké?}
+{132}{quin8}{Te is csak az üres tárig vagy képes gondolkodni, mi? Na, figyelj, te IQ-bajnok, nem adhatom oda a terveket engedély nélkül. Szóval menj vissza, akárki küldött is, és intézd el a papírmunkát, oké?}
+{133}{quin9}{Na, figyelj, te IQ bajnok, nem adhatom oda a terveket engedély nélkül. Szóval menj vissza, akárki küldött is, és intézd el a papírmunkát, oké?}
 {134}{}{Oké. Menni.}
 {135}{}{Nem, mi lõni szarrá tégedet, aztán keresni megfele tervek... mit mondol?}
 {136}{}{Jól van na!}
@@ -41,7 +41,7 @@
 {140}{}{Öö, nincs.}
 {141}{}{Igen, õ volt az.}
 {142}{}{Nem, nem Raul volt az.}
-{143}{}{A szentségit! Tudod, Raul a fejét is elvesztené, ha nem volna olyan szépen a seggébe ágyazva... Ez már a harmadik alkalom, hogy elveszti a terveket, és most már ide sem mer jönni, hogy személyesen kérje el tõlem? Jól van, a szekrényben vannak mögöttem. Ha átadtad neki, mondd meg annak a seggfejnek, hogy látni akarom!}
+{143}{quin11}{A szentségit! Tudod, Raul a fejét is elvesztené, ha nem volna olyan szépen a seggébe ágyazva... Ez már a harmadik alkalom, hogy elveszti a terveket, és most már ide sem mer jönni, hogy személyesen kérje el tõlem? Jól van, a szekrényben vannak mögöttem. Ha átadtad neki, mondd meg annak a seggfejnek, hogy látni akarom!}
 {144}{}{Kösz.}
 {145}{quin12}{Áh, szóval visszajöttél! Elhoztad az engedélyed?}
 {146}{quin13}{Már megint te? Most mit akarsz?}

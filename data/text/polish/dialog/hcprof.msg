@@ -78,3 +78,5 @@
 {405}{}{Szamak!}
 {406}{scorp2}{::szelest:: Zabiæ roœlina! ::klik-klak-klik::}
 {407}{}{Potrafisz wyrolowaæ radskorpiona, który jest inteligentniejszy od ciebie.}
+
+{1103}{prof12}{Znowu ty? Czego chcesz? Gadaj! Jestem bardzo zajêty!}

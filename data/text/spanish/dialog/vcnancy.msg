@@ -196,3 +196,6 @@
 {295}{}{Has convencido a Phyllis para que vea el mundo exterior.}
 {296}{}{Descubres rápidamente que Phyllis es bastante aburrida y egoísta. Decides no volver a tener nunca una cita con alguien como ella.}
 {297}{}{Hablando de octo-genéric- eh, octo-genos, eh, ancianos, he notado que no hay niños en Ciudad Refugio.}
+
+{298}{phl43}{¡Oh! De acuerdo, bienvenido a Ciudad Refugio, capitán. No vemos muchas caras nuevas por aquí. Soy Phyllis. ¿Cual es tu nombre?}
+{299}{phl44}{Vale, bienvenido a Ciudad Refugio, apreciado Ciudadano. No vemos muchas caras nuevas por aquí. Soy Phyllis. ¿Cual es tu nombre?}

@@ -4,10 +4,10 @@
 {103}{elise1}{Cosa vuoi?}
 {104}{elise2}{Ancora tu?}
 {105}{}{Mi manda Karl.}
-{106}{}{Il dottor Jubilee ha detto che avrei fatto bene a parlare con te.}
+{106}{}{Doc Jubilee ha detto che avrei fatto bene a parlare con te.}
 {107}{}{Chi sei?}
 {108}{}{Guh?}
-{109}{}{Sto cercando un gruppo di persone. Persone che odiano lo schiavismo. Si fanno chiamare New California Ranger.}
+{109}{}{Sto cercando un gruppo di persone. Persone che odiano lo schiavismo. Si fanno chiamare Ranger della Nuova California.}
 {110}{}{Potete riparare la mia macchina?}
 {111}{}{Uh - Credevo che questo posto fosse abbandonato.}
 {112}{elise3}{Davvero? Che cosa ti ha detto?}
@@ -30,7 +30,7 @@
 {129}{}{Se loro mi lasciano in pace, io lascio in pace loro.}
 {130}{}{Alcuni dei miei migliori amici sono schiavisti.}
 {131}{elise11}{L'unica cosa che ti interessa sono i soldi?}
-{132}{}{Certo che no. Io credo nella verita', nella giustizia e nella lotta a difesa degli oppressi.}
+{132}{}{Certo che no. Io credo nella verita', nella giustizia e nella lotta a difesa degli oppressi,}
 {133}{}{E' un inizio - a meno che qualcuno non mi indichi una causa migliore per la quale combattere.}
 {134}{}{Esiste forse qualcos'altro?}
 {135}{elise12}{Non dire stronzate. Vedo bene che tipo di persona sei. Addio.}
@@ -40,14 +40,14 @@
 {139}{elise15}{Non cosi' in fretta. Devi superare un esame prima di diventare un Ranger.}
 {140}{}{Bene. Dimmi di cosa si tratta.}
 {141}{}{Un esame? Ma cos'e' - siamo a scuola?}
-{142}{elise16}{C'e' uno schiavista, subito fuori citta'. Forse hai visto casa sua. Libera gli schiavi che sono li' e poi torna a parlare con me.}
+{142}{elise16}{C'e' uno schiavista, subito fuori citta'. Forse hai visto casa sua. Libera gli schiavi che sono li' e poi torna a parlare con noi.}
 {143}{}{Posso farlo.}
 {144}{}{Assolutamente no. Non voglio fare casino da queste parti.}
-{145}{elise17}{Beh, e' il tuo giorno fortunato. }
-{146}{elise18}{Questo e' il tipo di comportamento che permette l'esistenza dell'atrocita' dello schiavismo . Mi dispiace, ma non c'e' posto per te nella nostra organizzazione.}
+{145}{elise17}{Beh, e' il tuo giorno fortunato.}
+{146}{elise18}{Questo e' il tipo di comportamento che permette l'esistenza dell'atrocita' dello schiavismo. Mi dispiace, ma non c'e' posto per te nella nostra organizzazione.}
 {147}{}{Ok.}
 {148}{elise19}{Allora, hai cambiato idea? Sei pronto a dimostrare il tuo valore?}
-{149}{}{Bene.}
+{149}{}{Certo.}
 {150}{}{Che cosa volevi che facessi?}
 {151}{elise20}{Non dovresti fare qualcosa? Non tornare qui finche' non avrai portato a termine il lavoro.}
 {152}{elise21}{Mi e' gia' arrivata la notizia. Hai liberato gli schiavi. Un buon lavoro! Allora, sei pronto a diventare un Ranger?}
@@ -66,7 +66,7 @@
 {165}{elise25}{Bene, siamo sempre in cerca di brave persone che appoggino la nostra causa. Se cambi idea, fammi una visita. Sei sicuro di non voler diventare subito un Ranger?}
 {166}{}{Sono sicuro.}
 {167}{}{Beh, adesso che me l'hai detto, credo proprio che mi piacerebbe diventare un Ranger.}
-{168}{elise26}{Capisco. Beh, io rappresento un gruppo chiamato New California Ranger. Qualcuno con un punto di vista come il tuo potrebbe essere adatto a diventare un membro. Sei interessato?}
+{168}{elise26}{Capisco. Beh, io rappresento un gruppo chiamato Ranger della Nuova California. Qualcuno con un punto di vista come il tuo potrebbe essere adatto a diventare un membro. Ti interessa?}
 {169}{}{Ottimo! Consideratemi uno di voi.}
 {170}{}{Sembra interessante. Che cosa puoi dirmi a proposito dei Ranger?}
 {171}{elise27}{Capisco. Beh, grazie per averci fatto visita, ma non credo che abbiamo altro da dirci. Se cambi idea, torna qui.}
@@ -74,71 +74,71 @@
 {173}{elise28}{Se e' cosi', devo chiederti di sparire dalla mia vista. Subito!}
 {174}{}{Ok.}
 {175}{elise29}{Uno schiavista! Vattene da qui prima che rimuova quel tuo tatuaggio con un proiettile!}
-{176}{}{Bene.}
+{176}{}{Certo.}
 {177}{}{Provaci!}
 {178}{elise30}{Abbiamo agenti e simpatizzanti in alcune citta' su a nord. Stiamo diffondendo il verbo e colpendo gli schiavisti ovunque ne abbiamo la possibilita'.}
 {179}{elise31}{Bentornato. Hai cambiato idea e vuoi diventare uno di noi?}
-{180}{}{Nulla.}
+{180}{}{Lascia perdere.}
 {181}{elise53}{Quello non ti appartiene. Adesso vattene, oppure diventero' violenta.}
 {182}{elise54}{Non so cosa tu abbia fatto a Gond, ma la pagherai!}
-{200}{elise32}{Congratulations, you're now a Ranger. It is your sworn duty to fight slavery wherever it may appear. Take care, my friend.}
-{201}{}{Before I go, I have some information that may interest you.}
-{202}{elise33}{Alright, let's hear it.}
-{203}{}{I happen to have the coordinates for one of Metzger's largest slaver camps. It's way northwest of here, a couple days journey from the Den.}
-{204}{}{Are you serious? Our northern Rangers have been trying to track down Metzger's slaver camps forever. This is excellent news, now we just need
- to destroy that horrible place. Do you know how well guarded it is?}
-{205}{}{The only things guarding that place now are corpses. I already wiped out the whole camp.}
-{206}{}{It looked like it had about a dozen guards.}
-{207}{}{I couldn't tell you--I haven't been there yet.}
-{208}{}{You have? That's amazing! I'll have to spread the word out to the other Rangers. Now's the time for us to rise up and strike while they're
- busy licking their wounds. I can't thank you enough. We are truly in your debt.}
-{209}{}{Your thanks is all I need. Take care.}
-{210}{}{If you're so pleased with my handiwork, how 'bout a little cash reward?}
-{211}{elise36}{We must attack them at once. Wanna take down these scumbags for us?}
-{212}{}{I think I've done enough for the day. Goodbye.}
-{213}{}{As a Ranger it is my sworn duty. Of course I'll help.}
-{214}{elise37}{Excellent! Please report back when you have wiped out the camp.}
-{215}{}{Give me some time. I will return when I am ready.}
-{216}{}{Of course. See you soon.}
-{217}{}{I'm a spontaneous individual. I don't need to prepare. Let's get this show on the road.}
-{218}{}{Actually, I changed my mind. I'm sure you and the other Rangers can do just fine without me. Good luck.}
-{219}{}{Actually, I think it would be better if some Rangers came with me. It would guarantee greater success on both my end
- and the general fight against slavery.}
-{220}{elise38}{No, I am sorry. I don't have the resources to pull some men together. This is something you will have to do on your own.}
-{221}{}{Alright, I'll do it alone. I'll report back when I have finished.}
-{222}{}{Alright, I'll do it alone. I need time to prepare though. I'll be back.}
-{223}{}{I'll have to decline then. Goodbye.}
-{224}{elise39}{You're right. I'll get a small group together and send them with you. Are you ready to go now?}
-{225}{}{I need time to prepare. I'll be back.}
-{226}{}{I'm ready. Let's go.}
-{227}{elise40}{Money? Well, I suppose it is the least we could do. Here, $1000 for your trouble. Thank you again.}
-{228}{}{My pleasure. Goodbye.}
-{229}{elise41}{Are you ready to attack the slaver camp?}
+{200}{elise32}{Congratulazioni, ora sei un Ranger. E' tuo dovere giurato combattere la schiavitu' ovunque essa si manifesti. Prenditi cura di te, amico mio.}
+{201}{}{Prima di andare, ho delle informazioni che potrebbero interessarti.}
+{202}{elise33}{D'accordo, sentiamo.}
+{203}{}{Caso vuole che abbia le coordinate di uno dei piu' grandi campi di schiavisti di Metzger. E' molto a nordovest di qui, un paio di giorni di viaggio dal Den.}
+{204}{elise34}{Dici sul serio? I nostri Ranger del nord hanno cercato di rintracciare i campi di schiavisti di Metzger da una vita. E' una notizia eccellente, ora dobbiamo solo
+ distruggere quel posto orribile. Sai quanto e' ben sorvegliato?}
+{205}{}{Le uniche cose che sorvegliano quel posto adesso sono i cadaveri. Ho gia' eliminato tutto il campo.}
+{206}{}{Sembrava che ci fossero circa una dozzina di guardie.}
+{207}{}{Non saprei dirtelo -- non ci sono ancora stato.}
+{208}{elise35}{Davvero? E' incredibile! Dovro' diffondere la notizia agli altri Ranger. E' il momento per noi di alzarci e colpire mentre sono
+ occupati a leccarsi le ferite. Non posso ringraziarti abbastanza. Siamo davvero in debito con te.}
+{209}{}{Il tuo ringraziamento e' tutto cio' di cui ho bisogno. Prenditi cura di te.}
+{210}{}{Se sei cosi' soddisfatta del mio lavoro, che ne dici di una piccola ricompensa in contanti?}
+{211}{elise36}{Dobbiamo attaccarli subito. Vuoi eliminare questi farabutti per noi?}
+{212}{}{Penso di aver fatto abbastanza per oggi. Arrivederci.}
+{213}{}{Come Ranger e' mio dovere giurato. Certo che aiutero'.}
+{214}{elise37}{Eccellente! Torna quando avrai eliminato il campo.}
+{215}{}{Dammi un po' di tempo. Tornero' quando saro' pronto.}
+{216}{}{Certo. A presto.}
+{217}{}{Sono una persona spontanea. Non ho bisogno di prepararmi. Mettiamoci in moto.}
+{218}{}{In realta', ho cambiato idea. Sono sicuro che tu e gli altri Ranger ve la caverete benissimo senza di me. Buona fortuna.}
+{219}{}{In realta', credo che sarebbe meglio se alcuni Ranger venissero con me. Garantirebbe maggior successo sia per la mia parte
+ che nella lotta generale contro la schiavitu'.}
+{220}{elise38}{No, mi dispiace. Non ho le risorse per radunare degli uomini. E' qualcosa che dovrai fare da solo.}
+{221}{}{D'accordo, lo faro' da solo. Faro' rapporto quando avro' finito.}
+{222}{}{D'accordo, lo faro' da solo. Ma ho bisogno di prepararmi. Tornero'.}
+{223}{}{Allora devo rifiutare. Arrivederci.}
+{224}{elise39}{Hai ragione. Mettero' insieme un piccolo gruppo e lo mandero' con te. Sei pronto ad andare adesso?}
+{225}{}{Ho bisogno di prepararmi. Tornero'.}
+{226}{}{Ci sono. Andiamo.}
+{227}{elise40}{Soldi? Be', suppongo che sia il minimo che potremmo fare. Ecco, 1000$ per il disturbo. Grazie ancora.}
+{228}{}{E' stato un piacere. Arrivederci.}
+{229}{elise41}{Sei pronto ad attaccare il campo degli schiavisti?}
 {230}{}{Ho bisogno di altro tempo.}
-{231}{}{I am ready to go. Let's do it.}
-{232}{elise42}{Your fellow Rangers will meet up with you along the way. Best of luck to you.}
+{231}{}{Sono pronto. Facciamolo.}
+{232}{elise42}{I tuoi compagni Ranger ti raggiungeranno lungo la strada. In bocca al lupo.}
 {233}{}{[FINE]}
-{234}{elise43}{I've heard the news. Thank you so much for your help. This will surely deal quite a blow to the slavers. We are truly in your debt.}
-{235}{elise55}{Please, don't delay too long. This attack is critical in our fight against slavery.}
-{236}{}{You aid the Rangers in their continual struggle against slavery.}
+{234}{elise43}{Ho sentito la notizia. Grazie mille per il tuo aiuto. Questo dara' sicuramente un bel colpo agli schiavisti. Siamo davvero in debito con te.}
+{235}{elise55}{Per favore, non tardare troppo. Questo attacco e' critico nella nostra lotta contro la schiavitu'.}
+{236}{}{Aiuti i Ranger nella loro continua lotta contro la schiavitu'.}
 {240}{}{Grazie. Arrivederci.}
-{250}{elise44}{Actually, one more thing. You look like someone to be trusted. Someone who doesn't take a liking to Slavers.}
-{251}{}{Well, I did just wipe out an entire camp of them. What do you have in mind?}
-{252}{}{I think I've done enough for humanity today. See you around.}
-{260}{elise45}{What are you doing here? This is a private -- Hey, wait a minute, I think I've heard of you. Aren't you the one that took out one of Metzger's slave camps?}
-{261}{}{Yep. That was me.}
-{262}{}{I sure as hell did. You got a problem with that? }
-{263}{}{Maybe... why?}
-{264}{}{I have no idea what you're talking about. Now if you'll excuse me, I'll be on my way.}
-{270}{elise46}{That was a fine thing you did and I just want to shake your hand.}
-{271}{elise47}{Not at all. In fact, I'd like to shake your hand.}
-{272}{elise48}{Because that was a fine thing you did and I just want to shake your hand.}
-{273}{}{If you're so pleased with my handiwork, how 'bout a little cash reward?}
-{274}{}{You're welcome. Now why don't you tell me who you are?}
-{280}{elise49}{We don't have a lot of funds to spare, but you *did* do us a great service so I suppose we could part with some. Here's $1000.}
+{250}{elise44}{In realta', un'ultima cosa. Sembri una persona di cui ci si puo' fidare. Qualcuno a cui gli schiavisti non piacciono affatto.}
+{251}{}{Be', ho appena spazzato via un loro intero campo. Cosa avevi in mente?}
+{252}{}{Penso di aver fatto abbastanza per l'umanita' oggi. Ci vediamo.}
+{260}{elise45}{Cosa ci fai qui? Questo e' un posto priv-- Ehi, un momento, credo di aver sentito parlare di te. Non sei quello che ha distrutto uno dei campi di schiavi di Metzger?}
+{261}{}{Gia', ero io.}
+{262}{}{Certo che l'ho fatto. Hai qualche problema? }
+{263}{}{Forse... perche'?}
+{264}{}{Non ho idea di cosa tu stia parlando. Ora, se non ti dispiace, vado.}
+{270}{elise46}{Quello che hai fatto e' stato davvero ammirevole, e vorrei stringerti la mano.}
+{271}{elise47}{Affatto. Anzi, vorrei stringerti la mano.}
+{272}{elise48}{Perche' quello che hai fatto e' stato ammirevole, e vorrei stringerti la mano.}
+{273}{}{Se sei cosi' soddisfatta del mio lavoro, che ne dici di una piccola ricompensa in contanti?}
+{274}{}{Prego. Ora, perche' non mi dici chi sei?}
+{280}{elise49}{Non abbiamo molti fondi da parte, ma ci hai reso un grande servizio, quindi credo che possiamo darti qualcosa. Ecco 1000$.}
 {281}{}{Grazie. Ciao.}
-{282}{}{Thanks. Now why don't you tell me who you are?}
-{290}{elise50}{I'm Elsie. That's Gond. We're members of an anti-slavery group called the New California Rangers. We could use someone like you. If you're interested in joining us, I've got a task for you.}
-{291}{}{Let's hear it.}
-{292}{}{Not interested. Bye.}
-{300}{elise51}{Help you with something, Ranger?}
+{282}{}{Grazie. Ora, perche' non mi dici chi sei?}
+{290}{elise50}{Io sono Elise. Lui e' Gond. Siamo membri di un gruppo anti-schiavitu' chiamato Ranger della Nuova California. Ci servirebbe qualcuno come te. Se ti interessa unirti a noi, ho un incarico per te.}
+{291}{}{Sentiamo.}
+{292}{}{Non mi interessa. Ciao.}
+{300}{elise51}{Posso aiutarti in qualcosa, Ranger?}

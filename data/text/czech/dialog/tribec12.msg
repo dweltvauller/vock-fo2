@@ -16,7 +16,7 @@
 {122}{}{Je v poøádku. Øekl jsem mu, a na mì poèká, dokud si nìco nezaøídím.}
 {123}{}{Je mi líto, ale je mrtvı.}
 {124}{chief7}{(Sulik a náèelník si vymìòují pozdravy.) Rád Sulika zase vidím. Kosti duchù mi øekli, e se dostal do nesnází. Co je s jeho sestrou Kurisu?}
-{125}{}{Rád slyším, e je Sulik v poøádku. U jsme se obávali, e se dostal do nesnází. Take jeho sestra je stále nezvìstná? Je také èlenkou našeho kmene.}
+{125}{chief8}{Rád slyším, e je Sulik v poøádku. U jsme se obávali, e se dostal do nesnází. Take jeho sestra je stále nezvìstná? Je také èlenkou našeho kmene.}
 {126}{chief9}{(Dlouze a potichu kouøí svoji dımku. Kdy u se chystáš odejít, tak koneènì promluví.) Sulik mìl silné duchy. Vdycky jsem si myslel, e mì jednoho dne nahradí, ale teï vidím, e s ním mìli duchové jiné plány. A co je s jeho sestrou Kurisu?}
 {127}{}{Zajali ji otrokáøi. Nabídl jsem Sulikovi pomoc pøi hledání. Nevíš nìco, co by mi pomohlo ji najít?}
 {128}{chief10}{(Zavøe na chvíli oèi. Kdy u si myslíš, e usnul, zaène mluvit.) Otrokáøe vede mu s temnou duší. Metzger. Pøebıvá v ruinách jednoho mìsta Starıch. Øíkají mu Den. (Otevøe oèi.) Moná ji tam drí. Kosti duchù u nic dalšího neøíkají.}

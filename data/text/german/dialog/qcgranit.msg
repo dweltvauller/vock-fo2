@@ -25,10 +25,10 @@
 {124}{}{Geht dich nix an.}
 {125}{}{Für deine Fragen hab ich keine Zeit.}
 {126}{}{Wer bist du denn?}
-{127}{}{Ach, dieser Irre, Agent Horrigan, ist hier gerade vorbeigestürmt. Er wartet darauf, dass
+{127}{grani2}{Ach, dieser Irre, Agent Horrigan, ist hier gerade vorbeigestürmt. Er wartet darauf, dass
  jemand versucht auszubrechen.}
 {128}{}{Wer ist das?}
-{129}{}{Ich glaube, da liegst du falsch. Sagen wir einfach, jetzt geht es mich was an. Also, was
+{129}{grani3}{Ich glaube, da liegst du falsch. Sagen wir einfach, jetzt geht es mich was an. Also, was
  machst du hier?}
 {130}{}{Ich versuche, zu meinem Boot zu kommen, damit ich mit meiner Sippe fliehen kann.}
 {131}{grani4}{Na, dann mach dich aber auf die Socken.}
@@ -37,16 +37,16 @@
 {134}{grani5}{Wie du magst, aber sag nachher nicht, dass wir dich nicht gewarnt haben.}
 {135}{}{Mich gewarnt? Wovor?}
 {136}{}{Klar, ich bin gewarnt. Zeit zu sterben, Enklavenschwein.}
-{137}{}{Der ist irgend so ein Gentechnik-Monster. War mal Leibwächter vom Präsidenten.
+{137}{grani6}{Der ist irgend so ein Gentechnik-Monster. War mal Leibwächter vom Präsidenten.
  Geheimagent Frank Horrigan. Jetzt ist er mehr Maschine als Mensch.}
 {138}{}{Das klingt übel.}
 {139}{}{Ich hab schon schlimmeres umgelegt. In ein paar Minuten ist er nur noch ein Fleck.}
 {140}{}{Ohh, jetzt fang ich aber zu Zittern an. Halt's Maul. }
-{141}{}{Oh, allerdings. Und er ist noch schlimmer. Er wird dich in der Luft zerreißen. Er ist
+{141}{grani7}{Oh, allerdings. Und er ist noch schlimmer. Er wird dich in der Luft zerreißen. Er ist
  hart, schnell und einfach fies. Ich habe gesehen, was er gern mit Mutanten macht und das war
  kein schöner Anblick.}
 {142}{}{Ich bin kein Mutant, und... äh, was hat er gemacht?}
-{143}{}{Darüber mag ich nicht reden. Krieg ich Alpträume davon. Sagen wir einfach, dass die Wände
+{143}{grani8}{Darüber mag ich nicht reden. Krieg ich Alpträume davon. Sagen wir einfach, dass die Wände
  da nicht unbedingt mit *Rost* bedeckt sind.}
 {144}{}{Hört sich an, als ob es schwer ist, an ihm vorbeizukommen.}
 {145}{grani9}{Das ist eine Riesenuntertreibung. Du tust mir leid, Kumpel, ehrlich.}
@@ -57,17 +57,17 @@
 {149}{grani10}{Außer was?!?}
 {150}{}{Außer ihr helft mir, an Horrigan vorbei zu meinem Schiff zu kommen.}
 {151}{}{Egal. Ich hab keine Zeit für Diskussionen. Tschüss.}
-{152}{}{Haha. Guter Witz. Wenn der Reaktor im Eimer ist, wieso brennt dann das Licht noch? Was,
+{152}{grani11}{Haha. Guter Witz. Wenn der Reaktor im Eimer ist, wieso brennt dann das Licht noch? Was,
  Klugscheißer? Häh, häh, erzähl mir noch 'n Witz.}
 {153}{}{Das ist das *Notlicht*. He, ich hab gesehen, wo der Computer *war*. Er ist nicht kaputt,
  er ist *weg*. Ich sag's euch, ihr rutscht alle vom Schlitten, außer...}
 {154}{}{Ich habe keine Zeit mehr für so ein Gerede. Hoffentlich seid ihr alle gute Schwimmer.
  Tschüss.}
-{155}{}{Was für entzückende Geschichten. Du bringst mich zum Lachen. Ich glaub sogar, du hältst
+{155}{grani12}{Was für entzückende Geschichten. Du bringst mich zum Lachen. Ich glaub sogar, du hältst
  gegen Horrigan über eine Minute lang durch. Wär 'n Rekord. Viel Glück, Mutant.}
 {156}{}{Mann, bist du großzügig. Ich mach mich schon mal warm. Mit dir und deinem Trupp.}
 {157}{}{Hoffentlich schwimmt eure Rüstung. Tschüss.}
-{158}{}{OK, OK. Ich kann nicht für alle sprechen, aber mein Trupp und ich tun unser bestes, um
+{158}{grani13}{OK, OK. Ich kann nicht für alle sprechen, aber mein Trupp und ich tun unser bestes, um
  dir zu helfen, das Monster Horrigan zu erledigen. Ich hab keine Lust, wie eine Ratte zu
  ersaufen.}
 {159}{}{Sehr vernünftig. Holen wir ihn uns. Wir müssen hier raus.}

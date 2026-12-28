@@ -73,7 +73,7 @@
 {172}{}{Zapomeò na to. Nic ve zlém. To bude všechno.}
 {173}{eo25}{To je pùsobivé, aèkoliv si myslím, že každý mluvíme o jiné vìci. I pøesto si ale zasloužíš zkušenostní bonus.}
 {174}{}{Ano!!}
-{175}{}{Hotovo. Ale pamatuj si, že v životì jde o víc než jen o sbírání zkušenostních bodù potøebných k postoupení na vyšší úroveò. Tam venku je celý "opravdový" svìt. Teï, když jsme to už vyøešili, nezkusíme to znovu?}
+{175}{eo26}{Hotovo. Ale pamatuj si, že v životì jde o víc než jen o sbírání zkušenostních bodù potøebných k postoupení na vyšší úroveò. Tam venku je celý "opravdový" svìt. Teï, když jsme to už vyøešili, nezkusíme to znovu?}
 {176}{eo27}{Dokonalosti? Upøímnì, jak mùžou oèekávat, že tu budu šíøit víru, když mi ani neposkytnou aktuální verzi uèení!?}
 {177}{}{(Pokraèovat)}
 {178}{eo28}{Spal jsi snad pøi vysvìtlování základù? Hmmph - ty nejsi Osvícený!}

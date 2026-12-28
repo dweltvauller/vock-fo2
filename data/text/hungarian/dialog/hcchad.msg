@@ -66,7 +66,7 @@
 {213}{}{(going on) Yeah, and then I told him my life story about Arroyo...}
 {214}{chad18}{Listen, I don't give a flying fuck about any of your rambling bullshit. You're the one who's been snooping around, asking questions about the missing caravan money.}
 {215}{}{That's right. And I'm here to collect the final piece of evidence I need to put you away.}
-{216}{}{Oh yeah? Let me help. The documents you're looking for are in a briefcase that's locked away in the bottom drawer
+{216}{chad19}{Oh yeah? Let me help. The documents you're looking for are in a briefcase that's locked away in the bottom drawer
  of that dresser over there. But you're never gonna touch it, 'cause I'm gonna kill you, you fuckin' do-gooder. If it
  weren't for you, I coulda kept skimming off the caravan runs for another couple months. But no, you had to go an'
  meddle in affairs that aren't any of your fuckin' concern. So now I gotta flee town, but at least I'll have the pleasure
@@ -79,6 +79,6 @@
 {222}{}{Alright, don't move. I'll go get Marcus.}
 {300}{}{You allow Chad to skip town.}
 {400}{chad34}{Hagyj békén!}
-{2040}{}{Ah dammit I knew this wouldn't last forever. (Looks around and lowers his voice.) Alright listen. Keep your
+{2040}{chad23}{Ah dammit I knew this wouldn't last forever. (Looks around and lowers his voice.) Alright listen. Keep your
  mouth shut about this little matter. Here's $1000 to keep you quiet. [He hands you the money and you hand him his briefcase.]
  Now if you excuse me I have to get going.}

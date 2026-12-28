@@ -91,7 +91,7 @@
 {221}{}{On dirait que c'est exactement ce dont j'avais besoin. Salut.}
 {222}{}{J'irais voir. Avant ça, puis-je te poser quelques questions ?}
 {223}{}{Non, je pense que je suis parfaitement au bon endroit. J'ai l'impression que tu fais du bon boulot. Je pense que je peux faire une donation.}
-{230}{}{[Le docteur cligne des yeux. Et cligne encore.] Tu devrais en parler à quelqu'un. Cependant, je ne suis pas ce genre de docteur. Tout ce que tu dois savoir c'est que si tu touches à ces prescriptions, un pauvre gars pourrait en souffrir, s'il est encore de ce monde. Garde tes mains dans tes poches.}
+{230}{jub30}{[Le docteur cligne des yeux. Et cligne encore.] Tu devrais en parler à quelqu'un. Cependant, je ne suis pas ce genre de docteur. Tout ce que tu dois savoir c'est que si tu touches à ces prescriptions, un pauvre gars pourrait en souffrir, s'il est encore de ce monde. Garde tes mains dans tes poches.}
 {231}{}{D'accord, doc. Mais euh... J'ai un pote à qui ça pourrait être très utile d'avoir ces pilules. Tu pourrais m'en vendre ?}
 {240}{}{Aaah, }
 {241}{}{mon petit, }
@@ -141,6 +141,17 @@
 {321}{}{ jours, }
 {322}{}{ jour }
 {323}{}{et j'ai pas le temps d'en concocter d'autre.}
-{324}{}{[Se marmonne à lui même :] Où ai-je mis les pilules de M. Westin... ? Son coeur ne tiendra pas longtemps sans. [Il lève les yeux.] Oh, pardon. Que puis-je faire pour toi ?}
+{324}{jub46}{[Se marmonne à lui même :] Où ai-je mis les pilules de M. Westin... ? Son coeur ne tiendra pas longtemps sans. [Il lève les yeux.] Oh, pardon. Que puis-je faire pour toi ?}
 {325}{}{Je ne pouvais pas m'empêcher d'entendre ce que tu disais à propos de pilules. Je voulais justement t'en parler.}
 {330}{jub47}{[Se marmonne à lui même :] Je peux pas croire que M.Westin soit mort. C'est peut-être ma faute, j'ai pourtant bien mesuré les dosages. [Il lève les yeux.] Oh, pardon. Que puis-je faire pour toi ?}
+
+{2000}{jub5}{Tu ne peux pas prendre des remèdes et arrêter de m'embêter avec ces fadaises ? Ca te coûtera $50.}
+{2001}{jub6}{Hé, mais tu saignes à peine. Ca te coûtera $50.}
+{2002}{jub26}{Eh attends jeune garçon ! Tu ne dois pas t'amuser avec ça ! Je viens juste de faire les dosages pour M.Westin et il n'a pas vraiment envie de changer de médoc. Tu crois faire quoi là ?}
+{2003}{jub27}{Eh attends jeune fille ! Tu ne dois pas t'amuser avec ça ! Je viens juste de faire les dosages pour M.Westin et il n'a pas vraiment envie de changer de médoc. Tu crois faire quoi là ?}
+{2006}{jub34}{Soyons clairs, jeune garçon. Qu'entends-tu exactement par *donation* ?}
+{2007}{jub35}{Soyons clairs, jeune fille. Qu'entends-tu exactement par *donation* ?}
+{2008}{jub41}{Tu crois que je suis un de ces bouchers du marché du coin, mon petit, c'est ça ? Non. Je suis diplômé professionnel de la RNC, et ça vaut plus que tout ce que t'as dans les poches.}
+{2009}{jub42}{Tu crois que je suis un de ces bouchers du marché du coin, ma petite, c'est ça ? Non. Je suis diplômé professionnel de la RNC, et ça vaut plus que tout ce que t'as dans les poches.}
+{2010}{jub43}{[Le Dr Jubilé vire au rouge.] Je crois pas que t'as entendu la première fois, jeune garçon, alors écoute bien : Je suis un médecin de la RNC. C'est un devoir solennel avec serment solennel. Si tu me demandes encore de pisser sur ce serment une fois de plus, je t'en colle une, c'est compris ?}
+{2011}{jub44}{[Le Dr Jubilé vire au rouge.] Je crois pas que t'as entendu la première fois, jeune fille, alors écoute bien : Je suis un médecin de la RNC. C'est un devoir solennel avec serment solennel. Si tu me demandes encore de pisser sur ce serment une fois de plus, je t'en colle une, c'est compris ?}

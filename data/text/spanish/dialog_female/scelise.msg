@@ -85,12 +85,12 @@
 {201}{}{Antes de irme, tengo algo de información que pueden ser de su interés.}
 {202}{elise33}{Bien, vamos a escuchar.}
 {203}{}{Sucede que tengo las coordenadas de uno de Metzger más grande del esclavista campamentos. El camino al noroeste de aquí, un par de días de viaje desde el Foso.}
-{204}{}{¿Es en serio? Nuestro norte Rangers han estado tratando de rastrear a Metzger del esclavista campamentos para siempre. Esta es una excelente noticia, ahora solo falta que
+{204}{elise34}{¿Es en serio? Nuestro norte Rangers han estado tratando de rastrear a Metzger del esclavista campamentos para siempre. Esta es una excelente noticia, ahora solo falta que
  para destruir a ese horrible lugar. ¿Sabe usted cómo bien protegido es?}
 {205}{}{Las únicas cosas que custodiaban el lugar ahora son cadáveres. Ya me borró todo el campamento.}
 {206}{}{Parecía que había alrededor de una docena de guardias.}
 {207}{}{No podía decir que no he estado allí todavía.}
-{208}{}{Tiene usted? Que increíble! Voy a tener que difundir la palabra a los otros Rangers. Ahora es el momento para nosotros para levantarse y huelga mientras están
+{208}{elise35}{Tiene usted? Que increíble! Voy a tener que difundir la palabra a los otros Rangers. Ahora es el momento para nosotros para levantarse y huelga mientras están
  ocupado lamiendo sus heridas. No puedo agradecerles lo suficiente. Realmente estamos en deuda con ustedes.}
 {209}{}{Su gracias es todo lo que necesito. Cuidado de la toma.}
 {210}{}{Si estás tan contento con mi trabajo, ¿qué tal un poco de dinero de la recompensa?}

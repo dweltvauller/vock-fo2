@@ -6,11 +6,11 @@
 {105}{}{Me ferito.}
 {106}{}{Ho bisogno di un dottore.}
 {107}{}{Non potresti semplicemente prendere delle pillole o qualcosa del genere invece di disturbarmi per queste sciocchezze?}
-{108}{}{Diavolo, sanguini appena!}
+{108}{}{Diavolo, non stai quasi neanche sanguinando.}
 {109}{jub3}{Non so. Non penso di poterla salvare. Forse dovremo amputare questa gamba.}
 {110}{}{Stai scherzando.}
 {111}{}{Ah-ah.}
-{112}{jub4}{Ecco a te, figliuolo.}
+{112}{jub4}{Ecco a te, figliolo.}
 {113}{}{Ancora.}
 {114}{}{Grazie, Doc. Forse potresti rispondere a qualche domanda.}
 {115}{}{Arrivederci.}
@@ -45,18 +45,18 @@
 {144}{}{Dove vault?}
 {145}{jub15}{Non saprei dirtelo. Saltbeef ha sempre detto di avere una mappa, ma nessuno l'ha mai vista.}
 {146}{}{Saltbeef?}
-{147}{}{Un'altra cosa...}
+{147}{}{Chiedere altro.}
 {148}{}{Beh, e' piu' di quanto non avessi prima.}
 {149}{jub16}{Il colpo grosso. Saltbeef e' un vecchio cercatore d'uranio - piu' precisamente, un ubriacone. Negli ultimi tempi vive nella proprieta' di Westin.}
 {150}{}{Un'altra domanda...}
 {151}{}{Grazie per la storia.}
-{152}{}{Beh, speravo proprio di ricavarci dei soldi. Te lo lascero' per }
+{152}{}{Beh, speravo proprio di ricavarci dei soldi. Te lo lascero' per $}
 {153}{}{Magari piu' tardi. Un'altra domanda...}
 {154}{}{Magari un'altra volta. Devo andare.}
 {155}{jub18}{Saltbeef e' un vecchio cercatore d'uranio. Negli ultimi tempi vive nella proprieta' di Westin.}
 {156}{}{Un'altra domanda...}
 {157}{}{Grazie per la storia.}
-{158}{jub19}{Faresti meglio ad andare a parlare con il Presidente Tandi. Ho sentito dire che sta cercando una persona speciale.}
+{158}{jub19}{Faresti meglio ad andare a parlare con la Presidente Tandi. Ho sentito dire che sta cercando una persona speciale.}
 {159}{}{Un'altra domanda...}
 {160}{}{Grazie.}
 {161}{jub20}{Forse... Esiste un gruppo che ha come obiettivo la scomparsa della schiavitu' e - beh, di praticamente tutte le altre cattiverie. Puoi trovarli in quel grande negozio, che lavorano su qualche automobile.}
@@ -65,87 +65,97 @@
 {164}{jub48}{Ehi, giu' le mani da li', ragazzaccio!}
 {165}{jub49}{Fa' attenzione! Basta poco di quello per farti male.}
 {166}{jub50}{Mettilo a posto! Potresti farti male sul serio con quella roba.}
-{167}{jub51}{Quelle medicine sono per Mr. Westin, non per te. Mettile giu'.}
-{168}{jub52}{Sta' lontano da li'. Devo stare attento. Non vorrei che Mr. Westin assumesse la medicina sbagliata.}
-{169}{jub53}{Occhio! Ho appena preparato la medicina per Mr. Westin.}
+{167}{jub51}{Quelle medicine sono per il signor Westin, non per te. Rimettile a posto.}
+{168}{jub52}{Sta' lontano da li'. Devo stare attento. Non vorrei che il signor Westin assumesse la medicina sbagliata.}
+{169}{jub53}{Occhio! Ho appena preparato la medicina per il signor Westin.}
 {170}{jub21}{Sono Doc Jubilee. Cosa c'e' che non va, signorina?}
 {171}{jub22}{Cosa c'e' che non va, signorina?}
 {172}{jub23}{Ecco a te, signorina.}
 {173}{jub24}{Beh, non dovresti preoccuparti, signorina. Se non stressa il suo fisico, probabilmente ci sotterrera' tutti. Naturalmente deve sottoporsi a visite periodiche e prendere sempre la sua medicina.}
-{174}{}{Certo. Ecco i }
+{174}{}{Certo. Ecco i $}
 {175}{jub25}{Grazie; ho cercato di farmi dare i soldi da Saltbeef, ma quel vagabondo non ne ha mai avuti.}
 {176}{}{.}
-{200}{}{Whoa there, }
-{201}{}{son! }
-{202}{}{missy! }
-{203}{}{You can't be messing with that stuff! I just measured out Mr. Westin's dose and we wouldn't want him getting the wrong meds now. What in blazes do you think you're doing?}
-{204}{}{I was just trying to get a look at those pills you have on the shelf there.}
-{205}{}{Oh, don't mind me. I was just window shopping.}
-{206}{}{Sorry. I've just always had this irresistible compulsion to dig around in other people's stuff that I've never been able to shake.}
-{207}{}{Honestly? Not expecting you to be that observant. I guess I'm going to have to improvise.}
-{210}{jub28}{Were you, now? (Doc Jubilee regards you coolly.) I'd guess you were a mite young to be suffering from a bum ticker.}
-{211}{}{And you'd be right. I'm asking for my friend Cassidy. Older fella. He's got a bad heart, and traveling the wastes is getting kind of rough on him.}
-{212}{}{And I'd wish you were right. I got it from my pa. Or so they tell me.}
-{213}{}{Oh, nothing like that. I'm just overbearingly inquisitive, I guess.}
-{220}{jub29}{Well, you can't. This is a private practice, not a drugstore. You might want to try Duppo's, a tetch north of here.}
-{221}{}{Sounds like just what I'm looking for. Bye.}
-{222}{}{I'll check 'em out. In the meantime, though, do you mind if I ask you a few things?}
-{223}{}{No, I think I came to the right place. I can see you're doing good work here. I thought I might offer a donation.}
-{230}{}{(The doctor blinks. He blinks again.) You should probably talk to somebody about that. Unfortunately,
- I ain't the right kind of doctor. All's you need to know about that shelf is that if you mix up or taint any of those
- prescriptions, some poor fella's liable to end up in a world of hurt, if they're still in this world at all. Best keep
- your hands to yourself.}
-{231}{}{Will do, doc. But, uh, say-- I've got a buddy who could really use some of those heart pills you've got there.
- Think you'd be willing to sell me some?}
+{200}{}{Ehi, piano li', }
+{201}{}{figliolo! }
+{202}{}{signorina! }
+{203}{}{Non puoi toccare quella roba! Ho appena misurato la dose del signor Westin e non vorremmo mica che prendesse le medicine sbagliate. Che diavolo credi di fare?}
+{204}{}{Stavo solo cercando di dare un'occhiata a quelle pillole che hai sullo scaffale la'.}
+{205}{}{Oh, non badare a me. Stavo solo dando un'occhiata.}
+{206}{}{Scusa. Ho sempre avuto questa irresistibile compulsione a frugare tra le cose degli altri che non sono mai riuscito a scrollarmi di dosso.}
+{207}{}{Onestamente? Non mi aspettavo che fossi cosi' attento. Immagino che dovro' improvvisare.}
+{210}{jub28}{Davvero? (Doc Jubilee ti guarda con freddezza.) Direi che sei un po' troppo giovane per soffrire di un cuore malandato.}
+{211}{}{E avresti ragione. Chiedo per il mio amico Cassidy. Un tipo piu' anziano. Ha un cuore malato, e viaggiare per le Lande sta diventando abbastanza duro per lui.}
+{212}{}{E vorrei che avessi ragione. L'ho preso da mio padre. O almeno cosi' mi dicono.}
+{213}{}{Oh, niente del genere. Sono solo esageratamente curioso, immagino.}
+{220}{jub29}{Be', non puoi. Questo e' uno studio privato, non una farmacia. Potresti provare da Duppo, un po' a nord di qui.}
+{221}{}{Sembra proprio quello che cercavo. Ciao.}
+{222}{}{Ci daro' un'occhiata. Nel frattempo, pero', ti dispiace se ti faccio qualche domanda?}
+{223}{}{No, credo di essere venuto nel posto giusto. Vedo che stai facendo un buon lavoro qui. Pensavo di poter fare una donazione.}
+{230}{jub30}{(Il dottore sbatte le palpebre. Le sbatte di nuovo.) Dovresti probabilmente parlarne con qualcuno. Purtroppo
+ non sono il tipo giusto di dottore. Tutto quello che devi sapere di quello scaffale e' che se mescoli o contamini una qualsiasi di quelle
+ ricette, qualche povero disgraziato finira' in un mare di guai, se e' ancora in questo mondo. Meglio tenerti le mani per te.}
+{231}{}{Certo, dottore. Ma, uh, senti-- ho un amico che avrebbe davvero bisogno di alcune di quelle pillole per il cuore che hai la'.
+ Pensi di essere disposto a vendermene un po'?}
 {240}{}{Awww, }
-{241}{}{son, }
-{242}{}{miss, }
-{243}{}{I wish I could help you, but I'm not taking on any new patients right now. Council's got me on retainer. Can't sell you no pills, neither-- Councilman Westin's people are supposed to pick those ones up in }
-{244}{}{ days, }
-{245}{}{ day, }
-{246}{}{and just ain't no way I'm going to have time to mix up another batch before then.}
-{247}{}{I understand, doc. Maybe I'll find a decent pharmacist somewhere else. If it's not too much to ask, though, is there any advice you could give me on the subject? You don't find medicine like that too often.}
-{248}{}{Those are the breaks, I guess. Anyway, I should be alright. I've picked up *tons* about cardamomagy from old comic books. Cut the hard chems back to twice a day, TOPS, make sure to get your exercise in short, strenuous bursts so your heart doesn't have time to act up, all kinds of good stuff.}
-{250}{jub33}{I feel for you, friend, but I'm afraid those pills are for Councilman Westin, and I ain't taking on any new patients right now so I wouldn't be able to write you up a script. Now please, don't go messing around on that shelf anymore. Those prescriptions get mixed up, someone could wind up in a pretty bad way.}
-{260}{}{Let's be clear here, }
-{261}{}{mister. }
-{262}{}{missy. }
-{263}{}{What exactly do you mean by "donation?"}
-{264}{}{A charitable contribution, in furtherance of your service to the public, say... $150? You can count it out in the back room. Should only take a minute, right?}
-{265}{}{Uh, actually, I think I'd better check with my accountant before I do anything rash. See you later, doc.}
-{270}{}{No can do, I'm afraid. Those are for Councilman Westin. His people are due by to pick them up in }
-{271}{}{ days, }
-{272}{}{ day, }
-{273}{}{and I'm not going to have the time to mix up another batch before then. I'm sure you can find a pharmacist with a lighter workload.}
-{274}{}{I see. Well, thanks anyway.}
-{280}{jub36}{(Doc Jubilee gapes at you for a moment.) Aw, you're puttin' me on, right? You've gotta be puttin' me on. (Glances at you again, shakes head, blows out cheeks.) Hooo, boy. Either way, I wouldn't be no kind of doctor if I let you walk out of here without a few pointers, at least.}
-{281}{jub37}{Let's see... for starters, you should prob'ly stop doing... well, near to just about everything oughta cover it. No drinking, no smoking, no red meat, NO chems. Try to get a half-hour a day of MILD exercise. And take it easy. Life ain't a race, 'least not the kind where you want to be first to finish. Truth told, no one ever listens to this stuff, but at least I'll be able to rest easier tonight.}
-{282}{jub38}{More important, you need to find you a half-decent chemist and tell 'em you need set up with a regular supply of Triproxinil. Tri-prox-i-nil. Wasteland stock ain't gonna be as fancy as what I got on the shelf there, but chemically, it's all the same once you get down to brass tacks. 30 milligrams, twice a day.}
-{283}{jub39}{Now, you gotta be sure to drink plenty of water while you're on this stuff. And for criminy sakes, you stay *as far as you can* from those pecker pills like they got up in New Reno, understand? They don't play nice together. Fella takes one while he's on the other, his John Thomas ain't nearly the only part of him going stiff that day, if you follow.}
-{284}{}{(To yourself) Hmm, that could work. Yeah. Maybe something in the way of a PDE-5 inhibitor compound...}
-{285}{jub40}{Oh-- And if you *do* go through one of them Reno hucksters, they might go tellin' you that this stuff'll proof your heart against just about any pusher's poison you'd care to try. I ain't gonna lie to you-- there's prob'ly some truth to that. Still don't make bein' a junkie any more glamorous. You're grown and out of britches, so I ain't gonna lecture, but there it is.}
-{286}{}{Thanks a million, doc. You have no idea what a help you've been. Take care.}
-{287}{}{Tri-prox-i-nil, no bo-ner-pill. Heh heh. I'll keep that in mind. See you around, doc.}
-{290}{}{You think you're dealing with some shifty bartertown sawbones, }
-{291}{}{son, }
-{292}{}{girlie, }
-{293}{}{is that it? Don't. I am a trained and accredited NCR medical professional, and that's worth a lot more than that pocketful o' chump change.}
-{294}{}{My apologies. Obviously, a practitioner of your caliber rates a donation of no less than $250.}
-{295}{}{(Hang head.) Look, I'm really sorry. I'm not proud of myself, and I would normally never have tried anything like that, but I'll be honest with you: I was desperate for those pills.}
-{296}{}{Sorry for the trouble. I think I'd better just go before I dig myself a bigger hole.}
-{300}{}{(Doc Jubilee begins to turn red.) I don't think you heard me the first time,}
-{301}{}{ boy, }
-{302}{}{ woman, }
-{303}{}{so listen close: I am a doctor of the NCR. It's a solemn duty, and it came with a solemn oath. You ask me one more time to piss on that oath, the ONLY part of it that's going out the window is "first, do no harm." You got me?}
-{304}{}{Alright, screw it. If you're as great as you seem to think you are, maybe you'll be able to sew yourself back together after this.}
-{305}{}{Whoa, now. Didn't mean to step on any toes, doc. I'll just leave you be for awhile.}
-{310}{}{Say, doc, I was wondering about those heart pills you've got up there on the shelf.}
-{311}{}{Are you sure you can't reconsider selling me some of those pills?}
-{320}{}{Sorry, Councilman Westin's people are due by to pick those up in }
-{321}{}{ days, }
-{322}{}{ day, }
-{323}{}{and I'm just too busy to mix up another batch in time.}
-{324}{}{(Mutters to himself.) Where the hell did I put those pills for Mr. Westin. His heart aint gonna last long without 'em. (He looks up.)
- Oh, sorry. What can I do for you today?}
-{325}{}{I couldn't help overhearing what you said about heart pills. I was actually going to ask you about such medicine.}
-{330}{jub47}{(Mutters to himself.) I can't believe Mr. Westin's dead. Couldn't have been my fault, I measured out those pills precisely. (He looks up) Oh, sorry. What can I do for you today?}
+{241}{}{ragazzo, }
+{242}{}{signorina, }
+{243}{}{Vorrei poterti aiutare, ma non sto prendendo nuovi pazienti adesso. Il Consiglio mi ha assunto a contratto. Non posso nemmeno venderti pillole-- la gente del Consigliere Westin dovrebbe venire a ritirare quelle tra }
+{244}{}{ giorni, }
+{245}{}{ giorno, }
+{246}{}{e non avro' proprio il tempo di preparare un altro lotto prima di allora.}
+{247}{}{Capisco, dottore. Forse trovero' un farmacista decente da qualche altra parte. Se non e' troppo chiedere, pero', hai qualche consiglio da darmi sull'argomento? Una medicina del genere non si trova spesso.}
+{248}{}{Queste sono le regole del gioco, immagino. Comunque, dovrei stare bene. Ho imparato *un sacco* di cardamomagia dai vecchi fumetti. Ridurre i chem pesanti a due volte al giorno AL MASSIMO, assicurarsi di fare esercizio in brevi scatti intensi cosi' il cuore non ha tempo di fare i capricci, roba del genere.}
+{250}{jub33}{Mi dispiace per te, amico, ma temo che quelle pillole siano per il Consigliere Westin, e non sto prendendo nuovi pazienti adesso quindi non potrei scriverti una ricetta. Ora per favore, non andare a toccare quello scaffale. Se quelle ricette si mescolano, qualcuno potrebbe finire molto male.}
+{260}{}{Sia chiaro, }
+{261}{}{signore. }
+{262}{}{signorina. }
+{263}{}{Cosa intendi esattamente per "donazione"?}
+{264}{}{Un contributo di beneficenza, a sostegno del tuo servizio al pubblico, diciamo... 150$? Puoi contarli nel retro. Ci vorra' solo un minuto, giusto?}
+{265}{}{Uh, in realta', credo che dovrei consultare il mio commercialista prima di fare qualcosa di avventato. A dopo, dottore.}
+{270}{}{Non posso, temo. Quelle sono per il Consigliere Westin. La sua gente dovrebbe passare a ritirarle tra }
+{271}{}{ giorni, }
+{272}{}{ giorno, }
+{273}{}{e non avro' il tempo di preparare un altro lotto prima di allora. Sono sicuro che puoi trovare un farmacista con meno lavoro.}
+{274}{}{Capisco. Grazie comunque.}
+{280}{jub36}{(Doc Jubilee ti fissa a bocca aperta per un momento.) Aw, mi stai prendendo in giro, vero? Per forza mi stai prendendo in giro. (Ti guarda di nuovo, scuote la testa, gonfia le guance.) Hooo, mamma mia. In ogni caso, non sarei un vero dottore se ti lasciassi andare senza almeno qualche consiglio.}
+{281}{jub37}{Vediamo... per cominciare, dovresti probabilmente smettere di fare... be', praticamente quasi tutto dovrebbe bastare. Niente alcol, niente fumo, niente carne rossa, NIENTE chem. Cerca di fare mezz'ora al giorno di esercizio LEGGERO. E prendila con calma. La vita non e' una gara, almeno non del tipo dove vuoi arrivare primo alla fine. A dire il vero, nessuno ascolta mai queste cose, ma almeno staro' piu' tranquillo stanotte.}
+{282}{jub38}{Piu' importante, devi trovare un chimico decente e dirgli che hai bisogno di una fornitura regolare di Triprosinil. Tri-pros-i-nil. La roba delle Lande non sara' elegante come quella che ho sullo scaffale la', ma chimicamente e' tutta uguale quando si viene al sodo. 30 milligrammi, due volte al giorno.}
+{283}{jub39}{Ora, devi assicurarti di bere molta acqua mentre prendi questa roba. E per l'amor di Dio, stai *piu' lontano che puoi* da quelle pillole per il cazzo come quelle che hanno su a New Reno, capito? Non vanno d'accordo. Se uno le prende insieme all'altra, il suo uccello non sara' di certo l'unica parte di lui a irrigidirsi quel giorno, se mi capisci.}
+{284}{}{(Tra te e te) Hmm, potrebbe funzionare. Si'. Magari qualcosa come un composto inibitore PDE-5...}
+{285}{jub40}{Oh-- E se *vai* da uno di quei ciarlatani di Reno, potrebbe dirti che questa roba ti protegge il cuore da quasi qualsiasi veleno dello spacciatore che ti venga voglia di provare. Non ti mentiro'-- probabilmente c'e' un po' di verita' in quello. Non rende essere un drogato piu' glamour. Sei grande e vaccinato, quindi non ti faccio la morale, ma ecco come stanno le cose.}
+{286}{}{Grazie mille, dottore. Non hai idea di quanto mi sei stato d'aiuto. Prenditi cura di te.}
+{287}{}{Tri-pros-i-nil, no pil-lo-le-per-il-caz-zo. Heh heh. Lo terro' a mente. A presto, dottore.}
+{290}{}{Pensi di avere a che fare con qualche cerusico losco da bartertown, }
+{291}{}{ragazzo, }
+{292}{}{ragazzina, }
+{293}{}{e' cosi'? Non farlo. Sono un professionista medico dell'NCR formato e accreditato, e vale molto di piu' di quella manciatina di spiccioli.}
+{294}{}{Mi scuso. Ovviamente, un professionista del tuo calibro merita una donazione di non meno di 250$.}
+{295}{}{(Abbassa la testa.) Senti, mi dispiace davvero. Non sono orgoglioso di me stesso, e normalmente non avrei mai tentato una cosa del genere, ma saro' onesto con te: avevo un disperato bisogno di quelle pillole.}
+{296}{}{Scusa il disturbo. Credo che sia meglio andarmene prima di cacciarmi in un guaio ancora peggiore.}
+{300}{}{(Doc Jubilee comincia a diventare rosso.) Non credo che tu mi abbia sentito la prima volta,}
+{301}{}{ ragazzo, }
+{302}{}{ donna, }
+{303}{}{quindi ascolta bene: sono un dottore dell'NCR. E' un dovere solenne, e viene con un giuramento solenne. Se mi chiedi ancora una volta di pisciare su quel giuramento, l'UNICA parte che finira' dalla finestra e' "prima di tutto, non nuocere." Capito?}
+{304}{}{Va bene, al diavolo. Se sei cosi' bravo come sembri credere, forse riuscirai a rammendarti da solo dopo questo.}
+{305}{}{Ehi, calma. Non volevo offenderti, dottore. Ti lascio lavorare.}
+{310}{}{Senti, dottore, mi chiedevo di quelle pillole per il cuore che hai li' sullo scaffale.}
+{311}{}{Sei sicuro di non poterci ripensare e vendermi qualcuna di quelle pillole?}
+{320}{}{Spiacente, la gente del Consigliere Westin dovrebbe passare a ritirarle tra }
+{321}{}{ giorni, }
+{322}{}{ giorno, }
+{323}{}{e sono semplicemente troppo occupato per preparare un altro lotto in tempo.}
+{324}{jub46}{(Borbotta tra se'.) Dove diavolo ho messo quelle pillole per il signor Westin. Il suo cuore non durera' a lungo senza di esse. (Alza lo sguardo.)
+ Oh, scusa. Cosa posso fare per te oggi?}
+{325}{}{Non ho potuto fare a meno di sentire quello che dicevi delle pillole per il cuore. Stavo proprio per chiederti di quella medicina.}
+{330}{jub47}{(Borbotta tra se'.) Non riesco a credere che il signor Westin sia morto. Non puo' essere colpa mia, ho misurato quelle pillole con precisione. (Alza lo sguardo) Oh, scusa. Cosa posso fare per te oggi?}
+
+{2000}{jub5}{Non potresti semplicemente prendere delle pillole o qualcosa del genere invece di disturbarmi per queste sciocchezze? Ti costera' 50$.}
+{2001}{jub6}{Diavolo, non stai quasi neanche sanguinando. Ti costera' 50$.}
+{2002}{jub26}{Ehi, piano li', figliolo! Non puoi toccare quella roba! Ho appena misurato la dose del signor Westin e non vorremmo mica che prendesse le medicine sbagliate. Che diavolo credi di fare?}
+{2003}{jub27}{Ehi, piano li', signorina! Non puoi toccare quella roba! Ho appena misurato la dose del signor Westin e non vorremmo mica che prendesse le medicine sbagliate. Che diavolo credi di fare?}
+{2006}{jub34}{Sia chiaro, signore. Cosa intendi esattamente per "donazione"?}
+{2007}{jub35}{Sia chiaro, signorina. Cosa intendi esattamente per "donazione"?}
+{2008}{jub41}{Pensi di avere a che fare con qualche cerusico losco da bartertown, ragazzo, e' cosi'? Non farlo. Sono un professionista medico dell'NCR formato e accreditato, e vale molto di piu' di quella manciatina di spiccioli.}
+{2009}{jub42}{Pensi di avere a che fare con qualche cerusico losco da bartertown, ragazzina, e' cosi'? Non farlo. Sono un professionista medico dell'NCR formato e accreditato, e vale molto di piu' di quella manciatina di spiccioli.}
+{2010}{jub43}{(Doc Jubilee comincia a diventare rosso.) Non credo che tu mi abbia sentito la prima volta, ragazzo, quindi ascolta bene: sono un dottore dell'NCR. E' un dovere solenne, e viene con un giuramento solenne. Se mi chiedi ancora una volta di pisciare su quel giuramento, l'UNICA parte che finira' dalla finestra e' "prima di tutto, non nuocere." Capito?}
+{2011}{jub44}{(Doc Jubilee comincia a diventare rosso.) Non credo che tu mi abbia sentito la prima volta, donna, quindi ascolta bene: sono un dottore dell'NCR. E' un dovere solenne, e viene con un giuramento solenne. Se mi chiedi ancora una volta di pisciare su quel giuramento, l'UNICA parte che finira' dalla finestra e' "prima di tutto, non nuocere." Capito?}

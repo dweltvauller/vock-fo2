@@ -232,7 +232,7 @@
 {331}{}{Muy bien... ¿tienes más trabajo para mí?}
 {332}{}{Genial. Tenía algunas preguntas más...}
 {333}{}{Gracias. Es un placer hacer negocios contigo.}
-{334}{}{En realidad, sí... necesito que alguien viaje a territorio de la RNC. Últimamente, he estado escuchando informes de que
+{334}{STARK81}{En realidad, sí... necesito que alguien viaje a territorio de la RNC. Últimamente, he estado escuchando informes de que
  la República podría estar creando una fuerza militar. Sea cierto o no, necesito que alguien se dirija a la RNC e informe.}
 {335}{}{No hay problema. Ya está hecho.}
 {336}{}{¿Simplemente viajar a territorio de la RNC, y volver?}
@@ -333,3 +333,9 @@
 {1224}{STARK50}{Usted hizo? Así, dejará de ser una amenaza para nosotros?}
 {1251}{}{En realidad, yo ya había puesto fin a las mismas. Estoy convencido de que su guía no guiarlos a través de las montañas. Nunca van a encontrar su camino sin él.}
 {1422}{}{Bueno, estoy de acuerdo. Que es mejor de esta manera. Adiós.}
+
+{7700}{STARK75}{Si continúan envenenando nuestras aguas subterráneas, podemos vernos obligados a emprender una acción militar. Así que, ¿quieres el trabajo, o no?}
+{7701}{STARK76}{Quiero saber cuánto daño ha provocado en la zona la fusión del reactor. Así que, ¿quieres el trabajo, o no?}
+{7702}{STARK77}{Podemos vernos obligados a emprender una acción militar contra ellos en el futuro, especialmente si vuelven a envenenar las aguas subterráneas. Así que, ¿quieres el trabajo, o no?}
+{7703}{STARK78}{¿Es así? Je. Bien... de acuerdo, entonces. Buen trabajo. Descarga la información en mi PipBoy, y la incluiré en las computadoras de patrulla.}
+{7704}{STARK83}{¿Es así? Je. De acuerdo entonces. Descarga la información en mi PipBoy, y la incluiré en las computadoras de patrulla.}

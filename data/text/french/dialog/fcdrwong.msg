@@ -72,7 +72,7 @@
 {204}{wong20}{Correct. Ecoute, ceci a été volé dans nos installations. Ca nous appartient de droit.}
 {205}{}{C'est bien tout ça, mais je l'ai retrouvé et tu devras payer pour le récupérer.}
 {206}{wong21}{Je n'ai pas le temps pour ça... Gardes !}
-{207}{}{[L'homme semble sur le point de hurler mais finit par se calmer.] Bien. Voici $500. C'est plus qu'assez pour quelque chose qui nous a toujours appartenu. Maintenant pars, je suis occupé.}
+{207}{wong22}{[L'homme semble sur le point de hurler mais finit par se calmer.] Bien. Voici $500. C'est plus qu'assez pour quelque chose qui nous a toujours appartenu. Maintenant pars, je suis occupé.}
 {208}{}{C'est un plaisir de faire du business avec toi. Au revoir.}
 {209}{}{Oh, merde !}
 {210}{}{Je vais te faire danser !}
@@ -159,8 +159,11 @@
 {530}{wong50}{[Il prend l'échantillon.] Merci, je vais le détruire immédiatement. [Il soupire.] Je savais que le Dr. Sheng avait perdu l'esprit, mais je ne pensais pas qu'il essaierait de tuer son propre peuple. Nous devons nous occuper de lui immédiatement.}
 {531}{}{Je suis d'accord. C'est un vrai taré.}
 {540}{wong52}{::Attrape sa poitrine:: Wahh.}
-{541}{wong53}{Urgh.}
+{541}{wong53}{Argh.}
 {542}{}{Dr. Wong !}
 {600}{}{Tu as éliminé le Dr. Sheng pour les Shis.}
 {601}{}{Tu as apporté l'extrait végétal au Dr.Wong.}
 {602}{}{Tu as assassiné le Dr.Wong.}
+
+{1151}{wong13}{C'est une rate humaine ? Lao Chou ne me l'a pas dit ! Pourtant, à cause de la grossièreté du messager, je ne vais pas revenir sur notre marché. Je vais plutôt utiliser cette rate pour des expériences.}
+{1152}{wong14}{C'est une rate humaine ? Lao Chou ne me l'a pas dit ! Dis à ton ami de venir la chercher demain, je la lui rendrai avec plaisir. J'espère simplement que tu trouveras un moyen de la lui réimplanter rapidement.}

@@ -49,9 +49,9 @@
 {148}{}{Sajnálom, haver.}
 {149}{danbh17}{Utállak! Mindenki utál! Dögölj meg! ::szipp::}
 {150}{}{Találtam egy levelet a feleséged mellett. Kiderül belõle, hogy valószínûleg részese volt egy a Broken Hills mutánsai ellen irányuló összesküvésnek.}
-{151}{}{Istenem! Nem... nem tudom elhinni... Ez nem... [Mélyet sóhajt]. Azt hiszem igaz, amit mondasz. Úgy tûnt, nem kedveli a mutánsokat és a ghoulokat. Sohasem tudtam, miért.}
+{151}{danbh15}{Istenem! Nem... nem tudom elhinni... Ez nem... [Mélyet sóhajt]. Azt hiszem igaz, amit mondasz. Úgy tûnt, nem kedveli a mutánsokat és a ghoulokat. Sohasem tudtam, miért.}
 {152}{}{Talán igaz, de akkor vigyáznod kell, hátha a gyilkosok nem állnak meg a feleségednél! Ha õ bûnrészes volt, te is lehetsz célpont.}
-{153}{}{Csak nem gondolod, hogy én is veszélyben vagyok? Ó, jaj! Talán igazad van. Éjszakánként zajokat hallok odakintrõl. Suttogást és csoszogást.}
+{153}{danbh16}{Csak nem gondolod, hogy én is veszélyben vagyok? Ó, jaj! Talán igazad van. Éjszakánként zajokat hallok odakintrõl. Suttogást és csoszogást.}
 {154}{}{Azt hiszem, jobban tennéd, ha elmennél Broken Hillsbõl. Vigyázz magadra! Sok szerencsét!}
 {155}{danbh18}{Köszönöm a segítséget. Nem maradok itt tovább!}
 {156}{}{Értesítetted Dant a felesége haláláról.}

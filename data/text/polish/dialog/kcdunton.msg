@@ -214,3 +214,10 @@
 {709}{buck78}{Daj nam spokój.}
 {710}{buck75}{Ta, jasne dzikusie. Pilnuj swojego interesu.}
 {800}{}{Te czêœci radskorpionów by³y w chatce przy pastwisku. Wiesz do czego s³u¿¹?}
+
+{2200}{buck16}{Dobra, oto uk³ad. Potrzebujemy pomocy w, uch, wyzwalaniu kilku bramin spod w³adzy tego idioty, Torra. Mo¿esz go tak zakrêciæ, ¿eby zostawi³ braminy, albo go og³uszyæ - tylko nie rób mu za du¿ej krzywdy, bo bêdzie chryja. Mo¿emy iœæ?}
+{2202}{buck61}{Kiedy Torr siê tu poka¿e, musisz wywabiæ go st¹d na moment. Mo¿esz go przegadaæ lub og³uszyæ. Ale nie zabijaj go, bo bêdziesz mieæ na karku ca³e miasto. Kiedy ju¿ zrobisz co trzeba, my zajmiemy siê braminami. Jutro przyjdziesz do naszego sklepu po swoj¹ dolê..}
+{2203}{buck63}{Nikt nas nie œledzi. Jesteœmy naprawdê ostro¿ni. Jesteœ ¿ó³todziób i tyle, co nie? Œmierdz¹cy tchórz. A teraz weŸ siê do roboty i pozb¹dŸ siê st¹d tego idioty Torra!}
+{2204}{buck64}{Nikt nas nie œledzi. Jesteœmy naprawdê ostro¿ni. Jesteœ ¿ó³todziób i tyle, co nie? Œmierdz¹cy tchórz. Kiedy ten palant Torr siê tu zjawi, lepiej siê go jakoœ pozb¹dŸ.}
+{2205}{buck67}{Ach, to nasz dzikus. Czeœæ. Jestem Chuck Dunton.}
+{2206}{buck68}{Ach, to nasz dzikus. Czeœæ. Jestem Buck Dunton.}

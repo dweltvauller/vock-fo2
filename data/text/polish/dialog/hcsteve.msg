@@ -1,7 +1,7 @@
 {100}{}{Widzisz uœmiechniêtego mê¿czyznê w skórzanej zbroi.}
 {101}{}{Widzisz Steeve'a, miejscowego witacza.}
 {102}{}{Widzisz przyjaŸnie nastawionego mê¿czyznê w skórzanym pancerzu. Wygl¹da tak, jakby jedynym jego zajêciem by³o stanie w tym miejscu przez ca³y dzieñ i czekanie na kogoœ, z kim móg³by porozmawiaæ.}
-{103}{}{Witaj! Jestem Steeve. Mogê opowiedzieæ ci, co, gdzie i jak siê robi w tym wspania³ym miasteczku. Czy mogê wskazaæ ci drogê, albo jakoœ inaczej pomóc?}
+{103}{STEVE1}{Witaj! Jestem Steeve. Mogê opowiedzieæ ci, co, gdzie i jak siê robi w tym wspania³ym miasteczku. Czy mogê wskazaæ ci drogê, albo jakoœ inaczej pomóc?}
 {104}{}{Yy...}
 {105}{}{Noken Hil?}
 {106}{}{Opowiedz mi o tym miejscu.}
@@ -10,30 +10,30 @@
 {109}{}{Co siê tu ostatnio wydarzy³o?}
 {110}{}{Jakie macie tu us³ugi?}
 {111}{}{Nie s¹dzê. Przykro mi.}
-{112}{}{Ojej. Kolejne biedne dziecko pustyni. Có¿, zapraszamy. Zobaczysz, ¿e jesteœmy tak samo goœcinni, jak inne miasta na pustkowiach.}
+{112}{STEVE2}{Ojej. Kolejne biedne dziecko pustyni. Có¿, zapraszamy. Zobaczysz, ¿e jesteœmy tak samo goœcinni, jak inne miasta na pustkowiach.}
 {113}{}{Heeeeeeeeeeej!}
 {114}{STEVE3}{W rzeczy samej. Wszystkiego dobrego wêdrowcze. I do widzenia.}
 {115}{}{Do siedzenia!}
 {116}{STEVE4}{Broken Hills. To miasto górnicze. Wykopujemy ró¿ne rzeczy. Potem je sprzedajemy.}
 {117}{}{Wykopiemy?}
 {118}{}{Sprzed jemy!}
-{119}{}{W³aœnie. Z ziemi. Mamy kopalniê. Ale raczej nie maj¹ tam dla ciebie pracy. Jeœli jakiejœ szukasz, idŸ pogadaæ z Dostawc¹.}
+{119}{STEVE5}{W³aœnie. Z ziemi. Mamy kopalniê. Ale raczej nie maj¹ tam dla ciebie pracy. Jeœli jakiejœ szukasz, idŸ pogadaæ z Dostawc¹.}
 {120}{}{Dop-sze.}
 {121}{}{Sprzedajecie rzeczy?}
-{122}{}{Sprzedajemy innym miastom w okolicy to, co wykopiemy. To siê im przydaje. Jeœli chcesz coœ sprzedaæ, spróbuj pogadaæ z jednym z licznych miejscowych kupców. Swoj¹ drog¹, muszê wracaæ do pracy. Postaraj siê zachowywaæ ³adnie i ostro¿nie, dobrze?}
+{122}{STEVE6}{Sprzedajemy innym miastom w okolicy to, co wykopiemy. To siê im przydaje. Jeœli chcesz coœ sprzedaæ, spróbuj pogadaæ z jednym z licznych miejscowych kupców. Swoj¹ drog¹, muszê wracaæ do pracy. Postaraj siê zachowywaæ ³adnie i ostro¿nie, dobrze?}
 {123}{}{Dop-sze! Paaaaaaaaaa!}
 {124}{STEVE7}{Muszê wracaæ do pracy. Postaraj siê zachowywaæ ³adnie i ostro¿nie, dobrze?}
 {125}{STEVE8}{Znowu ty? No - wiesz, jak masz siê zachowywaæ -- ³adnie i ostro¿nie. Uwa¿aj na siebie!}
 {126}{}{Dop-sze! Paaaaaaaaaa!}
-{127}{}{Cz³owieku, odstaw tê broñ. Nie odpowiem na ¿adne pytanie, kiedy tak machasz mi ni¹ przed nosem.}
-{128}{}{Jesteœmy ma³¹ spo³ecznoœci¹ górnicz¹. To miejsce zosta³o za³o¿one kilkadziesi¹t lat temu przez naszego szeryfa Marcusa i przez cz³owieka o imieniu Jacob. Wybrali to miejsce, poniewa¿ w pobli¿u jest trochê z³ó¿ uranu. Chcesz dowiedzieæ siê wiêcej?}
+{127}{steve37}{Cz³owieku, odstaw tê broñ. Nie odpowiem na ¿adne pytanie, kiedy tak machasz mi ni¹ przed nosem.}
+{128}{STEVE9}{Jesteœmy ma³¹ spo³ecznoœci¹ górnicz¹. To miejsce zosta³o za³o¿one kilkadziesi¹t lat temu przez naszego szeryfa Marcusa i przez cz³owieka o imieniu Jacob. Wybrali to miejsce, poniewa¿ w pobli¿u jest trochê z³ó¿ uranu. Chcesz dowiedzieæ siê wiêcej?}
 {129}{}{Tak.}
 {130}{}{Nie.}
-{131}{}{Jesteœmy zbiorowoœci¹ ludzi, mutantów i ghuli. Nie jesteœmy tak uprzedzeni rasowo jak Kryptopolis. Wed³ug nas wszyscy s¹ sobie równi.}
+{131}{STEVE10}{Jesteœmy zbiorowoœci¹ ludzi, mutantów i ghuli. Nie jesteœmy tak uprzedzeni rasowo jak Kryptopolis. Wed³ug nas wszyscy s¹ sobie równi.}
 {132}{}{¯yjecie razem z mutantami? Nie wiecie, ¿e oni s¹ Ÿli?}
 {133}{}{Równi?}
 {134}{}{Dziêki. Na razie.}
-{135}{}{Formalnie miastem rz¹dzi szeryf Marcus. Pomaga³ je za³o¿yæ i wci¹¿ pomaga nam przeprowadzaæ je przez te wszystkie burze. Ale w rzeczywistoœci ka¿dy mieszkaniec miasta ma g³os.}
+{135}{STEVE11}{Formalnie miastem rz¹dzi szeryf Marcus. Pomaga³ je za³o¿yæ i wci¹¿ pomaga nam przeprowadzaæ je przez te wszystkie burze. Ale w rzeczywistoœci ka¿dy mieszkaniec miasta ma g³os.}
 {136}{}{To nie mo¿e dzia³aæ.}
 {137}{}{To zdaje siê byæ dobrym pomys³em.}
 {138}{}{Mów dalej.}
@@ -57,10 +57,10 @@
 {156}{}{Kto tu mieszka?}
 {157}{}{Jakie macie tu us³ugi?}
 {158}{}{Nie, dziêkujê.}
-{159}{}{Utrzymujemy siê dziêki wzbogacaniu rudy, któr¹ wykopujemy ze wzgórz, i sprzedawaniu jej okolicznym spo³ecznoœciom, takim jak na przyk³ad Kryptopolis, Gecko i Republika Nowej Kalifornii. Czêœæ zu¿ywamy na w³asne potrzeby. Mówiæ dalej?}
+{159}{STEVE22}{Utrzymujemy siê dziêki wzbogacaniu rudy, któr¹ wykopujemy ze wzgórz, i sprzedawaniu jej okolicznym spo³ecznoœciom, takim jak na przyk³ad Kryptopolis, Gecko i Republika Nowej Kalifornii. Czêœæ zu¿ywamy na w³asne potrzeby. Mówiæ dalej?}
 {160}{}{Tak.}
 {161}{}{Nie.}
-{162}{}{Wszyscy s¹ równi. Wszyscy pochodzimy od ludzi, pod zewnêtrzn¹ pow³ok¹ kryjemy to samo wnêtrze. Nazywanie kogoœ z³ym wy³¹cznie z powodu jego wygl¹du to oznaka ignorancji.}
+{162}{STEVE23}{Wszyscy s¹ równi. Wszyscy pochodzimy od ludzi, pod zewnêtrzn¹ pow³ok¹ kryjemy to samo wnêtrze. Nazywanie kogoœ z³ym wy³¹cznie z powodu jego wygl¹du to oznaka ignorancji.}
 {163}{}{Zarzucasz mi ignorancjê?}
 {164}{}{To prawda.}
 {165}{}{Niekoniecznie. Kto wie, jakich zmian w ich umys³ach dokona³ wirus, który ich zmutowa³?}
@@ -68,35 +68,35 @@
 {167}{STEVE24}{W naszym pojêciu taki uk³ad dobrze odpowiada naszym potrzebom. Do tego Marcus jest wyj¹tkowo porz¹dny.}
 {168}{}{Gdzie mogê znaleŸæ Marcusa?}
 {169}{}{Bywaj.}
-{170}{}{On jest stary. Ale trzyma siê dobrze. Widzisz, on jest mutantem, a oni najwyraŸniej ¿yj¹ d³u¿ej ni¿ wiêkszoœæ innych osób.}
+{170}{STEVE25}{On jest stary. Ale trzyma siê dobrze. Widzisz, on jest mutantem, a oni najwyraŸniej ¿yj¹ d³u¿ej ni¿ wiêkszoœæ innych osób.}
 {171}{}{Pozwalacie MUTANTOWI rz¹dziæ tym miejscem? Co, wam odbi³o?}
 {172}{}{Naprawdê? Pomyœla³by ktoœ, ¿e wiêkszoœæ z nich ju¿ wymar³a.}
 {173}{}{Szeryf mutant, co? Domyœlam siê wiêc, ¿e w takim razie wiêkszoœæ mieszkañców przestrzega prawa. To musi ca³kiem nieŸle dzia³aæ.}
 {174}{}{Bywaj.}
-{175}{}{Tak wiêc z trudem utrzymujemy siê przy ¿yciu, tworzymy nasz¹ w³asn¹ odmianê cywilizacji i mo¿liwie najlepiej staramy siê nie pozwoliæ,
+{175}{STEVE26}{Tak wiêc z trudem utrzymujemy siê przy ¿yciu, tworzymy nasz¹ w³asn¹ odmianê cywilizacji i mo¿liwie najlepiej staramy siê nie pozwoliæ,
  by Kryptopolis i RNK wtr¹ca³y siê w nasze sprawy -- nie potrzebujemy ich stylu zarz¹dzania. To wszystko.}
 {176}{}{Œwietnie. Mam wiêcej pytañ.}
 {177}{}{Dziêki. Na razie.}
-{178}{}{Jeœli masz zamiar obstawaæ przy wierze, ¿e nale¿y oceniaæ czyjœ umys³ po tym, co widaæ na zewn¹trz, to tak. Niew¹tpliwie wykazujesz ignorancjê.}
+{178}{STEVE27}{Jeœli masz zamiar obstawaæ przy wierze, ¿e nale¿y oceniaæ czyjœ umys³ po tym, co widaæ na zewn¹trz, to tak. Niew¹tpliwie wykazujesz ignorancjê.}
 {179}{}{IdŸ do diab³a facet. To TY JESTEŒ ignorantem.}
 {180}{}{Och, w porz¹dku. Masz racj¹.}
 {181}{STEVE28}{A w ogóle, to ju¿ wszystko, co chcia³em powiedzieæ. Witamy w Broken Hills.}
 {182}{}{Zaczekaj.}
 {183}{}{Bywaj.}
-{184}{}{Gdyby mutanci chcieli zrobiæ nam krzywdê, dawno ju¿ by przeciwko nam wyst¹pili. Nie bêd¹ przecie¿ ¿yli
+{184}{STEVE29}{Gdyby mutanci chcieli zrobiæ nam krzywdê, dawno ju¿ by przeciwko nam wyst¹pili. Nie bêd¹ przecie¿ ¿yli
  wiecznie -- tak naprawdê, to wiêkszoœæ z nich wkracza w³aœnie w wiek starczy. Wspó³tworzenie spo³ecznoœci nie przybli¿a³oby
  ich do ¿adnego celu.}
 {185}{}{Racja.}
 {186}{}{Mimo to wci¹¿ s¹ Ÿli.}
 {187}{}{Bywaj.}
-{188}{}{Cz³owieku, im wiêcej z tob¹ gadam, tym g³upszy sam siê czujê. Z takim tupetem jak twój, nie bêdziemy ciê w Broken Hills zbyt mi³o witaæ. A teraz przepraszam. Mam swoje obowi¹zki.}
+{188}{STEVE30}{Cz³owieku, im wiêcej z tob¹ gadam, tym g³upszy sam siê czujê. Z takim tupetem jak twój, nie bêdziemy ciê w Broken Hills zbyt mi³o witaæ. A teraz przepraszam. Mam swoje obowi¹zki.}
 {189}{}{Fajans.}
 {190}{}{Czas umrzeæ, fajansie.}
-{191}{}{Mamy kopalniê, rafineriê, knajpê, hotel -- który swoj¹ drog¹ straci³ w³aœciciela, wiêc
+{191}{STEVE31}{Mamy kopalniê, rafineriê, knajpê, hotel -- który swoj¹ drog¹ straci³ w³aœciciela, wiêc
  po prostu pozwalamy ludziom mieszkaæ tam za darmo -- szpital, sklep i zak³ad chemiczny. Hodujemy te¿ w³asn¹ ¿ywnoœæ.}
 {192}{}{Mam wiêcej pytañ.}
 {193}{}{Bywaj.}
-{194}{}{No có¿, wielu z nich ju¿ umar³o. Poniewa¿ mutanci s¹ bezp³odni... a przynajmniej wszystko na to wskazuje... s¹ skazani na wymarcie. Ci, którzy jeszcze zostali, te¿ siê powoli starzej¹. Ale nie Marcus. Wci¹¿ jest tak samo sprawny, jak zawsze.}
+{194}{STEVE32}{No có¿, wielu z nich ju¿ umar³o. Poniewa¿ mutanci s¹ bezp³odni... a przynajmniej wszystko na to wskazuje... s¹ skazani na wymarcie. Ci, którzy jeszcze zostali, te¿ siê powoli starzej¹. Ale nie Marcus. Wci¹¿ jest tak samo sprawny, jak zawsze.}
 {195}{}{Gdzie mogê znaleŸæ Marcusa?}
 {196}{}{Mam wiêcej pytañ.}
 {197}{}{Bywaj.}
@@ -105,10 +105,14 @@
 {200}{}{[KONTYNUUJ]}
 {201}{STEVE36}{Cz³owieku, nie chcemy ciê tutaj. Doœæ ju¿ mamy przez ciebie szkody.}
 {202}{}{[dalej]}
-{300}{}{Zwykle mo¿na znaleŸæ Marcusa w pobli¿u Banku -- który s³u¿y nam za wiêzienie dla wyj¹tkowo niebezpiecznych przestêpców - albo w
+{300}{STEVE33}{Zwykle mo¿na znaleŸæ Marcusa w pobli¿u Banku -- który s³u¿y nam za wiêzienie dla wyj¹tkowo niebezpiecznych przestêpców - albo w
  Areszcie. Czasem siedzi w knajpie albo w domu, ale wiêkszoœæ czasu poœwiêca pracy.}
 {301}{}{Wpadka!}
 {302}{}{Cholera!}
 {303}{}{Hurrraaa!}
 {304}{}{£ajdaki!}
 {305}{}{Szczurzy pomiot!}
+
+{7700}{STEVE18}{Och. Znowu ty. Chcesz wiedzieæ wiêcej?}
+{7701}{STEVE19}{Witam ponownie. Chcesz wiedzieæ wiêcej?}
+{7702}{STEVE20}{Witaj ponownie. Chcesz wiedzieæ wiêcej?}

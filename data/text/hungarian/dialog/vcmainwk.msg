@@ -3,10 +3,10 @@
 {102}{}{Val, illetve Valerie. Ahogy tetszik.}
 {103}{}{Egy barna hajú nõt látsz munkaruhában és fémpáncélban. Gépésznek tûnik.}
 {104}{vcval47}{Hmmm... szia... apa.}
-{105}{}{2 Second}
+{105}{}{1 másodperc}
 {106}{vic212}{Valerie... jó újra látni.}
 {107}{vcval48}{Hmmm...  szia, apa. Örülök, hogy találkoztunk. Tényleg.}
-{108}{}{2 Second}
+{108}{}{1 másodperc}
 {109}{vic213}{Szia... Valerie. Én is örülök.}
 {110}{vcval49}{Jobb lesz, ha eltûnteted azt a mutánst, mielõtt még meglátja valaki.}
 {111}{vcval50}{Jobb lesz, ha eltûnteted azt a ghoult, mielõtt még meglátja valaki.}
@@ -40,7 +40,7 @@
 {139}{VCVAL5}{Tûnés, vagy hívom az õröket! Õk majd kicipelnek!}
 {140}{}{Azt próbáld meg! Betapasztom a lepcses szád!}
 {141}{}{Bocsánat, akkor megyek is.}
-{142}{}{Most ugye csak viccelsz? Nem láttad azt a bazi nagy táblát a bejáratnál, sasszem? Ez Menedékváros Karbantartó Központja.}
+{142}{VCVAL6}{Most ugye csak viccelsz? Nem láttad azt a bazi nagy táblát a bejáratnál, sasszem? Ez Menedékváros Karbantartó Központja.}
 {143}{}{Elnézést, azt hittem...}
 {144}{}{Bocs a zavarásért.}
 {145}{VCVAL7}{Ez a része engem nem érdekel! Hoztál valami javítanivalót, vagy csak a hülye kérdéseiddel akarsz bombázni?}
@@ -78,7 +78,7 @@
 {177}{}{Kösz. Lenne néhány kérdésem.}
 {178}{}{Talán azokkal a szerszámokkal a modorodon is tudsz valamicskét javítani.}
 {179}{}{Örülök, hogy segíthettem.}
-{180}{}{Nézd... van még egy kis munkám. Gyere vissza pár nap múlva, oké? Akkor lesz idõm beszélgetni.}
+{180}{VCVAL17}{Nézd... van még egy kis munkám. Gyere vissza pár nap múlva, oké? Akkor lesz idõm beszélgetni.}
 {181}{}{Akkor holnap.}
 {182}{}{Rendben. Visszajövök pár nap múlva. Viszlát!}
 {183}{VCVAL18}{El se hiszem! Alig hogy meghoztad a cuccot, megérkezett a szuper szerszámkészlet is, amit megrendeltem. De nem csak egy, hanem mindjárt ÖT. Mi a franc folyik a Megrendelõ Hivatalban?}
@@ -165,13 +165,13 @@
 {264}{vic214}{Valerie, édesem... te vagy az?}
 {265}{}{2 másodperc}
 {266}{vcval52}{Hol a bús francban voltál?! Még mindig a pusztában csavarogsz és a törzsbéliekre tukmálod a sok szemetet?}
-{267}{}{5 Seconds}
+{267}{}{4 másodperc}
 {268}{vic215}{Aha... hehehe... ne is törõdj vele, Fõnök, nem tudja mit beszél. Val, édesem, tudod jött néhány rabszolga-hajcsár és...}
-{269}{}{5 Seconds}
+{269}{}{4 másodperc}
 {270}{vcval53}{A francba, apa, még mindig mindenkit "Fõnöknek" hívsz, akivel csak találkozol?! Ezt mindig is utáltam benned.}
-{271}{}{5 Seconds}
+{271}{}{4 másodperc}
 {272}{vic216}{Valerie, drágám, kérlek... hadd magyarázzam meg. Az úgy volt, hogy...}
-{273}{}{4 Seconds, then Fade Out}
+{273}{}{2 másodperc, majd elsötétülés}
 {274}{vic217}{...és így jutottunk ki Rejtekbõl.}
 {275}{}{2 másodperc}
 {276}{vcval54}{Ezt a szar dumát!}
@@ -191,7 +191,7 @@
 {290}{vic221}{Micsoda?!}
 {291}{}{2 másodperc}
 {292}{vcval58}{Igazából sugárfertõzésben halt meg. Ivott a fertõzött vízbõl.}
-{293}{}{5 Seconds}
+{293}{}{4 másodperc}
 {294}{vic222}{Mi... mirõl beszélsz?!}
 {295}{}{2 másodperc}
 {296}{vcval59}{Nem a te hibád. Túl nagy dózist kapott, Dr. Troy már nem tudta megmenteni. Úgy világított, mint egy neoncsõ.}
@@ -209,7 +209,7 @@
 {308}{vcval62}{Egyébként igazad van. Idõnként tényleg egy hülye kurva volt.}
 {309}{}{3 másodperc}
 {310}{vic226}{Ja... de ahogy elnézem, egyedül is jól boldogulsz. Tõlem örökölted a tehetségedet a szereléshez.}
-{311}{}{5 Seconds}
+{311}{}{4 másodperc}
 {312}{vcval63}{Apa... a cipõfûzõdet sem tudod egyedül bekötni, nemhogy gépeket javítani!}
 {313}{}{3 másodperc}
 {314}{vic227}{Mi van?! Egy francokat nem!}
@@ -259,3 +259,9 @@
 {358}{}{}
 {359}{}{Itt vannak a szerszámok.}
 {360}{VCVAL31}{Nos, úgy látom, nem tudok segíteni. Én csak fegyverek szereléséhez értek.}
+
+{7700}{VCVAL1}{Hmmm... az apámnak ismét "fõnöke" van? Hoztál valami javítanivalót, vagy csak a gülü szemeidet forgatod, mint egy idióta?}
+{7701}{VCVAL2}{Mit akarsz?! Hoztál valami javítanivalót, vagy csak a gülü szemeidet forgatod, mint egy idióta?}
+{7702}{VCVAL26}{Elég... csípõs a humorod, de tetszik. Oké, megpróbálok kicsit kultúráltabb lenni. Egy idõre, legalábbis. Ne hagyd, hogy bajba keveredjen, oké?}
+{7703}{VCVAL32}{Arra a magnumra 800 dolcsiért lenne egy gyorstöltõ. Arra a Desert Eagle-re felszerelhetek egy tárbõvítõt. 1000 dollár lesz.}
+{7704}{VCVAL35}{Ehhez a gépkarabélyhoz egy tárbõvítés 1500 dollár lenne. Felrakhatok egy távcsövet arra az FN FAL-ra, mindössze 3500-ért.}

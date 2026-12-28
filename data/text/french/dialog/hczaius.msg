@@ -54,7 +54,7 @@
 {153}{zaius18}{Non ? Bien, si toutefois tu changes d'avis, tu sais où me trouver.}
 {154}{}{C'est ça. Salut.}
 {155}{zaius19}{ et c'est un marché conclu. Prends la moitié maintenant. Je te donnerai le reste quand tu auras terminé. Va à New Reno et trouve Renesco. Il a des outils plein sa boutique. Il devrait pouvoir t'aider pour les pièces.}
-{156}{}{A plus. }
+{156}{}{A plus.}
 {157}{zaius20}{Je regrette mais je peux pas aller plus loin. C'est ça ou rien.}
 {158}{}{J'achète.}
 {159}{}{Je le laisse.}
@@ -122,3 +122,5 @@
 {407}{}{Je l'espère moi aussi. Mais dis-moi...}
 {408}{}{Moi aussi. Salut.}
 {1130}{}{ !}
+
+{2118}{zaius5}{Bien, j'espère que ton séjour aux Collines Brisées sera agréable. Ouais. Je m'appelle Zaius. Maintenant qu'on se connaît... T'es habile de tes dix doigts ? On a un problème avec notre purificateur d'air au niveau inférieur de la mine, mais on n'a pas les pièces pour le réparer ni l'équipement de protection contre le radon qui s'est accumulé.}

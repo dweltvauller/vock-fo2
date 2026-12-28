@@ -15,7 +15,7 @@
 {114}{}{Jawohl, Sir!}
 {115}{cmdr7}{Lass die Finger vom Spind, oder du wirst gleich echte Schmerzen erleben.}
 {116}{}{Jawohl, Sir!}
-{117}{}{Die Basis befindet sich in Alarmbereitschaft und ich kenne dich nicht. Zeig mir deine
+{117}{cmdr8}{Die Basis befindet sich in Alarmbereitschaft und ich kenne dich nicht. Zeig mir deine
  Papiere, Soldat.}
 {118}{}{Welche Papiere?}
 {119}{}{Erwischt!}
@@ -56,3 +56,5 @@
 {310}{cmdr23}{Das hier ist Navarro, unsere geheime Festlandbasis. Wir befinden uns nahe der Küste von Kalifornien und dem Pazifischen Ozean. Nächste Frage?}
 {320}{cmdr24}{Indem du meine Leiche herausstemmst. Viel Glück dabei, Mutant. Nächste Frage?}
 {330}{cmdr25}{Gut, denn ich hab es verdammt satt meinen Atem für einen Mutanten zu verplempern. In der Tat ist das Alles nur eine Vergeudung meiner Zeit, da es mich einen Dreck kümmert, was du mir zu sagen hast. Wache! Legt diesen Mutanten um!}
+
+{2100}{cmdr11}{Zeit zum sterben.}

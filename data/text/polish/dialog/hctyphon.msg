@@ -10,7 +10,7 @@
 {109}{TYPHN2}{Nastêpne dziecko pustyni, co? Hej, dzieciaku, chcesz poznaæ pewien sekret?}
 {110}{}{Taa!}
 {111}{}{Y, y.}
-{112}{}{Za m³odu stawia³em na wyœcigach i wygra³em trochê forsy. Dawno temu zakopa³em wszystkie moje pieni¹dze niedaleko st¹d. Jeœli ktoœ wyœwiadczy³by mi przys³ugê lub dwie, móg³bym mu powiedzieæ, gdzie jest "skarb".}
+{112}{TYPHN3}{Za m³odu stawia³em na wyœcigach i wygra³em trochê forsy. Dawno temu zakopa³em wszystkie moje pieni¹dze niedaleko st¹d. Jeœli ktoœ wyœwiadczy³by mi przys³ugê lub dwie, móg³bym mu powiedzieæ, gdzie jest "skarb".}
 {113}{}{Mów!}
 {114}{}{Nie obchodzi.}
 {115}{}{Jaki skarb?}
@@ -113,7 +113,7 @@
 {212}{}{Ha ha. Bardzo œmieszne. Mam parê pytañ.}
 {213}{}{Zapomnij o tym.}
 {214}{}{Gówno! Na razie.}
-{215}{}{Co, nie u¿ywa siê ju¿ kapsli jako pieniêdzy? Wiêc ca³e to zbieranie, ukrywanie i obawa, ¿e ktoœ mi je ukradnie by³o na marne? Kurwa! Przepraszam, ¿e musia³eœ tak siê nabiegaæ, gdybym tylko wiedzia³...}
+{215}{TYPHN28}{Co, nie u¿ywa siê ju¿ kapsli jako pieniêdzy? Wiêc ca³e to zbieranie, ukrywanie i obawa, ¿e ktoœ mi je ukradnie by³o na marne? Kurwa! Przepraszam, ¿e musia³eœ tak siê nabiegaæ, gdybym tylko wiedzia³...}
 {216}{}{W porz¹siu!}
 {217}{}{To by³a twoja ostatnia pomy³ka, stary ghulu. Teraz umrzesz.}
 {218}{}{Mog³o siê zdarzyæ ka¿demu. Mam parê pytañ.}
@@ -121,7 +121,7 @@
 {220}{}{Có¿, mog³o siê zdarzyæ ka¿demu.}
 {221}{}{Dopsze. Dzie kasa?}
 {222}{}{Dobrze. Gdzie s¹ pieni¹dze?}
-{223}{}{Dobrze. Pamiêtam, ¿e schowa³em pieni¹dze gdzieœ w Centrum. Ale to by³o tyle lat temu, stawiali nowe budynki, przebudowywali stare i tak w kó³ko, teraz nie jestem pewien, gdzie to jest. Jeœli to pomo¿e, pamiêtam, ¿e pomyœla³em wtedy; schowaæ je w miejscu którego nie zburz¹ ani nie rozkopi¹. No wiesz w jakimœ wa¿nym dla miasta miejscu. Powodzenia.}
+{223}{TYPHN24}{Dobrze. Pamiêtam, ¿e schowa³em pieni¹dze gdzieœ w Centrum. Ale to by³o tyle lat temu, stawiali nowe budynki, przebudowywali stare i tak w kó³ko, teraz nie jestem pewien, gdzie to jest. Jeœli to pomo¿e, pamiêtam, ¿e pomyœla³em wtedy; schowaæ je w miejscu którego nie zburz¹ ani nie rozkopi¹. No wiesz w jakimœ wa¿nym dla miasta miejscu. Powodzenia.}
 {224}{}{Uda³o ci siê przekonaæ Typhona, do powiedzenia ci o miejscu ukrycia skarbu.}
 {300}{plant28}{Ale dialektyka Hegla nie odnosi siê do...}
 {301}{typhn29}{Hegel, Hegel, Hegel! Zawsze ten Hegel!}

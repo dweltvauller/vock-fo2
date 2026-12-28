@@ -114,3 +114,5 @@
 {2903}{}{chodící duchy}
 {2904}{}{pohøešovaného lovce}
 {2905}{}{. V Klamathu to poslední dobou vøe.}
+
+{2915}{sajag42}{V Klamathu to poslední dobou vøe.}

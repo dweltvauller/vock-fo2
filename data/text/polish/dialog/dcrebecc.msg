@@ -153,9 +153,9 @@
 {532}{}{Dziêkujê bardzo.}
 {533}{}{Dziêki!}
 {534}{}{Ug! Mi³a pani.}
-{540}{}{Jesteœ wspania³ym cz³owiekiem. Mo¿e nie pochwalam twoich metod, ale odda³eœ
+{540}{rbcca80}{Jesteœ wspania³ym cz³owiekiem. Mo¿e nie pochwalam twoich metod, ale odda³eœ
  œwiatu wielk¹ przys³ugê.}
-{541}{}{Jesteœ wspania³¹ kobiet¹. Mo¿e nie pochwalam twoich metod, ale odda³aœ
+{541}{rbcca81}{Jesteœ wspania³¹ kobiet¹. Mo¿e nie pochwalam twoich metod, ale odda³aœ
  œwiatu wielk¹ przys³ugê.}
 {542}{}{Dziêkujê.}
 {550}{rbcca90}{Twoja obecnoœæ w tym miejscu nie jest mile widziana. Proszê, wyjdŸ.}
@@ -172,3 +172,8 @@
 {573}{}{Nie zaskoczy³oby mnie to.}
 {580}{rbcca84}{Wiêc, ty te¿ tchórzysz?}
 {581}{}{...}
+{1230}{rbcca92}{Odsuñ siê od tych drzwi!}
+{1231}{rbcca93}{Nigdy wiêcej tego nie dotykaj.}
+{1232}{rbcca94}{Cofnij siê!}
+{1233}{rbcca95}{Nie dotykaj tych drzwi.}
+{1234}{rbcca96}{Co ty w³aœciwie robisz, co?}

@@ -5,7 +5,7 @@
 {201}{eld44}{::Feuert einmal in die Luft, beginnt zu tröten und zu brüllen:: Die Enklave is' TOT! TOT! TOT! Jippieeeh!}
 {202}{eld45}{::Ding-dong, die Enklave is' tot, die Enklave is' tot... ::}
 {203}{eld46}{Enklave is' 'n guter Grund für jeden Bürger, 'ne Waffe tragen zu dürfen.}
-{204}{}{Nächstes Mal geh nich' zur Enklave, ohne vorher hier vorbeizuschau'n... ich sorg schon dafür, dass du alle Feuerwaffen hast, die du BRAUCHST.}
+{204}{eld47}{Nächstes Mal geh nich' zur Enklave, ohne vorher hier vorbeizuschau'n... ich sorg schon dafür, dass du alle Feuerwaffen hast, die du BRAUCHST.}
 {210}{eld48}{Heeeiiiliger Jesus, Maria und Josef - 'ne Powerrüstung!}
 {211}{eld49}{Wowiiiiee. ::Reibt sich die Augen:: Das 'ne Powerrüstung?!}
 {212}{eld50}{Kneif mich mal einer. Is' das 'ne POWERRÜSTUNG?}
@@ -26,7 +26,7 @@
 {232}{eld65}{Muss hier bald mal 'n bisschen Ordnung schaffen.}
 {233}{eld66}{Kann die Gang-Jagd nächste Woche kaum erwarten.}
 {234}{eld67}{Ich hab MPs, Pistolen, Dynamit, Granaten... und trotzdem kommen hier die Leute rein und wollen Schwerter und Armbrüste. }
-{240}{}{Willkommen, Held! Wirklich klasse Arbeit, was du mit der Enklave gemacht hast... hast uns allen den Hintern gerettet, jawohl, und dafür dank ich dir. Eldridge heiß ich. Biste vielleicht auf der Suche nach 'n bisschen Eisen, um dein Holster zu füllen?}
+{240}{eld1}{Willkommen, Held! Wirklich klasse Arbeit, was du mit der Enklave gemacht hast... hast uns allen den Hintern gerettet, jawohl, und dafür dank ich dir. Eldridge heiß ich. Biste vielleicht auf der Suche nach 'n bisschen Eisen, um dein Holster zu füllen?}
 {241}{eld2}{Willkommen, der Herr... Eldridge heiß ich. Biste vielleicht auf der Suche nach 'n bisschen Eisen, um dein Holster zu füllen?}
 {242}{eld3}{Willkommen, Reisender... Eldridge heiß ich. Biste vielleicht auf der Suche nach 'n bisschen Eisen, um dein Holster zu füllen?}
 {243}{}{Ernnnnh? Hollll-sterrr?}
@@ -62,7 +62,7 @@
 {310}{}{Jules hat dich also hergeschickt, hm? }
 {311}{}{Is' ja auch langsam Zeit, dass der faule Hund was tut für sein Geld... also was kann ich für dich tun, Mister?}
 {312}{}{Is' ja auch langsam Zeit, dass der faule Hund was tut für sein Geld... 'tschuldige die Ausdrucksweise. Was kann ich denn für dich tun, Frollein?}
-{330}{}{Nein, nein... wir haben das mal gemacht, aber... (sieht gequält aus) ...na ja, da war so ein Unfall... und nu machen wir das eben nich' mehr. Kann ich vielleicht was anderes für dich tun?}
+{330}{eld13}{Nein, nein... wir haben das mal gemacht, aber... (sieht gequält aus) ...na ja, da war so ein Unfall... und nu machen wir das eben nich' mehr. Kann ich vielleicht was anderes für dich tun?}
 {331}{}{Also gut. Ich interessier mich da für noch was...}
 {340}{eld14}{Klar können wir das. Was willste denn aufgemöbelt haben?}
 {341}{}{Kannst du irgend etwas mit den Pistolen anfangen, die ich hier habe?}
@@ -87,17 +87,17 @@
 {371}{}{Bau das Nachtsichtgerät beim FN FAL ein.}
 {385}{eld21}{Du willst, dass ich diesen Elektroschocker aufmotze? Ich kann ihn dir ÜBERLADEN, und zwar für $}
 {386}{}{Sicher.}
-{395}{}{(Eldridge nimmt die Waffe, untersucht sie kritisch.) Also gut... wart 'nen Augenblick, und ich seh, was ich für dich tun kann. (Er verschwindet nach hinten.)}
+{395}{eld22}{(Eldridge nimmt die Waffe, untersucht sie kritisch.) Also gut... wart 'nen Augenblick, und ich seh, was ich für dich tun kann. (Er verschwindet nach hinten.)}
 {396}{}{OK.}
 {400}{eld23}{(Du wartest...)}
 {401}{}{Moment...}
 {405}{eld24}{(Und wartest immer noch...)}
 {406}{}{Dum-di-dum-di-dum...}
-{410}{}{(Du bist am Einschlafen, als Eldridge endlich zurückkommt.) Tut mir leid, dass du so lange warten musstest... hier. Damit solltest du es jedem Spinner geben können, der versucht, dir auf den Schatten zu treten.}
+{410}{eld25}{(Du bist am Einschlafen, als Eldridge endlich zurückkommt.) Tut mir leid, dass du so lange warten musstest... hier. Damit solltest du es jedem Spinner geben können, der versucht, dir auf den Schatten zu treten.}
 {411}{}{Danke. Kannst du welche von meinen anderen Waffen aufrüsten?}
 {412}{}{Danke. Ich wollte da noch etwas...}
 {413}{}{Danke. Ich geh es mal ausprobieren.}
-{420}{}{Oh... wir sind also ein kritischer Kunde, was? Tja, manchmal machen's auch ein paar nette Teile in unsere Stadt... das hier, zum Beispiel. (Hält etwas... Seltsames hoch.) Echte Vorkriegstechnik. Is' das nix?}
+{420}{eld26}{Oh... wir sind also ein kritischer Kunde, was? Tja, manchmal machen's auch ein paar nette Teile in unsere Stadt... das hier, zum Beispiel. (Hält etwas... Seltsames hoch.) Echte Vorkriegstechnik. Is' das nix?}
 {423}{}{Äh... klar, das ist schon "etwas". Kann ich's mir mal anschauen?}
 {424}{}{Klar. Ich interessier mich aber für etwas anderes...}
 {425}{}{Kein Interesse. Trotzdem danke.}
@@ -129,11 +129,11 @@
 {482}{}{Noch irgendwas?}
 {485}{}{Ja, ich interessiere mich da für noch etwas...}
 {486}{}{Heute nichts mehr, danke.}
-{495}{}{(Blinzelt überrascht, lacht dann.) Ha! Nein, nein... diese Waffen sind schon was anderes, was? Ich WÜRDE ja gern eine in meine Finger bekommen... sieh dir mal die Reichweite an, die Kraft, die Feuergeschwindigkeit... (Starrt in die Ferne, seufzt.)}
+{495}{eld35}{(Blinzelt überrascht, lacht dann.) Ha! Nein, nein... diese Waffen sind schon was anderes, was? Ich WÜRDE ja gern eine in meine Finger bekommen... sieh dir mal die Reichweite an, die Kraft, die Feuergeschwindigkeit... (Starrt in die Ferne, seufzt.)}
 {496}{}{Und wenn ich dir nun anbiete, dir eine zu besorgen?}
 {497}{}{Wär schon nett, eine zu haben. Sag mal, ich wollte da noch was anderes...}
 {498}{}{Na ja. Ich musste mal fragen. Danke, Eldridge.}
-{505}{}{(Schielt dich an, als ob er entscheidet, ob er dir trauen kann.) Ich würde nicht nein sagen... wenn du das, na, im Stillen tätest. Ich würd dich für den Ärger bezahlen... (runzelt die Stirn) ...falls du mir keinen MACHST.}
+{505}{eld36}{(Schielt dich an, als ob er entscheidet, ob er dir trauen kann.) Ich würde nicht nein sagen... wenn du das, na, im Stillen tätest. Ich würd dich für den Ärger bezahlen... (runzelt die Stirn) ...falls du mir keinen MACHST.}
 {506}{}{Das macht keinen Ärger... ich hab eine dabei. Hier ist sie.}
 {507}{}{Ich tu's. Aber vorher will ich noch etwas anderes...}
 {508}{}{Na, was soll's. Vielleicht kannst du mir mit etwas anderem helfen...}
@@ -144,7 +144,7 @@
 {522}{}{(Gibt dir einen Haufen Chips, nimmt die Pistole.) Mist... sieht komisch aus, oder? (Untersucht den Lauf.) Hmmm...}
 {523}{}{Ich wollte noch etwas anderes...}
 {524}{}{Ist mir eine Freude, mit dir zu handeln, Eldridge. Viel Spaß.}
-{530}{}{(Eldridge sieht dich von oben bis unten an, und sein Ton wird respektvoller.) Klar, na sicher. Lass mich dir unsere Sonderposten zeigen... natürlich zu Sonderpreisen.}
+{530}{eld39}{(Eldridge sieht dich von oben bis unten an, und sein Ton wird respektvoller.) Klar, na sicher. Lass mich dir unsere Sonderposten zeigen... natürlich zu Sonderpreisen.}
 {532}{}{Eigentlich interessiere ich mich für etwas anderes...}
 {533}{}{Was soll's. Ich komm zurück.}
 {545}{eld68}{Haltet die Schnauze, ihr Hunde, hört ihr?}
@@ -171,8 +171,18 @@
 {800}{}{Du hast Eldridge eine Laserpistole geliefert.}
 {801}{eld40}{Hey, seh ich aus wie ne Art Zauberer? Du brauchst erst eine Waffe wenn du sie Aufrüsten willst. Jetzt hau ab und find ne Knarre die ich Aufrüsten kann... Meine Güte!}
 {802}{eld41}{Komm wieder wenn du die Kohle hast.}
-{1340}{}{Klar können wir das. (Wirft einen Blick auf deine Ausrüstung.) Aber sieht nicht so aus, als ob du was hättest, an dem ich rumfummeln könnte. Bring mir 'ne Jungfrau... äh, ich mein, "normale" Pistolen und Gewehre, und dann könnt ich dir vielleicht sogar helfen.}
+{1340}{eld42}{Klar können wir das. (Wirft einen Blick auf deine Ausrüstung.) Aber sieht nicht so aus, als ob du was hättest, an dem ich rumfummeln könnte. Bring mir 'ne Jungfrau... äh, ich mein, "normale" Pistolen und Gewehre, und dann könnt ich dir vielleicht sogar helfen.}
 {1345}{}{Also gut. Ich interessier mich da für noch etwas...}
 {1346}{}{Das werde ich tun. Wiedersehn.}
 {5256}{}{...hat mir gesagt, ich sollte mal reinschauen, und dass du mich schon "ausrüsten" würdest.}
 {5500}{}{.}
+
+{245}{eld4}{Willkommen, Held! Wirklich klasse Arbeit, was du mit der Enklave gemacht hast... hast uns allen den Hintern gerettet, jawohl, und dafür dank ich dir. Wenn du was siehst, das du magst, lass es mich wissen, dann machen wir dir 'n *Spezialrabatt* aus, alles klar?}
+{313}{eld11}{Jules hat dich also hergeschickt, hm? Is' ja auch langsam Zeit, dass der faule Hund was tut für sein Geld... also was kann ich für dich tun, Mister?}
+{314}{eld12}{Jules hat dich also hergeschickt, hm? Is' ja auch langsam Zeit, dass der faule Hund was tut für sein Geld... 'tschuldige die Ausdrucksweise. Was kann ich denn für dich tun, Frollein?}
+{483}{eld33}{(Lächelt, reibt sich die Hände, während du das Geld auf den Tisch legst.) Also gut, hier hast du's. Noch irgendwas?}
+{484}{eld34}{(Denkt einen Moment darüber nach, sieht dich prüfend an, nickt dann.) Also gut... ist praktisch geschenkt, aber da hast du. (Gibt dir das Modul, nimmt dein Geld.) Noch irgendwas?}
+{525}{eld37}{Na, da wird doch der Hund in der Pfanne verrückt! (Gibt dir einen Haufen Chips, nimmt die Pistole.) Mist... sieht komisch aus, oder? (Untersucht den Lauf.) Hmmm...}
+{526}{eld38}{Teufel auch! Ich halte mein Versprechen, hier ist etwas für den Ärger... (Gibt dir einen Haufen Chips, nimmt die Pistole.) Mist... sieht komisch aus, oder? (Untersucht den Lauf.) Hmmm...}
+{602}{eld83}{Junge, wir haben geschlossen... Ich schlag dir vor, dass du da schnell rauskommst, bevor ich dich totschieße.}
+{603}{eld84}{Mädchen, wir haben geschlossen... Ich schlag dir vor, dass du da schnell rauskommst, bevor ich dich totschieße.}

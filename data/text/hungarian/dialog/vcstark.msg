@@ -232,7 +232,7 @@
 {331}{}{Köszönöm. Van még valamid a számomra?}
 {332}{}{Remek. Feltehetek egy kérdést?}
 {333}{}{Kösz, öröm veled üzletelni.}
-{334}{}{Igen, van egy munkám a számodra. Pár napja jelentették, hogy a Köztársaság csapatösszevonásokat hajt végre. Igaz vagy sem, felderítési adatokra van szükségem.}
+{334}{STARK81}{Igen, van egy munkám a számodra. Pár napja jelentették, hogy a Köztársaság csapatösszevonásokat hajt végre. Igaz vagy sem, felderítési adatokra van szükségem.}
 {335}{}{Már megszereztem õket.}
 {336}{}{Egész pontosan mi lenne a feladatom?}
 {337}{}{Felejtsük el, ez már a múlt! Inkább kérdeznék valamit.}
@@ -332,3 +332,9 @@
 {1224}{STARK50}{You did? So, they will no longer be a threat to us?}
 {1251}{}{Actually, I already put a stop to them. I convinced their guide to no longer lead them through the mountains. They will never find their way without him.}
 {1422}{}{Well, I agree. They're better off this way. Goodbye.}
+
+{7700}{STARK75}{Ha továbbra is mérgezik a talajvizünket, kénytelenek leszünk katonai erõt alkalmazni. Felderítési adatokra van szükségünk a hadmozdulatok megtervezéséhez. Egyébként meg nem mindegy az neked? Most kell a munka vagy sem?}
+{7701}{STARK76}{Látni akarom, hogy az erõmû mag-olvadása milyen károkat okozott a környezetben. Egyébként meg nem mindegy az neked? Most kell a munka vagy sem?}
+{7702}{STARK77}{Esetleg katonai erõt kell alkalmaznunk velük szemben... kiváltképp, ha újra mérgezni kezdik a talajvizet. Egyébként meg nem mindegy az neked? Most kell a munka vagy sem?}
+{7703}{STARK78}{Igen? Nos... rendben. Szép munka volt. Akkor most töltsd fel a PipBoy-omba az információkat, késõbb majd továbbítom a katonai terminálokra.}
+{7704}{STARK83}{Igen? Remek. Szép munka volt. Akkor most töltsd fel a PipBoy-omba az információkat! Késõbb majd továbbítom a katonai terminálokra.}

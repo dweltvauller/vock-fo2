@@ -111,3 +111,16 @@
 {700}{}{Tu écrases Francis au bras de fer.}
 {701}{}{Tu as demandé des explications à Francis à propos du mot à Zaius.}
 {800}{}{[A voir ce mutant imposant, tu te rends compte que tu n'avais pas l'ombre d'une chance. Mieux vaut partir sans tarder, ta dignité encore sauve.]}
+
+{1400}{}{Arrggghh !}
+{1401}{}{Arrrrr !}
+{1402}{}{Aiiigggggg.}
+{1403}{}{Rnnrnrnrnnrrr.}
+{1404}{}{Hagggahhhaaaggga.}
+{1405}{}{Hominahominahomina.}
+{1406}{}{Eeeeeccchhhh.}
+{1407}{}{Grognement !}
+{1408}{}{Gémissement !}
+{1409}{}{Ouille ouille ouille !}
+{1410}{}{Aïe ! Mon bras !}
+{1411}{}{Ha ha ! T'as morflé !}

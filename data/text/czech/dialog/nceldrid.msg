@@ -5,7 +5,7 @@
 {201}{eld44}{::Vystøelí do vzduchu a zaène øvát a køièet:: Enkláva je v èudu! KONEÈNÁ! VYSTUPOVAT! JUCHÙÙÙÙÙ.}
 {202}{eld45}{::Bim bam, Enkláva je mrtvá, Enkláva je mrtvá... ::}
 {203}{eld46}{Enkláva je dost dobrej dùvod na to, aby mìl kadej obèan právo nosit u sebe zbraò.}
-{204}{}{Pøíštì se tu zastav, a pùjdeš na Enklávu... a já dohlídnu na to, e máš všechnu palebnou sílu,
+{204}{eld47}{Pøíštì se tu zastav, a pùjdeš na Enklávu... a já dohlídnu na to, e máš všechnu palebnou sílu,
  kterou budeš POTØEBOVAT.}
 {210}{eld48}{U všech Svatejch! Energo zbroj!}
 {211}{eld49}{Fííííííí-ha. ::Promne si oèi:: To je energo zbroj?!}
@@ -27,7 +27,7 @@
 {232}{eld65}{Brzo budu muset vyèistit police...}
 {233}{eld66}{Nemùu se doèkat honu gangù pøíští tejden...}
 {234}{eld67}{Mám tady samopaly, pistole, dynamit, granáty... a stejnì se najdou lidi, co chtìj meèe a kuše.}
-{240}{}{Vítej, hrdino! To byla zatracenì dobrá práce v Enklávì... zachránil jsi nám kùi a za to ti dìkuju. Jmenuju se Eldridge. Chceš si koupit nìjakej kvér?}
+{240}{eld1}{Vítej, hrdino! To byla zatracenì dobrá práce v Enklávì... zachránil jsi nám kùi a za to ti dìkuju. Jmenuju se Eldridge. Chceš si koupit nìjakej kvér?}
 {241}{eld2}{Vítej, mistøe... jmenuju se Eldridge. Chceš si koupit nìjakej kvér?}
 {242}{eld3}{Vítej, poutníku... jmenuju se Eldridge. Chceš si koupit nìjakej kvér?}
 {243}{}{Ernnnnh? Gvér?}
@@ -63,7 +63,7 @@
 {310}{}{Ahá, tak Jules tì za mnou poslal, jo? }
 {311}{}{U bylo na èase, aby sem taky nìkoho poslal... take, co pro tebe mùu udìlat, mistøe?}
 {312}{}{U bylo na èase, aby sem taky nìkoho poslal... omluv mou Francouzštinu. Co pro tebe mùu udìlat, holka?}
-{330}{}{Ne, ne... kdysi jsme úpravy dìlali, ale... (Vypadá utrápenì.) ... no, stala se strašná nehoda... a u to zkrátka nedìláme. Mùu pro tebe ještì nìco udìlat?}
+{330}{eld13}{Ne, ne... kdysi jsme úpravy dìlali, ale... (Vypadá utrápenì.) ... no, stala se strašná nehoda... a u to zkrátka nedìláme. Mùu pro tebe ještì nìco udìlat?}
 {331}{}{Tak dobøe. Zajímalo by mì nìco jiného...}
 {340}{eld14}{No to si piš, e jo. Co potøebuješ vylepšit?}
 {341}{}{Svedeš nìco s tìmito pistolemi?}
@@ -88,17 +88,17 @@
 {371}{}{Pøipevni na FN FAL ten noktovizor.}
 {385}{eld21}{Chceš pøidat šávu tomu elektrickımu obušku? Nadopuju ti ho za $}
 {386}{}{Jasnì.}
-{395}{}{(Eldridge si vezme vìc do ruky a prohlédne si ji svım zkušenım okem.) Tak jo... chvíli poèkej a já se na to podívám. (Zmizí do zadní èásti budovy.)}
+{395}{eld22}{(Eldridge si vezme vìc do ruky a prohlédne si ji svım zkušenım okem.) Tak jo... chvíli poèkej a já se na to podívám. (Zmizí do zadní èásti budovy.)}
 {396}{}{Dobøe.}
 {400}{eld23}{(Èekáš...)}
 {401}{}{Èekat...}
 {405}{eld24}{(A ještì chvilku...)}
 {406}{}{Dum de dum de dum...}
-{410}{}{(U jsi témìø na odchodu, kdy v tom se Eldridge vrátí.) Promiò mi to zdrení... tady to máš. Tohle ti dá vıhodu nad všema hajzlama, kterı se k tobì budou chtít pøiblíit.}
+{410}{eld25}{(U jsi témìø na odchodu, kdy v tom se Eldridge vrátí.) Promiò mi to zdrení... tady to máš. Tohle ti dá vıhodu nad všema hajzlama, kterı se k tobì budou chtít pøiblíit.}
 {411}{}{Díky. Mohl bys vylepšit nìkterou z mıch jinıch zbraní?}
 {412}{}{Díky. Potøebuju ještì nìco jiného...}
 {413}{}{Díky. Hned to pùjdu vyzkoušet.}
-{420}{}{Aha... vybíravı zákazník, co? No, èas od èasu skrz mìsto projde cennı zboí... podívej se tøeba na tohle. (Drí nìco... zvláštního.) Ryzí pøedváleèná technika. No není to nìco?}
+{420}{eld26}{Aha... vybíravı zákazník, co? No, èas od èasu skrz mìsto projde cennı zboí... podívej se tøeba na tohle. (Drí nìco... zvláštního.) Ryzí pøedváleèná technika. No není to nìco?}
 {423}{}{Eh... "nìco" to opravdu je. Mùu se podívat?}
 {424}{}{To urèitì je, ale zajímalo by mì nìco jiného...}
 {425}{}{Nemám zájem. Kadopádnì díky.}
@@ -130,11 +130,11 @@
 {482}{}{Ještì nìco?}
 {485}{}{Jo, ještì by se mi nìco hodilo...}
 {486}{}{Dnes u nic, díky.}
-{495}{}{(Zamrká pøekvapením a poté se rozesmìje.) Haha! Ne, ne... ty zbranì jsou fakt nìco, co? Jasnì, e bych CHTÌL nìjakou získat... vyzkoušet dostøel, sílu, kadenci... (Podívá se do prázdna a poté povzdechne.)}
+{495}{eld35}{(Zamrká pøekvapením a poté se rozesmìje.) Haha! Ne, ne... ty zbranì jsou fakt nìco, co? Jasnì, e bych CHTÌL nìjakou získat... vyzkoušet dostøel, sílu, kadenci... (Podívá se do prázdna a poté povzdechne.)}
 {496}{}{Co kdy ti jednu pøinesu?}
 {497}{}{Dobøe, poohlédnu se ti po nìjaké. Poslyš, potøebuju ještì nìco jiného...}
 {498}{}{No nic. Za zeptání nic nedám. Díky, Eldridgi.}
-{505}{}{(Zamhouøí na tebe, jako by pøemıšlel, jestli ti má vìøit.) No, tak ji urèitì neodmítnu... pokud ji získáš potají, tak ti za ni zaplatím... (Zamraèí se.) ...v pøípadì, e ji OPRAVDU získáš potají.}
+{505}{eld36}{(Zamhouøí na tebe, jako by pøemıšlel, jestli ti má vìøit.) No, tak ji urèitì neodmítnu... pokud ji získáš potají, tak ti za ni zaplatím... (Zamraèí se.) ...v pøípadì, e ji OPRAVDU získáš potají.}
 {506}{}{ádnı problém... jednu mám u sebe. Tady ji máš.}
 {507}{}{Udìlám to. Ale ještì pøed tím se chci zeptat...}
 {508}{}{Tak na to zapomeò. Moná mi dokáeš pomoct s nìèím jinım...}
@@ -145,7 +145,7 @@
 {522}{}{(Dá ti hrst penìz a vezme si od tebe pistoli.) Sákryš... ta vypadá ale divnì, co? (Prohlíí si hlaveò.) Hmmm...}
 {523}{}{Potøebuju ještì nìco jiného...}
 {524}{}{Bylo mi potìšením s tebou obchodovat, Eldridgi. Uij si ji.}
-{530}{}{(Eldridge si tì prohlédne od hlavy k patì a poté zaène mluvit zdvoøilejším tónem.) Ale jistì, samozøejmì. Dovol, abych ti ukázal naše speciální zboí... vše se slevou, pochopitelnì.}
+{530}{eld39}{(Eldridge si tì prohlédne od hlavy k patì a poté zaène mluvit zdvoøilejším tónem.) Ale jistì, samozøejmì. Dovol, abych ti ukázal naše speciální zboí... vše se slevou, pochopitelnì.}
 {532}{}{Vlastnì potøebuju nìco jiného...}
 {533}{}{Zapomeò na to. Ještì se vrátím.}
 {545}{eld68}{Zavøete ty drky èoklové, slyšíte?}
@@ -172,8 +172,18 @@
 {800}{}{Podaøilo se ti Eldridgemu doruèit laserovou pistoli.}
 {801}{eld40}{Hele, vypadám snad jako nìkdo, kdo umí èarovat? Nejdøív potøebuješ bouchaèku, jestli chceš nìco vylepšit. Take teï vypadni a vra se, a nìjakou budeš mít... to jsou lidi!}
 {802}{eld41}{Vra se, a budeš mít peníze.}
-{1340}{}{No to si piš, e jo. (Podívá se na tvoje vybavení.) Ale vypadá to, e nemáš nic, s èím bych si mohl pohrát. Pøines mi nìjakı neposkvrnìnı... eh, "normální" pistole nebo pušky a já se na nì mrknu.}
+{1340}{eld42}{No to si piš, e jo. (Podívá se na tvoje vybavení.) Ale vypadá to, e nemáš nic, s èím bych si mohl pohrát. Pøines mi nìjakı neposkvrnìnı... eh, "normální" pistole nebo pušky a já se na nì mrknu.}
 {1345}{}{Tak dobøe. Zajímalo by mì nìco jiného...}
 {1346}{}{Dobøe, pøinesu. Sbohem.}
 {5256}{}{...mi øekl, a se zastavím a e mì "vybavíte."}
 {5500}{}{.}
+
+{245}{eld4}{Vítej zpìt, hrdino! To byla zatracenì dobrá práce v Enklávì... zachránil jsi nám kùi a za to ti dìkuju. Jestli se ti nìco líbí, tak øekni, a já ti dám *speciální* slevu, jo?}
+{313}{eld11}{Ahá, tak Jules tì za mnou poslal, jo? U bylo na èase, aby sem taky nìkoho poslal... take, co pro tebe mùu udìlat, mistøe?}
+{314}{eld12}{Ahá, tak Jules tì za mnou poslal, jo? U bylo na èase, aby sem taky nìkoho poslal... omluv mou Francouzštinu. Co pro tebe mùu udìlat, holka?}
+{483}{eld33}{(Usmìje se a mne si ruce, kdy poloíš peníze na stùl.) Fajn, tady to máš. Ještì nìco?}
+{484}{eld34}{(Chvíli o tom pøemıšlí, prohlédne si tì a poté kıvne.) No tak jo... dám ti to skoro zadarmo, tady máš. (Pøedá ti modul a vezme si peníze.) Ještì nìco?}
+{525}{eld37}{No to mì poser záda! (Dá ti hrst penìz a vezme si od tebe pistoli.) Sákryš... ta vypadá ale divnì, co? (Prohlíí si hlaveò.) Hmmm...}
+{526}{eld38}{No to mì podr! A jeliko drím slovo, tak tady máš odmìnu... (Dá ti hrst penìz a vezme si od tebe pistoli.) Sákryš... ta vypadá ale divnì, co? (Prohlíí si hlaveò.) Hmmm...}
+{602}{eld83}{Máme zavøeno, chlapèe... Radši odsud hodnì rychle vypadni, nebo tì rozstøílím na cucky.}
+{603}{eld84}{Máme zavøeno, holka... Radši odsud hodnì rychle vypadni, nebo tì rozstøílím na cucky.}

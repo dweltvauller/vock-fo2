@@ -77,3 +77,8 @@
 {1220}{}{. Que se passe-t-il ?}
 {1252}{}{. Tout le monde s'occupe bien de toi ? Je peux faire quelque chose pour toi ?}
 {1253}{}{. On te doit une fière chandelle et les Wright paient toujours leurs dettes. Que puis-je pour toi ?}
+
+{1350}{keith3}{Hé. Que se passe-t-il ?}
+{1352}{keith9}{Merci d'avoir découvert l'assassin de Richard. On te doit une fière chandelle et les Wright paient toujours leurs dettes. Que puis-je pour toi ?}
+{1355}{keith18}{Nan... On n'engage pas de gros bras comme les autres familles, en tout cas, pas pour l'instant. Tu ferais mieux de filer.}
+{1356}{keith19}{Nan... On bosse pas avec ces ordures d'esclavagistes comme les autres familles. Tu ferais mieux de filer.}

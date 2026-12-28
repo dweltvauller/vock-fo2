@@ -37,11 +37,11 @@
 {1200}{dogr2}{Rowf? <bang> Raggy?}
 {1300}{dogr3}{<katt> nyaff.}
 {1400}{dogr8}{Háuúúúúú! <kitt-katt> Háúúúú!}
-{1500}{}{Ee-bee-dee-bee-ee-bee-dee-bee!}
-{1600}{}{Hát hogyne, elteszem...}
-{1700}{}{Arf-arf távolág: közel.}
-{1800}{}{Arf-arf távolág: közepes.}
-{1900}{}{Arf-arf távolág: messze.}
+{1500}{dogr9}{Ee-bee-dee-bee-ee-bee-dee-bee!}
+{1600}{dogr10}{Hát hogyne, elteszem...}
+{1700}{dogr11}{Arf-arf távolág: közel.}
+{1800}{dogr12}{Arf-arf távolág: közepes.}
+{1900}{dogr13}{Arf-arf távolág: messze.}
 {2000}{dogr14}{...whirrrrr... Nem vagyok kutyuli.}
 {2100}{dogr32}{GRRR-ROWF!}
 {2200}{dogr4}{Vau! Va-va-va-<katt>Vaúú?}

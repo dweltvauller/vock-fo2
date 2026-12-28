@@ -16,14 +16,14 @@
 {113}{stark120}{Muss morgen die Waffenspinde unten in der Vault kontrollieren...}
 {114}{stark121}{Vielleicht lernt ihr ja in diesen Zellen, wie man sich benimmt.}
 {115}{stark122}{Und ihr bleibt so lange in diesen Zellen, bis die Erstbürgerin euch begnadigt.}
-{116}{}{Tut mir leid, Bürger, aber nach Einbruch der Dunkelheit darf keiner mehr die
+{116}{stark123}{Tut mir leid, Bürger, aber nach Einbruch der Dunkelheit darf keiner mehr die
  Besserungsanstalt betreten. Komm morgen früh wieder her.}
 {117}{STARK1}{Es ist schon Sperrstunde. Was treibst du dich noch in der Stadt herum?}
 {118}{}{Jah!}
 {119}{}{Äh, als Bürger habe ich das Recht, mich nachts in der Stadt aufzuhalten.}
 {120}{}{Ich bin schon auf dem Weg. Ich hatte rasch noch was zu erledigen.}
 {121}{}{Ich geh ja schon.}
-{122}{}{Ach, tatsächlich? Ich kenne jeden einzelnen Bürger von Vault City und dich hab ich noch
+{122}{STARK2}{Ach, tatsächlich? Ich kenne jeden einzelnen Bürger von Vault City und dich hab ich noch
  nie gesehen. Kannst du dich ausweisen?}
 {123}{}{Du willst meine Papiere sehen? Dann hol sie dir.}
 {124}{}{Ich habe meine Papiere momentan nicht bei mir.}
@@ -53,7 +53,7 @@
 {148}{}{Nichts. Entschuldige die Störung.}
 {149}{STARK16}{Ich mache DEINE Arbeit, Mister.}
 {150}{STARK18}{Ich leite die Besserungsanstalt. Und gehorche deinen Befehlen, Mister.}
-{151}{}{Ich leite die Besserungsanstalt hier. Bring den Außenweltlern Manieren bei. Sorge dafür, dass 
+{151}{STARK20}{Ich leite die Besserungsanstalt hier. Bring den Außenweltlern Manieren bei. Sorge dafür, dass 
 die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Raiders sicher ist.}
 {152}{}{Hast du ein Problem, Sergeant?}
 {153}{}{Warst du das mit Cassidys Bar?}
@@ -67,7 +67,7 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {161}{}{Gestattet.}
 {162}{}{Nein. Zuerst wollte ich dir noch ein paar Fragen stellen.}
 {163}{}{Heute nicht, Sergeant.}
-{164}{}{Du VERDIENST deinen Posten nicht. Ich lebe seit meiner Geburt in Vault City. Die Männer
+{164}{STARK23}{Du VERDIENST deinen Posten nicht. Ich lebe seit meiner Geburt in Vault City. Die Männer
  und Frauen unter MEINEM Befehl vertrauen mir und respektieren mich - ganz im Gegensatz zu dir...
  Mister.}
 {165}{}{Das ist der Grund, warum ich dich auf deinem Posten brauche, Sergeant. Es kann keinen
@@ -80,17 +80,17 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {169}{}{Jetzt habe ich ein paar Fragen an dich.}
 {170}{}{Dann mal los, Sergeant.}
 {171}{STARK27}{Ja, Mister. Ich habe eine vorab genehmigte Razzia im Lokal von Mr. Cassidy durchgeführt.}
-{172}{}{Vielleicht hat dir dein Freund Cassidy nicht verraten, dass er verbotene Substanzen in
+{172}{STARK29}{Vielleicht hat dir dein Freund Cassidy nicht verraten, dass er verbotene Substanzen in
  seinem Haus hatte und dass seine Lizenz für den Alkoholausschank ausgelaufen war. Hast du
  vergessen, das deinem Freund hier mitzuteilen, Cassidy?}
 {173}{}{Cassidy sagt, er hätte alles bezahlt und du hättest trotzdem eine Razzia in seinem Lokal
  durchgeführt.}
 {174}{}{Vergiss es. Ich hätte da noch ein paar weitere Fragen...}
 {175}{}{Na, egal. Wiedersehn.}
-{176}{}{Nein, Mister. Mr. Cassidy hatte die Monatsgebühr für die Schanklizenz nicht bezahlt und
+{176}{STARK30}{Nein, Mister. Mr. Cassidy hatte die Monatsgebühr für die Schanklizenz nicht bezahlt und
  trotzdem weiterhin Alkohol in seinem Laden verkauft. Seine Zahlungen sind alle im Computer
  erfasst.}
-{177}{}{Cassidy hat sich des Alkoholbesitzes ohne Lizenz schuldig gemacht. Wenn ihm das nicht
+{177}{STARK32}{Cassidy hat sich des Alkoholbesitzes ohne Lizenz schuldig gemacht. Wenn ihm das nicht
  passt, kann er Vault City ja verlassen. So einfach ist das.}
 {178}{}{Ich glaube dir, Sergeant. Gut gemacht. Und jetzt hör mir mal zu: Ich möchte, dass du alle
  Vorwürfe gegen Mr. Cassidy fallenlässt und aus seiner Akte tilgst und dass du ihm außerdem den
@@ -98,9 +98,9 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {179}{}{Ich hab den Eindruck, meine Faust und dein Gesicht sollten sich mal näher kennenlernen.}
 {180}{}{Vergiss es. Ich hätte da noch ein paar weitere Fragen...}
 {181}{}{Na, egal. Wiedersehn.}
-{182}{}{Danke, dass du dich für mich um die Sache gekümmert hast, Freund. Stark ist nicht nur ein
+{182}{casdy6}{Danke, dass du dich für mich um die Sache gekümmert hast, Freund. Stark ist nicht nur ein
  Schweinehund, sondern auch noch stur wie ein Elefant.}
-{183}{}{Probier's doch. Es soll mir ein Vergnügen sein, so ein Lumpengesindel wie dich und
+{183}{STARK33}{Probier's doch. Es soll mir ein Vergnügen sein, so ein Lumpengesindel wie dich und
  Cassidy dahin zu befördern, wo ihr hingehört.}
 {184}{}{Sehr schön. Ich hatte schon lange Lust, dir mal so richtig einen reinzuwürgen.}
 {185}{}{Vergiss es. Ich hätte da noch ein paar weitere Fragen...}
@@ -111,31 +111,31 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {190}{STARK36}{Bitte schön, SIR.}
 {191}{}{Und jetzt hab ich ein paar Fragen an dich, Sergeant.}
 {192}{}{Sehr gut, Sergeant. Weiter.}
-{193}{}{Ja, er war dieser betrunkene Außenweltler, der bei der Schlägerei im "Spucknapf" einen
+{193}{STARK38}{Ja, er war dieser betrunkene Außenweltler, der bei der Schlägerei im "Spucknapf" einen
  aus meiner Wache verletzt hat. Er ist drüben im Amt für Dienerzuteilung, wo sie ihm ein
  bisschen...Disziplin beibringen. Wenn du da hinwillst: Einfach die Straße runter.}
 {194}{}{Ich hätte da noch 'ne Frage...}
 {195}{}{Hmmm. Dann geh ich da wohl mal hin.}
 {196}{STARK39}{Die Vault ist gleich vor der Tür...Sir.}
-{197}{}{Die Vault ist gleich vor der Tür. Sag der Wache, dass du ein Bürger bist, dann lassen sie
+{197}{STARK41}{Die Vault ist gleich vor der Tür. Sag der Wache, dass du ein Bürger bist, dann lassen sie
  dich durch.}
-{198}{}{Die Vault ist gleich vor der Tür. Der Zutritt ist nur Bürgern erlaubt. Wenn ich
+{198}{STARK42}{Die Vault ist gleich vor der Tür. Der Zutritt ist nur Bürgern erlaubt. Wenn ich
  mitbekomme, dass du der Wache Ärger machst, kriegst du selber welchen, darauf kannst du dich
  verlassen.}
 {199}{}{Kann ich dich noch etwas anderes fragen?}
 {200}{}{Aber ich bin doch Bürger.}
 {201}{}{Wie wird man denn Bürger?}
 {202}{}{Vielen Dank. Auf Wiedersehn.}
-{203}{}{Das soll ich dir glauben? Ich kenne jeden einzelnen Bürger von Vault City und dich hab
+{203}{STARK43}{Das soll ich dir glauben? Ich kenne jeden einzelnen Bürger von Vault City und dich hab
  ich noch nie gesehen. }
 {204}{}{Hier ist mein Pass. Es ist alles in Ordnung, überzeug dich selbst.}
 {205}{}{Na, egal. Ich hätte da noch ein paar weitere Fragen...}
 {206}{}{Ich geh jetzt lieber.}
-{207}{}{Aha! Wenn das mal nicht die Papiere sind, die letzten Monat entwendet wurden. Sieht so
+{207}{STARK44}{Aha! Wenn das mal nicht die Papiere sind, die letzten Monat entwendet wurden. Sieht so
  aus, als hätte ich endlich den Schuldigen gefunden. Mitkommen, Outsider.}
 {208}{}{Wenn du mir auch nur ein Härchen krümmst, dann knallt's.}
 {209}{}{Ich geh ja schon, ich geh ja schon. Nur nicht drängeln.}
-{210}{}{Ich wurde als Bürger GEBOREN. Du willst Bürger werden? Da musst du dich an einen von den
+{210}{STARK45}{Ich wurde als Bürger GEBOREN. Du willst Bürger werden? Da musst du dich an einen von den
  Stadträten wenden.}
 {211}{}{Kann ich dich noch etwas anderes fragen?}
 {212}{}{Das werd ich tun, danke. Mach's gut.}
@@ -146,22 +146,22 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {217}{}{Schwamm drüber. Ich hätte da ein paar Fragen...}
 {218}{}{Vergiss es. Vielleicht unterhalten wir uns ein andermal.}
 {219}{STARK47}{Du hast sie gefunden? Wo denn?}
-{220}{}{Ja, das hast du schon mal gesagt. Geh zur Erstbürgerin und erstatte ihr Bericht, wenn du
+{220}{STARK48}{Ja, das hast du schon mal gesagt. Geh zur Erstbürgerin und erstatte ihr Bericht, wenn du
  das noch nicht getan hast.}
 {221}{}{Im Süden, in einer Höhlengruppe im Gebirge. Hier, ich zeig's dir...}
 {222}{}{Ich hätte da ein paar Fragen an dich.}
 {223}{}{Na gut. Ich geh zu ihr.}
 {224}{STARK49}{Du hast sie beseitigt?}
-{225}{}{Ja, das hast du schon mal gesagt. Geh zur Erstbürgerin und erstatte ihr Bericht, wenn du
+{225}{STARK48}{Ja, das hast du schon mal gesagt. Geh zur Erstbürgerin und erstatte ihr Bericht, wenn du
  das noch nicht getan hast.}
 {226}{}{Ja. Wegen denen braucht sich Vault City keine Sorgen mehr zu machen.}
 {227}{}{Ich hätte da ein paar Fragen an dich.}
 {228}{}{Na gut. Ich geh zu ihr.}
-{229}{}{Geh sofort zur Erstbürgerin und erstatte ihr Bericht. Das wird sie brennend
+{229}{STARK52}{Geh sofort zur Erstbürgerin und erstatte ihr Bericht. Das wird sie brennend
  interessieren.}
 {230}{}{Ich hätte da zuerst mal ein paar Fragen.}
 {231}{}{Na gut. Ich geh zu ihr.}
-{232}{}{Ja, Raiders. Sie haben uns in letzter Zeit ziemlich übel mitgespielt.
+{232}{STARK53}{Ja, Raiders. Sie haben uns in letzter Zeit ziemlich übel mitgespielt.
  (Runzelt die Stirn) Warum interessiert dich das eigentlich?}
 {233}{}{Ich möchte versuchen, ihre Basis aufzuspüren. Vielleicht kann ich den Überfällen ein Ende
  setzen.}
@@ -176,13 +176,13 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {241}{}{Schwamm drüber. Ich hätte da ein paar Fragen...}
 {242}{}{Vergiss es. Vielleicht unterhalten wir uns ein andermal.}
 {243}{STARK55}{Willst du hier den Klugscheißer spielen, oder was?}
-{244}{}{So, so. Ich weiß nicht, ob du dir da nicht ein bisschen viel vornimmst. Mit einer
+{244}{STARK56}{So, so. Ich weiß nicht, ob du dir da nicht ein bisschen viel vornimmst. Mit einer
  Raiderbande ist nicht zu spaßen.}
 {245}{}{Nein, aber wenn du Hilfe brauchst, kannst du auf mich zählen.}
 {246}{}{Ich würde trotzdem gerne irgendwie behilflich sein.}
 {247}{}{Na, egal. Ich hätte da ein paar Fragen...}
 {248}{}{Vergiss es. Vielleicht unterhalten wir uns ein andermal.}
-{249}{}{Hmmm. Na ja, ich kann zur Zeit jede Art von Hilfe gebrauchen. Wenn du ihre Basis findest
+{249}{STARK57}{Hmmm. Na ja, ich kann zur Zeit jede Art von Hilfe gebrauchen. Wenn du ihre Basis findest
  oder, noch besser, sie beseitigst, gehst du zur Erstbürgerin und erstattest ihr Bericht.}
 {250}{}{Genaugenommen hab ich ihre Basis schon gefunden.}
 {251}{}{Genaugenommen hab ich sie schon beseitigt.}
@@ -195,14 +195,14 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {257}{}{Ich weiß überhaupt nichts. Darum frag ich dich.}
 {258}{}{Schwamm drüber. Ich hätte da ein paar Fragen...}
 {259}{}{Vergiss es. Vielleicht unterhalten wir uns ein andermal.}
-{260}{}{Du weißt überhaupt nichts? Vielleicht fällt dir ja wieder was ein, wenn ich dich ein
+{260}{STARK59}{Du weißt überhaupt nichts? Vielleicht fällt dir ja wieder was ein, wenn ich dich ein
  Weilchen hier in der Besserungsanstalt behalte.}
 {261}{}{Ich möchte versuchen, ihre Basis aufzuspüren. Vielleicht kann ich den Überfällen ein Ende
  setzen.}
 {262}{}{Du hast mich überführt. Klarer Fall, ich bin mit den Raiders verbündet. Verhafte mich.}
 {263}{}{Ich dreh mich jetzt um und geh hinaus. Wenn du auch nur die leisesten Anstalten machst,
  mich aufzuhalten, gibt's Zoff.}
-{264}{}{Du steckst sowieso schon bis zum Hals in der Tinte. Auf diese Weise machst du's nur noch
+{264}{STARK60}{Du steckst sowieso schon bis zum Hals in der Tinte. Auf diese Weise machst du's nur noch
  schlimmer.}
 {265}{}{Nein, ich möchte versuchen, ihre Basis aufzuspüren. Vielleicht kann ich den Überfällen
  ein Ende bereiten.}
@@ -211,7 +211,7 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {268}{STARK61}{In Ordnung also...}
 {269}{}{Aufhören! Aufhören! Ich hab doch gar --}
 {270}{}{Dann mal los, Leiche.}
-{271}{}{Ich finde nicht, dass wir dieses Thema einfach so unter den Tisch kehren sollten. Also,
+{271}{STARK62}{Ich finde nicht, dass wir dieses Thema einfach so unter den Tisch kehren sollten. Also,
  was weißt du über die Raiders?}
 {272}{}{Ich möchte versuchen, ihre Basis aufzuspüren. Vielleicht kann ich den Überfällen ein Ende
  setzen.}
@@ -222,36 +222,36 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {276}{STARK71}{Was meinst du damit?}
 {277}{}{Ich hab da noch ein paar Fragen...}
 {278}{}{Ich muss jetzt weg.}
-{279}{}{Sie haben ein enormes Waffenarsenal, alles von der feinsten Sorte. Sie kennen sich in
+{279}{STARK64}{Sie haben ein enormes Waffenarsenal, alles von der feinsten Sorte. Sie kennen sich in
  militärischer Strategie aus. Sie halten ihre Reihen geschlossen. Sie gehen nie über ihre
  Feuerlinien hinaus. Und sie haben noch nie unsere Verteidigungsanlagen durchbrochen, auch wenn
  sie schon kurz davor waren.}
 {280}{}{Wie...sie durchbrechen eure Verteidigungsanlagen nicht, obwohl sie's könnten?}
 {281}{}{Ich hab da noch ein paar Fragen...}
 {282}{}{Ich muss jetzt weg.}
-{283}{}{Ja, ich hab's selber erlebt. Beim letzten Angriff haben sie eine Laserkanone an der
+{283}{STARK65}{Ja, ich hab's selber erlebt. Beim letzten Angriff haben sie eine Laserkanone an der
  westlichen Flanke außer Gefecht gesetzt. Sie hatten freies Schussfeld auf die Stadt. Dann hab ich
  gesehen, wie einer von ihren "Offizieren" den Rückzug ANGEORDNET hat. Völlig rätselhaft.}
 {284}{}{Hast du eine Ahnung, woher sie kommen?}
 {285}{}{Hmmm. Ich hatte noch ein paar andere Fragen...}
 {286}{}{Interessant. Ich muss gehen.}
-{287}{}{Nein. Genau das ist es, was mich am meisten ärgert. Sie ziehen sich jedes Mal Richtung
+{287}{STARK66}{Nein. Genau das ist es, was mich am meisten ärgert. Sie ziehen sich jedes Mal Richtung
  Süden zurück. Ich habe keine Leute übrig, die ich als Kundschafter hinschicken könnte. Wenn du
  mich fragst, haben die Raiders einen Helfer aus der Gegend, der sie durch die südlichen
  Canyons führt.}
 {288}{}{Was ist denn da im Süden?}
 {289}{}{Hmmm. Ich hatte noch ein paar andere Fragen...}
 {290}{}{Interessant. Ich muss gehen.}
-{291}{}{Da gibt es reichlich Möglichkeiten, sich zu verstecken. Es wimmelt da förmlich von
+{291}{STARK67}{Da gibt es reichlich Möglichkeiten, sich zu verstecken. Es wimmelt da förmlich von
  Höhlen. Man muss sich schon verdammt gut auskennen, um da jemanden zu finden.}
 {292}{}{Ich könnte sie vielleicht finden.}
 {293}{}{Ich hab da noch ein paar Fragen...}
 {294}{}{Hmmm. Ich werde dran denken. Mach's gut.}
-{295}{}{Tu, was du nicht lassen kannst. Die müssten uns schon eine Landkarte geben, damit wir sie
+{295}{STARK68}{Tu, was du nicht lassen kannst. Die müssten uns schon eine Landkarte geben, damit wir sie
  da unten finden.}
 {296}{}{Ich hab da noch ein paar Fragen...}
 {297}{}{Wenn's das ist, was man braucht...danke für die Auskunft.}
-{298}{}{Ja, wie haben ein paar Leute, die auf Streife gehen. Ich hab kaum genug Männer für den
+{298}{STARK69}{Ja, wie haben ein paar Leute, die auf Streife gehen. Ich hab kaum genug Männer für den
  Schutz von Vault City. Große Sondierungsaktionen sind einfach nicht drin.}
 {299}{}{Sondie-wie bitte?}
 {300}{}{Ich komm viel rum. Kann ich irgendwie helfen?}
@@ -262,7 +262,7 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {305}{}{Ich könnte für euch sondieren, falls es euch an den nötigen Leuten fehlt.}
 {306}{}{Vergiss es. Ich hätte da noch ein paar weitere Fragen...}
 {307}{}{Na, egal. Wiedersehn.}
-{308}{}{Nein, um diesen Auftrag richtig hinzukriegen, braucht man einen PIPBoy, und ich kann
+{308}{STARK72}{Nein, um diesen Auftrag richtig hinzukriegen, braucht man einen PIPBoy, und ich kann
  momentan keinen erübrigen.}
 {309}{}{Ich hab schon einen PIPBoy. Er ist alt...und launisch...und an allen Ecken und Ende sind
  Drähte und Knöpfe rausgefallen...aber er funktioniert.}
@@ -271,7 +271,7 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {312}{STARK73}{Wirklich? Ist da eine Weltkarte von Nordkalifornien drauf installiert?}
 {313}{}{Ja. Zumindest soweit ich das durch den ganzen Pulverstaub hindurch erkennen kann, der
  sich im Lauf der ganzen Schlachten auf dem Ding festgesetzt hat.}
-{314}{}{Dann hab ich einen Auftrag für dich. Ich brauche jemand, der das Terrain um Gecko
+{314}{STARK74}{Dann hab ich einen Auftrag für dich. Ich brauche jemand, der das Terrain um Gecko
  erkundet...das Ghullager im Nordosten. Geh in die acht Sektoren auf der Weltkarte um die Stadt
  herum und komm anschließend mit deinem Bericht wieder her.}
 {315}{}{Warum?}
@@ -289,22 +289,22 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {325}{}{Ich mach den Job. Aber ich hätte erst noch ein paar Fragen...}
 {326}{}{Nein, danke. Ein andermal vielleicht.}
 {327}{}{Im Ernst? Hähä. Na dann...alles bestens.}
-{328}{}{Gut gemacht. Lade die Informationen in meinen PIPBoy, dann kann ich sie auf die
+{328}{STARK79}{Gut gemacht. Lade die Informationen in meinen PIPBoy, dann kann ich sie auf die
  Patrouillenrechner übernehmen.}
 {329}{}{Alles klar.}
-{330}{}{Sieht gut aus, was du rausgefunden hast. Gut gemacht. Hier ist deine Bezahlung...
+{330}{STARK80}{Sieht gut aus, was du rausgefunden hast. Gut gemacht. Hier ist deine Bezahlung...
  300 Dollar.}
 {331}{}{Also gut...hast du noch mehr Arbeit für mich?}
 {332}{}{Super. Ich hätte da noch ein paar weitere Fragen...}
 {333}{}{Danke. Es ist wirklich ein Vergnügen, mit dir Geschäfte zu machen.}
-{334}{}{Doch, da wär was...Ich bräuchte jemanden für die NCR. In letzter Zeit mehren sich die
+{334}{STARK81}{Doch, da wär was...Ich bräuchte jemanden für die NCR. In letzter Zeit mehren sich die
  Anzeichen, dass die Republik aufrüstet. Ob da nun was dran ist oder nicht, ich brauche unbedingt
  jemanden, der eine Route in die NCR findet und hinterher Bericht erstattet.}
 {335}{}{Kann Problem. Ist bereits geschehen.}
 {336}{}{Einfach in die NCR gehen und anschließend wieder herkommen?}
 {337}{}{Vergiss es. Ich hätte da noch ein paar weitere Fragen...}
 {338}{}{Nein danke. Tschüss.}
-{339}{}{Das ist alles. Die Route interessiert mich mehr als die Republik selber. Trotzdem möchte
+{339}{STARK82}{Das ist alles. Die Route interessiert mich mehr als die Republik selber. Trotzdem möchte
  ich, dass du in die Stadt hineingehst, sobald du dort angelangt bist.}
 {340}{}{Kann Problem. Ist bereits geschehen.}
 {341}{}{Ich mach den Auftrag. Ich melde mich wieder hier, wenn ich zurück bin.}
@@ -312,16 +312,16 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {343}{}{Nein, danke. Ich hätte aber noch ein paar weitere Fragen...}
 {344}{}{Ich glaub nicht, das dieser Auftrag das richtige für mich ist. Vielleicht ein andermal.}
 {345}{}{Im Ernst? Hähä.}
-{346}{}{Also gut. Lade die Informationen in meinen PIPBoy, dann kann ich sie auf die
+{346}{STARK84}{Also gut. Lade die Informationen in meinen PIPBoy, dann kann ich sie auf die
  Patrouillenrechner übernehmen.}
 {347}{}{Also gut.}
-{348}{}{Sieht gut aus, was du rausgefunden hast. Gut gemacht. Hier ist deine Bezahlung...
+{348}{STARK85}{Sieht gut aus, was du rausgefunden hast. Gut gemacht. Hier ist deine Bezahlung...
  500 Dollar...und zusätzlich das hier. Ich denke, du wirst es gebrauchen können.}
 {349}{}{Was ist es?}
-{350}{}{Das ist ein Vault-Tec-Bewegungsmelder. Wir wollten ihn eigentlich schon ausschlachten,
+{350}{STARK86}{Das ist ein Vault-Tec-Bewegungsmelder. Wir wollten ihn eigentlich schon ausschlachten,
  weil er für unsere PIPBoys zu alt ist. Aber mit deinem Modell ist er kompatibel, nehme ich an.}
 {351}{}{Wie funktioniert er?}
-{352}{}{Du brauchst ihn nur in der Hand zu halten und er erkennt alle feindlichen Subjekte in
+{352}{STARK87}{Du brauchst ihn nur in der Hand zu halten und er erkennt alle feindlichen Subjekte in
  deiner unmittelbaren Umgebung. Oder du rufst ganz normal die Kartenansicht deines PIPBoy auf,
  klickst auf "Scanner" und schon sind alle Feinde als leuchtende Punkte zu erkennen.}
 {353}{}{Danke, so was kann ich gut gebrauchen. Sag mal, darf ich dir noch ein paar Fragen
@@ -352,12 +352,12 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {377}{STARK17}{Ich mache DEINE Arbeit, Madame.}
 {378}{STARK19}{Ich leite die Besserungsanstalt. Und gehorche deinen Befehlen, Madame.}
 {379}{STARK22}{Was immer du willst. Nur zu, Madame.}
-{380}{}{Du VERDIENST deinen Posten nicht. Ich lebe seit meiner Geburt in Vault City. Die Männer
+{380}{STARK24}{Du VERDIENST deinen Posten nicht. Ich lebe seit meiner Geburt in Vault City. Die Männer
  und Frauen unter MEINEM Befehl vertrauen mir und respektieren mich - ganz im Gegensatz zu dir...
  Madame.}
 {381}{STARK26}{Ich habe verstanden, Madame.}
 {382}{STARK28}{Ja, Madame. Ich habe eine vorab genehmigte Razzia im Lokal von Mr. Cassidy durchgeführt.}
-{383}{}{Nein, Madame. Mr. Cassidy hatte die Monatsgebühr für die Schanklizenz nicht bezahlt und
+{383}{STARK31}{Nein, Madame. Mr. Cassidy hatte die Monatsgebühr für die Schanklizenz nicht bezahlt und
  trotzdem weiterhin Alkohol in seinem Laden verkauft. Seine Zahlungen sind alle im Computer
  erfasst.}
 {384}{STARK35}{Ja...MADAME.}
@@ -411,3 +411,9 @@ die Diener spuren. Organisiere Streifengänge. Seh zu, dass die Stadt vor den Rai
 {1224}{STARK50}{Du hast sie gefunden? Dann sind sie für uns keine Bedrohung mehr?}
 {1251}{}{Genaugenommen hab ich sie schon beseitigt. Ich habe ihren Führer davon überzeugt, ihnen nicht mehr zu helfen. Ohne ihn sind sie nicht im Stande, einen Weg durch die Berge zu finden.}
 {1422}{}{Ich habt recht, sie sind in der Stadt wohl wirklich besser dran. Auf Wiedersehen.}
+
+{7700}{STARK75}{Wenn sie nicht damit aufhören, unser Grundwasser zu vergiften, sind wir gezwungen, militärisch gegen sie vorzugehen. Also, willst du den Auftrag, oder willst du ihn nicht?}
+{7701}{STARK76}{Ich würde mir gerne die Schäden ansehen, die der GAU in dieser Gegend verursacht hat. Also, willst du den Auftrag, oder willst du ihn nicht?}
+{7702}{STARK77}{Möglicherweise müssen wir zu einem späteren Zeitpunkt militärisch gegen sie vorgehen, besonders wenn sie wieder anfangen unser Grundwasser zu vergiften. Also, willst du den Auftrag, oder willst du ihn nicht?}
+{7703}{STARK78}{Im Ernst? Hähä. Na dann...alles bestens. Gut gemacht. Lade die Informationen in meinen PIPBoy, dann kann ich sie auf die Patrouillenrechner übernehmen.}
+{7704}{STARK83}{Im Ernst? Hähä. Also gut. Lade die Informationen in meinen PIPBoy, dann kann ich sie auf die Patrouillenrechner übernehmen.}

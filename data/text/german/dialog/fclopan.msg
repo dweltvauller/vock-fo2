@@ -110,7 +110,7 @@
 {230}{lopan30}{Zuerst musst du beweisen, dass du es kannst. Ich lasse dich gegen fünf meiner Kämpfer antreten - nacheinander. Wenn du sie besiegst, wirst du vor die letzte Prüfung gestellt. }
 {231}{}{Was ist das?}
 {232}{}{Hört sich nach zu viel Ärger an. Mach's gut.}
-{233}{}{Du musst meinen bevorzugten Schüler besiegen. Aber keiner dieser Kämpfe wird auf Leben und Tod sein
+{233}{lopan31}{Du musst meinen bevorzugten Schüler besiegen. Aber keiner dieser Kämpfe wird auf Leben und Tod sein
  - zum Schutz meiner Männer, versteht sich. [Er grinst höhnisch]}
 {234}{}{Dann fangen wir mal an!}
 {235}{}{Kümmer dich doch selbst um den Drachen.}

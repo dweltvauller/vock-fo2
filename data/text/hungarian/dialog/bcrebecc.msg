@@ -10,14 +10,14 @@
 {109}{}{Mirõl akarsz velem beszélgetni?}
 {110}{}{Persze, hova tudunk elvonulni?}
 {111}{}{Miért kell négyszemközt?}
-{112}{}{(suttogva) A lányom eltûnt, és segítségre van szükségem, hogy megtaláljam. Nem beszélhetek itt errõl. Nem vonulhatnánk félre?}
+{112}{rb152}{(suttogva) A lányom eltûnt, és segítségre van szükségem, hogy megtaláljam. Nem beszélhetek itt errõl. Nem vonulhatnánk félre?}
 {113}{}{Oké.}
 {114}{}{Miért kell négyszemközt beszélnünk?}
 {115}{}{Nem, én menni.}
 {116}{}{Rendben, gyerünk.}
 {117}{}{Miért kell négyszemközt?}
 {118}{}{Kösz, nem, nem akarok belekeveredni.}
-{119}{}{(suttogva) Lehet, hogy azt hiszed, megõrültem, de olyan érzésem van, hogy folyton figyelnek. Ez elég zavaró, és már majdnem az õrület határán vagyok tõle.}
+{119}{rb153}{(suttogva) Lehet, hogy azt hiszed, megõrültem, de olyan érzésem van, hogy folyton figyelnek. Ez elég zavaró, és már majdnem az õrület határán vagyok tõle.}
 {120}{}{Ok, mi megy magán.}
 {121}{}{Nincs idõ beteg fejre.}
 {122}{}{Rendben, hol tudunk beszélgetni?}
@@ -29,7 +29,7 @@
 {128}{}{Én kérdez elõször.}
 {129}{}{Oké, mi volt ennyire fontos?}
 {130}{}{Elõször nekem vannak kérdéseim.}
-{131}{}{Van egy lányom, Chrissy a neve. Kicsit fiús lány, szeret mászkálni, felfedezni, és általában beleütni az orrát mindenfélébe. Ennek ellenére Chrissy jó gyerek, nem okoz zûrt, mindig idõben itthon van, és nagyon felelõségteljes fiatal lány. Múlt héten Chrissy nem jött haza. Kérdezõsködtem utána, de senki sem látta, senki sem hallott róla. Megpróbáltam magam megkeresni, de Zeke... õ olyan polgármester féle itt... megállított. Azt mondta, nem biztonságos egyedül keresnem, és majd az emberei megkeresik. De õk sem találták meg, és azt mondták, lehet, hogy a rabszolga-kereskedõknél van.}
+{131}{rb156}{Van egy lányom, Chrissy a neve. Kicsit fiús lány, szeret mászkálni, felfedezni, és általában beleütni az orrát mindenfélébe. Ennek ellenére Chrissy jó gyerek, nem okoz zûrt, mindig idõben itthon van, és nagyon felelõségteljes fiatal lány. Múlt héten Chrissy nem jött haza. Kérdezõsködtem utána, de senki sem látta, senki sem hallott róla. Megpróbáltam magam megkeresni, de Zeke... õ olyan polgármester féle itt... megállított. Azt mondta, nem biztonságos egyedül keresnem, és majd az emberei megkeresik. De õk sem találták meg, és azt mondták, lehet, hogy a rabszolga-kereskedõknél van.}
 {132}{}{Nem, én nem keveredni bele.}
 {133}{}{Én gondol mielõtt dönt.}
 {134}{}{Ok, én tûnök hõsnek mostanában.}
@@ -50,26 +50,26 @@
 {149}{}{Mesélj a Menedékrõl!}
 {150}{}{Mesélj Darionról.}
 {151}{}{Kösz, Rebecca. Beszéljünk a te gondodról.}
-{152}{}{Birtoknak hívjuk ezt a helyet, mert több város hajléktalanjai alapították. Nem sok, de ez minden, amink van. Nyugatra innen van egy város, az ÚKK. Egy ideje ismernek már minket, és még sohasem segítettek vagy akadályoztak minket semmiben. Most hirtelen azt állítják, hogy ez a terület az õ õsi otthonuk, és vissza akarják kapni.}
+{152}{rb158}{Birtoknak hívjuk ezt a helyet, mert több város hajléktalanjai alapították. Nem sok, de ez minden, amink van. Nyugatra innen van egy város, az ÚKK. Egy ideje ismernek már minket, és még sohasem segítettek vagy akadályoztak minket semmiben. Most hirtelen azt állítják, hogy ez a terület az õ õsi otthonuk, és vissza akarják kapni.}
 {153}{}{Oké.}
 {154}{}{Mit akarnak itt?}
 {155}{}{Értem.}
 {156}{}{Mi van itt, ami annyira kell nekik?}
-{157}{}{Hát... egy menedék van itt, azt hiszem, a 15-ös. Ki akarják fosztani, hátha rábukkannak valamiféle régi technológiára, ami még ott maradt.}
+{157}{rb159}{Hát... egy menedék van itt, azt hiszem, a 15-ös. Ki akarják fosztani, hátha rábukkannak valamiféle régi technológiára, ami még ott maradt.}
 {158}{}{Ah. Én ért.}
 {159}{}{Tudtam, hogy kell még itt lennie valaminek a kár-a-kaja-beléjük lakosokon kívül.}
 {160}{}{Fogtam.}
 {161}{}{Ez sokmindent megmagyaráz. Nagyon sokat segítettél. De lenne még néhány kérdésem.}
-{162}{}{Zeke a vezetõnk. Õ irányít itt mindent. Abban az épületben találod õt. ::észak-keletre mutat::}
+{162}{rb1510}{Zeke a vezetõnk. Õ irányít itt mindent. Abban az épületben találod õt. ::észak-keletre mutat::}
 {163}{}{Kösz. Kérdezni még.}
 {164}{}{Köszönöm. Lenne még néhány kérdésem.}
-{165}{}{Sajnálom, de nincs ötletem. A helyedben megkérdezném az ÚKK-ban. Mostanában nagyon érdeklik õket a Menedékek.}
+{165}{rb1511}{Sajnálom, de nincs ötletem. A helyedben megkérdezném az ÚKK-ban. Mostanában nagyon érdeklik õket a Menedékek.}
 {166}{}{Oké. Megcsinálni.}
 {167}{}{Rendben, így lesz.}
-{168}{}{Nos... errõl nem kellene beszélnünk, de mivel szükségem van a segítségedre... Darion megjavítja a Menedéket. Õ a mi jótevõnk. Ha teljesen mûködõképes lesz, mindannyian odaköltözünk, és biztonságban leszünk a rablóktól, rabszolga-kereskedõktõl, ilyesmiktõl. Eddig a kaja- és vízelõállító gépeket sikerült megcsinálnia, de ez minden.}
+{168}{rb1512}{Nos... errõl nem kellene beszélnünk, de mivel szükségem van a segítségedre... Darion megjavítja a Menedéket. Õ a mi jótevõnk. Ha teljesen mûködõképes lesz, mindannyian odaköltözünk, és biztonságban leszünk a rablóktól, rabszolga-kereskedõktõl, ilyesmiktõl. Eddig a kaja- és vízelõállító gépeket sikerült megcsinálnia, de ez minden.}
 {169}{}{Én ért. Én akar tudni még.}
 {170}{}{Többet kell tudnom errõl.}
-{171}{}{Tényleg nincs mit mondanom. Darion megának való, és sohasem hagyja el a Menedéket. Ha bármi mondanivalója van, azt Zekén keresztül adja tudtunkra. Csak egyszer találkoztam vele, de rendes fickónak tûnt.}
+{171}{rb1513}{Tényleg nincs mit mondanom. Darion megának való, és sohasem hagyja el a Menedéket. Ha bármi mondanivalója van, azt Zekén keresztül adja tudtunkra. Csak egyszer találkoztam vele, de rendes fickónak tûnt.}
 {172}{}{Oké.}
 {173}{}{A rendes fickók érnek célba utoljára. Kiváncsi vagyok, mire készülhet...}
 {174}{}{Értem.}
@@ -78,7 +78,7 @@
 {177}{}{Ez több, mint elég. Segítek neked.}
 {178}{}{Ennél többre van szükség, hogy megvedd a segítségemet.}
 {179}{}{A francba is, segítek neked.}
-{180}{}{Nagyon köszönöm. Sohasem leszek képes visszafizetni ezt neked. Itt fogok várni, amíg... Hé, valakik odakint hallgatóznak! Láttam az árnyékukat a sátor falán! Arra futottak! ::észak-keletre mutat:: Mindent hallhattak!}
+{180}{rb1515}{Nagyon köszönöm. Sohasem leszek képes visszafizetni ezt neked. Itt fogok várni, amíg... Hé, valakik odakint hallgatóznak! Láttam az árnyékukat a sátor falán! Arra futottak! ::észak-keletre mutat:: Mindent hallhattak!}
 {181}{}{Én megállít, õk nem jutja messzire!}
 {182}{}{Te nem aggóggya, én megtalájja lány!}
 {183}{}{Upsz.}
@@ -95,16 +95,16 @@
 {194}{}{Sajnálom, nem.}
 {195}{}{Én segít.}
 {196}{}{Igen, segítek neked.}
-{197}{}{Te lehetsz az az ember, aki megmentette a lányomat. Soha nem leszek képse visszafizetni a kedvességedet. Kérlek, várj meg itt, beszélnem kell Chrissy-vel, utána veled is szeretnék szót váltani.}
-{198}{}{Megmentetted a lányomat. Soha nem leszek képes visszafizetni a kedvességedet. Kérlek, várj meg itt, beszélnem kell Chrissy-vel, utána veled is szeretnék szót váltani.}
+{197}{rb1518}{Te lehetsz az az ember, aki megmentette a lányomat. Soha nem leszek képse visszafizetni a kedvességedet. Kérlek, várj meg itt, beszélnem kell Chrissy-vel, utána veled is szeretnék szót váltani.}
+{198}{rb1519}{Megmentetted a lányomat. Soha nem leszek képes visszafizetni a kedvességedet. Kérlek, várj meg itt, beszélnem kell Chrissy-vel, utána veled is szeretnék szót váltani.}
 {199}{}{Oké.}
-{200}{}{A lányom mindent elmondott. Nagyon nehéz elhinni, hogy Darion ilyen szörnyeteg, azok után, amit értünk tett. És arra is nagyon nehéz gondolni, hogy mi segítettünk neki elrejteni a rablóbandája ügyködésének nyomait. Biztosíthatlak, hogy többé nem fogjuk védeni õket. Már beszéltem Zekével, és látni akar. Beszélned kellene vele, most azonnal.}
+{200}{rb1520}{A lányom mindent elmondott. Nagyon nehéz elhinni, hogy Darion ilyen szörnyeteg, azok után, amit értünk tett. És arra is nagyon nehéz gondolni, hogy mi segítettünk neki elrejteni a rablóbandája ügyködésének nyomait. Biztosíthatlak, hogy többé nem fogjuk védeni õket. Már beszéltem Zekével, és látni akar. Beszélned kellene vele, most azonnal.}
 {201}{}{Nagyon nehéz elhinni, hogy Darion ilyen szörnyeteg, azok után, amit értünk tett. És arra is nagyon nehéz gondolni, hogy mi segítettünk neki elrejteni a rablóbandája ügyködésének nyomait. Biztosíthatlak, hogy többé nem fogjuk védeni õket. Már beszéltem Zekével, és látni akar. Beszélned kellene vele, most azonnal.}
 {202}{}{Köszönöm.}
 {203}{rb1521}{Remélem, hamarosan megtalálod Chrissy-t.}
 {204}{}{Én keres.}
 {205}{}{Folytatom a keresését.}
 {206}{rb1526}{Köszönet mindenért, amit értem tettél.}
-{207}{}{Nem tudom megmondani, miért, de nem hiszem, hogy a rabszolga-kereskedõk vitték volna el. Van egy olyan kellemetlen érzésem, hogy valami folyik itt a háttérben. És még ott van az az érzés is, hogy valaki követ engem. Azóta, amióta beszéltem Zekével Chrissy-rõl. Szükségem van valakire, aki segít megtalálni a lányomat. Segítesz nekem? Kérlek...}
-{208}{}{Folyamatosan embereket küldenek ide, hogy próbáljanak lebeszélni minket az otthonunkról, de egyszerûen nem értik meg, hogy nekünk nincs hová mennünk. Ha elhagyjuk ezt a helyet, magunkra utalva biztosan elpuszulunk. Nem vagyunk képesek túlélni a vadont.}
-{209}{}{Tudod, kicsit vicces, hogy valahogy megjavítottak egy ilyen bonyolult komplexumot, de a lámpákkal nem boldogultak. Az egész francos hely fáklyákkal van megvilágítva. Akárhogy is, Darion nem akarja, hogy bárki is tudjon arról, ami a Menedékben folyik. Attól tart, ha kitudódik, valaki elveszi tõlünk. Azt mondta, hajtsunk el mindenkit, aki erre jár - kiváltképp az ÚKK embereit.}
+{207}{rb1522}{Nem tudom megmondani, miért, de nem hiszem, hogy a rabszolga-kereskedõk vitték volna el. Van egy olyan kellemetlen érzésem, hogy valami folyik itt a háttérben. És még ott van az az érzés is, hogy valaki követ engem. Azóta, amióta beszéltem Zekével Chrissy-rõl. Szükségem van valakire, aki segít megtalálni a lányomat. Segítesz nekem? Kérlek...}
+{208}{rb1523}{Folyamatosan embereket küldenek ide, hogy próbáljanak lebeszélni minket az otthonunkról, de egyszerûen nem értik meg, hogy nekünk nincs hová mennünk. Ha elhagyjuk ezt a helyet, magunkra utalva biztosan elpuszulunk. Nem vagyunk képesek túlélni a vadont.}
+{209}{rb1524}{Tudod, kicsit vicces, hogy valahogy megjavítottak egy ilyen bonyolult komplexumot, de a lámpákkal nem boldogultak. Az egész francos hely fáklyákkal van megvilágítva. Akárhogy is, Darion nem akarja, hogy bárki is tudjon arról, ami a Menedékben folyik. Attól tart, ha kitudódik, valaki elveszi tõlünk. Azt mondta, hajtsunk el mindenkit, aki erre jár - kiváltképp az ÚKK embereit.}

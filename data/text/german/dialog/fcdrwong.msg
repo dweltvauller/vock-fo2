@@ -8,31 +8,31 @@
 {107}{}{Wer bist du?}
 {108}{}{Was machst du hier?}
 {109}{}{Nein danke. Das ist alles.}
-{110}{}{Ich muss gestehen, dass ich deine Sprache nicht spreche. Vielleicht solltest du mit Ken Lee
+{110}{wong2}{Ich muss gestehen, dass ich deine Sprache nicht spreche. Vielleicht solltest du mit Ken Lee
  sprechen, er beherrscht viele Sprachen.}
 {111}{}{Aagh!}
 {112}{wong3}{Ich bin Dr. Wong. Ich bin der Chefwissenschaftler dieser Einrichtung.}
 {113}{}{Noch Fragen, bitte.}
 {114}{}{Danke. Tschüss.}
-{115}{}{Ich leite die wissenschaftlichen Experimente, die wir hier planen und durchführen.
+{115}{wong4}{Ich leite die wissenschaftlichen Experimente, die wir hier planen und durchführen.
  Außerdem bin ich für das Computernetzwerk verantwortlich.}
 {116}{}{Was plant ihr gerade?}
 {117}{}{Wie kann ich Zugang zum Computernetzwerk erhalten?}
 {118}{}{Ich habe noch weitere Fragen.}
 {119}{}{Ich verstehe. Bis dann.}
-{120}{}{Tja, wenn ich dir von unseren Plänen erzähle, dann wird jeder davon erfahren. Bis auf
+{120}{wong5}{Tja, wenn ich dir von unseren Plänen erzähle, dann wird jeder davon erfahren. Bis auf
  weiteres sind unsere Pläne geheim, tut mir leid.}
 {121}{}{Nun gut. Ich habe noch weitere Fragen.}
 {122}{}{Danke. Tschüss.}
 {123}{}{Und wenn ich dir eine Knarre unter die Nase halte und dich zwinge, es mir zu sagen?}
-{124}{}{Naja, man lernt, wie man sich in den Computer hackt oder wie man sich mit meinen
+{124}{wong6}{Naja, man lernt, wie man sich in den Computer hackt oder wie man sich mit meinen
  Mitarbeitern anfreundet. Das mit dem Hacken war natürlich ein Scherz. Beim geringsten Versuch
  würde ich einen Killer auf dich ansetzen. [Er lächelt, um zu zeigen, dass er es nicht böse meint.]}
 {125}{}{Würdest du mich wirklich umbringen lassen?}
 {126}{}{Du hättest also eigentlich nichts dagegen, wenn ich auf den Computer zugreife?}
 {127}{}{Ich hab noch ein paar Fragen.}
 {128}{}{Ganz bestimmt. Bis dann.}
-{129}{}{Dann müsste ich das als eine Drohung ansehen und dich darauf hinweisen, dass eine solche
+{129}{wong7}{Dann müsste ich das als eine Drohung ansehen und dich darauf hinweisen, dass eine solche
  Handlungsweise deiner Gesundheit nicht zuträglich wäre.}
 {130}{}{Lassen wir's drauf ankommen.}
 {131}{}{Das war nur ein Scherz. Ich habe noch mehr Fragen.}
@@ -40,7 +40,7 @@
 {133}{}{Äh, schon klar. Hättest du also irgendwelche Einwände, wenn ich an den Computer geh?}
 {134}{}{OK, OK. Ich habe weitere Fragen.}
 {135}{}{Sicher. Bis dann.}
-{136}{}{Wenn es dir gelingt meine Mitarbeiter dazu zu bringen. Bei mir wird dir das nicht
+{136}{wong9}{Wenn es dir gelingt meine Mitarbeiter dazu zu bringen. Bei mir wird dir das nicht
  gelingen.}
 {137}{}{Und wenn ich dir 'ne Knarre unter die Nase halte?}
 {138}{}{Toll. Ich habe noch weitere Fragen.}
@@ -55,7 +55,7 @@
  betrunken war.}
 {147}{}{Er braucht sie zum Überleben. Schließlich ist sie ein Teil seines Körpers.}
 {148}{}{Dann sollte ich dich wohl umbringen, um sie zu kriegen.}
-{149}{}{Geschäft ist Geschäft. Er kann sie nicht wiederhaben. Tut mir leid, aber wir hatten einen
+{149}{wong12}{Geschäft ist Geschäft. Er kann sie nicht wiederhaben. Tut mir leid, aber wir hatten einen
  Handel und dass Chip es jetzt bedauert, bedeutet nicht, dass er ihn rückgängig machen kann.}
 {150}{}{[Mehr]}
 {151}{}{Eine menschliche Milz? Das hat mir Lao Chou verschwiegen.}
@@ -64,10 +64,10 @@
 {153}{}{Sag deinem Freund, dass er morgen bei mir vorbeikommen soll, dann werde ich sie ihm gerne
  zurückgeben. Ich hoffe nur, du findest einen Weg, sie ihm rechtzeitig wieder einzusetzen.}
 {154}{}{Na schön.}
-{155}{}{Ha ha! Ja, ich habe diesen alten Film auch gesehen. Moment... was sagst du da? Du sagst,
+{155}{wong15}{Ha ha! Ja, ich habe diesen alten Film auch gesehen. Moment... was sagst du da? Du sagst,
  dass...?}
 {156}{}{Ja, es ist eine menschliche Milz.}
-{157}{}{Genaugenommen hätte ich etwas dagegen. Du hast nicht gerade bewiesen, dass du einen guten
+{157}{wong16}{Genaugenommen hätte ich etwas dagegen. Du hast nicht gerade bewiesen, dass du einen guten
  Charakter hast. Warum rede ich überhaupt mit dir? Wiedersehn.}
 {158}{}{[Fertig]}
 {159}{wong51}{Aargh! Wachen! Der Lao Wai ist hier!}
@@ -75,7 +75,7 @@
 {161}{}{Ken Lee bat mich, dir das zu geben.}
 {162}{}{Ja. Aber was bekomme ich?}
 {163}{}{Nein, noch nicht.}
-{164}{}{Sprich mit Ken Lee, er wird mit dir über deine Zukunft sprechen. Danke. Damit sollten wir
+{164}{wong18}{Sprich mit Ken Lee, er wird mit dir über deine Zukunft sprechen. Danke. Damit sollten wir
  in der Lage sein, einige unserer Versuchsdaten zu überprüfen. Wiedersehn.}
 {165}{}{Eigentlich hatte ich noch mehr Fragen.}
 {166}{}{Machs gut.}
@@ -86,7 +86,7 @@
 {204}{wong20}{Richtig. Sie wurden auch nicht gebeten, das Subjekt bergen. Sie haben das gemacht und es freiwillig hierher gebracht. Jetzt wurde das gestohlene Subjekt an seine rechtmäßigen Besitzer zurückgegeben und wir danken Ihnen dafür.}
 {205}{}{Schön, aber Ich hab es gefunden und es wieder zu bekommen wird euch was kosten.}
 {206}{wong21}{Dafür hab ich keine Zeit... Wachen!}
-{207}{}{[Der Mann sieht aus, als wolle er losschreien, beruhigt sich dann aber wieder] Schön. Hier sind 500$. Mehr als genug für etwas was uns ohnehin
+{207}{wong22}{[Der Mann sieht aus, als wolle er losschreien, beruhigt sich dann aber wieder] Schön. Hier sind 500$. Mehr als genug für etwas was uns ohnehin
  schön gehört hat. Jetzt geh, ich bin ein vielbeschäftigter Mann.}
 {208}{}{Ein Vergnügen mit dir Geschäfte zu machen. Tschüss}
 {209}{}{Oh, Mist!}
@@ -138,7 +138,7 @@
 {422}{}{Nicht interessiert. Dr. Sheng ist dein Problem... ihr könnt euch um ihn kümmern.}
 {423}{}{Also gut. Ich werd's tun. Aber bevor ich gehe, wollte Dr. Sheng, dass ich Ihnen diese Pflanzenprobe übergebe. Er meinte, sie sollte Ihnen beim Ziel der Erschaffung strahlenresistenter
  Pflanzen helfen.}
-{430}{}{In Ordnung. Wir werden uns selbst um das Problem kümmern, aber das muss warten, da wir im Moment nicht über die nötigen Mittel verfügen. Hoffentlich wird es nicht schon zu spät sein,
+{430}{wong39}{In Ordnung. Wir werden uns selbst um das Problem kümmern, aber das muss warten, da wir im Moment nicht über die nötigen Mittel verfügen. Hoffentlich wird es nicht schon zu spät sein,
  sobald wir in der Lage sind zu handeln. Solltest du in der Zwischenzeit deine Meinung ändern, lass es mich bitte wissen.}
 {431}{}{Verlass dich nicht darauf. Tschüss.}
 {432}{}{Ich denke darüber nach. Wiedersehn.}
@@ -181,3 +181,6 @@
 {600}{}{Du hast Dr. Sheng für die Shi eliminiert.}
 {601}{}{Du übergibst die Pflanzenproben an Dr. Wong.}
 {602}{}{Du hast Dr. Wong eliminiert.}
+
+{1151}{wong13}{Eine menschliche Milz? Das hat mir Lao Chou verschwiegen. Weil sich allerdings der Bote so unverschämt verhalten hat, werde ich wohl auf diesem Handel bestehen und statt dessen damit herumexperimentieren.}
+{1152}{wong14}{Eine menschliche Milz? Das hat mir Lao Chou verschwiegen. Sag deinem Freund, dass er morgen bei mir vorbeikommen soll, dann werde ich sie ihm gerne zurückgeben. Ich hoffe nur, du findest einen Weg, sie ihm rechtzeitig wieder einzusetzen.}

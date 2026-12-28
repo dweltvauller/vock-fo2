@@ -1,6 +1,6 @@
 {100}{}{Du siehst Lara.}
 {150}{}{Sie ist die Anführerin dieser Gang.}
-{200}{}{Ich heiße Lara und das ist meine Gang. Du machst hier lieber keinen Ärger, könnte sonst
+{200}{larad1}{Ich heiße Lara und das ist meine Gang. Du machst hier lieber keinen Ärger, könnte sonst
  sehr schmerzhaft werden.}
 {201}{larad2}{Hallo. Brauchste was?}
 {202}{}{Hast du Arbeit?}
@@ -11,11 +11,11 @@
 {220}{larad3}{Wir haben keinen Arzt in der Stadt und ich kann dir nicht helfen.}
 {221}{larad4}{Entschuldigung, ich verstehe noch immer nicht.}
 {222}{}{Ack.}
-{230}{}{Der Name sagt mir nichts, aber ich achte auch nicht darauf, wer in die Stadt oder aus der
+{230}{larad5}{Der Name sagt mir nichts, aber ich achte auch nicht darauf, wer in die Stadt oder aus der
  Stadt kommt. Frag Becky. Dort kommt jeder irgendwann durch. Sie könnte es wissen.}
 {231}{}{Hast du Arbeit?}
 {232}{}{Danke. Tschüss.}
-{240}{}{Wenn du nicht aus einem bestimmten Grund nach Den gekommen bist, solltest du besser
+{240}{larad6}{Wenn du nicht aus einem bestimmten Grund nach Den gekommen bist, solltest du besser
  gehen. In dieser Gegend ist es nicht besonders sicher.}
 {241}{larad7}{Oh, okay.}
 {242}{}{Hast du Arbeit?}
@@ -25,15 +25,15 @@
 {251}{larad9}{Äh, ja. Das habe ich gehört. Das hast du schon gesagt.}
 {252}{}{Hast du Arbeit?}
 {253}{}{Okay, danke.}
-{260}{}{Tja, es hängt davon ab, was du kannst. Da ist noch etwas, was ich wissen will. Wenn du es
+{260}{larad10}{Tja, es hängt davon ab, was du kannst. Da ist noch etwas, was ich wissen will. Wenn du es
  rauskriegst, zahl ich dir was.}
-{261}{}{Wie gesagt, ich bin auf der Suche nach Informationen über eine bestimmte Sache... oder
+{261}{larad11}{Wie gesagt, ich bin auf der Suche nach Informationen über eine bestimmte Sache... oder
  einen Ort. Natürlich bezahle ich.}
 {262}{}{Logisch, was ist das?}
 {263}{}{Vielleicht später.}
 {270}{larad12}{Sag mir Bescheid, wenn du deine Meinung änderst.}
 {271}{}{Also gut.}
-{280}{}{Also, östlich von hier ist eine Kirche. Metzger hat dort einige Leute, die irgendwas da
+{280}{larad13}{Also, östlich von hier ist eine Kirche. Metzger hat dort einige Leute, die irgendwas da
  drinnen bewachen. Finde heraus was, und ich zahl dir $200.}
 {281}{}{Das war einfach. Das weiß ich schon.}
 {282}{}{Sicher.}
@@ -48,30 +48,30 @@
 {310}{larad16}{Das ergibt sogar einen Sinn. Danke. Hier ist dein Geld}
 {311}{}{Und warum?}
 {312}{}{Kein Problem. Tschüss.}
-{320}{}{Ich habe Karawanen aus Vault City reinkommen sehen. Ein paar ihrer Sachen werden dann
+{320}{larad17}{Ich habe Karawanen aus Vault City reinkommen sehen. Ein paar ihrer Sachen werden dann
  von Karawanen aus New Reno übernommen.}
 {321}{}{Ah ja? Warum ergibt das Sinn?}
 {322}{}{Oh.}
-{340}{}{New Reno ist die Jet-Metropole hier in der Gegend. Sie müssen die Rohstoffe für ihr Zeug ja
+{340}{larad18}{New Reno ist die Jet-Metropole hier in der Gegend. Sie müssen die Rohstoffe für ihr Zeug ja
  irgendwoher bekommen, ne? Wie es aussieht, bekommen sie einen Teil oder sogar alles aus
  Vault City.}
 {341}{}{Wo ist New Reno?}
 {342}{}{Okay, danke.}
-{350}{}{Bin mir nicht ganz sicher. Irgendwo im Süden, nehm ich an. Ich war nie dort. Ich seh nur
+{350}{larad19}{Bin mir nicht ganz sicher. Irgendwo im Süden, nehm ich an. Ich war nie dort. Ich seh nur
  ihre Karawanen ab und zu mal anhalten... nur ganz selten.}
 {351}{}{Oh, okay. Danke.}
-{360}{}{Willst du noch mal schnell und leicht an Geld kommen? Sagen wir... $50. Echt
+{360}{larad20}{Willst du noch mal schnell und leicht an Geld kommen? Sagen wir... $50. Echt
  einfach.}
 {361}{}{Sicher.}
 {362}{}{Raus damit.}
-{370}{}{Du musst für mich mit Metzger klären, ob er damit einverstanden ist, dass Tyler und ich
+{370}{larad21}{Du musst für mich mit Metzger klären, ob er damit einverstanden ist, dass Tyler und ich
  noch ein paar alte Geschichten regeln. Er versteht schon, was ich meine.}
 {371}{}{Warum willst du, dass ich frage?}
 {372}{}{Wenn ich eine Chance kriege.}
 {373}{}{OK.}
-{380}{}{Ich will nicht, dass Tyler einen meiner Leute bei Metzger rein- oder rausgehen sieht. Ich
+{380}{larad22}{Ich will nicht, dass Tyler einen meiner Leute bei Metzger rein- oder rausgehen sieht. Ich
  will mir nicht in die Karten gucken lassen.}
-{381}{}{Verstehst du nicht? Wenn Tyler mich plötzlich mit Metzger reden sieht, wird er den Braten
+{381}{larad23}{Verstehst du nicht? Wenn Tyler mich plötzlich mit Metzger reden sieht, wird er den Braten
  riechen.}
 {382}{}{Das werden wir noch sehen.}
 {383}{}{OK.}
@@ -82,24 +82,24 @@
 {400}{larad25}{Und, hast du schon mit ihm gesprochen? Was hat er gesagt?}
 {401}{}{Er hat ja gesagt. Wenn du gewinnst, kannst du ihren Job haben, genau wie vorher.}
 {402}{}{Nö.}
-{410}{}{Super. Genau das habe ich gehofft. Ich habe gehört, dass er sich in letzter Zeit über sie
+{410}{larad26}{Super. Genau das habe ich gehofft. Ich habe gehört, dass er sich in letzter Zeit über sie
  beklagt hat. Hier ist dein Geld.}
 {411}{}{Ich vermute, da ist jetzt noch etwas anderes?}
 {412}{}{Danke. Tschüss.}
-{420}{}{Ich hab noch einen Job für dich. Ich weiß nicht, wie du das schaffen wirst, aber da du
+{420}{larad27}{Ich hab noch einen Job für dich. Ich weiß nicht, wie du das schaffen wirst, aber da du
  schon reingekommen bist, vertrauen sie dir vielleicht.}
 {421}{}{Ich schleich rein.}
 {422}{}{Was ist es?}
 {430}{larad28}{Ich bin sicher, du kannst was rauskriegen}
 {431}{}{OK, was ist es?}
-{440}{}{So stark, wie sie im Moment sind, können wir sie nicht besiegen. Sie haben zusätzliche
+{440}{larad29}{So stark, wie sie im Moment sind, können wir sie nicht besiegen. Sie haben zusätzliche
  Mittel und sind uns auch zahlenmäßig überlegen. Wenn du irgendeine Schwachstelle ausfindig
  machen kannst, mit der wir den Nachteil ausgleichen können, oder irgendwas, das wir ausnutzen
  können...}
 {441}{}{Häh? Eine Schwachstelle finden? Wie soll ich das denn machen?}
 {442}{}{Wieviel?}
 {443}{}{Hab's schon so gut wie erledigt.}
-{450}{}{Du kriegst $150. Wir schaffen es nicht, nah genug heranzukommen, um es selbst
+{450}{larad30}{Du kriegst $150. Wir schaffen es nicht, nah genug heranzukommen, um es selbst
  rauszukriegen.}
 {451}{}{Wenn ich es schaffe, ranzukommen.}
 {452}{}{OK.}
@@ -111,10 +111,10 @@
 {472}{}{Noch nicht. Ich sag dir dann Bescheid.}
 {473}{}{Gra.}
 {474}{}{Nö.}
-{480}{}{Ausgezeichnet. Sie lassen bestimmt nur eine Notbesetzung zurück. Das sind doch gute
+{480}{larad33}{Ausgezeichnet. Sie lassen bestimmt nur eine Notbesetzung zurück. Das sind doch gute
  Aussichten. Um die auf der Party kümmern wir uns, nachdem wir die Kirche erledigt haben.}
 {481}{}{Und mein Geld?}
-{490}{}{Jetzt nicht. Wenn du dein Geld willst, musst du mit uns kommen. Du brauchst nicht zu
+{490}{larad34}{Jetzt nicht. Wenn du dein Geld willst, musst du mit uns kommen. Du brauchst nicht zu
  kämpfen, aber ich will sicher sein, dass es keine Falle ist. Insgesamt kriegst du $300.}
 {491}{larad35}{Fertig?}
 {492}{}{Okay, dann los.}
@@ -147,9 +147,9 @@
 {550}{larad66}{Bastard!}
 {551}{larad67}{Schlampe!}
 {560}{larad39}{Danke. Hier ist dein Geld und noch $100 extra.}
-{570}{}{Hast du Tyler und seine Wachen getötet? Wie sollen wir uns nun bei Metzger bewähren?
+{570}{larad40}{Hast du Tyler und seine Wachen getötet? Wie sollen wir uns nun bei Metzger bewähren?
  Jetzt wird er uns doch nie anheuern. Das war unsere einzige Chance.}
-{571}{}{Wir haben keine Arbeit. Jemand hat Metzgers Wachen erledigt, und jetzt wird er nicht mit
+{571}{larad41}{Wir haben keine Arbeit. Jemand hat Metzgers Wachen erledigt, und jetzt wird er nicht mit
  uns reden. Er denkt, dass wir es waren. Ach was soll's.}
 {572}{}{Entschuldigung.}
 {573}{}{Zu dumm.}
@@ -157,14 +157,14 @@
 {575}{}{Oh. Okay, Tschüss.}
 {576}{}{Uhr?}
 {577}{}{Agh.}
-{590}{}{Ich hab dir gesagt, wir gehen zusammen. Weil niemand zur Bewachung da war, haben sie den
+{590}{larad42}{Ich hab dir gesagt, wir gehen zusammen. Weil niemand zur Bewachung da war, haben sie den
  Laden geplündert und jetzt ist Metzger rasend vor Wut.}
-{591}{}{Ich hab dir aufgetragen, eine Schwachstelle zu suchen und nicht, sie zu töten! Weil
+{591}{larad43}{Ich hab dir aufgetragen, eine Schwachstelle zu suchen und nicht, sie zu töten! Weil
  niemand zur Bewachung da war, haben sie den Laden geplündert und jetzt ist Metzger rasend vor
  Wut.}
-{592}{}{Verdammt! Du solltest Metzger was fragen und nicht die Wachen umlegen. Weil niemand zur
+{592}{larad44}{Verdammt! Du solltest Metzger was fragen und nicht die Wachen umlegen. Weil niemand zur
  Bewachung da war, haben sie den Laden geplündert und jetzt ist Metzger rasend vor Wut.}
-{593}{}{Verdammt! Ich hab dir doch gesagt, du sollst sie nicht angreifen. Weil niemand zur
+{593}{larad45}{Verdammt! Ich hab dir doch gesagt, du sollst sie nicht angreifen. Weil niemand zur
 Bewachung da war, haben sie den Laden geplündert und jetzt ist Metzger rasend vor Wut.}
 {594}{}{Oh. Nun, ich muss jetzt gehen.}
 {595}{}{Das ist eine Schande.}
@@ -179,11 +179,11 @@ Bewachung da war, haben sie den Laden geplündert und jetzt ist Metzger rasend vo
 {615}{larad73}{Kann nicht reden. Ich versuche rauszukriegen, was wir jetzt machen...}
 {616}{larad74}{Hoffentlich denkt Metzger nicht, dass wir daran beteiligt waren.}
 {617}{larad75}{Was machen wir jetzt?}
-{618}{}{Wir sollten lieber schnell abhauen, falls Metzger denkt, wir hätten seinen Wachen
+{618}{larad76}{Wir sollten lieber schnell abhauen, falls Metzger denkt, wir hätten seinen Wachen
  getötet.}
 {619}{larad77}{Warst du schon mal in New Reno? Vielleicht gehen wir da hin - oder nach Norden.}
 {650}{larad78}{In Ordnung! Lasst uns gehen! Alle mir nach!}
-{700}{}{Yeeah, wir haben uns um diese Lumpen hier in der Kirche gekümmert, aber Tyler und seine Kumpels sind immer noch auf der Party im Wohngebiet.
+{700}{larad46}{Yeeah, wir haben uns um diese Lumpen hier in der Kirche gekümmert, aber Tyler und seine Kumpels sind immer noch auf der Party im Wohngebiet.
  Mittlerweile sollten sie zwar ziemlich besoffen sein, sodass wir sie leicht überwältigen könnten, aber bist du auch bereit es zu Ende zu bringen?}
 {701}{}{Ich möchte mich ein wenig ausruhen. Ich sag dir Bescheid, wenn ich soweit bin.}
 {702}{}{Lass uns gehen.}

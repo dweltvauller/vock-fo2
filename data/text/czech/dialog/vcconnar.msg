@@ -24,9 +24,9 @@
 {123}{}{Kdy musíš, tak musíš.}
 {124}{cnr8}{A ty jim to opravdu vìøíš? Máš se ještì co uèit, pøíteli.}
 {125}{}{Mùu nìjak pomoct?}
-{126}{}{Stráe Vault City nepatøí k nejstateènìjším. Staèí se jen zmínit o souboji a uteèou daleko za humny. Kdybychom mìli pár zbraní, mohli bychom se jim postavit.}
+{126}{cnr9}{Stráe Vault City nepatøí k nejstateènìjším. Staèí se jen zmínit o souboji a uteèou daleko za humny. Kdybychom mìli pár zbraní, mohli bychom se jim postavit.}
 {127}{}{Moná vám mùu pomoct, ale zbranì nejsou levné. Jakı druh zbraní sháníte?}
-{128}{}{(Podívá se na tebe váhavım pohledem.) Ty nám chceš opravdu pomoct? Tak dobøe. Jestli to myslíš vánì, hodily by se nám nìjaké pušky. Díky nim bychom je mohli odstøelovat z dálky. Take pokud nám chceš opravdu pomoct, pøines nám nìjaké automatické pušky. Ètyøi by mohli staèit. Jo a hodila by se i brokovnice pro pøípad, e se k nám dostanou na blízko.}
+{128}{cnr10}{(Podívá se na tebe váhavım pohledem.) Ty nám chceš opravdu pomoct? Tak dobøe. Jestli to myslíš vánì, hodily by se nám nìjaké pušky. Díky nim bychom je mohli odstøelovat z dálky. Take pokud nám chceš opravdu pomoct, pøines nám nìjaké automatické pušky. Ètyøi by mohli staèit. Jo a hodila by se i brokovnice pro pøípad, e se k nám dostanou na blízko.}
 {129}{}{Uvidím, co se dá dìlat. Ale jak øíkám, zbranì nejsou levné, take budu potøebovat nìjaké peníze.}
 {130}{cnr11}{Nechceme tì tu. Odejdi.}
 {131}{}{Myslím, e ne. S èím vám mùu pomoct?}
@@ -37,7 +37,7 @@
 {136}{}{Jo, tady jsou.}
 {137}{cnr13}{Potøebujeme ètyøi útoèné pušky a brokovnici. Èím døív nám je pøineseš, tím lépe.}
 {138}{}{Dobøe.}
-{139}{}{Vıbornì! S tìmito hraèkami to tu snad v pøíštích mìsících zmìníme k lepšímu. Díky moc a jestli budeš nìkdy potøebovat nocleh, kdykoliv tì tu uvítáme, pøíteli.}
+{139}{cnr14}{Vıbornì! S tìmito hraèkami to tu snad v pøíštích mìsících zmìníme k lepšímu. Díky moc a jestli budeš nìkdy potøebovat nocleh, kdykoliv tì tu uvítáme, pøíteli.}
 {140}{}{Není zaè.}
 {141}{cnr43}{Ahoj! Jde to docela dobøe. Pøíští mìsíc se chystáme rozšiøovat vesnici.}
 {142}{}{Zdravíèko! Jak vidíš, jde to docela dobøe. Klidnì se porozhlédni kolem, pokud máš èas.}
@@ -50,13 +50,13 @@
 {149}{cnr46}{Pus mì ven!!!}
 {150}{cnr47}{Co jsem ti kdy udìlal?}
 {151}{cnr48}{Pomoc!}
-{152}{}{Samozøejmì. Tady máš vše, co si mùeme dovolit. (Pøedá ti $5000.) Moná jsem hlupák, kdy vìøím venkovanovi, ale jsi naše jediná nadìje na zachování samostatnosti. Promluv si se Starım Joem na Pøedmìstí ve Vault City. Vìtšinou ho najdeš v místním baru nebo nìkde kolem. On u bude vìdìt co dìlat.}
+{152}{cnr17}{Samozøejmì. Tady máš vše, co si mùeme dovolit. (Pøedá ti $5000.) Moná jsem hlupák, kdy vìøím venkovanovi, ale jsi naše jediná nadìje na zachování samostatnosti. Promluv si se Starım Joem na Pøedmìstí ve Vault City. Vìtšinou ho najdeš v místním baru nebo nìkde kolem. On u bude vìdìt co dìlat.}
 {153}{}{Jdu na to.}
 {154}{}{Mùu se na nìco zeptat?}
 {155}{cnr18}{Samozøejmì, co chceš vìdìt?}
 {156}{}{Odkud se vzali ti krtèí potkani a proè nejsou agresivní?}
 {157}{}{Ale nic, nashle.}
-{158}{}{No, to je takovı zvláštní pøíbìh. Víš, jednoho dne k nám pøišla skupina ghoulù. Mumlali nìco o "Obrození" a rozdávali tyhle prašivé amulety. (Ukáe ti amulet Ankh.) Tvrdili, e od této chvíle nás budou tito velicí hlodavci ochraòovat. Ghoulové odešli, nejspíše zpìt do Gecka, ale hlodavci tu od té doby zùstali. Jak jsem øekl, je to opravdu zvláštní. Není zrovna sranda po nich uklízet, ale k èertu, dokud nám budou chránit zadky pøed Vault City, tak ty krysí hovna nìjak pøetrpíme.}
+{158}{cnr19}{No, to je takovı zvláštní pøíbìh. Víš, jednoho dne k nám pøišla skupina ghoulù. Mumlali nìco o "Obrození" a rozdávali tyhle prašivé amulety. (Ukáe ti amulet Ankh.) Tvrdili, e od této chvíle nás budou tito velicí hlodavci ochraòovat. Ghoulové odešli, nejspíše zpìt do Gecka, ale hlodavci tu od té doby zùstali. Jak jsem øekl, je to opravdu zvláštní. Není zrovna sranda po nich uklízet, ale k èertu, dokud nám budou chránit zadky pøed Vault City, tak ty krysí hovna nìjak pøetrpíme.}
 {159}{}{Velmi zajímavé. Mùu si vzít jeden ten amulet?}
 {160}{cnr20}{Klidnì. Dali nám jich tolik, e ani nevíme, co s nima máme sakra dìlat. Tady, vezmi si jeden.}
 {161}{}{Díky moc. Nashle.}

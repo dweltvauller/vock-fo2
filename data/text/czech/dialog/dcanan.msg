@@ -45,24 +45,24 @@
 {149}{ana10}{Ujišuju vás, e je tato mumie opravdu nefalšovaná.}
 {150}{}{Nevìøím vám. Poèkejte, nìco zkusím. WOODY! Hej WOODY! Jsi to ty?}
 {151}{}{No, kdy to øíkáte... ale já si opravdu myslím, e vypadá jako obyèejnı ghoul. Sbohem.}
-{152}{}{(Woody, protoe je to opravdu Woody a ne mumie, kdo tu teï omámenì stojí pøed tebou, protrhne stìny papírového sarkofágu, zajeèí, uteèe ke dveøím a zanechá po sobì jen spìšné "Díky moc, cizinèe!" a útrky toaletního papíru, kterımi byl omotanı.)}
+{152}{ana11}{(Woody, protoe je to opravdu Woody a ne mumie, kdo tu teï omámenì stojí pøed tebou, protrhne stìny papírového sarkofágu, zajeèí, uteèe ke dveøím a zanechá po sobì jen spìšné "Díky moc, cizinèe!" a útrky toaletního papíru, kterımi byl omotanı.)}
 {153}{}{Ha! Já to vìdìl! V tomhle mìstì jste skonèil. U nejste ádnı Velkı Ananias, ale jen další kretén.}
 {154}{}{Bì, Woody, bì! Aha! Já to vìdìl!}
 {155}{ana12}{(Velkı Ananias pokrèí rameny.) Já vìdìl, e jsem si mìl radìji vybrat tu jednohlavou brahmínu. Holt budu muset zaèít od zaèátku.}
 {156}{}{Jednohlavá brahmína? No jistì, tomu tak budu vìøit! Sbohem, šarlatáne.}
 {157}{}{Probudil jsi ghoula Woodyho a osvobodil jsi ho z nechtìné mumifikace.}
 {158}{}{Myslím, e si radìji vyslechnu tu historku o duchovi.}
-{200}{}{Vím o vìcech, které jsou obyèejnému smrtelníkovi zapovìzené. Ajííííí! Nyarloth... och, promiòte (hehe). Byl jsem chvíli myšlenkami nìkde jinde.
+{200}{ana13}{Vím o vìcech, které jsou obyèejnému smrtelníkovi zapovìzené. Ajííííí! Nyarloth... och, promiòte (hehe). Byl jsem chvíli myšlenkami nìkde jinde.
  Znám pøíbìhy o duchovi, kterı straší tyto konèiny, a také o nefalšované egyptské mumii,
  kterou mùete vidìt v tomto nádherném sarkofágu pøed sebou.}
 {201}{}{Vyprávìjte mi o té mumii. Umírám nedoèkavostí se o ní dozvìdìt nìco víc.}
 {202}{}{Musím slyšet tu historku o duchovi. Eh, dostanu k tomu šálek dobrého horkého kakaa?}
 {203}{}{Myslím, e tu nebudu ztrácet èas, a u se mi snaíte vnutit cokoliv.}
-{300}{}{Tak tedy, (ukáe, abys šel blí) kdysi ila mocná královna, která vládla celému království.
+{300}{ana14}{Tak tedy, (ukáe, abys šel blí) kdysi ila mocná královna, která vládla celému království.
  Drela se na svém trùnì pomocí zvláštního amuletu, kterı stále nosila kolem svého krku. Zajímavé, e?}
 {301}{}{Eh, ano. To si pište. Take ta princezna mìla *magickı* amulet. Prosím, pokraèujte. U mì dál nenapínejte (zív).}
 {302}{}{Myslím, e u to nebudu poslouchat. Sbohem.}
-{400}{}{No, tak já to zkrátím. Zlı kouzelník otrávil mladou princeznu a vzal jí amulet. Od té doby
+{400}{ana15}{No, tak já to zkrátím. Zlı kouzelník otrávil mladou princeznu a vzal jí amulet. Od té doby
  bloudí po vedlejší místnosti. No, eh, o pùlnoci. Proto nechávám dveøe zamknuté.
  Pìknì strašidelné, e?}
 {401}{}{Duch princezny bez amuletu ve vedlejší zaneøádìné místnosti? To je všechno? Nemùu uvìøit, e *tohle* vydáváte za pøíbìh.

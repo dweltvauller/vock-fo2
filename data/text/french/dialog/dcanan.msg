@@ -45,20 +45,20 @@
 {149}{ana10}{Je t'assure que la momie est... presque Véri-ta-ble.}
 {150}{}{Je ne te crois pas. -- Woody ! Hé Woody ! C'est toi ?}
 {151}{}{Bien, si tu le dis. Mais franchement, elle a tout l'air d'une Goule ordinaire. Au revoir.}
-{152}{}{(Woody - car c'est en fait Woody et pas une momie qui se tient somnolant devant toi - saisit les parois du sarcophage de papier mâché, lâche un cri et court vers la porte, laissant une traînée de papier toilette "lambeaux de momie" et un méchant "merci gentil étranger" derrière lui).}
+{152}{ana11}{(Woody - car c'est en fait Woody et pas une momie qui se tient somnolant devant toi - saisit les parois du sarcophage de papier mâché, lâche un cri et court vers la porte, laissant une traînée de papier toilette "lambeaux de momie" et un méchant "merci gentil étranger" derrière lui).}
 {153}{}{Ha ! Je le savais ! Vous êtes vraiment finis dans cette ville. Tu ne peux plus prétendre être le *Grand* Ananias, t'es qu'une petite merde.}
 {154}{}{Va Woody va ! Ha Ha ! Je le savais.}
 {155}{ana12}{(Le Grand Ananias hausse les épaules.) J'savais bien qu'j'aurais dû prendre une Brahmine à une tête à la place...}
 {156}{}{Une Brahmine à une tête ? Qui avalerait ça ?! Allez, salut charlatan.}
 {157}{}{Tu as réveillé Woody la Goule et l'as libéré de son insoutenable momitude.}
 {158}{}{Je préfère l'histoire de fantômes...}
-{200}{}{Je sais des choses que les simples mortels n'ont pas à savoir. Ayyye ! Nyarloth... Oh, désolé... hé, hé... Je me suis laissé emporter... J'ai des histoires de fantômes qui hantent ces profondeurs, tout comme une momie Véri-ta-ble é-gy-ptienne que tu peux voir, ici-même, dans ce merveilleux sarcophage.}
+{200}{ana13}{Je sais des choses que les simples mortels n'ont pas à savoir. Ayyye ! Nyarloth... Oh, désolé... hé, hé... Je me suis laissé emporter... J'ai des histoires de fantômes qui hantent ces profondeurs, tout comme une momie Véri-ta-ble é-gy-ptienne que tu peux voir, ici-même, dans ce merveilleux sarcophage.}
 {201}{}{Parle-moi de cette momie. Je meurs d'envie d'en savoir plus.}
 {202}{}{Raconte-moi cette histoire de fantôme. Euh, j'ai droit à une tasse de chocolat chaud aussi ?}
 {203}{}{Je n'ai pas de temps à perdre à écouter tes salades.}
-{300}{}{Bien, tu vois, (Il te fait signe de t'avancer.) il était une fois une grande reine qui régnait sur la ville. Elle gardait le trône grâce aux vertus d'une amulette spéciale qu'elle gardait toujours autour du cou. Belle histoire, hein ?}
+{300}{ana14}{Bien, tu vois, (Il te fait signe de t'avancer.) il était une fois une grande reine qui régnait sur la ville. Elle gardait le trône grâce aux vertus d'une amulette spéciale qu'elle gardait toujours autour du cou. Belle histoire, hein ?}
 {301}{}{Euh, ouais. Donc, cette princesse avait une amulette magique. Oh, allez, continue. J'peux pas supporter un suspense si intense.}
 {302}{}{Ok. Je crois que j'en ai assez entendu.}
-{400}{}{Bien, j'en viens aux faits. Ainsi, le sorcier empoisonna la jeune princesse et lui prit son amulette. Elle erre depuis dans la pièce à côté. Mais, euh, c'est juste pendant le sabbat de toute façon. C'est pourquoi je laisse la porte fermée. Assez lugubre, hein ?}
+{400}{ana15}{Bien, j'en viens aux faits. Ainsi, le sorcier empoisonna la jeune princesse et lui prit son amulette. Elle erre depuis dans la pièce à côté. Mais, euh, c'est juste pendant le sabbat de toute façon. C'est pourquoi je laisse la porte fermée. Assez lugubre, hein ?}
 {401}{}{Le fantôme d'une princesse sans amulette dans le débarras à côté. C'est tout ? T'appelles ça une histoire toi ?! Je préfère entendre parler de la stupide momie que tu prétends garder ici.}
 {402}{}{Ok. Je crois que j'en ai assez entendu.}

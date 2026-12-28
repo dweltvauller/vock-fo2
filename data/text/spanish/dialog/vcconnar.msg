@@ -24,10 +24,10 @@
 {123}{}{Uno hace lo que tiene que hacer.}
 {124}{cnr8}{Se creía en el valor de cara? Tienes mucho que aprender sobre el mundo, amigo.}
 {125}{}{¿Puedo hacer algo para ayudar?}
-{126}{}{Los chicos de Ciudad Refugio no son de los más valientes. Si peleas con ellos echan a correr hacia las
+{126}{cnr9}{Los chicos de Ciudad Refugio no son de los más valientes. Si peleas con ellos echan a correr hacia las
  colinas. Si tuviéramos algunas armas, creo que podríamos encargarnos de ellos.}
 {127}{}{Yo podría ser capaz de ayudarle a salir, pero las armas no son baratas. ¿Qué tipo de armas que se busca?}
-{128}{}{[Él los ojos con una tímida sonrisa.] Usted es serio acerca de ayudarnos, ¿no? Bien, si usted está para arriba para él,
+{128}{cnr10}{[Él los ojos con una tímida sonrisa.] Usted es serio acerca de ayudarnos, ¿no? Bien, si usted está para arriba para él,
  a continuación, algunos rifles sería lo ideal-que manera de comenzar la recolección de ellos desde una distancia. Así que si realmente quieres ayudar,
  a continuación, nos traen algunos fusiles automáticos--cuatro haría. Ah, y una escopeta sería bueno también, en el caso de que las cosas se estrecha y sucia.}
 {129}{}{Voy a ver qué puedo hacer. Pero como he dicho, las armas de fuego no son baratos, así que voy a necesitar algo de dinero.}
@@ -40,7 +40,7 @@
 {136}{}{Sí, aquí están.}
 {137}{cnr13}{Necesitamos cuatro rifles de asalto y una escopeta. Cuanto más pronto usted puede conseguir para nosotros, el mejor.}
 {138}{}{Vale.}
-{139}{}{Bien! Con estos bebés, se debe poder hacer algo de este lugar durante el próximo par de meses. Gracias
+{139}{cnr14}{Bien! Con estos bebés, se debe poder hacer algo de este lugar durante el próximo par de meses. Gracias
  mucho, y oye, si alguna vez necesitas un lugar para descansar, siempre serás bienvenido aquí, amigo.}
 {140}{}{No hay de qué.}
 {141}{cnr43}{Hola! Las cosas van bien. Vamos a trabajar en la expansión de la Aldea, en el mes siguiente.}
@@ -54,7 +54,7 @@
 {149}{cnr46}{Déjame salir de aquí!!!}
 {150}{cnr47}{¿Qué te había hecho yo?}
 {151}{cnr48}{¡Socorro!}
-{152}{}{Por supuesto. Aquí, esto es todo lo que podemos pagar. [Él de manos a $5,000.] Yo podría ser un maldito tonto por confiar a un
+{152}{cnr17}{Por supuesto. Aquí, esto es todo lo que podemos pagar. [Él de manos a $5,000.] Yo podría ser un maldito tonto por confiar a un
  extraño, pero tú eres la única esperanza que tenemos de permanecer libre. Hablar con el Viejo Joe en la Bóveda de la Ciudad de patio. Es por lo general
  en o alrededor de la barra. Él sabrá qué hacer.}
 {153}{}{Estoy en camino.}
@@ -62,7 +62,7 @@
 {155}{cnr18}{Sin duda, lo que está en tu mente?}
 {156}{}{Donde hizo estas las ratas topo viene, y por qué no se les agresivo?}
 {157}{}{Nada, adiós.}
-{158}{}{Bueno, es una historia extraña. Como ves, un montón de demonios vino aquí un día, murmurando algo acerca de una "renovación",
+{158}{cnr19}{Bueno, es una historia extraña. Como ves, un montón de demonios vino aquí un día, murmurando algo acerca de una "renovación",
  y dando un vistazo a estos funky amuletos. [Muestra un Ankh en forma de amuleto.] Estas grandes roedores vino con em, y los ghouls dijo
  se estaría protegiendo a nosotros a partir de ahora. Los demonios de la izquierda, probablemente hasta Gecko-pero los roedores permanecieron en sus puestos, y que han
  estado aquí desde entonces. Como he dicho, es bastante extraño cosas. Es un tipo de dolor que limpiar después de estas cosas, pero el infierno,

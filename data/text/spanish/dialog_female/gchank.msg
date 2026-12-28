@@ -42,7 +42,7 @@
 {222}{hank17}{Funciona mejor que nunca.}
 {230}{hank18}{Solo mantente fuera del camino y no toques nada.}
 {231}{hank19}{¿Cómo entraste aquí?}
-{232}{}{¿Por qué no das un pequeño paseo por esa puerta? Foso brillante, bonito, bonito.
+{232}{hank20}{¿Por qué no das un pequeño paseo por esa puerta? Foso brillante, bonito, bonito.
 Je, je, je.}
 {300}{}{Has engañado a Hank para que inicie una fusión nuclear.}
 {900}{hank21}{¿Acaso no ves que estoy ocupado?}

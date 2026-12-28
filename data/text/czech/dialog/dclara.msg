@@ -1,6 +1,6 @@
 {100}{}{Vidíš Laru.}
 {150}{}{Je vùdcem tohoto gangu.}
-{200}{}{Jmenuju se Lara a vedu tenhle gang. Doufám, e nebudeš dìlat ádnı problémy, nebo si tì pìknì podáme.}
+{200}{larad1}{Jmenuju se Lara a vedu tenhle gang. Doufám, e nebudeš dìlat ádnı problémy, nebo si tì pìknì podáme.}
 {201}{larad2}{Nazdar. Potøebuješ nìco?}
 {202}{}{Nemáš nìjakou práci?}
 {203}{}{Jenom se rozhlíím.}
@@ -28,7 +28,7 @@
 {263}{}{Moná pozdìji.}
 {270}{larad12}{Pokud si to rozmyslíš, dej mi vìdìt.}
 {271}{}{Tak dobøe.}
-{280}{}{No, na vıchod odsud je kostel. A u je uvnitø cokoliv, Metzgerovi lidi to velice dobøe hlídaj. Zjisti, co to je a máš u mì $200.}
+{280}{larad13}{No, na vıchod odsud je kostel. A u je uvnitø cokoliv, Metzgerovi lidi to velice dobøe hlídaj. Zjisti, co to je a máš u mì $200.}
 {281}{}{To bylo jednoduché. To u dávno vím.}
 {282}{}{Jasnì.}
 {283}{}{Uvidím, co se dá dìlat.}
@@ -76,7 +76,7 @@
 {422}{}{Co to je?}
 {430}{larad28}{Jsem si jistá, e nìco vymyslíš.}
 {431}{}{Dobøe, o co jde?}
-{440}{}{V takové pøesile na nì nemáme. Mají víc penìz a je jich o trochu víc. Kdyby se ti podaøilo najít nìjakou slabinu, pomohlo by nám to získat pøevahu. Nebo nìco, èeho by se dalo vyuít...}
+{440}{larad29}{V takové pøesile na nì nemáme. Mají víc penìz a je jich o trochu víc. Kdyby se ti podaøilo najít nìjakou slabinu, pomohlo by nám to získat pøevahu. Nebo nìco, èeho by se dalo vyuít...}
 {441}{}{Co? Najít slabinu? A jak to mám asi udìlat?}
 {442}{}{Kolik za to?}
 {443}{}{Povauj to za hotové.}
@@ -91,9 +91,9 @@
 {472}{}{Ještì nevím. Dám ti vìdìt.}
 {473}{}{Gra.}
 {474}{}{Na.}
-{480}{}{Vıbornì! Urèitì tam nechaj jenom základní ostrahu. Proti nim máme slušnou šanci. A a udìláme kostel, sejmeme ty ostatní na mejdanu.}
+{480}{larad33}{Vıbornì! Urèitì tam nechaj jenom základní ostrahu. Proti nim máme slušnou šanci. A a udìláme kostel, sejmeme ty ostatní na mejdanu.}
 {481}{}{A co moje peníze?}
-{490}{}{Ještì ne. Jestli chceš peníze, musíš jít s náma. Nemusíš bojovat, jen se chceme ujistit, e to není past. Dáme ti celkem $300.}
+{490}{larad34}{Ještì ne. Jestli chceš peníze, musíš jít s náma. Nemusíš bojovat, jen se chceme ujistit, e to není past. Dáme ti celkem $300.}
 {491}{larad35}{Jdeme na to?}
 {492}{}{Dobøe, tak do toho.}
 {493}{}{Dej mi chvilku, musím se pøipravit.}
@@ -153,7 +153,7 @@
 {618}{larad76}{Radši bysme mìli vypadnout pro pøípad, e by si Metzger myslel, e jsme mu sejmuli stráe.}
 {619}{larad77}{Jaké je to v New Renu? Moná tam zamíøíme... nebo na sever.}
 {650}{larad78}{Dobøe! Jde se na to! Všichni za mnou!}
-{700}{}{Paráda, postarali jsme se o tìch pár stráí v kostele, ale Tyler a jeho kumpáni jsou ještì poøád v Obytnı ètvrti. Teï u by mohli bıt poøádnì oralí, take bysme je mohli zastihnout nepøipravenı. Mùeme to dokonèit?}
+{700}{larad46}{Paráda, postarali jsme se o tìch pár stráí v kostele, ale Tyler a jeho kumpáni jsou ještì poøád v Obytnı ètvrti. Teï u by mohli bıt poøádnì oralí, take bysme je mohli zastihnout nepøipravenı. Mùeme to dokonèit?}
 {701}{}{Nejdøív se vyléèím. Øeknu ti, a budu moct.}
 {702}{}{Pojïme.}
 {710}{larad47}{Mùeme jít vyøídit Tylera a jeho partu?}

@@ -130,3 +130,5 @@
 {229}{vaj49}{Leçon n°1 : Ici, nous avons l'éternité, la Grande Roue. ::Montre quelque chose:: Et c'est ici que nous sommes. ::Montre quelque chose:: Maintenant tout ce que nous avons à faire c'est de marcher très loin pour y rencontrer notre fratrie étoilée.}
 {230}{}{Eh bien mon gars, on va avoir besoin de pas mal de paires de chaussures.}
 {231}{vaj29}{Lui : Maintenant, va parler à AHS-7 et nous serons camarades en Hubologie ! Elle : J'en suis toute excitée ! Lui : Les nouvelles recrues me rendent lascif. Elle : Oh, chéri... Lui : Oh, mon chou...}
+
+{1121}{vaj7}{Elle : Eh bien, nous étions dans le cinéma à New Reno. Nous avons fait des centaines de films, et de grands classiques comme, « Top Bun », « Frisky Bizness », et « Jours de commères ». C'est comme ça que nous sommes devenus des stars. Lui : Mais faisant partie du business, tu sais déjà tout ça.}
