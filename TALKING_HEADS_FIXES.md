@@ -24,6 +24,7 @@ The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portrai
 
 ### New art
 
+- **Sacred Head** (special encounter): his talking head, rendered from medicaledical's 3D model, is now seen from below.
 - **Valerie** (Vault City) has no wrench in her talking head until you bring her the wrench and multi-tool; she holds it from the next talk on.
 
 <details>
@@ -48,6 +49,10 @@ The Talking Heads mod (TH) gives Fallout 2 characters animated, lifelike portrai
 **Sheila**
 
 ![Sheila](docs/talking-heads/shela.gif)
+
+**Sacred Head, new**
+
+![Sacred Head, new](docs/talking-heads/bhead.gif)
 
 **Valerie, no wrench**
 
