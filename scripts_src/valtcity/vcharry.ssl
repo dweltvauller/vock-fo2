@@ -355,7 +355,7 @@ procedure Node001 begin
             if (dude_caps >= 2000) then
                 BOption(143, Node013, 004);
         end else begin
-            Reply(102);   //VOCK: RPU 2.4.35 has no reply here, so the dialog never opens before Harry shows the guns
+            Reply(102);   //VOCK: RPU 2.4.35 has no reply here, so the game crashes when you pick an option
             NOption(129, Node010, 004);
         end
     end else begin
