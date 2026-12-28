@@ -10,12 +10,17 @@
 - Fixed Merk offering the Dr. Henry papers job again on the NCR Council map, moving you outside and reopening the finished quest (RPU script bug)
 
 ## v1.16
+- Now requires RPU 2.4.35 (v1.0 to v1.15 are for RPU 2.4.34)
 - Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco), Painless Doc Johnson (Redding), Sheila (The Den), Quartermaster (Navarro), Vice President Bird (Enclave Oil Rig)
 - Added holodisk narration: Military Base Level 2 (Military Base), Word List (Enclave Oil Rig), Sierra Depot Experimental Log, Sierra Depot Medical Log (Sierra Army Depot)
 - Talking-head fixes: Sheila, Vice President Bird (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
 - Valerie (Vault City) no longer holds a wrench in her talking head before you bring her the wrench and multi-tool; she has it from the next talk on
 - Fixed clicks, bumps and robotic-sounding moments in over 200 voiced lines. The ACM encoder overloaded on loud peaks and added short clicks that were not in the recordings; those lines are re-encoded without them
 - Added short silence and fades to over 150 lines that started or stopped too abruptly (mostly Skeeter, Keith, Jenny and Paul), which also removes a small tick at the start of some of them; lip-sync is shifted to match
+- Updated all scripts and dialogue to RPU 2.4.35, including its fixes. Chad (Broken Hills) can now surrender and confess after the fight at the caravan center, with his voice
+- Added Portuguese, and updated the other eight translations to RPU 2.4.35
+- Voices now play in every language for the lines that were missing them, mostly in German and Spanish and for the THAT characters
+- About 450 lines per language that used to show in English, or as "Error" on older versions of Fallout 2 CE, are now translated
 
 ## v1.15
 - Added voices: Don (Slaver Camp), Private Dobbs (Sierra Army Depot), Merk (NCR), Sergeant Granite (Enclave Oil Rig), Badger (San Francisco), Marjorie Reed (New Reno), Happy Harry (Vault City), Darion (Vault 15), Doc Holliday (Broken Hills), Frankie (The Den)

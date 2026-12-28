@@ -8,6 +8,19 @@ A voice-acting mod for Fallout 2, adding spoken dialogue for NPCs using voluntee
 - [THAT_FIXES.md](THAT_FIXES.md): fixes to the THAT voices, by version
 - [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md): fixes to the Talking Heads portraits, by version
 
+## Requirements
+
+[RPU](https://github.com/BGforgeNet/Fallout2_Restoration_Project) (Fallout 2 Restoration Project, updated), in the version that matches your V.O.C.K. release:
+
+| V.O.C.K. | RPU |
+|---|---|
+| v1.16 and later | 2.4.35 |
+| v1.0 to v1.15 | 2.4.34 |
+
+Use the 2.4.x edition. The 2.3.x edition has different maps, and some characters would stand or walk to the wrong place.
+
+Saves from RPU 2.4.34 should still work, but maps you have already visited keep their old layout. Back up your saves first.
+
 ## Repository layout
 
 The source is a sparse, RPU-shaped `data/` tree — only the files this mod adds or changes, so `diff -r ../rpu/data data` is the full manifest:
