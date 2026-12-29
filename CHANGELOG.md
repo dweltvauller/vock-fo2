@@ -16,6 +16,7 @@
 - Added short silence and fades to over 150 lines that started or stopped too abruptly (mostly Skeeter, Keith, Jenny and Paul), which also removes a small tick at the start of some of them; lip-sync is shifted to match
 - Updated all scripts and dialogue to RPU 2.4.35, including its fixes. Chad (Broken Hills) can now surrender and confess after the fight at the caravan center, with his voice
 - Fixed Chad standing still instead of attacking after you accuse him (RPU script bug, [#425](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/425)); his shout for help is now voiced
+- Fixed Chad (Broken Hills) having no voice when he catches you in his house
 - Fixed a crash in RPU 2.4.35 when asking Happy Harry (Vault City) for the village guns (RPU script bug, [#424](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/424))
 - Fixed the Brain (Gecko) repeating another character's last line if you took his talisman before he told you about the reactor part (RPU script bug, [#427](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/427))
 - Fixed Darlin' Nikki (New Reno) treating players with no family as rivals, so her porn star, prizefighter and generic greetings never played, and floating "Error" at female porn stars (RPU script bugs, [#418](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/418), [#422](https://github.com/BGforgeNet/Fallout2_Restoration_Project/pull/422))
