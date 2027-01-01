@@ -10,7 +10,6 @@
 | [Eric](https://fallout.fandom.com/wiki/Eric_(Broken_Hills)) | Broken Hills | KALLEKANNIBAL | [NexusMods](https://www.nexusmods.com/profile/KALLEKANNIBAL) · [ModDB](https://www.moddb.com/members/kallekannibal) |
 | [Kaga](https://f2rp.bgforge.net/random-encounters/) | Special Encounter | Richard Manzano - Sp3lunky | [YouTube](https://www.youtube.com/@Sp3lunky) · [Portfolio](https://richardmanzano.com/) |
 | [Chuck Dunton](https://fallout.fandom.com/wiki/Chuck_Dunton) | Klamath | Richard Manzano - Sp3lunky | [YouTube](https://www.youtube.com/@Sp3lunky) · [Portfolio](https://richardmanzano.com/) |
-| [Metzger](https://fallout.fandom.com/wiki/Metzger) | The Den | Bailey Geen - stab0talksVA | [Linktree](https://linktr.ee/stab0talks) |
 | [Zaius](https://fallout.fandom.com/wiki/Zaius) | Broken Hills | sedatednerves | [YouTube](https://www.youtube.com/@sedatednerves) · [Instagram](https://www.instagram.com/sedatednerves/) |
 | [Christopher Wright](https://fallout.fandom.com/wiki/Christopher_Wright) | New Reno | Halyze | [Linktree](https://linktr.ee/Halyze) |
 | [Jenny](https://fallout.fandom.com/wiki/Jenny_(Fallout_2)) | Klamath | Kiti Celine | [SoundCloud](https://on.soundcloud.com/FdxqvdlD5ywIIMQCDr) |
