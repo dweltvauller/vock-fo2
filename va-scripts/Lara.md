@@ -1,12 +1,12 @@
 # Lara — VA Script
-**Character:** Lara, leader of the second gang (the Slags) in the Den
+**Character:** Lara, leader of a small gang in the Den, rival to Tyler's gang
 
 **Total recordable lines:** 78 (`larad1`–`larad78`)
 
 ---
 
-> **Direction:** A tough, businesslike gang leader in her twenties or thirties, running a crew
-> fighting a turf war against a rival gang led by Tyler. She's wary of strangers by default —
+> **Direction:** A tough, businesslike gang leader in her twenties or thirties, dry and
+> self-assured, running a crew fighting a turf war against a rival gang led by Tyler. She's wary of strangers by default —
 > blunt, transactional, quick to size someone up as either useful or a waste of her time — but
 > warms into a genuine strategist and ally once the player starts doing real work for her. There's
 > a personal edge underneath the business: Tyler wronged her brother once, and beating him is
@@ -134,7 +134,9 @@
 
 `larad36:` Okay, but we've got to act soon so don't take too long or we'll ruin our chance.
 
-## Backing Out (Coward Route)
+## Backing Out
+
+*The player has just refused to come along. She is still trying to persuade them: coaxing, not contemptuous.*
 
 `larad37:` You don't have to fight. Easy money.
 
@@ -142,8 +144,47 @@
 
 `larad38:` Well, have you changed your mind?
 
+## Rallying The Gang
+*Float — plays as Lara leads her gang into the fight. Shouted.*
+
+`larad78:` Alright! Let's go! Everyone follow me!
+
+## Taking The Church
+
+`larad46:` Alright, we took care of the skeleton crew here at the church, but there still is Tyler and his cronies over in the Residential area. They should be pretty drunk by now and we can easily catch them off guard. You ready to finish this?
+
+*Repeat, once the player is ready to move on Tyler.*
+
+`larad47:` You ready to take Tyler and his crew out?
+
+*If the player asks for time to heal first, or strays too far without checking in.*
+
+`larad48:` Well, don't stray too far. We need to finish this tonight or we'll do it without you.
+
+*Tyler's gang is beaten.*
+
+`larad49:` We did it. I can't believe it! We're heading back to the church to take charge. Meet us back there for your reward.
+
+## Paying The Reward
+*Back at the church after the victory. The promised $300, plus a bonus. Pleased and grateful.*
+
+`larad39:` Thanks. Here's your money and $100 extra.
+
+## Victory
+*Random floats — plays after Lara's gang has won the war and the player has been paid.*
+
+`larad56:` We did it!
+
+`larad57:` Thank you for your help.
+
+`larad58:` Special thanks to you!
+
+`larad59:` I've finally paid Tyler back for what he did to my brother.
+
+`larad60:` Thank you again.
+
 ## If The Player Never Shows Up
-*Random floats — plays when the fight goes ahead without the player and it goes badly.*
+*Random floats — plays if the night of the party passes and the player never came along for the attack. The attack never happened and the chance is gone. Bitter, accusing.*
 
 `larad50:` Because of you we blew our chance.
 
@@ -157,21 +198,8 @@
 
 `larad55:` I can't trust you.
 
-## Victory
-*Random floats — plays after Lara's gang wins the war.*
-
-`larad56:` We did it!
-
-`larad57:` Thank you for your help.
-
-`larad58:` Special thanks to you!
-
-`larad59:` I've finally paid Tyler back for what he did to my brother.
-
-`larad60:` Thank you again.
-
 ## Metzger Is Dead
-*Random floats — plays if Metzger dies before things are resolved.*
+*Random floats — can play any time after Metzger dies.*
 
 `larad61:` Now that Metzger's dead, I don't know what'll happen.
 
@@ -183,28 +211,17 @@
 
 `larad65:` This could actually be for the better.
 
-## Turning Hostile
-*Plays instead of her normal greeting when she's about to fight the player. One line per player gender.*
-
-`larad66:` Bastard!
-
-`larad67:` Bitch!
-
-## Paying Off The Coward Route
-
-`larad39:` Thanks. Here's your money and $100 extra.
-
-## Gang Wiped Out The Wrong Way
-*Plays if the player killed off Tyler's gang directly instead of following Lara's plan.*
+## Tyler's Gang Wiped Out The Wrong Way
+*Plays if Tyler or his gang is killed before Lara's attack, while the player is working for her. Suspicious and upset.*
 
 `larad40:` Did you kill Tyler and his guards? How are we supposed to prove ourselves to Metzger? He'll never hire us now. That was our only chance.
 
-*Alternate version of the same beat.*
+*Different situation: the player never took a job from her, and she doesn't know who did it. Resigned, not accusing.*
 
 `larad41:` We don't have any work. Someone killed off Metzger's guards and now he won't talk to us. He thinks we did it. Oh well.
 
 ## Blame For The Ransacking
-*One plays depending on which step the player skipped before wiping out the gang.*
+*Follows `larad40`. One plays depending on how far the player had got with Lara's jobs.*
 
 `larad42:` I told you we would go together. Since no one was there to watch the place, it got ransacked and now Metzger's madder than hell.
 
@@ -214,8 +231,8 @@
 
 `larad45:` Damn it! I told you not to attack them! Since no one was there to watch the place, it got ransacked and now Metzger's madder than hell.
 
-## Ambient Grumbling
-*Random floats — plays on later visits after the gang was wiped out the wrong way.*
+## Afterwards: The Player Had Worked For Her
+*Random floats — plays on later visits after Tyler's gang was wiped out the wrong way. Annoyed, blaming the player.*
 
 `larad68:` You really know how to screw things up, don't you?
 
@@ -224,6 +241,9 @@
 `larad70:` Go bother someone else.
 
 `larad71:` Metzger better not take anything out on us.
+
+## Afterwards: The Player Never Took A Job
+*Random floats — plays on later visits after Tyler's gang was wiped out. Worried about what comes next, not hostile.*
 
 `larad72:` I'm sorry. I can't help you.
 
@@ -237,24 +257,12 @@
 
 `larad77:` You ever been to New Reno? Maybe we'll head there - or north.
 
-## Rallying The Gang
-*Float — plays as Lara leads her gang into the fight.*
+## Turning Hostile
+*Plays instead of her normal greeting when she's about to fight the player. One line per player gender: the first for a male player, the second for a female one.*
 
-`larad78:` Alright! Let's go! Everyone follow me!
+`larad66:` Bastard!
 
-## Taking The Church
-
-`larad46:` Alright, we took care of the skeleton crew here at the church, but there still is Tyler and his cronies over in the Residential area. They should be pretty drunk by now and we can easily catch them off guard. You ready to finish this?
-
-*Repeat, once the player is ready to move on Tyler.*
-
-`larad47:` You ready to take Tyler and his crew out?
-
-*If the player strays too far without checking in.*
-
-`larad48:` Well, don't stray too far. We need to finish this tonight or we'll do it without you.
-
-`larad49:` We did it. I can't believe it! We're heading back to the church to take charge. Meet us back there for your reward.
+`larad67:` Bitch!
 
 ---
 
