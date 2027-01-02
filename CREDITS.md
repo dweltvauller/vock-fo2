@@ -62,6 +62,7 @@
 | [Great Ananias](https://fallout.fandom.com/wiki/Great_Ananias) | The Den | S. Clark | [DeviantArt](https://www.deviantart.com/t3htwinky) |
 | [Rose](https://fallout.fandom.com/wiki/Rose_(Fallout_2)) | Modoc | QueenB3atrix | [lnk.bio](https://lnk.bio/QueenB3atrix) |
 | [Thomas Moore](https://fallout.fandom.com/wiki/Thomas_Moore) | Vault City | Dmitry Medvedenko | [SoundCloud](https://m.soundcloud.com/dmitry-medvedenko) · [Instagram](https://www.instagram.com/dmitryvoiceover) |
+| [Lara](https://fallout.fandom.com/wiki/Lara_(Fallout_2)) | The Den | Crystal Hotchkiss | [Instagram](https://www.instagram.com/crystal_hotchkiss_acting) |
 
 ## Holodisks
 
