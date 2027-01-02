@@ -229,8 +229,8 @@
 {585}{}{I cannot take this job, Señor Mordino, I'm sorry. Goodbye.}
 
 # 33. REFUSE JOB (18, 19, 26, 32, 35, 36, 52)
-{595}{bgjes57}{You come to me for work. I give you... work and you complain like a CHILD. (Takes a deep, rasping breath, then coughs.) You... are no longer welcome here... in my casino. Leave.}
-{596}{bgjes58}{You come to me for work. You refuse my... offer. (Takes a deep, rasping breath, then coughs.) You... are no longer welcome here... in my casino. Leave.}
+{595}{bgjes57}{You come to me for work. I give you... work and you... you complain like a CHILD. (Takes a deep, rasping breath, then coughs.) You... are no longer welcome here... in my casino. Leave.}
+{596}{bgjes58}{You... you come to me for work. You refuse my... offer. (Takes a deep, rasping breath, then coughs.) You... are no longer welcome here... in my casino. Leave.}
 {597}{}{Before I go, I had some questions I wanted to ask you...}
 {598}{}{I'm not done TALKING to you yet, "Big Jesus."}
 {599}{}{My apologies, Señor Mordino. I will leave at once.}
