@@ -6,7 +6,7 @@
 
 ## v1.16
 - Now requires RPU 2.4.35 (v1.0 to v1.15 are for RPU 2.4.34)
-- Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco), Painless Doc Johnson (Redding), Sheila (The Den), Quartermaster (Navarro), Vice President Bird (Enclave Oil Rig), Rose (Modoc)
+- Added voices: Aldo (Klamath), Doc Jones (Vault 15), Chip (San Francisco), Painless Doc Johnson (Redding), Sheila (The Den), Quartermaster (Navarro), Vice President Bird (Enclave Oil Rig), Rose (Modoc), Great Ananias (The Den)
 - Added holodisk narration: Military Base Level 2 (Military Base), Word List (Enclave Oil Rig), Sierra Depot Experimental Log, Sierra Depot Medical Log (Sierra Army Depot)
 - Talking-head fixes: Sheila, Vice President Bird, Rebecca Dyer, Painless Doc Johnson, Badger, Merk, Louise, Zeke (see [TALKING_HEADS_FIXES.md](TALKING_HEADS_FIXES.md))
 - The Sacred Head's talking head is now seen from below, looking up at it (new camera, picked on Discord)

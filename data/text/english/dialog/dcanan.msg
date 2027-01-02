@@ -46,10 +46,7 @@
 {149}{ana10}{I assure you that the Mummy is, in fact, quite jan-u-wine.}
 {150}{}{I don't think I believe you. Let me try something. WOODY! Hey WOODY! Is that you?}
 {151}{}{Well, if you say so. But I sure think it looks like an ordinary ghoul. Goodbye.}
-{152}{ana11}{(Woody--for it is in fact Woody, not a Mummy, that stands somewhat drowsily before you--grabs the sides of the
- paper-
-mache sarcophagus, lets out a shriek and runs for the door, leaving a trail of toilet-paper 'mummy-wrappings'
- and a hasty "Thankee kindly, Stranger!" behind him.)}
+{152}{ana11}{(Woody--for it is in fact Woody, not a Mummy, that stands somewhat drowsily before you--grabs the sides of the paper-mache sarcophagus, lets out a shriek and runs for the door, leaving a trail of toilet-paper 'mummy-wrappings' and a hasty "Thankee kindly, Stranger!" behind him.)}
 {153}{}{Hah! I knew it! You're finished in this town. You're not the Great Ananias anymore, you're just another ass.}
 {154}{}{Go Woody go! Ahah! I knew it!}
 {155}{ana12}{(The Great Ananias shrugs) I knew I should have picked up that mono-headed Brahmin instead. Oh well, back to the drawing board.}
@@ -57,22 +54,15 @@ mache sarcophagus, lets out a shriek and runs for the door, leaving a trail of t
 {157}{}{You woke up Woody the ghoul and freed him from indentured mummy-tude.}
 {158}{}{I think I'd rather hear the ghost story.}
 
-{200}{ana13}{I know things that mere mortal man is not meant to know. Aiiieeee! Nyarloth... Oh, sorry (heh, heh). Got a little carried away
- there for a moment. I have tales of a Ghost that haunts these very grounds, as well as a Jan-u-wine Egypt-ee-an Mummy that you
- can see, right here in this marvelous sarcophagus.}
+{200}{ana13}{I know things that mere mortal man is not meant to know. Aiiieeee! Nyarloth... Oh, sorry (heh, heh). Got a little carried away there for a moment. I have tales of a Ghost that haunts these very grounds, as well as a Jan-u-wine Egypt-ee-an Mummy that you can see, right here in this marvelous sarcophagus.}
 {201}{}{Tell me about the mummy. I'm just dying to hear more about that.}
 {202}{}{I've just got to hear that ghost story. Uh, do I get a nice hot cup of cocoa to go with it?}
 {203}{}{I don't think I have any more time to waste on whatever it is that you're hawking.}
 
-{300}{ana14}{Well, you see, (he motions you closer) there was once a great queen that ruled all of the surrounding town. She kept her
- throne by virtue of a special amulet that she kept around her neck at all times. Great stuff, huh?}
-{301}{}{Uh, yeah. You bet. So this princess had a *magic* amulet. Oh, do go on. I just can't stand this level of suspense
- much longer (yawn).}
+{300}{ana14}{Well, you see, (he motions you closer) there was once a great queen that ruled all of the surrounding town. She kept her throne by virtue of a special amulet that she kept around her neck at all times. Great stuff, huh?}
+{301}{}{Uh, yeah. You bet. So this princess had a *magic* amulet. Oh, do go on. I just can't stand this level of suspense much longer (yawn).}
 {302}{}{OK. I think I've heard just about enough. Goodbye.}
 
-{400}{ana15}{Well, I'll cut to the chase then. So, the evil wizard poisoned the young princess and took her amulet. She's been wandering
- around the room next door ever since. Well, uh, that is, just at the witching hour, anyway. That's why I keep the door locked.
- Pretty darn scary, huh?}
-{401}{}{The ghost of an amuletless princess in the trashed room next door? That's it? I can't believe you're peddling *that* as a story.
- I'd rather hear about this stupid Mummy you're supposed to have here.}
+{400}{ana15}{Well, I'll cut to the chase then. So, the evil wizard poisoned the young princess and took her amulet. She's been wandering around the room next door ever since. Well, uh, that is, just at the witching hour, anyway. That's why I keep the door locked. Pretty darn scary, huh?}
+{401}{}{The ghost of an amuletless princess in the trashed room next door? That's it? I can't believe you're peddling *that* as a story. I'd rather hear about this stupid Mummy you're supposed to have here.}
 {402}{}{OK. I think I've heard just about enough. Goodbye.}
