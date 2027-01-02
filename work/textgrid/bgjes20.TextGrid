@@ -18,10 +18,10 @@ item []:
             text = "" 
         intervals [2]:
             xmin = 0.205295 
-            xmax = 1.082497 
+            xmax = 0.981541 
             text = "(wheeze)" 
         intervals [3]:
-            xmin = 1.082497 
+            xmin = 0.981541 
             xmax = 1.59 
             text = "you" 
         intervals [4]:
@@ -68,10 +68,10 @@ item []:
             text = "IY1" 
         intervals [4]:
             xmin = 0.67604 
-            xmax = 1.082497 
+            xmax = 0.981541 
             text = "Z" 
         intervals [5]:
-            xmin = 1.082497 
+            xmin = 0.981541 
             xmax = 1.47 
             text = "Y" 
         intervals [6]:

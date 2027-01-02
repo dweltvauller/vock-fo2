@@ -237,7 +237,7 @@
 {600}{}{Why don't you MAKE me leave?}
 
 # 34. THE CORPSE GOT A NAME? (32)
-{610}{bgjes59}{This man, Louis Salvatore... he has killed many of my men... many PROUD men of the Mordino family. He... butchered them in the street like... dogs. (His hand clenches into a fist.) It is my will that this man die.}
+{610}{bgjes59}{This man, Louis Salvatore... he has killed many of my men... many PROUD men of the Mordino family. He... butchered them in the street like... dogs. (His hand clenches into a fist.) It is my will that this man dies.}
 {611}{}{If you got the chips, he's good as dead.}
 {612}{}{Wait a minute. Louis Salvatore who rules the Salvatore family? The ones that have the lightbringers that can slice men in half?}
 {613}{}{I will see the Mordino family avenged, Señor Mordino. I will return when I have completed the task.}
